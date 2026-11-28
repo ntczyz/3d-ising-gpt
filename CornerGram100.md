@@ -1,0 +1,18 @@
+# Independent cubic directions in the physical three-layer transfer
+
+Take three independent copies of a finite zero-field Ising plane with law μ before inserting bonds between the planes. Its N columns are denoted by i. Let χ_T be the product of the spins in T, HᵢT=Eμ[σᵢχ_T] for |T|=3, and z=tanh K_vertical>0. Fix the middle spins s. The two identical outer-plane messages are
+
+    Fᵢ(s) = Eμ[σᵢ ∏ⱼ (1+z σⱼsⱼ)],   D(s) = Eμ[∏ⱼ (1+z σⱼsⱼ)].
+
+Expansion gives cubic Walsh coefficients z³HᵢT in Fᵢ. The exact end-to-end two-point matrix of the three-layer slab is Eμ[FᵢFⱼ]/Eμ[D²]. Let P be orthogonal projection in L²(μ) onto the span of the N one-spin functions. Replacing F by PF in the numerator and keeping the denominator exact loses the positive semidefinite matrix Eμ[((I−P)Fᵢ)((I−P)Fⱼ)]/Eμ[D²]. Each linear dependence of its residual messages would induce the same dependence among the cubic coefficients: μ has full support, and distinct Walsh monomials are linearly independent as functions on the cube, regardless of μ. Hence the lost matrix has rank at least rank H. The same argument for projecting the cubic monomials themselves gives a strictly positive definite residual cubic Gram matrix Q; rank H Q Hᵀ=rank H. In particular, for every i the lost diagonal is strictly positive whenever i lies in a triple with HᵢT>0. It suffices to take T consisting of i and the ends of a planar edge disjoint from i, since the latter have positive correlation for K>0.
+
+**Free rectangle, both sides ≥2.** Fix a corner a with neighbors b,c. Take columns Tⱼ={a,b,j} for j≠a,b and rows i≠a,b. Their minor is Eμ[σᵢσⱼσₐσ_b]. The sum over the corner spin alone gives Eμ[σₐσ_b | other spins]=tanh(2K)·1_{σ_b=σ_c}. On the surviving event, every spin configuration excluding a,b occurs with positive weight (choose b=c). Thus the minor is a strictly positive definite weighted Gram matrix of N−2 linear spin functions. Rank H≥N−2. This holds also at equal nonzero finite planar and interplane coupling K for every rectangle. The proof bounds the true three-layer numerator error relative to this specified projection and exact denominator; conditioning first and projecting Fᵢ/D changes the subspace and the assertion.
+
+**Square tori without corners.** Fix real K>0. Choose a fixed transverse square P with I internal edges and b exiting edges such that I log cosh K>2Kb. Its existence follows from the area/perimeter estimates. It embeds in all sufficiently large transverse tori. With exterior spins frozen to any τ, vary only the strength s of internal bonds, keeping the exiting interactions at K. Let Zτ(s) be the patch partition function. From the bound on boundary energy, the nonnegative zero-field even-subgraph expansion and the trivial estimate at s=0,
+
+    log Zτ(K) ≥ |P| log 2 + I log cosh K − Kb,
+    log Zτ(0) ≤ |P| log 2 + Kb.
+
+Convexity gives Eτ[Σ_{ab internal}σₐσ_b]≥[log Zτ(K)−log Zτ(0)]/K>0 uniformly over τ. For i,j outside P, sum Hᵢ,{j,a,b} over all internal edges. The resulting matrix is a weighted Gram of the outside spins, with everywhere positive weights by the conditional expectation estimate. It is positive definite of dimension N−|P|. This sum is a linear combination of columns of H, so the projected-numerator error also has rank at least N−O_K(1) on square tori. This dimension estimate alone gives no uniform lower bound for the size of its smallest eigenvalue.
+
+CornerGram100.lean verifies the exact two-bond corner identity, positivity of a weighted Gram quadratic form for arbitrary finite site sets, the projected square identity and strict diagonal loss for distinguishable functions. The full-slab identification, submatrix rank deduction and torus patch argument are mathematical proofs.

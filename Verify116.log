@@ -1,0 +1,4 @@
+'PairSeries116.third_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+PairSeries116.lean OK
+EndJet116.lean OK
+PerronPath116.lean OK

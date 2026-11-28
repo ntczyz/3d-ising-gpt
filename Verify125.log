@@ -1,0 +1,11 @@
+LatticeCylinder125 Lean PASS
+CubeFaces125 Lean PASS
+Complement125 Lean PASS
+Pair125 Lean PASS
+2x3 open anisotropic tiers [0, 1, 2, 3, 4, 5, 6] scalar 30233088000/46570934809 unchanged-sign uncorrected product [True, False, False, False, False, False, True]
+3x3 open anisotropic tiers [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] scalar 2538998916710400/5558436245316241 unchanged-sign uncorrected product [True, False, False, False, False, False, False, False, False, True]
+triangle tiers [0, 1, 2, 3] scalar 120960/148189 unchanged-sign uncorrected product [True, False, False, True]
+nearest pair signed correlations 107/391 -47/379
+The 16-state orbit rows and five-dimensional characteristic polynomial match symbolically.
+PrismMinor125 final PASS
+Pair125 final PASS

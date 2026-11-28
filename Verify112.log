@@ -1,0 +1,4 @@
+'LatticeCode112.grad_flat' does not depend on any axioms
+'LatticeCode112.complete' depends on axioms: [Quot.sound]
+'LatticeCode112.recover' depends on axioms: [Quot.sound]
+'LatticeCode112.seam' does not depend on any axioms

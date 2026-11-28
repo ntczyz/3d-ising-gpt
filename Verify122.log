@@ -1,0 +1,5 @@
+Switch98.lean OK
+SlabPair122.lean OK
+FourSource122.lean OK
+'PairPhysical122.first_survivor' depends on axioms: [propext, Lean.ofReduceBool]
+PairPhysical122.lean OK

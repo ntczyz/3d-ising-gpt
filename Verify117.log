@@ -1,0 +1,5 @@
+ColumnKernel117.lean OK
+'ColumnPhysical117.finite_physics' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+ColumnPhysical117.lean OK
+'Turn117.physical_seventh' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+Turn117.lean OK

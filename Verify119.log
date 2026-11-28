@@ -1,0 +1,3 @@
+'DefectCheck119.physical' depends on axioms: [propext, Lean.ofReduceBool]
+'DefectCheck119.blocks' depends on axioms: [propext, Lean.ofReduceBool]
+'DefectCheck119.assembly' depends on axioms: [propext, Lean.ofReduceBool]

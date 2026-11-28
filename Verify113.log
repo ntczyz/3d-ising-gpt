@@ -1,0 +1,4 @@
+'SeamDecode113.weight_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeamDecode113.energy_two_even' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SeamDecode113.read_cap' depends on axioms: [Classical.choice, propext, Quot.sound]
+'SeamDecode113.recover_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]

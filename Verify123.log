@@ -1,0 +1,3 @@
+WedgeFeedback123.lean OK
+'QuarticPhysical123.actual_four_source' depends on axioms: [propext, Lean.ofReduceBool]
+QuarticPhysical123.lean OK

@@ -1,0 +1,3 @@
+# Round 38 handoff
+Start with Collective38.md. For the prior two branches see Resume37.md. Repeat: .\Verify34.ps1 -Module 'Bands34,Collective38,Collective38Slab' ; python Collective38Star.py ; python Collective38.py . Both new modules use kernel decision/ring proofs. The pair hopping resolvent is known at leading transfer order for arbitrary torus. The -2t^7 T-star gives a first explicit missing operator of the quadratic log trial. The next calculation is to include its translation/rotation sum, then test the connected logarithmic coefficients on the other four-site motifs at successively higher orders with the physical transfer before asserting closure. Target remains the uniform zero-field 3D Ising model.
+

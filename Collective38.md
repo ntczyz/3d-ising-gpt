@@ -1,0 +1,34 @@
+# Collective boundary excitations (round 38)
+
+Zero field, uniform ferromagnetic K; t=tanh K. A finite simple square transverse torus (axis lengths at least 4) is stacked with vertical bonds. Free longitudinal ends. All transfer matrices below omit the per-layer factor 2^N cosh(K)^(N+|E|), where N and E are transverse vertices and edges. Fixed finite section high-temperature expansions are local about t=0.
+
+## Relative displacement and the principal sector
+
+In the Walsh source basis write H_RS=Z_(R xor S), with Z_U the sum of t^|F| over transverse bond subsets of boundary U. Vertical transfer is diagonal with entries t^|S|. For t>0 its product with H is similar to the real symmetric A=BHB, B_SS=t^(|S|/2). The physical positive principal boundary vector is invariant under global spin reversal and transverse translations by uniqueness. The one-source excitation is odd; the even pair is the first nonconstant grade visible to a free end. In the pair-grade block one obtains t²(I+t H2+O(t²)). Its first-order coefficient moves either endpoint by a single edge without allowing a collision. Vacuum-to-pair coupling starts at t² times b, the nearest-neighbour indicator. These assertions follow by taking respectively the empty set and one bond in Z.
+
+On the translation-invariant pair profiles f(r)=f(-r), extended by f(0)=0, H2 is the compression of Hrel=2 times the square-lattice adjacency to r≠0. The two endpoint moves give the same sum over steps; this holds on the periodic relative coordinate group. Inner products here use the counting measure on nonzero oriented displacements; the unordered physical pair norm has an additional N/2 factor. For real z>8, both resolvents exist by the row-sum bound. Let g be the origin column of (z-Hrel)^(-1). Its two block rows give g_Q=2g_0(z-H2)^(-1)b and z g_0-2 b·g_Q=1. Discrete Fourier inversion gives
+
+    G_L(z)=g_0=(1/N) sum_p 1/(z-4 cos p_x-4 cos p_y),
+    b·(z-H2)^(-1)b=(z-1/G_L(z))/4.
+
+This sums arbitrarily long histories of the leading hopping operator, not all high-temperature diagrams at those orders in the full transfer. z is an independent resolvent parameter. At fixed z>8 the double transverse limit is the corresponding Brillouin-zone integral.
+
+## A rigorous variational use at finite K
+
+Project A to the vacuum plus translation sums of all two-source modes. Entries are exactly evaluable via planar Z_U for |U|≤4. The Rayleigh maximum gives a lower bound on the full even Perron root for all 0<t<1. On the square one can impose the square point group as well. A connected transverse graph gives positive entries within the even block, so adding a positive vector supported on any four-source orbit to the compressed Perron vector improves the Rayleigh quotient to first order. This establishes strictness. Collective38.py uses integer arithmetic for a 4x4 torus, t=1/3, K=atanh(1/3). The six orbit sizes are 1,32,16,32,32,8. Though the representative quotient matrix is not symmetric in the unweighted coordinates, it is similar to the orthonormal compression. Exact positive-vector row ratios put its Perron root between 8.87655954 and 8.87655955. Only the lower endpoint bounds the physical principal root from below. The vacuum alone gives about 1.69771 in the same normalization.
+
+## Connected four-spin term of the physical boundary eigenvector
+
+Use the spin representation M=VD (outgoing layer has no horizontal bonds yet). For a T of sites S={c,c+ex,c-ex,c+ey} with induced graph K1,3, let [S] denote its Walsh coefficient. The fixed-section positive eigenfunction obeys
+
+    [S] log f_* = -2t^7+O(t^8).
+
+Derivation: after one outgoing step from a free-ended slab, attach independent final vertical fugacity s and divide out the constant. The result is F(s,σ)=<product_i(1+s η_i σ_i)> where the expectation is over the real preceding slab including its last horizontal bonds. Odd moments vanish. The s^4 coefficient at S in log F is the four-point moment minus the three pair products. Graphs of two edges with four odd endpoints form matchings and cancel exactly. For a three-edge graph of boundary S, a decomposition in a 1-edge pair moment times a 2-edge complementary pair moment is specified by selecting an edge contained in S. Conversely the two remaining edges have that complementary boundary. Repeated edges in such a product are impossible: the single remaining edge would have to supply four odd vertices. On four marked vertices the number of possible selected edges is either one (cancellation) or three (a star with net coefficient 1-3=-2). Three edges use at most six vertices, hence checking all distinct triples on six labels suffices. Exactly one star occurs at the specified T; other paths in the slab cancel. The empty-boundary denominator is 1+O(t³) on a simple graph and cannot alter these matching or triple counts. A moment of k distinct spins is O(t^(k/2)); for a product of moments of total degree k in s this implies O(t^(k/2)). The terms with k≥6 therefore enter at order ≥9 after s=t. This gives the displayed coefficient at any depth with at least one incoming horizontal layer.
+
+For passing to the true principal vector at fixed section, normalize the vacuum Walsh coefficient to 1. The eigenpair is analytic locally because at zero the constant eigenvector has simple eigenvalue 1 and the other eigenvalues are zero. The normalized update has S component t^|S| (Df)_S/(Df)_empty. Two analytic normalized even inputs differing by O(t^j) give outputs differing by O(t^(j+2)); denominators are units. Four iterations from the constant vector thus determine the logarithm through order 7. The usual symmetric spin representation with half the in-plane energy at each end adds only pair terms to the logarithm. A quadratic ansatz in original Fourier spin amplitudes fails here even with unrestricted pair range. This leaves open nonlinear collective variables and interactions.
+
+## Verification and sources
+
+Collective38.lean verifies the degree criterion, two-endpoint sum, contact elimination given the two block equations, and exhaustive two-/three-edge counting identities. Collective38Slab.lean verifies the actual open 3x3x2 graph counts 3 and 5. Collective38Star.py independently computes all coefficients through degree 7 of the indicated log amplitude after each of four actual open 3x3 transfers, with exact arithmetic. The analytic passage to the eigenvector, Fourier diagonalization, variational argument and interpretation of the combinatorial certificate are mathematical proofs above, not full Lean formalizations. No extrapolation to a critical exponent or infinite-volume analytic solution was obtained.
+
+Physical context for collective states in the broken phase: Caselle et al., https://arxiv.org/abs/hep-th/0103130 . Square lattice Green functions: Guttmann, https://arxiv.org/abs/1004.1435 . The present high-temperature boundary coefficient does not assume the broken-phase spectrum.

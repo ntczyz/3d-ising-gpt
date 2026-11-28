@@ -1,0 +1,9 @@
+# Round 131 · Thickness two and the coefficient at order 30
+
+Use the cube of 27 integer sites with each coordinate in {0,1,2}. Every counted set contains exactly seven sites, touches all six faces and is connected by unit cubic edges. Translations are fixed by the box. Faces and axes are labelled, so rotations and reflections are retained when they produce a different subset.
+
+`GrowDecision131.connected_iff` proves a terminating decision procedure for the project's inductive lattice-connectedness predicate. Each iteration adds all neighboring occupied sites. A nonempty proper reached subset of a connected configuration has an edge into its complement, and each successful iteration reduces the number of remaining sites. The implementation can stop immediately when the frontier is empty.
+
+`SevenCube131.exact_count` tests the fixed-cardinality subset family directly, retaining exactly 2401 sets. `SevenCube131.same` identifies the tested family with `MinimalSector131.objects 2`. The value independently agrees with the 3×3×3 entry in Table 1, p. 7 of Goupil and Cloutier. Their table splits it as 2271 diagonal polycubes, 66 of type 2D×2D, and 48+16 skew crosses. The Lean count does not need that classification. [Goupil and Cloutier, *3D Polyominoes inscribed in a rectangular prism*](https://arxiv.org/pdf/1009.4859#page=7)
+
+For the cubic Ising series normalized per bond direction, the missing coefficient at w³⁰ in the thickness-two expression is 2401×60/3=48020 when n≥6. The link uses `Inscribed131.residual`, which identifies the entire first missed coefficient with the oriented minimum-volume inscribed polycubes. `SevenGap131.exact_gap` combines that result with the numerical certificate. This statement describes a coefficient and does not evaluate the model at a finite temperature.

@@ -1,0 +1,2 @@
+'Pade114.strip_pade' depends on axioms: [propext, Lean.ofReduceBool]
+'Pade114.square_pade' depends on axioms: [propext, Lean.ofReduceBool]

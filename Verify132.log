@@ -1,0 +1,336 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+65 round-132 targets; 223/223 local modules verified
+Private dependency-ordered replay. Compiled snapshots match current source SHA-256.
+AlgebraicDistance105.lean exit=0 sha256=49c3420188ed79064ac558e74eb3f5c198fa9dfc38a6073ec5018a101dc595c3
+'AlgebraicDistance105.transcendental' depends on axioms: [propext, Classical.choice, Quot.sound]
+AllPaths132.lean exit=0 sha256=b09729389b28ed60f10e6fea34f0696524daee56f7a1c6967fc07a8b7b1b1d65
+'AllPaths132.weight' depends on axioms: [propext, Quot.sound, Classical.choice]
+'AllPaths132.perimeter' depends on axioms: [propext, Quot.sound, Classical.choice]
+'AllPaths132.normalized' depends on axioms: [propext, Quot.sound, Classical.choice]
+AllSources105.lean exit=0 sha256=a37c463e01c37dea11ced5a6cdb1ecd175c638d1d25d84a4d7c03ab89df268a8
+AnimalSize131.lean exit=0 sha256=0ee24d74bffda0e17eaf19b9e94b59fb14e33084a34b1a240cd488718f630ef0
+AxialPSD105.lean exit=0 sha256=ffa8eaa413b525d46d7bd2feb8c1174cdcda6267782f615474655992f91968b9
+'AxialPSD105.over_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bands34.lean exit=0 sha256=78ee44bfedc030d93351344c7f402e240e84bfccdc770d2604b19547ca30e621
+BernWall130.lean exit=0 sha256=e51e377f07ce938b49f5d3a87e745a6986679f58f2496e017b47c1072fbbe7d8
+BesselEntire105.lean exit=0 sha256=b034694f0c17c92c9c137f1debd6418e36a035450e4ef3a853979ed4ea66d217
+'BesselEntire105.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+BesselMinor105.lean exit=0 sha256=86f1d7dd7b4a0b5115421f5a7f5550ace4a40928117a3d4c26ef6f6b6c5b226b
+'BesselMinor105.sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+BesselPole105.lean exit=0 sha256=d06283d599e56ce492ec99a0a6cefd37c3365248e508faeaeef4ec6740b17fbd
+'BesselPole105.sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+BesselSample104.lean exit=0 sha256=bd6eae954a99105bf4e9db1f92eca5166fe2b12a8a6428ac6c48b813f46eaedd
+BondCover132.lean exit=0 sha256=6ac0454d0887ed91f031e7b2f7f43a78088f044747caf4d0debef9f887095b48
+'BondCover132.formal' depends on axioms: [propext, Quot.sound, Classical.choice]
+BondIter132.lean exit=0 sha256=eb0f330f360c75f7b8e1e4bb018f60eb9d9f2a84fe096f0b54c912372d6be897
+'BondIter132.exact' depends on axioms: [propext, Quot.sound, Classical.choice]
+'BondIter132.finite_error' depends on axioms: [propext, Quot.sound, Classical.choice]
+BranchAlgebra132.lean exit=0 sha256=7ffdda09477f5fcb5474ed5eb694c6dc2ab4f5bc4760f8a783b24f628796daaa
+BranchBulk132.lean exit=0 sha256=c15eb359a46194c6ef51ca0a041b0d89da52c6b26d2a67f8b76cfcc600740d34
+BranchCancellation132.lean exit=0 sha256=7a0f1f46278c425e34f28582b7f69562b1dec6c0f16559bfc830c8d92fcd1318
+BranchClosed132.lean exit=0 sha256=d776ea01c156a971436a105b54f3188c1f6f37e23b5cfb289c3259ecaff5fbcb
+BranchEval132.lean exit=0 sha256=1a9b027e59394783bc4f040cd7bb80cb5f052cd8ad19f74da550d00d8372901f
+BranchHull132.lean exit=0 sha256=3a5054a8d8c297be52e32a7d04c7db3899b4afdb1600c719ba5edce2e6fc0c48
+BranchPort132.lean exit=0 sha256=a8d477b41ccb07187241ead2335a7ef266d211004b8e0357a2f953b9bb531ebf
+BranchReal132.lean exit=0 sha256=7b970e9c82a50e1710b3eb5b05b1ba6fcaab1bf977fabe161457d8548ad9b8ac
+'BranchReal132.physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BranchReal132.remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BranchReal132.absolute_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+BranchSectors132.lean exit=0 sha256=f1270b5a93d0587bbe15afa0e5abae9a26fd0dff9b597d6827d06a4e0f318524
+BranchSeries105.lean exit=0 sha256=5223d6583ff599a5b503168014ddb3f8146196ed7767f6ab64b0ec8873c839f6
+'BranchSeries105.System.identifies' depends on axioms: [propext, Quot.sound, Classical.choice]
+BranchSigns132.lean exit=0 sha256=a1e0c78f096b731eb112b51d367b794a24089c4197dab39fb719f5cb090c36a8
+BranchSum132.lean exit=0 sha256=666ff3281f281d4fffc72d87382a268984028259a643a9fd143703b25dc28e08
+BranchWeight132.lean exit=0 sha256=6dba54b53a1d4f4372a6c40eaf7135f6a6413a086ca2e25b5385652f4d4a851a
+BranchWiener132.lean exit=0 sha256=000e0bc7844f40d3e80ce619c9e2fa810cb699b3522e32be3fe467a9ca09700c
+BrickTable131.lean exit=0 sha256=a6968c691607c2d6370206a59da99faef617b1d37cc49701659115f4f5730233
+BudgetLink130.lean exit=0 sha256=9168402556a6a5914afdb838a10a2f8fae0c58bdb79e3bf837636d863f8cd156
+Bulk51.lean exit=0 sha256=9a91786c7ddccc1cd954f53bb0e3f7c5bc9af2d49d590602ee1b8d51dcef66fa
+BulkLimit131.lean exit=0 sha256=ad7216df2ddb3e3bb9a5ee6fba96dcb86d13769799d160915aeb0608c2355223
+Bypass102.lean exit=0 sha256=2a5da7aee870b7a4a8bb5ad09a4583bd2ba38870d1dbee35bdd0b67397fa1841
+CatalogValue131.lean exit=0 sha256=6b81011b04cd8e8c00d2ef7bf09cb7ba1f2e21b42f4415813540f02c31bd664f
+Catalogue131.lean exit=0 sha256=597123217ee5a8f4b7d1f63980dae755f0847ee270f4b1a6aab818b850d30234
+Cauchy105.lean exit=0 sha256=edcf0bfb90dd4d73fd13b5912b39c6ecb8a5db191c35b3986c97508185445921
+Channel52.lean exit=0 sha256=b949c8d5dfcb0e0b62f69e0b1846900690c46f256848766cd04b390f8f68b1c4
+ClosedThermal105.lean exit=0 sha256=2cce4b1867f661961d2e7e3887f71fda45592900797af6ef1caf668078dc2b52
+'ClosedThermal105.generic' depends on axioms: [propext, Classical.choice, Quot.sound]
+CofinalBox130.lean exit=0 sha256=ecd88c67919e1305cdb3da1ebffeaf4e26fe82c84dafa8d70a43a2674e6addd3
+Collective38.lean exit=0 sha256=6bb35308fbdde832fd95fc23bda88037a6a185b7446a914a60cc95c64d58d39e
+Collective39.lean exit=0 sha256=ee16bdd06a4f2b9516806690198dc61b6cd9eff95843a2090e7f7c7da558c9d6
+Columns56.lean exit=0 sha256=c8fd71610e0970cfb9c5ace4c00f7ee31cf8e5b3ff91cd538242a10f6da30f30
+Condition103.lean exit=0 sha256=48e94506159efeaacadb62a630e6ad68a034fd9a3a56e24b9aa222bd0e318795
+Connected131.lean exit=0 sha256=e6d5c8384dfc035d9d34057efb672c7e613018df1b321c505055bf5b675a1288
+CoreBox105.lean exit=0 sha256=e4d4e9b31d39991ba2cbdeef53f157cc5a870d20cc0c16977b21f37819b23220
+CoreGeometry105.lean exit=0 sha256=61f83d33099f67de9b93f59541759458ff896a7b023f1b761b5a0715daff076b
+CoreIndex105.lean exit=0 sha256=0f95c7b2821a2ca5eb4b7f880cedd9ffc684ae3500fc3104f20f6ac5aff373bb
+CoreLimit105.lean exit=0 sha256=b97fcf1c2a82eb73c1799d0b7ddb86f7b52063610d4acf7a0c6bfcfc8d0cce3c
+CoreParity105.lean exit=0 sha256=ff5ae5e6857bf1c93c4e0f5867f9c47e6a3a83f99000802ab3a2b6a7645fef41
+CoverChain132.lean exit=0 sha256=a80575451a3e9583287097c91c180cbd73c195ffbeaa1ffe769407f9905318ed
+'CoverChain132.fixed' depends on axioms: [propext, Quot.sound, Classical.choice]
+'CoverChain132.reset' depends on axioms: [propext, Quot.sound, Classical.choice]
+CoverDuality132.lean exit=0 sha256=385a01e20d24a8d95f87167584c1be7f1489a877771d048ea82b2c7aa08cbb16
+'CoverDuality132.duality' depends on axioms: [propext, Quot.sound, Classical.choice]
+CoverEvents132.lean exit=0 sha256=4339880486388586d7827c59bab29ad63190d14c3e4f0a2b7f368909e4b2686a
+'CoverEvents132.one' depends on axioms: [propext, Quot.sound, Classical.choice]
+'CoverEvents132.two' depends on axioms: [propext, Quot.sound, Classical.choice]
+CoverMask132.lean exit=0 sha256=1fd68adf565a706348db01e8fa3fcb7d0256d0b34e980011f429363bd2a9ca40
+'CoverMask132.transform' depends on axioms: [propext, Quot.sound, Classical.choice]
+'CoverMask132.edge_correlation' depends on axioms: [propext, Quot.sound, Classical.choice]
+CoverMix132.lean exit=0 sha256=2dbd0d4ba48e8e86770ce2eb5ba6893f5848a8ba941e7c815883b4dcf5ba365b
+'CoverMix132.approximation' depends on axioms: [propext, Quot.sound, Classical.choice]
+'CoverMix132.unique' depends on axioms: [propext, Quot.sound, Classical.choice]
+CoverRecurrence132.lean exit=0 sha256=dc129272b5f9b643dbdce70c21342cb18f568173467956dbded8771ec53250ba
+'CoverRecurrence132.linear' depends on axioms: [propext, Quot.sound, Classical.choice]
+CoverUpdate132.lean exit=0 sha256=dbc094af059cd9ca5f04b4e111243a8e407e707518c6e479b6a51fce7d10e9ad
+CoverUpdate132.lean:34:104: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'CoverUpdate132.inclusion' depends on axioms: [propext, Quot.sound, Classical.choice]
+'CoverUpdate132.fixed_iff' depends on axioms: [propext, Quot.sound, Classical.choice]
+CoveredSources132.lean exit=0 sha256=878370f90baf18532bc6a2940e2f6d567584656ae7653a7175f0c1f54e0aaf09
+'CoveredSources132.transform' depends on axioms: [propext, Quot.sound, Classical.choice]
+'CoveredSources132.infinite_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeEstimate131.lean exit=0 sha256=304ced9b5bd8c5a960c8bcf3d4b6cd19851f469919312bfc203bb4744a347dad
+CubeInfluence132.lean exit=0 sha256=5e470e4a9360198d162c07c01a384a21e9983fa26486d8b48d3cc86d464272db
+'CubeInfluence132.row' depends on axioms: [propext, Quot.sound, Classical.choice]
+'CubeInfluence132.sum_neighbors' depends on axioms: [propext, Quot.sound, Classical.choice]
+CubicBracket132.lean exit=0 sha256=8005fa7f8f35ebf0d5e0c1bd30e3817ea6987e3572ad74e06f2290c7988eb9c2
+'CubicBracket132.nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicBracket132.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubicBranch130.lean exit=0 sha256=9e57cef8efdbdce4d0e52a3b5f947d4a56d359f93813e24dc8e5afc9e1a335df
+CubicClosure132.lean exit=0 sha256=a546b16c0e815a6ae20e2202f26cec78bf1f87bf476aad845a6f712ee805c975
+'CubicClosure132.exact_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicClosure132.brackets' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubicMaskLimit132.lean exit=0 sha256=548c36ad298b4c2d15a328d2156be5aad1ad5f81935fe704b753f7fe750da164
+'CubicMaskLimit132.saturated_degree' depends on axioms: [propext, Quot.sound, Classical.choice]
+'CubicMaskLimit132.local_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicMaskLimit132.eventual_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubicMirror105.lean exit=0 sha256=9aa55b8abbdac999bdaf6b79eef98577fcdbc09d0a139e64d9dea24ff644da34
+CubicSquare105.lean exit=0 sha256=d95c73b664d63a2f6d0fafbc5752a4edcd9d53cdc438f44625a633afdc3ce11d
+CubicSupport131.lean exit=0 sha256=22ec7decba3a13ae31506af1dd447f2114e7e73c96fc1b279a99d3c7e13eb508
+Curl130.lean exit=0 sha256=71db85cd5e136b09aa8ea1294c748b3bd87437c619a0213bb8f9ddfe847a4564
+CutBessel104.lean exit=0 sha256=2535962bf555395317f2d396b58014081ffcc9d8555f337cc59ff4c12523f94b
+CutCount131.lean exit=0 sha256=a989086b7759c422fa448c0048c1858932f287db3e43d162a0d3752637f1bcbe
+CycleArc132.lean exit=0 sha256=172c1f370b6b36bad518733a9f99a55a0d31a27ee0f71eb87a3812df099a0a4a
+CycleCut132.lean exit=0 sha256=45bbd3b5e04ec50fedfd45c0b8e8021f6175ed758418b1e0d7426c8feb4202ac
+CycleDerivative132.lean exit=0 sha256=c0c30e5fa5b15dad9b127798d18cc696be99e0ea17091002cc54d444a39a60d1
+CycleEnergyBound132.lean exit=0 sha256=6b6148ae630cf193a2e487aaf0078060736adb74aef4b2de42f9ada9f82657b2
+CycleLattice132.lean exit=0 sha256=b4efc8c41448bc531019e5439a9dcc02ddb98ce8bd343f12350740b96a3edc6f
+CycleLog132.lean exit=0 sha256=f9ee1cbe4360c8d5e91c47c826b98fa46a657906607594b52ef233867c7eff46
+CycleLogCluster132.lean exit=0 sha256=bafed32a72a19b32978018dd37915923e9d3c338ea42141c25918bad4af0c33d
+CycleMobius132.lean exit=0 sha256=6dfb4b548262b4f82b24b0e58cc0ab3d9d6965142b99084d3433d63f01f0ccf0
+CyclePolynomial132.lean exit=0 sha256=fe25524a3c53141618efd975678e54df7be0b3a23352e7795649875df44c802b
+CycleRectangle132.lean exit=0 sha256=f420872c8831cf9a5e9358ce2ceb403a83a12f7fc7044ca53887db158690d6cf
+CycleReturn132.lean exit=0 sha256=d007b8ae1da28cf9d72386d103a6c1957462e3f0a56da02d1dd286a285f6c4bf
+CycleSector132.lean exit=0 sha256=2212b92117765e6ec04b75b431a9564573941e2aea46501f75aba42fe6602801
+CycleSigns132.lean exit=0 sha256=2b004ebcf88ea4cdd7b76eaa2accb560623c0c64bb1abda89285cef4aa03502f
+CycleSum132.lean exit=0 sha256=a8b9ee9f3534b024abfac255d3b1c60d69b31ce925ac909df038c914966f99ea
+CycleTrace132.lean exit=0 sha256=14c6c20dcabbe337e83fe8ea30a85995866c00de731063420005d8df38db732e
+CycleWeight132.lean exit=0 sha256=c726c2cbf884e1b8b81b61ad22cd113348fdd8e31ae0605305e36751205e0339
+Degree103.lean exit=0 sha256=f41056a8bfa54c05555ef16476523c3dcb992ad04b6412a56cab94b11e10204c
+Degree130.lean exit=0 sha256=5f4a33413bff1f15db84047e2dcc778fad476c5dfd73c6eb60f4ac453a10a005
+DelayThermal105.lean exit=0 sha256=0ae887c8182386f1e930b69bc2313b6ddb86434ace9e04f28399afbadee46e2d
+'DelayThermal105.Rules.identify' depends on axioms: [propext, Quot.sound, Classical.choice]
+DirectedFamily131.lean exit=0 sha256=2327f3780a52e9771067204eb2e53040d3541872e697ac274c84a43036973f11
+DirectedRod131.lean exit=0 sha256=73b2a8906a27be83ee74a4c63107699d0491f51c2635ba91d04d22cc11a0149a
+'DirectedRod131.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+DirectedSector131.lean exit=0 sha256=f6113b98ea24cc7b4083e9bd426a5e71ec016781cee715cb4bbf4782b29f246b
+'DirectedSector131.decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectedSector131.sector_by_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+DiskGas130.lean exit=0 sha256=87e76e221acc21c61fd834d217a05d24b5edf6032b29c62afb471f364f91560c
+Double105.lean exit=0 sha256=1aa508b938b84e5d49f47514dae946b09614b7dfd97df64d2f1772659f91639d
+EdgeDisk130.lean exit=0 sha256=4e68ba1cd3df2e0eac1a03a773cfe5a1552027c9b42b22aa40933fa4f0b0e960
+EndpointCost131.lean exit=0 sha256=de2edcbddbd362338167494eb0e15f966e7a677f8f5cdfa5e76934928f51c10f
+EvalWall130.lean exit=0 sha256=c2e16215d41fdbc23bdfb00f84a3ea70fb25352c03f6ea5c6cc9408ca52c4488
+EvenWall130.lean exit=0 sha256=67fdb13ff2c953f8b8b47662ed14e6601a0f0eb2a11983088d55fdb14983667a
+Excess47.lean exit=0 sha256=0cef58e27a19e86e9a3ff79837d49cca11f8fdf40d1798dc4d8af359863cb60f
+FiberSize131.lean exit=0 sha256=3d175867eba635d794782947dcd0ee2566bc41eaf1c4ec4cefa512af5d15a99a
+FieldRank105.lean exit=0 sha256=119038f0d0f36bb3698ecb5256f4002439f205c02cfdc37e465b82f0b4fec70b
+Try this: ring_nf
+'FieldRank105.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+FiniteLocal132.lean exit=0 sha256=bc25dfe7baace690f4d5674a65643c0611362d979227d65c66b5403c64cadc9e
+'FiniteLocal132.ising_error' depends on axioms: [propext, Quot.sound, Classical.choice]
+FormalDistance105.lean exit=0 sha256=27e68ba63e5c650e7a08a46d3830a7cbbc9ebe6ba8958d47b26568ba2302475b
+'FormalDistance105.transcendental' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourCubes131.lean exit=0 sha256=17aac2af831cabff2d40d294de7209ee982ebc464aeeef740eb0215089c5a22b
+FourFunctions102.lean exit=0 sha256=d0cb7df46e81b3cc7fa1e02dbbb5384665dd21bf2e84bb3857e64c9aa8bb1fb6
+Fourteen131.lean exit=0 sha256=763fa04289914f074bc12d34fa9b33acf9f90141a1b19b103f327f14213d238e
+FreeState105.lean exit=0 sha256=0488ed378c50ac5d5bb0948b368be69eb9d0eb61ebab2861c0eaf865142dd5f2
+'FreeState105.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericTemp105.lean exit=0 sha256=bba168b8aaeb972a6230f91513aa50fae9554bdd4c6e2186a98a3a3b83993c7c
+'GenericTemp105.generic' depends on axioms: [propext, Classical.choice, Quot.sound]
+GibbsMono105.lean exit=0 sha256=d72dd0cde42342526e4c9aa0b10c9f5f97e0ada68fe3f945b5b9151ac64fcd51
+GraphSources105.lean exit=0 sha256=5d20fdbd1e7236b8a0bd3cdda8e7b7dae4569e103cbdc362f4eb2012a98a35b8
+GraphWeight131.lean exit=0 sha256=cf16db3c36aa6138c2356d20092e0353c1246f5a106dd56dc0dece468901195e
+GrowDecision131.lean exit=0 sha256=b99c3a557b2b3eada398c15e23891abe341ed662ebe366bf4b482ad6e098235b
+HankelTail105.lean exit=0 sha256=c27b47a541f6e1f23a4f4228970f44dc577deeb9d68bee8b1c2433c13288d3b8
+Hidden42.lean exit=0 sha256=7f3738894432ac7a20237e2675d67d56cb0a79366288c55d03b5e5f1b3f942d1
+Holomorphic130.lean exit=0 sha256=141be95fba24292def1107a4ce514116a0218305e0fe6a5c08b10d74fa8889e9
+Incident102.lean exit=0 sha256=dd38b1fa8d8d827a351b6d65697c178efd03e6a240d4b4860caa2291e510c2d1
+InfiniteStar105.lean exit=0 sha256=6c85b02d0d740a0b5889641614f745278d79d5b245e68d4db6c4207d98424814
+'InfiniteStar105.update' depends on axioms: [propext, Quot.sound, Classical.choice]
+IntegerWall130.lean exit=0 sha256=5a902bc6f2055b00c0450218e4353f276c39bd5aa0d41f8e8b2820bb8f67d137
+InteriorBulk131.lean exit=0 sha256=23df13a5df65bfce662d3e2e7b747657a484e44cf75f8bfd824e39413c1e2d63
+Interval105.lean exit=0 sha256=c22901c65d6869f11a2aea0ee7259937486621050b7a58f4b3cf07e52a53613e
+Isolated105.lean exit=0 sha256=6f3df4be13261fbef891842c668d68be14b8319c9aa82ff85a4c582e4005869e
+JetDisk130.lean exit=0 sha256=cae80d354fccbbfa6597b858240f1efbba5eb3730898f7e5cfb542713e8d3dd4
+Kink44.lean exit=0 sha256=4105be5149928a7200cf0ef53f3e7ef154b8e05d590b28a59254e13ba928a310
+LeadingAnimal131.lean exit=0 sha256=0e2705503db8d2c97db19377aa05bbc394c448a64f2d54624be69ed0e982c1ab
+LexOrder130.lean exit=0 sha256=b4bf38aa0f3d6c73676d83a797f82bfb0c4c52bba0d74a367a229bcd2d1acaa7
+LexStable130.lean exit=0 sha256=12d42395e7c55f38f58bf0a18103feb8ce056e95cfc17d1f8d680f9a61bbfc68
+LexThermo130.lean exit=0 sha256=e2ade4ccc45045327b883e6b895536626c03237c8017432dabf06e0e01bffc43
+LimitWall130.lean exit=0 sha256=ccd14447a81cf4d7c17c8acbe8e6982bc54ff0bd3aa472c01cec7416cf7f7be5
+Line44.lean exit=0 sha256=600c251af0b9dbbcf17b8e3469ba36621203dd020b9db37a581e59ba8eb10d90
+Linked131.lean exit=0 sha256=dcc2453e6abe21f9e062c703137d9658f299a7f63217e3d10be3664c40c8520c
+Local46.lean exit=0 sha256=e279d8c4755378ae94bb4a0334e736f7e71b2a4a64ed14c8a36ce4746efad5c7
+LocalKernel105.lean exit=0 sha256=9de17439a85d69ad2e7b3066457c6ac8b17bff4f3cabd6ff64efcdaf940f32d0
+'LocalKernel105.local_update' depends on axioms: [propext, Quot.sound, Classical.choice]
+LocalMask132.lean exit=0 sha256=ee2916307c536c14bac418169490f8d19dfcfb5ec8b80d9da21d87b618650713
+'LocalMask132.local_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+LogAlgebraic105.lean exit=0 sha256=c6b2d719b7e1114699e3b0ddbd779ac3ccd55feba189d5c622fda96c978a500b
+LogSplit105.lean exit=0 sha256=09604a64b98077571bb003810c5f913d6ceedcd2f431294c0e4aa70391218c3b
+'LogSplit105.physical_amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogSplit105.differential' depends on axioms: [propext, Classical.choice, Quot.sound]
+LowerDim131.lean exit=0 sha256=8d6d40a88ee9d2995edfe998ea1ad13dc8b897903856881ac0ffe005c888a0fe
+MaskBracket132.lean exit=0 sha256=0847943ef3670746ffe0da78e6f158c1e180baf61c06e1717d1de8df21072ca6
+'MaskBracket132.finite_brackets' depends on axioms: [propext, Quot.sound, Classical.choice]
+'MaskBracket132.nested' depends on axioms: [propext, Quot.sound, Classical.choice]
+MassTail105.lean exit=0 sha256=435a8ebfabf670c64617b501b3d3ebaf192ef95b511acd08259c39a6a904b810
+'MassTail105.no_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Mirror105.lean exit=0 sha256=224bea30a0728e40653f94438562a8fb85b3a97a405090bac2664a7fcbab4fe7
+Orbit131.lean exit=0 sha256=4c3aa1b966328b5df5365ffda8331d5e07584c43d802d270fd84a87f848bd42b
+PathCatalogue132.lean exit=0 sha256=2355832fc6752f049d5da6f6f7ba31a8a49bb78edd23787cb5c5dbd644e3ca53
+'PathCatalogue132.paths_iff' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PathCatalogue132.count' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PathCatalogue132.column' depends on axioms: [propext, Classical.choice, Quot.sound]
+PathGerm132.lean exit=0 sha256=cf5e64b5948afe2588b69bc7ffb7afef3da675735de7efcdc809e880c2ad0af4
+'PathGerm132.germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathGerm132.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+PathSector132.lean exit=0 sha256=cdb36edb3e21e4d2468efaf37445ddbb2fc81fd866dc6ca8eec0af788d6b20d4
+'PathSector132.contains_directed' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PathSector132.combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+PathSqueeze105.lean exit=0 sha256=c2f49ccb34f7db2cb1604bc86cbec8ea72d12728fbfd3c1ad4a523b3e5440731
+PathWords132.lean exit=0 sha256=003d9b9ad93a48d88fa324e536f28a591b3e06ea3b39736e513fc1a9fbec6860
+'PathWords132.complete' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PathWords132.small' depends on axioms: [propext, Quot.sound, Classical.choice]
+PhysicalLog105.lean exit=0 sha256=cf6a00f6fe2a61aa8c322b0f1edc380da92868db6dea46e45315d53f4867129b
+Try this: ring_nf
+PhysicalLog105.lean:40:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'PhysicalLog105.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhysicalScale105.lean exit=0 sha256=bd44027c6c2545182cba2ccae4377340446e04b990a030ec43d0ac730a4b3272
+Try this: ring_nf
+PhysicalSupport131.lean exit=0 sha256=4f9442dfcd08f387e38fcf80a873581662661a40bffd18f7d457c769dd8b0fca
+PinWitness129.lean exit=0 sha256=bbd1cbd10b30c456bd16d5440af2946681f4ec69499a9105eea82de8c0e1f494
+Place131.lean exit=0 sha256=17d3c78ee823e4997440d8f3b6c6bc1b16d0041e83cc0272a1821e8feec50031
+PlaneSplit131.lean exit=0 sha256=fefee08cb9629886af8e5b7df09fed292bdbad63bcb85479a128ca9f796c28a6
+Pole42.lean exit=0 sha256=ce6c6f5d17fd9953247d1e6e1e86af6739ee8bfeb987768590ea0b26d2a2a5e0
+PoleMinor105.lean exit=0 sha256=672427b19f6153d05c648e341e0e8adfb36c2792431bc6e79a27306c9cdd2276
+PoleRank105.lean exit=0 sha256=b7c4d5d9b520eef70b19d28ba438872bd940a23e4164f0e3c61532a79c54d1a7
+'PoleRank105.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Poles49.lean exit=0 sha256=debcfa148698c3c2cf5201aeffda47c755abb68ad111e37056842409dff77f12
+Pressure131.lean exit=0 sha256=8d73c6535961a1237b86caaad249e1dfb8fac905d5ae7f597ac683b2aa49c467
+Projection130.lean exit=0 sha256=b3eb00730cbb5a02f5433717f687f7fa6487913aee571586d32354e4cc9bc6f5
+Quintic53.lean exit=0 sha256=3c316d7f9f67014d5d1a025a9e407f9d2d39ef7c182e5e46d927384c64a5df13
+Radial105.lean exit=0 sha256=c3f8aaea995455b6ba1840d6b94b3aadd8c6a9ff7978e0682edfcbffed942fe6
+RationalDistance105.lean exit=0 sha256=47cb10f06534c346caab620364f651c55e709a859dd853438f43a09dea74ccce
+'RationalDistance105.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+RealGram104.lean exit=0 sha256=797a8b71e842ba822d583d470566b522f456848608333bcc5ed364b727973efc
+RealJetValue130.lean exit=0 sha256=4388d78db929cab05195d36e51ad51c6f7e0cf8fcdfca156828d3f82186110ef
+RealWalk131.lean exit=0 sha256=531f6a77ea6cb921689042f3d396045575cdfb83a6af6ed90cd182e5f5dce4de
+RecipTest105.lean exit=0 sha256=54c66be4b04293c68e8b57cfc20ec8eaf220c6bdec951eccbd8ab96d91e8d24e
+RecipTest105.lean:80:61: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+RecipTest105.lean:80:86: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+Reciprocal48.lean exit=0 sha256=441e6a8865d49015e8ce725de970d80fa8977d409a3e957cb3d244180b875e88
+ReciprocalRank105.lean exit=0 sha256=c1cce25085c3ee2f096420e62e5c316d5fbb7c466c9f15a99aedcc63cb6b9ed6
+Try this: ring_nf
+'ReciprocalRank105.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReciprocalRank105.over_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+RectDisk130.lean exit=0 sha256=660d146724bd7460a4a86bdb2ecb7523178870bfd12a53981992d5f5a14d4ac6
+RectGas130.lean exit=0 sha256=87d2e8ccee410a1dcc45808800d34905c8dda2ead6369d24bd4c1e7798f636c0
+RectMark130.lean exit=0 sha256=60708041d0f80fe19eb373b14983c9a8502d249fc77f0c85ead6677edd4679b7
+RectMono130.lean exit=0 sha256=738bb274a0cc5486ae56d7f69764869c7929c950656d7de47bbd654ee3831a41
+Reindex105.lean exit=0 sha256=363410a1e1abd4373fd72295ae0c17644886ba677535e078a5653171173e660d
+Return100.lean exit=0 sha256=c1b8fff379b9b87aaec4d77c8101a5c18d6a8d2bd5a50d94fbdc6aed28967088
+RingBudget132.lean exit=0 sha256=b301492c8813347257367483b4e7090d5936f12698a2f627b6e917876e950748
+RingColumn132.lean exit=0 sha256=b9787c4f4252e8e150c711d7dbf116faf4bdded9280d7bec6f559432bce38fb3
+'RingColumn132.vanish' depends on axioms: [propext, Quot.sound, Classical.choice]
+'RingColumn132.column' depends on axioms: [propext, Classical.choice, Quot.sound]
+RingCount132.lean exit=0 sha256=c29df892c5af0affcf46a10b4582b6342f70cc74507366288486dacc28e773b7
+'RingCount132.normalized_exists' depends on axioms: [propext, Quot.sound, Classical.choice]
+'RingCount132.rings_iff' depends on axioms: [propext, Quot.sound, Classical.choice]
+'RingCount132.count' depends on axioms: [propext, Quot.sound, Classical.choice]
+'RingCount132.sector_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'RingCount132.reduced_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+RingGerm132.lean exit=0 sha256=4364ce4a887f35281e87790d5966c063f281bf4ee6f98a6162e3ab93c8c7e64b
+'RingGerm132.physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RingGerm132.absolute_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+RingValue132.lean exit=0 sha256=a35cbe525ac3288618bdfaadae238c3f7b493e9b893a4e5cb7a67fdf9ab629f8
+'RingValue132.physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RingValue132.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+RodBranch131.lean exit=0 sha256=84b18e0dc9ef6869fd57ac4a15b186c18429738843b7d9c8a66c6f81c9d065a7
+RodCorrection131.lean exit=0 sha256=d13a6d4be25c158ad424e78d9aaac9036fb2c02983f90e79eae5e1ee855fbb7b
+RodInteraction131.lean exit=0 sha256=1b7bfbc851d43579ff251022c1918e6169292c332685f425e2a069fcacdecb4e
+RodTransfer131.lean exit=0 sha256=93b71b059032047158b4deb04963d287d715b710353cce1c2aec2fdcbd292540
+RodValue131.lean exit=0 sha256=936d6e8e0945969cc5b434a649b6fc4cdec746ee4daf61c12e1f6b23339e4b1f
+ShapeLimit131.lean exit=0 sha256=02c7a0f56cb5b3a2d0006ae4d078eebdbc729dc0aab8731e1bde32611e6394ad
+SizeEstimate131.lean exit=0 sha256=a536011fd39bd9e93a9d6dbbc9155e723e9e34811ee73c7b54be5f2b9b7c15f5
+SlabFailure131.lean exit=0 sha256=ef28442027aa91347a099a211588cdb6fb5065445848877a0ab27405658eb8fb
+SlabOrder131.lean exit=0 sha256=56b9a80d16f3406c2787884958344afaa98ac5a30633b7b9c9272415ee811c24
+SourceTrail105.lean exit=0 sha256=eb5fc0a63e5715c7b5023369379d39887d53a76920ed16b5b403329a614b09be
+Sparse57.lean exit=0 sha256=1b1dac0610b7f41cdf597dcc5ebae95f81ad23fe95c1224f866fd3917ac36795
+Spatial55.lean exit=0 sha256=638f3c5d11aa202bafe4f9bc432a7586be4bbcd469788e4accf38ff11b7d99b5
+StarCancel105.lean exit=0 sha256=299d1c836491ba7f9a28e9b3d15e07e593dff74f574023030890fecaee7fd5c5
+'StarCancel105.update' depends on axioms: [propext, Quot.sound, Classical.choice]
+'StarCancel105.normalized' depends on axioms: [propext, Quot.sound, Classical.choice]
+StarDelete105.lean exit=0 sha256=7a61bd2b085bbba13c381dc69ee4b48d38132211972415151218babe6ee04121
+Supports130.lean exit=0 sha256=306a1601b08d71a56ad0900d9af9236a25e034bfd385427401c6e9756c8da130
+TailRec105.lean exit=0 sha256=23fad24a8ab03545443bbf9779f693fa3f20528e45b3a1bbf54892f82a5a4f30
+Tannery105.lean exit=0 sha256=61e0833992d3efc2983d6dd6983ccb5c376d2d8127f3d71152744913e370f407
+ThermalInput105.lean exit=0 sha256=1c51f07fd3ae07788f9db8abeab364650b78a10998827da6174bacd656e55858
+ThermalInput105.lean:24:6: warning: unused variable `u`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'ThermalInput105.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+ThermalSeries105.lean exit=0 sha256=fabb265280f8eb1cb15a5aa671ffa0a8ce921f4656f17534a76d3d4ce5d78ab5
+'ThermalSeries105.series' depends on axioms: [propext, Classical.choice, Quot.sound]
+ThinPaths105.lean exit=0 sha256=3394b3662ea1306ec8636aa4c196bf0b320bdedc557d61d80c825736e31b243f
+Thinning132.lean exit=0 sha256=e92d22a86b2a2d3dc1679c11d9cef3ec3b77097bdd1300cb3889a68b4e1e65a2
+'Thinning132.forced_row' depends on axioms: [propext, Quot.sound, Classical.choice]
+TransferLimit104.lean exit=0 sha256=53fb79924199ed0c07423f11c48813dee0d32cb9fc54857009988aacc6c697c7
+Translate105.lean exit=0 sha256=44d4e7a6271ac4b669174249b9746547ff8a4b9837d69011f4fbe0b4be73f5fa
+TreeDerivative132.lean exit=0 sha256=d9063b67dafc4ab1e6628af0a3cb87ef14caf0eb322256d1e8e070ba6acdf131
+'TreeDerivative132.energy_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+TreeEnergy132.lean exit=0 sha256=f99b34663ae5bda6d0e7af5f67b3d5bc610df0c3a2797f11200406991485e486
+'TreeEnergy132.real_resummation' depends on axioms: [propext, Classical.choice, Quot.sound]
+TreeGluing132.lean exit=0 sha256=544a8499680da4705a338c31827dc3c34b0c607aacd9601e73cd4302ff852f92
+TreeJet132.lean exit=0 sha256=448f60b4893a0082104063a447a7e455bcefe4eff9b651067a6323dd58ffae84
+TreeMessage132.lean exit=0 sha256=92ce2c9c641833cf0777bb34eb671e709816129eabac8b4293fd5861e09eab19
+'TreeMessage132.formal_partition' depends on axioms: [propext, Quot.sound, Classical.choice]
+TreePortUnique132.lean exit=0 sha256=dcf4a233410611024592ed69628a6ec910641d3fd9a8188b8d55144a9a3d91c5
+'TreePortUnique132.disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+TreeRealRatio132.lean exit=0 sha256=89efc8975d13875a1d00846c469ccdd40795077306c615d2f76f56c619642f1e
+'TreeRealRatio132.independent_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TreeRealRatio132.corner_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+TreeTripod132.lean exit=0 sha256=ad8d1179cd581119c09f14d92667ae5872fe780d19a9404322a3ea9652442909
+'TreeTripod132.formal_Q' depends on axioms: [propext, Quot.sound, Classical.choice]
+Trees50.lean exit=0 sha256=96333b021c2402d97506fb829d33d1b2b88c845f7c0d45653fc4c7c0c18d4d73
+TripodFamily131.lean exit=0 sha256=92ccfeb800f087ea2b5a37f0bd61a9cbea168d85b7dd2b7b7aac66e8f60510f1
+Walk98.lean exit=0 sha256=9bb73b034d2cd5d30410b592ab733ea2a5410b0fcd97c1e60b79dd8086863e68
+WalkConvergence131.lean exit=0 sha256=11def15a76a9f5d81286ace0bc1ace601c03f917c6a4a71d791a9d63f74b3170
+WalkEnergy131.lean exit=0 sha256=354bc94979a9ba493f7201d464ec85fda2cdbcee49a79504d626ad3eccfbe0d9
+'WalkEnergy131.true_rods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WalkEnergy131.absolute' depends on axioms: [propext, Classical.choice, Quot.sound]
+WalkGerm131.lean exit=0 sha256=3dc12800e36392cd03d7fdc3c2f19afb45da53608ec0324872c9072acbb302f8
+WalkProduct131.lean exit=0 sha256=f8910780ce21455c33298771bf3d7ff9cefa6ccadec79e7013e0a85bd3f1a32c
+WalkProductDerivative131.lean exit=0 sha256=eadc17a39e6c950c3dab0d9409523892c20c4f46314f17c5546c7f67f7b4ec58
+'WalkProductDerivative131.physical_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+WalkRealRod131.lean exit=0 sha256=d6de250da3426d7e569064c3d46455d7082941abf54546d77f4c1076862e4e14
+WalkSector131.lean exit=0 sha256=3f6fb627e965670b19c10894a76f451e846a1fa35394ba2e1d6c6df5ac273d87
+WalkSum105.lean exit=0 sha256=d0c3039ecffd0062ac27a7c98dea9f5baccc6ea57e458f4655f60f95ca96b8c4
+WalkWords105.lean exit=0 sha256=2c32e8fef4979aa9e77ca1428684dc02b0c8214ec632e0d03060c70dcf6c0242
+WallGas130.lean exit=0 sha256=1b455d525295704f06876a0c66d2cb9f606833b9b42c0576685028b92ba2331f
+WallNorm130.lean exit=0 sha256=62efa1ab6eb2eb7f6f5ac1bf3c4f5f5f696b8e31920074b88d177cc2e42715ec
+WienerGas130.lean exit=0 sha256=06f656ea80f4f10d0f85cac71dfda118a35b8923ea0b5d24473af4b4ad8ae60f
+WordCount105.lean exit=0 sha256=9012339f046099ec93f6399991a0f34fb86bbae830ce19a7a6ae2ef94b4d3a28
+WordMass102.lean exit=0 sha256=ad8292b93c2534652fe9d9a4a4f4fb7928b3eb83a132cdf6477ff1b4f572df2c
