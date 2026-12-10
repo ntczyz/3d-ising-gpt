@@ -1,0 +1,8 @@
+'ChargeScan144.Iso.full_certificate' depends on axioms: [propext, Quot.sound, Lean.ofReduceBool]
+'ChargeScan144.Iso.matches_lattice' depends on axioms: [propext, Quot.sound, Lean.ofReduceBool]
+'ChargeScan144.Iso.strictly_positive' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'ChargeScan144.Iso.left_inverse_polynomial' depends on axioms: [propext,
+ Quot.sound,
+ Lean.ofReduceBool,
+ Classical.choice]
+'ChargeScan144.Iso.isotropic_no_charge' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]

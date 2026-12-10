@@ -1,0 +1,4 @@
+'Profile139.nested_rise' depends on axioms: [Classical.choice, propext, Quot.sound]
+'Profile139.earliest_peak' depends on axioms: [propext, Quot.sound]
+'Profile139.interior_arguments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Profile139.square_valley' depends on axioms: [propext]

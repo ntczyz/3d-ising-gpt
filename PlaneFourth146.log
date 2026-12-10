@@ -1,0 +1,12 @@
+'PlaneFourth146.repeated_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneFourth146.four_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneFourth146.same_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneFourth146.adjacent_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneFourth146.pf_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneFourth146.isolated_sixth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneFourth146.two_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneFourth146.same_principal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneFourth146.combined_principal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneFourth146.nonzero_pole_denominators' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0; elapsed=15.2s

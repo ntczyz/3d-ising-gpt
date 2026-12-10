@@ -1,0 +1,3 @@
+'ChargeScan144.Pauli.one_letter' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ChargeScan144.Pauli.word_weight' depends on axioms: [propext, Quot.sound]
+'ChargeScan144.Pauli.bad_word' depends on axioms: [Quot.sound, propext]

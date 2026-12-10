@@ -1,0 +1,34 @@
+{
+  "exact_determinants": 36,
+  "max_transfer_discrepancy": 9.54097911787244e-16,
+  "examples": [
+    {
+      "t": 0.2,
+      "v": 0.2,
+      "partially_directed_paths": 0.0038540803254362857,
+      "one_bend_paths_included": 0.0003314463960800599,
+      "rectangular_polygons": 0.0028236659821144036
+    },
+    {
+      "t": 0.218,
+      "v": 0.218,
+      "partially_directed_paths": 0.005680053597668918,
+      "one_bend_paths_included": 0.0005863656086649914,
+      "rectangular_polygons": 0.004456348095228433
+    },
+    {
+      "t": 0.13,
+      "v": 0.36,
+      "partially_directed_paths": 0.005432955293584704,
+      "one_bend_paths_included": 0.0002688416839893026,
+      "rectangular_polygons": 0.001112327478112169
+    },
+    {
+      "t": 0.18,
+      "v": 0.0,
+      "partially_directed_paths": 0.0,
+      "one_bend_paths_included": 0.0,
+      "rectangular_polygons": 0.001120687501383253
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+'PlaneElim144.cavity_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneElim144.directional_elimination' depends on axioms: [propext, Quot.sound]
+'PlaneElim144.line_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneElim144.sum_enclosure' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PlaneElim144.relative_partition_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PlaneElim144.constants' depends on axioms: [propext, Classical.choice, Quot.sound]

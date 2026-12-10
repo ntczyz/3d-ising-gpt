@@ -1,0 +1,11 @@
+SignedTrain144.lean:80:12: warning: unused variable `hi`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'SignedTrain144.cap_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'SignedTrain144.endpoint_pos' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'SignedTrain144.one_leaf_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedTrain144.one_leaf_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedTrain144.signed_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedTrain144.signed_residue_propagation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedTrain144.signed_gram_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0; elapsed=10.4s

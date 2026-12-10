@@ -1,0 +1,2 @@
+'PlanarPoles142.constant_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PlanarPoles142.shifted_fourier' depends on axioms: [propext, Quot.sound, Classical.choice]

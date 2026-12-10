@@ -1,0 +1,6 @@
+'Defect144.local_spin_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Defect144.trace_det' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Defect144.ladder_quadratic' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Defect144.vacuum_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Defect144.gap_power' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Defect144.sum_placements' depends on axioms: [propext, Quot.sound]

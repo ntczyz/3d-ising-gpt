@@ -1,0 +1,24 @@
+{
+  "finite_star_support_square_sum": {
+    "path5": 0,
+    "square": 0,
+    "square3x3": 8,
+    "complete4": 16,
+    "two_squares3x2": 4
+  },
+  "highest_poles": [
+    1,
+    17,
+    802,
+    58983,
+    5680288,
+    654575140
+  ],
+  "independent_archived": [
+    1,
+    17,
+    802,
+    58983,
+    5680288
+  ]
+}

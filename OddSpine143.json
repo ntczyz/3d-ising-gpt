@@ -1,0 +1,150 @@
+[
+  [
+    {
+      "k": 2,
+      "vertices": 4,
+      "bonds": 3,
+      "p": 2521,
+      "root": 2520,
+      "H_mod_p": 1260
+    },
+    {
+      "k": 3,
+      "vertices": 6,
+      "bonds": 5,
+      "p": 2521,
+      "root": 1845,
+      "H_mod_p": 1401
+    },
+    {
+      "k": 4,
+      "vertices": 8,
+      "bonds": 7,
+      "p": 2521,
+      "root": 2450,
+      "H_mod_p": 1260
+    },
+    {
+      "k": 5,
+      "vertices": 10,
+      "bonds": 9,
+      "p": 2521,
+      "root": 2060,
+      "H_mod_p": 404
+    },
+    {
+      "k": 6,
+      "vertices": 12,
+      "bonds": 11,
+      "p": 2521,
+      "root": 1846,
+      "H_mod_p": 2240
+    },
+    {
+      "k": 7,
+      "vertices": 14,
+      "bonds": 13,
+      "p": 2521,
+      "root": 2022,
+      "H_mod_p": 310
+    },
+    {
+      "k": 8,
+      "vertices": 16,
+      "bonds": 15,
+      "p": 2521,
+      "root": 1316,
+      "H_mod_p": 2519
+    },
+    {
+      "k": 9,
+      "vertices": 18,
+      "bonds": 17,
+      "p": 2521,
+      "root": 1081,
+      "H_mod_p": 719
+    },
+    {
+      "k": 10,
+      "vertices": 20,
+      "bonds": 19,
+      "p": 2521,
+      "root": 1079,
+      "H_mod_p": 1810
+    }
+  ],
+  [
+    {
+      "k": 2,
+      "vertices": 4,
+      "bonds": 3,
+      "p": 7561,
+      "root": 7560,
+      "H_mod_p": 3780
+    },
+    {
+      "k": 3,
+      "vertices": 6,
+      "bonds": 5,
+      "p": 7561,
+      "root": 1298,
+      "H_mod_p": 4201
+    },
+    {
+      "k": 4,
+      "vertices": 8,
+      "bonds": 7,
+      "p": 7561,
+      "root": 2923,
+      "H_mod_p": 3780
+    },
+    {
+      "k": 5,
+      "vertices": 10,
+      "bonds": 9,
+      "p": 7561,
+      "root": 5087,
+      "H_mod_p": 5747
+    },
+    {
+      "k": 6,
+      "vertices": 12,
+      "bonds": 11,
+      "p": 7561,
+      "root": 1299,
+      "H_mod_p": 6720
+    },
+    {
+      "k": 7,
+      "vertices": 14,
+      "bonds": 13,
+      "p": 7561,
+      "root": 3859,
+      "H_mod_p": 7408
+    },
+    {
+      "k": 8,
+      "vertices": 16,
+      "bonds": 15,
+      "p": 7561,
+      "root": 3109,
+      "H_mod_p": 7559
+    },
+    {
+      "k": 9,
+      "vertices": 18,
+      "bonds": 17,
+      "p": 7561,
+      "root": 7537,
+      "H_mod_p": 1310
+    },
+    {
+      "k": 10,
+      "vertices": 20,
+      "bonds": 19,
+      "p": 7561,
+      "root": 1626,
+      "H_mod_p": 6951
+    }
+  ]
+]

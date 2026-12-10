@@ -1,0 +1,10 @@
+'EightStar140.rooted_classes' does not depend on any axioms
+'EightStar140.midpoint_multiplicity' does not depend on any axioms
+'EightStar140.axis_table' does not depend on any axioms
+'EightStar140.colored_principal_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EightStar140.normalized_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EightStar140.matching_dressing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EightStar140.cubic_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EightStar140.cubic_at_resonance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EightStar140.insertion_budget' depends on axioms: [propext, Quot.sound, Classical.choice]
+'EightStar140.log_product_strict' depends on axioms: [propext, Classical.choice, Quot.sound]

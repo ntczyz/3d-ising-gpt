@@ -1,0 +1,6 @@
+'XYBalance144.degree_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XYBalance144.degree_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XYBalance144.triple_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XYBalance144.bond_elimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XYBalance144.mixed_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XYBalance144.flip_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]

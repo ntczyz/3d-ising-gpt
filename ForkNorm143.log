@@ -1,0 +1,7 @@
+'ForkNorm143.checked_columns' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'ForkNorm143.finite_and_tail' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'ForkNorm143.corridor' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'ForkNorm143.column_squeeze' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ForkNorm143.squared_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ForkNorm143.iterated_rows' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ForkNorm143.infinite_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

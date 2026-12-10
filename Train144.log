@@ -1,0 +1,7 @@
+'Train144.overlap_count' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Train144.scalar_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Train144.complement_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Train144.projection_cancel' depends on axioms: [propext]
+'Train144.poisson_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Train144.convolution' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Train144.double_action' depends on axioms: [propext, Quot.sound, Classical.choice]

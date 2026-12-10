@@ -1,0 +1,7 @@
+'EighthAngular140.directional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EighthAngular140.unique_jets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EighthAngular140.constant_mode' depends on axioms: [propext, Quot.sound]
+'EighthAngular140.isotropic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EighthAngular140.square_recurrence' depends on axioms: [propext, Quot.sound]
+'EighthAngular140.starts' depends on axioms: [propext]
+'EighthAngular140.tenth_diagnostic' depends on axioms: [propext, Classical.choice, Quot.sound]

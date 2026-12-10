@@ -1,0 +1,128 @@
+{
+ "monomial_row_shift": 409,
+ "determinant_degree": 634,
+ "content": "1361129467683753853853498429727072845824",
+ "factors": [
+  {
+   "coefficients": [
+    "0",
+    "1"
+   ],
+   "exponent": 310,
+   "positive_shift_single_sign": true
+  },
+  {
+   "coefficients": [
+    "1",
+    "0",
+    "3",
+    "0",
+    "1"
+   ],
+   "exponent": 1,
+   "positive_shift_single_sign": true
+  },
+  {
+   "coefficients": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "exponent": 1,
+   "positive_shift_single_sign": true
+  },
+  {
+   "coefficients": [
+    "1",
+    "-1",
+    "1",
+    "-1",
+    "1"
+   ],
+   "exponent": 1,
+   "positive_shift_single_sign": true
+  },
+  {
+   "coefficients": [
+    "1",
+    "0",
+    "0",
+    "0",
+    "-1",
+    "0",
+    "0",
+    "0",
+    "1"
+   ],
+   "exponent": 1,
+   "positive_shift_single_sign": true
+  },
+  {
+   "coefficients": [
+    "1",
+    "0",
+    "-1",
+    "0",
+    "1"
+   ],
+   "exponent": 3,
+   "positive_shift_single_sign": true
+  },
+  {
+   "coefficients": [
+    "1",
+    "-1",
+    "1"
+   ],
+   "exponent": 6,
+   "positive_shift_single_sign": true
+  },
+  {
+   "coefficients": [
+    "1",
+    "1",
+    "1"
+   ],
+   "exponent": 6,
+   "positive_shift_single_sign": true
+  },
+  {
+   "coefficients": [
+    "1",
+    "0",
+    "0",
+    "0",
+    "1"
+   ],
+   "exponent": 9,
+   "positive_shift_single_sign": true
+  },
+  {
+   "coefficients": [
+    "1",
+    "0",
+    "1"
+   ],
+   "exponent": 15,
+   "positive_shift_single_sign": true
+  },
+  {
+   "coefficients": [
+    "-1",
+    "1"
+   ],
+   "exponent": 101,
+   "positive_shift_single_sign": true
+  },
+  {
+   "coefficients": [
+    "1",
+    "1"
+   ],
+   "exponent": 101,
+   "positive_shift_single_sign": true
+  }
+ ]
+}

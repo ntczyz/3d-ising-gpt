@@ -1,0 +1,310 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "BranchApprox144.lean",
+    "BranchCheck144.lean",
+    "BranchTrain144.lean",
+    "BranchValue144.lean",
+    "ChargeScan144.lean",
+    "ChargeScan144Data.lean",
+    "ChargeScan144Iso.lean",
+    "ChargeScan144Pauli.lean",
+    "Defect144.lean",
+    "FilmBulk144.lean",
+    "FilmCut144.lean",
+    "FilmLimit144.lean",
+    "FilmValue144.lean",
+    "ForkTrain144.lean",
+    "FourCap144.lean",
+    "FullTrain144.lean",
+    "FullTrainValue144.lean",
+    "PlaneElim144.lean",
+    "PrincipalXY144.lean",
+    "PrincipalXYBezout144.lean",
+    "PrincipalXYGraph144.lean",
+    "PrincipalXYPoly144.lean",
+    "Quantum144.lean",
+    "SignedTrain144.lean",
+    "SignedTrain144Interval.lean",
+    "SlabCert144.lean",
+    "StripPort144.lean",
+    "Train144.lean",
+    "Uniform144.lean",
+    "WeightedFilm144.lean",
+    "XYBalance144.lean"
+  ],
+  "modules": {
+    "BranchTrain144.lean": {
+      "fingerprint": "e2a9c668fac25ff171fb6cef1e056c46aa78bb9b79611fd44a8703e3265f1b0e",
+      "object": "2a4682ef2205d1a07eba94029e1c2da41cc7649184b6112c1fe62b9c16514204",
+      "source": "1f7f7d7162479ecb8b02a54867264ab69691081fa75c5fee1ceb09fbfa26c3fa",
+      "inputs": {},
+      "imports": {},
+      "native_decision": false
+    },
+    "BranchApprox144.lean": {
+      "fingerprint": "48cff43b6137025d62e76333537548823bd644c0dd77cd5b74cee5e1c73c0c61",
+      "object": "334aad1f551244f8e4a91d4b172ff56a3d26df19550205eb64f7c2cb172af53a",
+      "source": "11fd97f38eba7463031b2052a3e00655f71111c936a8687df40c7bfa3a2e75c8",
+      "inputs": {},
+      "imports": {
+        "BranchTrain144.lean": "e2a9c668fac25ff171fb6cef1e056c46aa78bb9b79611fd44a8703e3265f1b0e"
+      },
+      "native_decision": false
+    },
+    "BranchCheck144.lean": {
+      "fingerprint": "26ea99d0a79e8aecab35eb7ecfcee598a27702c5916af348fa3c39b6a613177d",
+      "object": "a46a9c648057365933514c5e31ea1891309284e3d7fef9bd9d2d7d7636f25792",
+      "source": "654c0548fd2422a5c9b84268cad3640bf9e3404b5dcb2e84166933dc8d6ed19d",
+      "inputs": {},
+      "imports": {},
+      "native_decision": false
+    },
+    "BranchValue144.lean": {
+      "fingerprint": "9e2353655be6a3c75d8124276d171b7aeaa9fc8ddf0683fc6b5a9cdeb10e46b7",
+      "object": "49a5c761c76248feed0c67ed1f4349cdd9c08853c7d10dc2302197e5bd516631",
+      "source": "c723a234ecea760c2d5b0e24ed83a5180e8f6cf17eec8b6cb389671f96aa800b",
+      "inputs": {},
+      "imports": {},
+      "native_decision": false
+    },
+    "ChargeScan144Data.lean": {
+      "fingerprint": "995d573595f8fc0b6f58ee078fb9f44b8ee019684db566df84b87a3a39448533",
+      "object": "2d608362d888af3db52c429cac7cee9d10cf131bf8f0d3c386f1f3c74eff8073",
+      "source": "782cd2bdcaf3dd668efa383c05e2170e7fab6df4c3371d15b2f8b0874983015b",
+      "inputs": {},
+      "imports": {},
+      "native_decision": false
+    },
+    "ChargeScan144.lean": {
+      "fingerprint": "4184a045ff66b11b5a5e7f88062710865c46a3837477ca48b2bf7d5a06b7a90c",
+      "object": "ec9911012bce0e8c121c6e5819314a8c632241b93a34604c0aad020975d56af4",
+      "source": "be0b46358bbc23558eec8bbc7bb4441f277a300342975815d827fbaba2d5afc7",
+      "inputs": {},
+      "imports": {
+        "ChargeScan144Data.lean": "995d573595f8fc0b6f58ee078fb9f44b8ee019684db566df84b87a3a39448533"
+      },
+      "native_decision": true
+    },
+    "ChargeScan144Iso.lean": {
+      "fingerprint": "cb13d24fccfde3391db38939dc43cab81356cfc33910bc820d62d386eb8f164f",
+      "object": "1752a612d905b8803b52184b2564caa146e6e81ca3d064a1d52556ff37917102",
+      "source": "d11146f1bc27fd326c9d046b571a7c7de2e21f97ed3166728abff99aa5e014ab",
+      "inputs": {
+        "ChargeScan144IsoInverse.json": "da6ed440bc4aa5c034e44c982193d53bec8f60ea0fb96ec00af202651ffbade1"
+      },
+      "imports": {
+        "ChargeScan144.lean": "4184a045ff66b11b5a5e7f88062710865c46a3837477ca48b2bf7d5a06b7a90c"
+      },
+      "native_decision": true
+    },
+    "ChargeScan144Pauli.lean": {
+      "fingerprint": "655a88a6ff27f723434bd81d9c2a0545a42a72c9d542418f5787689ba8e75694",
+      "object": "c84232c33f0943676594654b4f0759fbd6fe328d481dc91237f89185ff743588",
+      "source": "2e537a0241eecb643f9292a520f9f0a356b7293e100bf6e2393c28a22c8e4ad8",
+      "inputs": {},
+      "imports": {},
+      "native_decision": false
+    },
+    "Defect144.lean": {
+      "fingerprint": "270d1b6b90f5403beb0c8e3e45e5f73d69686c24028135e4c3c016f8cd57f5ee",
+      "object": "fc6cd052fcc0cee5e79a8b08a5f0334b1ea03f357a8587957bf301f860ff3f2f",
+      "source": "e6fe967b6aa685b1dfbaa336ba44bc80b8b47b7a62b797c0f03d2dca872b868c",
+      "inputs": {},
+      "imports": {},
+      "native_decision": false
+    },
+    "FilmBulk144.lean": {
+      "fingerprint": "dadcd64fbfff1db192107cce6abe9d830a80cd338a9df28cc0dd31e6bde529fe",
+      "object": "6be3d17f9f8c9676308142b51d3e4a9f6c044900df613c25fd1f3661b732e373",
+      "source": "dd400d5a9081ccbc4cdbc0c15dd475520d3663fe2fbd897c1643fd2e7e5c5186",
+      "inputs": {},
+      "imports": {},
+      "native_decision": false
+    },
+    "FilmCut144.lean": {
+      "fingerprint": "b8388960464bdeab317e9b6bcf5af53b56d0ecc78b16759a881caf2dbe7a25e3",
+      "object": "396c1fc0925073e5b3360032e7c2044db58e001f2ee7d9823c4a1c0773f64fa3",
+      "source": "a062d42a663c50181307732b0bed656edad5dfd25ffba6fd4929d48b4c1a7c14",
+      "inputs": {},
+      "imports": {
+        "BranchTrain144.lean": "e2a9c668fac25ff171fb6cef1e056c46aa78bb9b79611fd44a8703e3265f1b0e"
+      },
+      "native_decision": false
+    },
+    "FilmLimit144.lean": {
+      "fingerprint": "3ea77e924a75555f868b6c28251d8d2f666e7d1836cdb9a68bca507540c81805",
+      "object": "6f9eb9fc5da2b40145d999928e01b0410574a43bd42b42fa307b0bc663856d17",
+      "source": "3569be4cc163b2365782036f5d1639bec5c87bdb4a8dabd1100768df514fed6a",
+      "inputs": {},
+      "imports": {},
+      "native_decision": false
+    },
+    "FilmValue144.lean": {
+      "fingerprint": "b92d6886815fb3ba108bd79b1de76a5ed335aedbeb0e9d34c94637d83400bdaa",
+      "object": "0d98cd67cf5883e054349f240046a320a129d8b79f35feb99607bd08160f0457",
+      "source": "c9d31aaf3b86cd493ff6e2b6feb3c79100a916e4f6cff8b3a8195aa8ef347da4",
+      "inputs": {},
+      "imports": {},
+      "native_decision": false
+    },
+    "ForkTrain144.lean": {
+      "fingerprint": "2862287c5aaf95eb99753c1f2e44b20181d90007730e2f38cb3f6bf357511f68",
+      "object": "8b012f610c5515b681c69d74ce975490d93af06149c6c1c6e263995ee751b89f",
+      "source": "4b53abb5b65230af960abb8ec9ac77be356be7fefb43f1eb95b38387f941761a",
+      "inputs": {},
+      "imports": {},
+      "native_decision": true
+    },
+    "FourCap144.lean": {
+      "fingerprint": "e22b73193281999fd0cc463477f97bcec270966171869709da7036746de918d3",
+      "object": "671ce76959a90e6b8eac94515d80ba64dcebd46ecd2d406a0502ab87afea5731",
+      "source": "eabd24b966dca52696dd1361eadc3b59b576371f8673acc888dd30006fa75a5a",
+      "inputs": {},
+      "imports": {},
+      "native_decision": true
+    },
+    "FullTrain144.lean": {
+      "fingerprint": "986c8cb36672c165e69c88f828eaad70d852fa82b99ddcb7caf4516279724df3",
+      "object": "7bdfc031d7852d219c6fbd1d116471395c2d6d6781d582909b6187769d139798",
+      "source": "093af983f09eff9a854aabf25467517fa331befaf3dd13ebccf2ff9190d0b3af",
+      "inputs": {},
+      "imports": {
+        "BranchTrain144.lean": "e2a9c668fac25ff171fb6cef1e056c46aa78bb9b79611fd44a8703e3265f1b0e"
+      },
+      "native_decision": false
+    },
+    "FullTrainValue144.lean": {
+      "fingerprint": "1b7d57f94ba0300c13d68660272352268fc56a14d89f67f9daeb6d3feb345ed2",
+      "object": "d21bd4f8f49458ea8103fec766e92f169318d37cd029b2d5dd640ce92b0b125c",
+      "source": "19a6574f93bb2b2a8d0af168d8a4aa79e3037509904c6166a581b808e699f5b3",
+      "inputs": {},
+      "imports": {},
+      "native_decision": false
+    },
+    "PlaneElim144.lean": {
+      "fingerprint": "793dc8c71f51115876b26736cd24db3b83a07f73b7ce20e013cfa291e0bf2018",
+      "object": "229754c98dc753e567ce3e4dadad815b537f84f24fc7faede2124a9fddf76037",
+      "source": "761a621c8a3728427cb3a32a13de8c9241b2c6ac214dc3d85920a9e1920fc6d7",
+      "inputs": {},
+      "imports": {},
+      "native_decision": false
+    },
+    "PrincipalXY144.lean": {
+      "fingerprint": "a47508ac6f02363e2208e6a5b22473ac1b83541ae16dce691f77e8d73e89e6d7",
+      "object": "980036b962cff8a1953ffb20e88d5e7c475132936745a7f0144b2a6c071b74e5",
+      "source": "eeb26c771b44dc0940ccdbc5db877506982a0a54f9c30021311b7f9e8ae8504e",
+      "inputs": {},
+      "imports": {
+        "FourCap144.lean": "e22b73193281999fd0cc463477f97bcec270966171869709da7036746de918d3"
+      },
+      "native_decision": true
+    },
+    "PrincipalXYPoly144.lean": {
+      "fingerprint": "bf51b1675e03f81bc0a39101fe43b4b57a4cea857fd9458135cd70cc183e2d6f",
+      "object": "de1b15568c7ac6a3028279e015415bc476399561700bd536589500319e5e23a4",
+      "source": "179990816a16bf809cf2e6e2494d96644281ac7a35e9200fab5294de5d27df8f",
+      "inputs": {},
+      "imports": {},
+      "native_decision": false
+    },
+    "PrincipalXYBezout144.lean": {
+      "fingerprint": "f6bb7a544df1f39f1bc2271aadcdc30ad03c430adafacb37b868565eedf642c5",
+      "object": "65188307ba3d56b27876cc36fb534bc4154e90298bd1d75a62ce3bebf1476509",
+      "source": "d6411eb42660ccfe6e90b9abc74532a3476d18626b9e8f3f7c65341e6fdf3b44",
+      "inputs": {},
+      "imports": {
+        "PrincipalXYPoly144.lean": "bf51b1675e03f81bc0a39101fe43b4b57a4cea857fd9458135cd70cc183e2d6f"
+      },
+      "native_decision": true
+    },
+    "PrincipalXYGraph144.lean": {
+      "fingerprint": "3eaeddeb2a073def8f66c9f5ad2c161cd56cb950907466287618cbf518adaf6a",
+      "object": "253ccb3d6b8e19045cb2ace238bc85807dc0a51322f470f471d17b3a945e2cc6",
+      "source": "bcc32d3519657c5fa7dc7399fbf37072e83c82e561db45f245231b5d138f3e8e",
+      "inputs": {},
+      "imports": {
+        "PrincipalXYBezout144.lean": "f6bb7a544df1f39f1bc2271aadcdc30ad03c430adafacb37b868565eedf642c5"
+      },
+      "native_decision": true
+    },
+    "Quantum144.lean": {
+      "fingerprint": "4fdc83167d661971628a7819096a077484d41f9c9e15c072cf3dc3d9a44d338b",
+      "object": "a08b75bbf53f0b15ad17257f4ea3bb2bf470cf229d1675f5fcbfe40429ed4e10",
+      "source": "a2d54a8b0a8254a068de7734cd3b2fb30f99b023c0c128edfebd27fdbc63d63d",
+      "inputs": {},
+      "imports": {},
+      "native_decision": false
+    },
+    "SignedTrain144.lean": {
+      "fingerprint": "a7c29ed92324c9689d8799eb4a257f88b20a425211e8b4e9731262183bb05e49",
+      "object": "ba8392861469e93906ebb64b60360d3c317cf5d7d5815f65634263691796f278",
+      "source": "a14a81c5d52fd64ecc18108468159851e9e78d9da4e2cba9ae2f186d910cee95",
+      "inputs": {},
+      "imports": {
+        "ForkTrain144.lean": "2862287c5aaf95eb99753c1f2e44b20181d90007730e2f38cb3f6bf357511f68"
+      },
+      "native_decision": true
+    },
+    "SignedTrain144Interval.lean": {
+      "fingerprint": "7ee294aa3a3811140c58d4b23115c39eb2e6fe743f0464050a936846249a582b",
+      "object": "ed699011c93991f828ee1ca0d1f09b157cbdb657d8129ae58e144715fd0821c5",
+      "source": "5bc160ea1b39f2fb1474c6c31c88edb456007449141a155e24c6877569a361a5",
+      "inputs": {},
+      "imports": {
+        "ForkTrain144.lean": "2862287c5aaf95eb99753c1f2e44b20181d90007730e2f38cb3f6bf357511f68"
+      },
+      "native_decision": true
+    },
+    "SlabCert144.lean": {
+      "fingerprint": "e79ebeff36d284ec53b6d2b70f2eed3a693c95eca6c1916640c692e3981f3ceb",
+      "object": "03e28511635c4195cc1e37646ebb7fae4c6f83fc11de537f8d353ee7718e728f",
+      "source": "0457cb7aa115c78acba033e04f95371ebe857711e09a57261e2947ea904f4bb9",
+      "inputs": {},
+      "imports": {},
+      "native_decision": true
+    },
+    "StripPort144.lean": {
+      "fingerprint": "e5b49a555d76ca483ac89385c08f89a51f666ac37c87852797a24002fe14a3ef",
+      "object": "61aabfd54665b78bc48c63993b11ce8577f80b6b021f61fa769b2f9a7c0ed7f0",
+      "source": "2bb8db20f4a242a9eeb4d6e9140f8801a181555f8913686af9ea610ef3da8fc1",
+      "inputs": {},
+      "imports": {},
+      "native_decision": false
+    },
+    "Train144.lean": {
+      "fingerprint": "c7fa85660979eaadef8e608488549bafa855e53928ac7f37e562e59835964d02",
+      "object": "cd9fc577455ae4efb85773b0840533b2ab342d141b041aaca857f15a0648a23e",
+      "source": "7781495b3236b5ed8a25a72032c57ca7eab7a53ccd6feb9d91b3663812faba36",
+      "inputs": {},
+      "imports": {},
+      "native_decision": false
+    },
+    "Uniform144.lean": {
+      "fingerprint": "c4640849e7c997b5101f124580e6e79e37d65fd50d3a5f8a9a1447a557f42e12",
+      "object": "d26324068cf0966c5bffffd1af1f8fc2c5828c76d2e421936cb7880cf8578303",
+      "source": "b8aa1fcceff9b757858fc63bf083c4787ebc5bbc09df2633a08c693ae6e4bc59",
+      "inputs": {},
+      "imports": {},
+      "native_decision": false
+    },
+    "WeightedFilm144.lean": {
+      "fingerprint": "a371a40e2d5d4f6363f613aee4b556e5c137af7ab970d5ba18321b2e388bb22d",
+      "object": "e2a1ad9fba8d61781a50a0b34e2d9958a478bf4644400f58fbd374ae0c71759c",
+      "source": "a184e256cc4dc1112f3850b251a8b2396905a653dfd2a6a4e93d662a722e33f9",
+      "inputs": {},
+      "imports": {
+        "SlabCert144.lean": "e79ebeff36d284ec53b6d2b70f2eed3a693c95eca6c1916640c692e3981f3ceb"
+      },
+      "native_decision": true
+    },
+    "XYBalance144.lean": {
+      "fingerprint": "8e2726d32e34a0172bc5b5a11bae24f516eca5da0729a50dc70af6e37b9c7e5b",
+      "object": "258a018399e5d589520344f87bd352ef6691485977a826f36a25aa749c0c5046",
+      "source": "f0aa5f83e5ace1b2306c4146ebcb9151946e82f0963dadf3870ec2d4b41e8d71",
+      "inputs": {},
+      "imports": {},
+      "native_decision": false
+    }
+  }
+}

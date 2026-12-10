@@ -1,0 +1,4 @@
+'PrincipalXYBezout144.normalized_certificate' depends on axioms: [propext, Lean.ofReduceBool]
+'PrincipalXYBezout144.eliminate' depends on axioms: [propext, Quot.sound, Classical.choice, Lean.ofReduceBool]
+
+exit=0; elapsed=3.7s

@@ -1,0 +1,4 @@
+'BoxMode141.exact_width' depends on axioms: [Classical.choice, propext, Quot.sound]
+'BoxMode141.perimeter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoxMode141.angular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoxMode141.quadratic_bulk' depends on axioms: [propext, Classical.choice, Quot.sound]

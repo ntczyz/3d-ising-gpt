@@ -1,0 +1,87 @@
+{
+  "rows": [
+    {
+      "length": 1,
+      "embeddings": 18,
+      "weight": "6.0026131886078982919e-9",
+      "positive": true,
+      "lower_display": "6.00261317059221578189686e-9",
+      "upper_display": "6.00261320662358087428285e-9"
+    },
+    {
+      "length": 2,
+      "embeddings": 38,
+      "weight": "6.1949410103261708591e-10",
+      "positive": true,
+      "lower_display": "6.19494100840730615342521e-10",
+      "upper_display": "6.19494101224503556863516e-10"
+    },
+    {
+      "length": 3,
+      "embeddings": 130,
+      "weight": "6.1358127487252194077e-11",
+      "positive": true,
+      "lower_display": "6.13581274853697841722575e-11",
+      "upper_display": "6.13581274891346041017004e-11"
+    },
+    {
+      "length": 4,
+      "embeddings": 322,
+      "weight": "6.1653129852447269872e-12",
+      "positive": true,
+      "lower_display": "6.16531298522572144505355e-12",
+      "upper_display": "6.16531298526373253484987e-12"
+    },
+    {
+      "length": 5,
+      "embeddings": 950,
+      "weight": "6.269979121185678994e-13",
+      "positive": true,
+      "lower_display": "6.26997912118371336207498e-13",
+      "upper_display": "6.26997912118764475456885e-13"
+    },
+    {
+      "length": 6,
+      "embeddings": 2454,
+      "weight": "6.4360552029625377471e-14",
+      "positive": true,
+      "lower_display": "6.43605520296233063301979e-14",
+      "upper_display": "6.43605520296275310187638e-14"
+    },
+    {
+      "length": 7,
+      "embeddings": 6962,
+      "weight": "6.6577363310758446097e-15",
+      "positive": true,
+      "lower_display": "6.65773633107582244698068e-15",
+      "upper_display": "6.65773633107611046363759e-15"
+    },
+    {
+      "length": 8,
+      "embeddings": 18282,
+      "weight": "6.9332998144469827766e-16",
+      "positive": true,
+      "lower_display": "6.93329981444698037303023e-16",
+      "upper_display": "6.93329981445036208190481e-16"
+    },
+    {
+      "length": 9,
+      "embeddings": 50798,
+      "weight": "7.2632155864675470155e-17",
+      "positive": true,
+      "lower_display": "7.26321558646754675174235e-17",
+      "upper_display": "7.26321558648918015201857e-17"
+    },
+    {
+      "length": 10,
+      "embeddings": 134322,
+      "weight": "7.6493799816152883572e-18",
+      "positive": true,
+      "lower_display": "7.64937998161528832789556e-18",
+      "upper_display": "7.64937998166759153804846e-18"
+    }
+  ],
+  "scale": 1000000000000000000000,
+  "aggregate_lower_integer": 142366932735470,
+  "aggregate_upper_integer": 142366933399121
+}

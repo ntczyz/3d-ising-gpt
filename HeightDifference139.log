@@ -1,0 +1,2 @@
+'HeightDifference139.degree_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'HeightDifference139.top_difference' depends on axioms: [propext, Quot.sound, Classical.choice]

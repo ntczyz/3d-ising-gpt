@@ -1,0 +1,4 @@
+'Cyclotomic139.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyclotomic139.marked_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyclotomic139.multiples_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cyclotomic139.pole_order' depends on axioms: [propext, Classical.choice, Quot.sound]

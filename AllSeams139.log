@@ -1,0 +1,4 @@
+'AllSeams139.full_quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllSeams139.coeff_tail' depends on axioms: [propext, Quot.sound]
+'AllSeams139.starts' depends on axioms: [propext]
+'AllSeams139.valley_poles_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]

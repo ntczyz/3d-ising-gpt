@@ -1,0 +1,5 @@
+'SlabCert144.seven_real_rows' depends on axioms: [propext, Lean.ofReduceBool]
+'SlabCert144.six_real_rows' depends on axioms: [propext, Lean.ofReduceBool]
+'SlabCert144.actual_rows' depends on axioms: [propext, Quot.sound]
+'SlabCert144.weighted_walks' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SlabCert144.weighted_tail' depends on axioms: [propext, Quot.sound, Classical.choice]

@@ -1,0 +1,66 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "BridgeJets143.lean",
+    "BulkOdd143.lean",
+    "ChainPort143.lean",
+    "Corridor143.lean",
+    "DoubleStar143.lean",
+    "ForkNorm143.lean",
+    "MultiScale143.lean",
+    "ResidueGrowth143.lean",
+    "TreeCumul143.lean"
+  ],
+  "verified": {
+    "BridgeJets143.lean": {
+      "sha256": "6f3853634fbfed1f49bc9d935d31a1d941b60616ae5967ef8e0c1259ef1ec786",
+      "axioms_printed": 9,
+      "native": true
+    },
+    "BulkOdd143.lean": {
+      "sha256": "001557b925628e62a5fb5fda9ea9a946d4e93a66dfbcd799edcf76fa86c7756c",
+      "axioms_printed": 3,
+      "native": true
+    },
+    "ChainPort143.lean": {
+      "sha256": "ff38b2a5fc6090ce73326973d52c8671378dae83aaf178b4efcdc442e960dea3",
+      "axioms_printed": 5,
+      "native": false
+    },
+    "Corridor143.lean": {
+      "sha256": "c3a107e2a3cba55c0f515f97bcfa0c4fce5dd4446ca7402f370c903a6c4bac57",
+      "axioms_printed": 12,
+      "native": false
+    },
+    "StarOrbit142.lean": {
+      "sha256": "0868976e8b7db95f73046f8b7ab760db6aa7e3efc6a679dcf23a0a303bf7a7e2",
+      "axioms_printed": 9,
+      "native": false
+    },
+    "DoubleStar143.lean": {
+      "sha256": "92c06e29e7dcf3ae3d5ff42a667c233a8b64aba1558767977babbba19c193f5d",
+      "axioms_printed": 9,
+      "native": false
+    },
+    "ForkNorm143.lean": {
+      "sha256": "c68b4a1ad3fb50189151e10614dda0504c8d61e653bb299a3def5f27dcc2fd66",
+      "axioms_printed": 7,
+      "native": true
+    },
+    "MultiScale143.lean": {
+      "sha256": "f653e6d583fd6506d9da17bbcb3c419cb7759b3c513afb3945ed485b44142857",
+      "axioms_printed": 5,
+      "native": false
+    },
+    "ResidueGrowth143.lean": {
+      "sha256": "6efbb358cb9a3e43fc92f2acd648253c1d29d381eb2a7867e9f617563ec4ce19",
+      "axioms_printed": 8,
+      "native": false
+    },
+    "TreeCumul143.lean": {
+      "sha256": "13977133fddf6d26e14ff516eefd6bcbc6cceb08ff8b4394e1d4e08d4ba38957",
+      "axioms_printed": 4,
+      "native": false
+    }
+  }
+}

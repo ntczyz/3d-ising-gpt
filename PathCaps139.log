@@ -1,0 +1,4 @@
+'PathCaps139.interval_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathCaps139.square_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathCaps139.diagonal_radicand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathCaps139.cap_biquadratic' depends on axioms: [propext, Classical.choice, Quot.sound]

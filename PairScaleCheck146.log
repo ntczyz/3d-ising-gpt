@@ -1,0 +1,7 @@
+'PairScaleCheck146.free_anti' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairScaleCheck146.erase_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairScaleCheck146.killed_anti' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairScaleCheck146.all_walk_lengths' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairScaleCheck146.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0; elapsed=2.8s

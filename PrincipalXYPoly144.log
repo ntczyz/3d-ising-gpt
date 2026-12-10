@@ -1,0 +1,3 @@
+'PrincipalXYPoly144.certified' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+exit=0; elapsed=2.8s

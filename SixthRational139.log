@@ -1,0 +1,6 @@
+'SixthRational139.thirteen' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SixthRational139.coeff_product' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SixthRational139.deg_den' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SixthRational139.cancel_factors' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SixthRational139.pole_at_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixthRational139.unique_numerator' depends on axioms: [propext, Quot.sound, Classical.choice]

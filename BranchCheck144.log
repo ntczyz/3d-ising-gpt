@@ -1,0 +1,7 @@
+'BranchCheck144.two_inserts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BranchCheck144.split_rank_one' depends on axioms: [propext, Quot.sound]
+'BranchCheck144.all_lengths' depends on axioms: [propext, Quot.sound]
+'BranchCheck144.enough_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BranchCheck144.count_offsets' depends on axioms: [propext, Quot.sound, Classical.choice]
+'BranchCheck144.geometric_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BranchCheck144.moving_line_simple' depends on axioms: [propext, Quot.sound, Classical.choice]

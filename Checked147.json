@@ -1,0 +1,105 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "Audit147.lean",
+    "Dirichlet147.lean",
+    "EdgeApprox147.lean",
+    "EdgeMass147.lean",
+    "EnergyShell147.lean",
+    "EulerCusp147.lean",
+    "Gregory147.lean",
+    "LocalBond147.lean",
+    "LogMoment147.lean",
+    "Plane147.lean",
+    "ShellFeedback147.lean",
+    "SpectralShape147.lean",
+    "Transfer147.lean"
+  ],
+  "sources": {
+    "Audit147.lean": {
+      "source": "c8c836d054a7ceb4353c1abb61e57145c24de29883da908b87ec1ec594517d10",
+      "inputs": {},
+      "object": "79f484f6962568c80c45d0696516ab81b4647e6f2d9f1f28c989c1a51851e461",
+      "log": "'Audit147.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit147.central_difference' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit147.checkerboard_axis' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit147.odd_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit147.weighted_origin' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit147.momentum_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit147.square' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit147.square_sources' depends on axioms: [propext]\n'Audit147.odd_moments' depends on axioms: [propext, Lean.ofReduceBool]\n"
+    },
+    "Dirichlet147.lean": {
+      "source": "97855b898b004f0cf6b6f260871bf1f7475d4a6a31bf3e58ff845711be7caea2",
+      "inputs": {},
+      "object": "c076e1f73445ea68aa63da07eeac5527eefc5755fa0f462b924471fff6e7bd0c",
+      "log": "'Dirichlet147.nonzero_shift_moment' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Dirichlet147.slice_coefficient' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Dirichlet147.top_degree_witness' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Dirichlet147.unbounded_boundary_slope' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Dirichlet147.rescale_recurrence' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "EdgeApprox147.lean": {
+      "source": "db9cc2c4374afba348956d9f321da1839dedb32c92fc7192e8cd1fe48431870b",
+      "inputs": {},
+      "object": "757f8976019428aa4fa81c95c5fa6eab25898730cff73810aeeaad73bb0952be",
+      "log": "'EdgeApprox147.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'EdgeApprox147.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "EdgeMass147.lean": {
+      "source": "72098128de788de2bbf164cbe71496316f87f45caeaccd1cb372309a664dabb8",
+      "inputs": {},
+      "deps": {},
+      "object": "e41815b5588fcc0f434bece8bd6450622cae9b9722ddff5768191684971b2c77",
+      "log": "'EdgeMass147.moment_tail' depends on axioms: [propext, Classical.choice, Quot.sound]\n'EdgeMass147.positive_atomic' depends on axioms: [propext, Quot.sound, Classical.choice]\n'EdgeMass147.separate_constants' depends on axioms: [propext, Classical.choice, Quot.sound]\n'EdgeMass147.no_constructible_lead' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "EnergyShell147.lean": {
+      "source": "b7a54df4222639360aa9b5aa9a33e65bed1b444ff2099ceb1f5eea66087f4f99",
+      "inputs": {},
+      "object": "3ee3444c80cdd0f8b880ca4cc6f76efb2bad48e51374b4680f5664577389b9a2",
+      "log": "EnergyShell147.lean:23:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nEnergyShell147.lean:45:42: warning: this tactic is never executed\nnote: this linter can be disabled with `set_option linter.unreachableTactic false`\nEnergyShell147.lean:41:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'EnergyShell147.bond_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'EnergyShell147.marked_ensemble' depends on axioms: [propext, Quot.sound, Classical.choice]\n'EnergyShell147.star_resolvent' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "EulerCusp147.lean": {
+      "source": "1c913017211ad93563004768fb2c07f46d2a1f5cdc58bf8f499afb56879f97b3",
+      "inputs": {},
+      "object": "32bb9b44a0562a78114ff02f16d9bd3dea195d0040495fd76a3f5e7bb160dde2",
+      "log": "'EulerCusp147.descend' depends on axioms: [propext, Classical.choice, Quot.sound]\n'EulerCusp147.no_slow_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Gregory147.lean": {
+      "source": "da02e508b3c730a8756b4d69e48fa66a4157b4a236324c7793ea5b25c4f16167",
+      "inputs": {},
+      "deps": {},
+      "object": "d3e145dd96134cec93517b080910438194f2461a4ba0ccb7d6714e4ad57c5794",
+      "log": "'Gregory147.shifted_series' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Gregory147.initial_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "LocalBond147.lean": {
+      "source": "d151f70ca1fc80b33296eec38af7eefc5bfadad220d3e6e5a90fa8d87a94b8f3",
+      "inputs": {},
+      "deps": {},
+      "object": "e40fb53c9a5feb7de75cec583e8dcc0faa463c4ae25da0b49112151f6269502d",
+      "log": "'LocalBond147.plane_graphs' depends on axioms: [propext, Lean.ofReduceBool]\n'LocalBond147.momentum_comparison' depends on axioms: [Lean.ofReduceBool]\n'LocalBond147.interval_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalBond147.outside_edge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalBond147.transverse_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalBond147.eight_insertions' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "LogMoment147.lean": {
+      "source": "cb51e605a2403170682b8a8e6131defa3b7bdcd8021b2f4aa495abcf29d9e368",
+      "inputs": {},
+      "object": "fef662975df2232460aaf1c4494d039f2b7abfeee3dfb8cb60bf62e1802e7293",
+      "log": "'LogMoment147.log_series' depends on axioms: [Quot.sound, propext, Classical.choice]\n'LogMoment147.log_harm' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LogMoment147.moments' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LogMoment147.dirichlet_slope' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Plane147.lean": {
+      "source": "d2fd113a16570d9d77a3fd0c4c1173db9a341a7642ec94e78f151a22eefd3776",
+      "inputs": {},
+      "object": "88c20c8251f0d7f46e559f7b75501a0a549488f20e2c322179626dba59b93d3e",
+      "log": "'Plane147.interval_minor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Plane147.alt_mul' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Plane147.alt_power' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Plane147.alt_trace' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Plane147.trace_cancel' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Plane147.legendre_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Plane147.trace_bound' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Plane147.face_gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Plane147.leg_odd_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Plane147.leg_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Transfer147.lean": {
+      "source": "0694c7a82b37e5e19a9231733066547ecfb4e1787bc85b00f7932ef315d272fc",
+      "inputs": {},
+      "object": "fb6a8f36e56d94d34886d402bf324a76023b37806b7c6497cdcade411ad5acfb",
+      "log": "'Transfer147.local_kernel' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Transfer147.nearest_input' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Transfer147.all_heights' depends on axioms: [propext]\n'Transfer147.shell_form' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Transfer147.first_resolvent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Transfer147.diagonal_neighbor_series' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "ShellFeedback147.lean": {
+      "source": "8faa49c83a8ad1507129584c6c6f04837ddc401ca8dffe611e476f7b80329883",
+      "inputs": {},
+      "deps": {
+        "Transfer147.lean": "fb6a8f36e56d94d34886d402bf324a76023b37806b7c6497cdcade411ad5acfb"
+      },
+      "object": "b959029641edb84b21c4c08ec6ca6208b3a1cc055c1758f0040f53e96b9bc966",
+      "log": "'ShellFeedback147.grid_counts' depends on axioms: [propext, Quot.sound, Classical.choice]\n'ShellFeedback147.shell_first' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShellFeedback147.characteristic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShellFeedback147.mobius_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShellFeedback147.split_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShellFeedback147.two_poles' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShellFeedback147.rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShellFeedback147.elliptic_riccati' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "SpectralShape147.lean": {
+      "source": "0bcda1f64ad8ccc45f6c82cca48eee68a4f8e73eabf5ad5d2c00fa46472f4adc",
+      "inputs": {},
+      "deps": {},
+      "object": "51a4472e393c7e3869948d543f09e152d93dea99b0a12ac6ca4514697e4a8e11",
+      "log": "'SpectralShape147.moment_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SpectralShape147.fourth_shape' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SpectralShape147.excess' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "lean": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "modules": {
+    "AllSeams139": {
+      "sha256": "0f1714b055f51cad6c4046fc6606e15d5a6cc96a57a6948b50b1eae95f825d2e",
+      "native_decide": false
+    },
+    "BulkFour139": {
+      "sha256": "81d1d17bbcc7bee9c93fc72a66a54e882c3f81c86084d546a7271be206506f24",
+      "native_decide": true
+    },
+    "CapGap139": {
+      "sha256": "ef8c147aa462b9c75b003e4b424b50e83dca0b45b459112c791873f020fd6b9f",
+      "native_decide": false
+    },
+    "Cyclotomic139": {
+      "sha256": "8433e93953b51506b7a2833bc88bf82f46d0e7f25f96e268f04a9692d4d72a6d",
+      "native_decide": false
+    },
+    "DefectTransfer139": {
+      "sha256": "866c216810ff29a2fc46d18eec5c48370e18bfd377aba9c4e493b12cd3939462",
+      "native_decide": false
+    },
+    "HeightDifference139": {
+      "sha256": "743a648c1e954670029a991948b173eb29acda19070a24e02916beede4f9712e",
+      "native_decide": false
+    },
+    "PathCaps139": {
+      "sha256": "02a0657159e943ce54816a571c0cd41db5ed1c6a736e9e2d9947fd8ce4d3c9f2",
+      "native_decide": false
+    },
+    "Profile139": {
+      "sha256": "3791b30d182eb4ecf733983d4edc34412a5355310cfd44583c4622abb35cb8c4",
+      "native_decide": false
+    },
+    "ProfileGrade139": {
+      "sha256": "938a90b718f6ad49852dca43b91f2d6bec15a59c3cdf4afd11e2ff653d5a46d3",
+      "native_decide": false
+    },
+    "SixthRational139": {
+      "sha256": "8ede37cfce019c9cce62a678a93e7bbab4927272825d77d5ff1db2b4b32cfd0b",
+      "native_decide": false
+    },
+    "SquareCaps139": {
+      "sha256": "0a3448ce9449b1fa33547e8149352bd9705ad1cfb8b57fa70e591c914d431ca2",
+      "native_decide": false
+    },
+    "StarExchange139": {
+      "sha256": "90cb839b9ece5cf1171d7b83ef680e1e99d576acae11877600acd927f45797f2",
+      "native_decide": false
+    }
+  },
+  "exact_programs": {
+    "Defect139": "k=1 excess=2 direct=[Fraction(1, 1), Fraction(3, 1), Fraction(9, 1), Fraction(19, 1)] Newton=[Fraction(1, 1), Fraction(2, 1), Fraction(4, 1), Fraction(0, 1)]\nk=2 excess=2 direct=[Fraction(-2, 1), Fraction(2, 1), Fraction(-2, 1), Fraction(-14, 1)] Newton=[Fraction(-2, 1), Fraction(4, 1), Fraction(-8, 1), Fraction(0, 1)]\nk=2 excess=4 direct=[Fraction(-1, 2), Fraction(47, 2), Fraction(127, 2), Fraction(255, 2), Fraction(319, 2), Fraction(79, 2)] Newton=[Fraction(-1, 2), Fraction(24, 1), Fraction(16, 1), Fraction(8, 1), Fraction(-64, 1), Fraction(0, 1)]",
+    "PairCorrection139": "grid_2x1 [0, -1, -2, -3, -4]\ngrid_3x1 [1, 3, 9, 19, 33]\ngrid_2x2 [16, 56, 128, 232, 368]\ngrid_3x2 [34, 123, 284, 517, 822]\ngrid_3x3 [70, 258, 598, 1090, 1734]\nK2_3 [45, 159, 357, 639, 1005]\ndisconnected [16, 55, 126, 229, 364]",
+    "BulkFour139": "direct log checked on 2x2, m=1..4: (Fraction(-64, 1), Fraction(-160, 1), Fraction(-128, 1))\ndirect log checked on 2x3, m=1..4: (Fraction(-134, 1), Fraction(-358, 1), Fraction(-328, 1))\nbox 3x3 coefficients (Fraction(-276, 1), Fraction(-792, 1), Fraction(-784, 1))\nbox 3x4 coefficients (Fraction(-424, 1), Fraction(-1244, 1), Fraction(-1264, 1))\nbox 4x4 coefficients (Fraction(-648, 1), Fraction(-1944, 1), Fraction(-2016, 1))\nbulk square, both 4x4 and 5x4 differences (Fraction(-76, 1), Fraction(-248, 1), Fraction(-272, 1))",
+    "PathCaps139": "40 exact strip cumulants, 81 walk moments, 16 bulk coefficients verified",
+    "FluxCaps139": "100 rectangles checked; 10x10 physical and trial squared norms (3232, 2592)",
+    "AllSeams139": "Complete open-box mixed differences: [1, 18, 63, 138, 243, 378]",
+    "Profile139": "2x2, profile (1, 2, 1) first coefficient -16\n2x2, profile (1, 2, 2, 1) first coefficient -16\n2x2, profile (1, 2, 3, 2) first coefficient 96\n45 four-interface profiles; weighted earliest peak formula up to b=4\nvalley coefficients (2, 2) 16 64\nvalley coefficients (2, 3) 71 284\nall minimum profiles, weights (2,3,5), t-grade 6 3207280/3",
+    "SixthSeams139": "bulk: 2, 118, 1050, 13682/3, 13594, 32262, 197582/3, 120854, 204890, 980354/3, 496538, 725318, 3076430/3\nrational: -2*(4*u**6 + 161*u**5 + 887*u**4 + 1426*u**3 + 882*u**2 + 165*u + 3)/(3*(u - 1)**5*(u + 1))\nlim (1+u)*A6 at -1: 1/2"
+  }
+}

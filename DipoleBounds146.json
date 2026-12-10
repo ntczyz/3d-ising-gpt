@@ -1,0 +1,23 @@
+[
+  {
+    "t": "1/1000",
+    "lambda_value": 12,
+    "scale": 1000000000000,
+    "scaled_F_lower": 90898752975,
+    "scaled_F_upper": 93980668423
+  },
+  {
+    "t": "1/10000",
+    "lambda_value": 12,
+    "scale": 1000000000000,
+    "scaled_F_lower": 92107521277,
+    "scaled_F_upper": 92423928118
+  },
+  {
+    "t": "1/100000",
+    "lambda_value": 12,
+    "scale": 1000000000000,
+    "scaled_F_lower": 92228715374,
+    "scaled_F_upper": 92260440241
+  }
+]

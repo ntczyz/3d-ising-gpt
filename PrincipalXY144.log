@@ -1,0 +1,5 @@
+'PrincipalXY144.exceptional_partial_rank' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'PrincipalXY144.genuine_stars' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'PrincipalXY144.exceptional_star' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'PrincipalXY144.only_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrincipalXY144.exceptional_strict' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'StarMinor142.site_injection' depends on axioms: [propext, Quot.sound]
+'StarMinor142.actual_edges' depends on axioms: [propext, Quot.sound]
+'StarMinor142.model' depends on axioms: [propext, Quot.sound]
+'StarMinor142.disjoint' depends on axioms: [propext, Quot.sound]
+'StarMinor142.connected' depends on axioms: [propext, Quot.sound]
+'StarMinor142.nine_bonds' depends on axioms: [propext, Quot.sound]

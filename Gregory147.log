@@ -1,0 +1,2 @@
+'Gregory147.shifted_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gregory147.initial_mass' depends on axioms: [propext, Classical.choice, Quot.sound]

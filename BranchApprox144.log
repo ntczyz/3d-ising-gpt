@@ -1,0 +1,5 @@
+'BranchApprox144.rotation' depends on axioms: [propext, Quot.sound]
+'BranchApprox144.interval_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BranchApprox144.resolvent_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BranchApprox144.nonbacktracking_trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BranchApprox144.approximation_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

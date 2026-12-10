@@ -1,0 +1,5 @@
+'ColumnBound142.finite_return_bound' depends on axioms: [propext, Lean.ofReduceBool]
+'ColumnBound142.geometric_tail' depends on axioms: [propext]
+'ColumnBound142.radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColumnBound142.remove_mark' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ColumnBound142.bridge_use' depends on axioms: [propext, Classical.choice, Quot.sound]

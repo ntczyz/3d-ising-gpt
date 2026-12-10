@@ -1,0 +1,34 @@
+{
+  "lean": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "modules": {
+    "DirectCap140": {
+      "sha256": "2d14f80a7ead8063b68d49727bc1cec1a46f412854f721aa2725fd91cd3c2ec3",
+      "native_decide": true
+    },
+    "EighthAngular140": {
+      "sha256": "4fb94f622e3da56455a3039fb378009d3757c14268e1fb1a04251133162005e4",
+      "native_decide": false
+    },
+    "EightStar140": {
+      "sha256": "f17518d6b84472f8e8c404acd39d33d46b557b12b011f89315a26ebd7d8260d8",
+      "native_decide": false
+    },
+    "ProfilePole140": {
+      "sha256": "06bdccdc2f0fd38bf128861d95bec80b2705ffcec4a16fe081d646c4e7d8de4c",
+      "native_decide": true
+    }
+  },
+  "programs_replayed": 4,
+  "exact_full_rational_cross_checks": [
+    6,
+    8
+  ],
+  "earlier_directional_functions_matched": 5,
+  "archived_tenth_pole_check": [
+    "401/16",
+    "-2005/32",
+    "4163/64",
+    "-4469/128",
+    "2589/256"
+  ]
+}

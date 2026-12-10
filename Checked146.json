@@ -1,0 +1,106 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "BulkPortSix146.lean",
+    "CrossPort146.lean",
+    "DipoleCheck146.lean",
+    "PairAnalytic146.lean",
+    "PairFlight146.lean",
+    "PairObstruction146.lean",
+    "PairScaleCheck146.lean",
+    "PairWalk146.lean",
+    "PlaneFourth146.lean",
+    "PortLead146.lean",
+    "StringPort146.lean"
+  ],
+  "sources": {
+    "BulkPortSix146.lean": {
+      "source": "38e968929c33a4ed4938d7765ccfa6da03a4e8f23d73ea14e9c640a1ebe649ea",
+      "inputs": {},
+      "deps": {},
+      "fingerprint": "0e975eb81bc758d7812a62d3686d872e03c425560555a75d4d76bb3958f79706",
+      "object": "605bee731afcb5a8675ae16cc336bb7aa97f6d23cffe1407950ebac8cc696ac7",
+      "log": "'BulkPortSix146.square_steps' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]\n'BulkPortSix146.true_at_rationals' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]\n'BulkPortSix146.classwise' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]\n'BulkPortSix146.all_nodes' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]\n'BulkPortSix146.enough_nodes' depends on axioms: [propext, Quot.sound, Classical.choice]\n'BulkPortSix146.collect' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "CrossPort146.lean": {
+      "source": "64a16b2e8beb79c35518865459d86629ee71d7715646bf1964d3c2dbe30bfde0",
+      "inputs": {},
+      "deps": {},
+      "fingerprint": "d864e05a22a6968444dd9e46a99a201ffec48a7d0265d775f0fa88931af998d4",
+      "object": "ecffbb43f1cf5762701f0c102cd61e0c8b6e5fa2970dd363c6ce9834c0363576",
+      "log": "'CrossPort146.physicalFourArms' depends on axioms: [propext, Lean.ofReduceBool]\n'CrossPort146.physicalThreeSwitch' depends on axioms: [propext, Lean.ofReduceBool]\n'CrossPort146.physicalFourSwitch' depends on axioms: [propext, Lean.ofReduceBool]\n'CrossPort146.squareGain' depends on axioms: [propext, Lean.ofReduceBool]\n'CrossPort146.squareMixed' depends on axioms: [propext, Lean.ofReduceBool]\n'CrossPort146.trueGridEight' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]\n'CrossPort146.trueGridLong' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]\n'CrossPort146.trueGridCorrection' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]\n'CrossPort146.isolationCount' depends on axioms: [Lean.ofReduceBool]\n'CrossPort146.ambientMass' depends on axioms: [Lean.ofReduceBool]\n"
+    },
+    "DipoleCheck146.lean": {
+      "source": "60e5b00959553bed36ae05eac5704eca1266b47546d043975c98526e37e08111",
+      "inputs": {},
+      "deps": {},
+      "fingerprint": "57ef31d03fc26f174887d4f81bded5042b5b6d864a278a89ce5843b6d00bfaa6",
+      "object": "38e644226b1cd0d09490290cd23c6c8384277a2b07d2db43ec1782c6c65901ac",
+      "log": "'DipoleCheck146.integer_moments' depends on axioms: [propext, Lean.ofReduceBool]\n'DipoleCheck146.rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "PairAnalytic146.lean": {
+      "source": "50217fefd07ea76bfe38d4034d267100fe348bb212d0c5eac46177e37f3bcc63",
+      "inputs": {},
+      "deps": {},
+      "fingerprint": "d5d5e9f4c032a00304715e350e94f49337e3987bc29944629e554070829fa83b",
+      "object": "cc4e1072db314eb061123a553890eeccea74be2a46716e9d62f52a11e6b86786",
+      "log": "'PairAnalytic146.deletionBudget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PairAnalytic146.deletionNonzero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PairAnalytic146.branchSecondDiff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PairAnalytic146.relationLimit' depends on axioms: [Quot.sound, propext, Classical.choice]\n"
+    },
+    "PairFlight146.lean": {
+      "source": "a05b759e5297b81af843161b3f58fde9e0e3c6ec37136483aff62d5a8b0d3e22",
+      "inputs": {},
+      "deps": {},
+      "fingerprint": "d251001bc0ea6bbee587a001feb78f56b8e85e5808a318528edc64d578986ac6",
+      "object": "701f1e1bb2824e7e0e158c3795e717683b36ac00330ea0779e1b182e22341039",
+      "log": "'PairFlight146.height_root' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PairFlight146.root_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PairFlight146.collision_resolvent' depends on axioms: [propext, Quot.sound, Classical.choice]\n'PairFlight146.placement_formula' depends on axioms: [propext]\n'PairFlight146.crossing_count' depends on axioms: [propext]\n'PairFlight146.single_insertion' depends on axioms: [propext]\n'PairFlight146.all_directions' depends on axioms: [propext]\n"
+    },
+    "PairObstruction146.lean": {
+      "source": "ddb1ad8929b303fdece4e4513b0cc3eaa7151b459a78fa778e8475ef6f552e47",
+      "inputs": {},
+      "deps": {},
+      "fingerprint": "34fa49afcb007f67439a07802e53ef3fb987a284a5fd3fbaaf806995e1bf6689",
+      "object": "633a9f62e1be0a1737e5c06de454c3cde386059c7d0c399950f4d03219768ec7",
+      "log": "'PairObstruction146.dipole' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PairObstruction146.algebraic_system' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PairObstruction146.isolate_pole' depends on axioms: [propext, Quot.sound, Classical.choice]\n'PairObstruction146.isolate_on_infinite' depends on axioms: [propext, Quot.sound, Classical.choice]\n'PairObstruction146.ode_sample_limit' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "PairScaleCheck146.lean": {
+      "source": "4bdc816fefcfd8602010ec64eb31e0dd56154d0f0dc9fa6f615089ca85c5176d",
+      "inputs": {},
+      "deps": {},
+      "fingerprint": "da72f8d05415722a83274d5710970a67a5b506dc2bb8fadb87bd70dea6639068",
+      "object": "079fe3978058969a2a77e012fa06cc9682d55e172ac08064d70b7bad0e52f576",
+      "log": "'PairScaleCheck146.free_anti' depends on axioms: [propext, Quot.sound, Classical.choice]\n'PairScaleCheck146.erase_anti' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PairScaleCheck146.killed_anti' depends on axioms: [propext, Quot.sound, Classical.choice]\n'PairScaleCheck146.all_walk_lengths' depends on axioms: [propext, Quot.sound, Classical.choice]\n'PairScaleCheck146.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "PairWalk146.lean": {
+      "source": "cebcde9055c6ea9b3c8037af862ab4ac0132d99c25c6b0f15be93296ac638ff2",
+      "inputs": {},
+      "deps": {},
+      "fingerprint": "49a1408f6549aae4fc25eb6b11d358e697b934f321626e31d39c6d57454284e6",
+      "object": "f3bf58893b3162640c1c9ec37eb381d744ec6216b0aac02f376325847de4f15a",
+      "log": "'PairWalk146.allCoefficients' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]\n'PairWalk146.equalGapCoefficients' depends on axioms: [propext, Lean.ofReduceBool]\n'PairWalk146.geometricTail' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PairWalk146.rationalEnclosure' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]\n"
+    },
+    "PlaneFourth146.lean": {
+      "source": "49fbfc596f1a4a7b9b6bf48261ca67fcdc3092c715713acf0c44c40b044aebbb",
+      "inputs": {},
+      "deps": {},
+      "fingerprint": "aa4d9ec99536c1ff5362b7ae2fe778965315ee759751b9939684b20db32a1798",
+      "object": "ff2b1a3e9f1b4fb253183582c4de6d5b7f5e205e2baffb26db601121ea9dc7d2",
+      "log": "'PlaneFourth146.repeated_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PlaneFourth146.four_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PlaneFourth146.same_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PlaneFourth146.adjacent_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PlaneFourth146.pf_error' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PlaneFourth146.isolated_sixth' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PlaneFourth146.two_errors' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PlaneFourth146.same_principal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PlaneFourth146.combined_principal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PlaneFourth146.nonzero_pole_denominators' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "PortLead146.lean": {
+      "source": "911764178844318325ed69c0fe66b214e3a5c773b65648360dcd1834701a5865",
+      "inputs": {},
+      "deps": {},
+      "fingerprint": "c699218bb82f7a6518b32e948e7ee917731de781e02db46c5162ff1499cbe29e",
+      "object": "b6263a553f62797cf2f619842da40912a26000b1ffa5b23c998c35f7fe65689f",
+      "log": "PortLead146.lean:64:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nPortLead146.lean:86:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'PortLead146.same_leaf_subtraction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PortLead146.source_response' depends on axioms: [propext, Quot.sound]\n'PortLead146.cancelled_response' depends on axioms: [propext]\n'PortLead146.join_span' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PortLead146.geometric_factors' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PortLead146.outer_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PortLead146.generator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PortLead146.four_gap_checks' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]\n'PortLead146.consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PortLead146.spectral_pair' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "StringPort146.lean": {
+      "source": "6c78cf099917e18e2c94970df8b012240f4f3374cdeaa6ac8783279b6663d0f9",
+      "inputs": {},
+      "deps": {},
+      "fingerprint": "5f7c9688eb1fa604ce600c773a243bbce3f8c742aa17538e2ff0caae4aeb185d",
+      "object": "0a87c1927821766256630ce4b384e3318d04fd0d0e5324e4f10b02d0c3f7fe96",
+      "log": "'StringPort146.jordan_pair' depends on axioms: [propext]\n'StringPort146.jordan_string' depends on axioms: [Quot.sound]\n'StringPort146.interpolation_nodes' depends on axioms: [propext, Lean.ofReduceBool]\n'StringPort146.uniform_instance' depends on axioms: [propext, Lean.ofReduceBool]\n'StringPort146.enough_nodes' depends on axioms: [propext, Quot.sound, Classical.choice]\n'StringPort146.cut_bound' depends on axioms: [propext, Quot.sound, Classical.choice]\n'StringPort146.plane_rate' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  }
+}

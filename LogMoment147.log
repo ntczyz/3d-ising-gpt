@@ -1,0 +1,4 @@
+'LogMoment147.log_series' depends on axioms: [Quot.sound, propext, Classical.choice]
+'LogMoment147.log_harm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogMoment147.moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogMoment147.dirichlet_slope' depends on axioms: [propext, Classical.choice, Quot.sound]

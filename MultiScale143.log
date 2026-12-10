@@ -1,0 +1,5 @@
+'MultiScale143.diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiScale143.credit_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiScale143.all_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiScale143.completed_tree_counts' depends on axioms: [Classical.choice, propext, Quot.sound]
+'MultiScale143.cut_product' depends on axioms: [propext, Quot.sound, Classical.choice]

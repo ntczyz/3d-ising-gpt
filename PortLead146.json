@@ -1,0 +1,67 @@
+{
+  "finite_exact_tests": 504,
+  "infinite_generator_tests": 504,
+  "sample_v": "1/3",
+  "samples": [
+    {
+      "gaps": [
+        1,
+        1,
+        1
+      ],
+      "finite_free": "2048/59049",
+      "infinite": "32/729",
+      "padded_source_check": true
+    },
+    {
+      "gaps": [
+        1,
+        2,
+        1
+      ],
+      "finite_free": "57344/4782969",
+      "infinite": "896/59049",
+      "padded_source_check": true
+    },
+    {
+      "gaps": [
+        1,
+        3,
+        1
+      ],
+      "finite_free": "1052672/387420489",
+      "infinite": "16448/4782969",
+      "padded_source_check": true
+    },
+    {
+      "gaps": [
+        1,
+        2,
+        3
+      ],
+      "finite_free": "5267456/1162261467",
+      "infinite": "229280/43046721",
+      "padded_source_check": true
+    },
+    {
+      "gaps": [
+        3,
+        2,
+        1
+      ],
+      "finite_free": "5267456/1162261467",
+      "infinite": "229280/43046721",
+      "padded_source_check": true
+    },
+    {
+      "gaps": [
+        2,
+        3,
+        4
+      ],
+      "finite_free": "68195209216/205891132094649",
+      "infinite": "928072256/2541865828329",
+      "padded_source_check": true
+    }
+  ]
+}

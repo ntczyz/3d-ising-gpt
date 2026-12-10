@@ -1,0 +1,67 @@
+[
+  {
+    "shape": "one bond",
+    "p": "2/3",
+    "half_bond_activities": [
+      "2/7"
+    ],
+    "scale_cleared_gap_interval": [
+      "1187141/100000000",
+      "593571/50000000"
+    ],
+    "explicit_lower_bound": "256/15752961",
+    "power_steps": 50
+  },
+  {
+    "shape": "square",
+    "p": "2/3",
+    "half_bond_activities": [
+      "2/7",
+      "3/7",
+      "4/7",
+      "2/7"
+    ],
+    "scale_cleared_gap_interval": [
+      "1916821/10000000",
+      "19168211/100000000"
+    ],
+    "explicit_lower_bound": "64/8037225",
+    "power_steps": 50
+  },
+  {
+    "shape": "2 by 3",
+    "p": "2/3",
+    "half_bond_activities": [
+      "2/7",
+      "3/7",
+      "4/7",
+      "2/7",
+      "3/7",
+      "4/7",
+      "2/7"
+    ],
+    "scale_cleared_gap_interval": [
+      "169156529/100000000",
+      "16915653/10000000"
+    ],
+    "explicit_lower_bound": "246016/4863017300625",
+    "power_steps": 50
+  },
+  {
+    "shape": "adjacent three-arm centres",
+    "p": "2/3",
+    "half_bond_activities": [
+      "2/7",
+      "3/7",
+      "4/7",
+      "2/7",
+      "3/7"
+    ],
+    "scale_cleared_gap_interval": [
+      "16358191/50000000",
+      "32716383/100000000"
+    ],
+    "explicit_lower_bound": "256/2701400625",
+    "power_steps": 50
+  }
+]

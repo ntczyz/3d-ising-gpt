@@ -1,0 +1,41 @@
+[
+  {
+    "width": 3,
+    "memory": 3,
+    "rho": "3/2",
+    "states": 308,
+    "growth_numerator": 44765,
+    "growth_denominator": 10000,
+    "alpha": "98483/100000",
+    "qmin": 3767009,
+    "qmax": 10000000,
+    "rational_C": "296676186148355059/1542929216310000",
+    "C_ceiling": 193
+  },
+  {
+    "width": 3,
+    "memory": 5,
+    "rho": "8/5",
+    "states": 5524,
+    "growth_numerator": 45091,
+    "growth_denominator": 10000,
+    "alpha": "496001/500000",
+    "qmin": 1917566,
+    "qmax": 10000000,
+    "rational_C": "43329492850696803512844497/61346771472000000000000",
+    "C_ceiling": 707
+  },
+  {
+    "width": 4,
+    "memory": 7,
+    "rho": "10/7",
+    "states": 171960,
+    "growth_numerator": 45384,
+    "growth_denominator": 10000,
+    "alpha": "62403/62500",
+    "qmin": 516736,
+    "qmax": 10000000,
+    "rational_C": "207957113992756765002066417712081/14658653628500000000000000000",
+    "C_ceiling": 14187
+  }
+]

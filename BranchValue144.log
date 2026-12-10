@@ -1,0 +1,2 @@
+'BranchValue144.finiteResidual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BranchValue144.scaledObservable48' depends on axioms: [propext, Classical.choice, Quot.sound]

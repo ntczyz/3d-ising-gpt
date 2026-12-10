@@ -1,0 +1,12 @@
+'SquareCaps139.complete' depends on axioms: [propext, Quot.sound]
+'SquareCaps139.bipartite' does not depend on any axioms
+'SquareCaps139.full_cap' does not depend on any axioms
+'SquareCaps139.capped_walks' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SquareCaps139.cap_factorization' depends on axioms: [propext, Quot.sound]
+'SquareCaps139.newton_recurrence' depends on axioms: [propext, Quot.sound]
+'SquareCaps139.slope_coeff' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SquareCaps139.log_derivative' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SquareCaps139.paired_even_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareCaps139.paired_odd_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareCaps139.root_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareCaps139.log_cap_even' depends on axioms: [propext, Classical.choice, Quot.sound]

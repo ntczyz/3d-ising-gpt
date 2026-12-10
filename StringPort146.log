@@ -1,0 +1,7 @@
+'StringPort146.jordan_pair' depends on axioms: [propext]
+'StringPort146.jordan_string' depends on axioms: [Quot.sound]
+'StringPort146.interpolation_nodes' depends on axioms: [propext, Lean.ofReduceBool]
+'StringPort146.uniform_instance' depends on axioms: [propext, Lean.ofReduceBool]
+'StringPort146.enough_nodes' depends on axioms: [propext, Quot.sound, Classical.choice]
+'StringPort146.cut_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'StringPort146.plane_rate' depends on axioms: [propext, Classical.choice, Quot.sound]

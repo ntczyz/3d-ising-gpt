@@ -1,0 +1,2 @@
+'FullTrainValue144.lump' depends on axioms: [propext]
+'FullTrainValue144.collatz' depends on axioms: [propext, Quot.sound, Classical.choice]

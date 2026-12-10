@@ -1,0 +1,5 @@
+'ChainPort143.reconstruct_gate' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ChainPort143.change_character' depends on axioms: [propext, Quot.sound]
+'ChainPort143.column_inverse' depends on axioms: [Quot.sound, propext]
+'ChainPort143.glue' depends on axioms: [Quot.sound, propext, Classical.choice]
+'ChainPort143.chain_injective' depends on axioms: [Quot.sound, propext, Classical.choice]

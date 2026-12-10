@@ -1,0 +1,4 @@
+'TreeCumul143.connected_selector' depends on axioms: [propext, Quot.sound]
+'TreeCumul143.unsplit' depends on axioms: [propext, Quot.sound, Classical.choice]
+'TreeCumul143.six_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TreeCumul143.eight_primary_identity' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'DipoleCheck146.integer_moments' depends on axioms: [propext, Lean.ofReduceBool]
+'DipoleCheck146.rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]

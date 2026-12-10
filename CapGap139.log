@@ -1,0 +1,4 @@
+'CapGap139.unit_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapGap139.pair_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapGap139.six_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapGap139.unit_six_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

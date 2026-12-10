@@ -1,0 +1,75 @@
+[
+  {
+    "n": [
+      2,
+      3,
+      2
+    ],
+    "conditioned_fields": 81,
+    "partition_integer": "380045521250",
+    "windows": [
+      {
+        "radius": 0,
+        "width_per_site": 0.05154072176624631,
+        "free_error_per_site": -0.0012402928552189484
+      },
+      {
+        "radius": 1,
+        "width_per_site": 0.0,
+        "free_error_per_site": 0.0
+      }
+    ]
+  },
+  {
+    "n": [
+      2,
+      2,
+      3
+    ],
+    "conditioned_fields": 64,
+    "partition_integer": "380045521250",
+    "windows": [
+      {
+        "radius": 0,
+        "width_per_site": 0.08771725191138462,
+        "free_error_per_site": -0.001121558468594648
+      },
+      {
+        "radius": 1,
+        "width_per_site": 0.007378812957804762,
+        "free_error_per_site": -1.82039009755835e-05
+      },
+      {
+        "radius": 2,
+        "width_per_site": 0.0,
+        "free_error_per_site": 0.0
+      }
+    ]
+  },
+  {
+    "n": [
+      2,
+      3,
+      3
+    ],
+    "conditioned_fields": 729,
+    "partition_integer": "3688467096624943750",
+    "windows": [
+      {
+        "radius": 0,
+        "width_per_site": 0.05868793441186092,
+        "free_error_per_site": -0.0015101787308877247
+      },
+      {
+        "radius": 1,
+        "width_per_site": 0.0048078308903853504,
+        "free_error_per_site": -2.3343203154180283e-05
+      },
+      {
+        "radius": 2,
+        "width_per_site": 0.0,
+        "free_error_per_site": 0.0
+      }
+    ]
+  }
+]

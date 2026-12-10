@@ -1,0 +1,107 @@
+{
+  "C4": {
+    "site": 0,
+    "tau": 0.4,
+    "macroscopic_gaps": [
+      1,
+      2,
+      1
+    ],
+    "limit": 0.3035121216230676,
+    "ordered_killed_limit": 0.3035121216230482,
+    "rows": [
+      {
+        "N": 10,
+        "fixed_v": 0.3401329384299311,
+        "uniform": 0.33447830414438007,
+        "fixed_minus_limit": 0.036620816806863465,
+        "uniform_minus_limit": 0.030966182521312446
+      },
+      {
+        "N": 20,
+        "fixed_v": 0.3225223132827967,
+        "uniform": 0.319090388612424,
+        "fixed_minus_limit": 0.01901019165972906,
+        "uniform_minus_limit": 0.015578266989356382
+      },
+      {
+        "N": 40,
+        "fixed_v": 0.3131606925868893,
+        "uniform": 0.31131740785806516,
+        "fixed_minus_limit": 0.009648570963821657,
+        "uniform_minus_limit": 0.007805286234997544
+      },
+      {
+        "N": 80,
+        "fixed_v": 0.3083684759475227,
+        "uniform": 0.3074180426744353,
+        "fixed_minus_limit": 0.004856354324455081,
+        "uniform_minus_limit": 0.0039059210513676668
+      },
+      {
+        "N": 160,
+        "fixed_v": 0.30594785044423656,
+        "uniform": 0.30546581752342883,
+        "fixed_minus_limit": 0.0024357288211689365,
+        "uniform_minus_limit": 0.0019536959003612075
+      }
+    ],
+    "independent_150_decimal_spin_basis": {
+      "fixed_v": "0.3401329384299115919623360788052903",
+      "uniform": "0.33447830414439053755636429187569988"
+    }
+  },
+  "3x2": {
+    "site": 1,
+    "tau": 0.4,
+    "macroscopic_gaps": [
+      1,
+      2,
+      1
+    ],
+    "limit": 1.456410328684747,
+    "ordered_killed_limit": 1.45641032868471,
+    "rows": [
+      {
+        "N": 10,
+        "fixed_v": 1.785504481389241,
+        "uniform": 1.7238821241359343,
+        "fixed_minus_limit": 0.32909415270449394,
+        "uniform_minus_limit": 0.2674717954511874
+      },
+      {
+        "N": 20,
+        "fixed_v": 1.6170972762091131,
+        "uniform": 1.5856423568407119,
+        "fixed_minus_limit": 0.16068694752436619,
+        "uniform_minus_limit": 0.1292320281559649
+      },
+      {
+        "N": 40,
+        "fixed_v": 1.5356328834968391,
+        "uniform": 1.5199183168513994,
+        "fixed_minus_limit": 0.07922255481209217,
+        "uniform_minus_limit": 0.06350798816665248
+      },
+      {
+        "N": 80,
+        "fixed_v": 1.4957258479962956,
+        "uniform": 1.4878904573220313,
+        "fixed_minus_limit": 0.03931551931154864,
+        "uniform_minus_limit": 0.03148012863728433
+      },
+      {
+        "N": 160,
+        "fixed_v": 1.4759924341756183,
+        "uniform": 1.4720823639303853,
+        "fixed_minus_limit": 0.01958210549087136,
+        "uniform_minus_limit": 0.015672035245638316
+      }
+    ]
+  },
+  "path3_boundary_control": {
+    "ordered_limit": 0.0,
+    "fixed_v_N10": 9.43689570931383e-16,
+    "equal_N10": -2.192690473634684e-15
+  }
+}

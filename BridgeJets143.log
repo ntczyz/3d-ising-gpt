@@ -1,0 +1,10 @@
+'BridgeJets143.cap_partial_fractions' depends on axioms: [propext, Quot.sound]
+'BridgeJets143.single_bridge_sum' depends on axioms: [propext, Quot.sound]
+'BridgeJets143.laurent_jet' depends on axioms: [propext, Quot.sound]
+'BridgeJets143.leading_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BridgeJets143.first_cap_moment' depends on axioms: [propext, Quot.sound]
+'BridgeJets143.positive_hankel_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BridgeJets143.embedded_chords' does not depend on any axioms
+'BridgeJets143.actual_quarters' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'BridgeJets143.actual_thirds' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'BridgeJets143.alternating_constants' depends on axioms: [propext, Classical.choice, Quot.sound]

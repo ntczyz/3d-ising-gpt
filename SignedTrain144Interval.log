@@ -1,0 +1,16 @@
+'SignedTrain144Interval.eigen_root_brackets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Lean.ofReduceBool]
+'SignedTrain144Interval.certificate_denominators' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Lean.ofReduceBool]
+'SignedTrain144Interval.signed_extremes' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'SignedTrain144Interval.monic_quartic_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Lean.ofReduceBool]
+'SignedTrain144Interval.quartic_positive_218' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0; elapsed=5.8s

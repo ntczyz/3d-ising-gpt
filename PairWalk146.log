@@ -1,0 +1,4 @@
+'PairWalk146.allCoefficients' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'PairWalk146.equalGapCoefficients' depends on axioms: [propext, Lean.ofReduceBool]
+'PairWalk146.geometricTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairWalk146.rationalEnclosure' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]

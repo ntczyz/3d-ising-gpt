@@ -1,0 +1,6 @@
+'BranchTrain144.no_interior_turn' depends on axioms: [propext]
+'BranchTrain144.eliminate_leaves' depends on axioms: [propext, Quot.sound]
+'BranchTrain144.quadratic_estimate' depends on axioms: [propext, Quot.sound, Classical.choice]
+'BranchTrain144.dilate' depends on axioms: [propext, Quot.sound]
+'BranchTrain144.include_optional' depends on axioms: [propext]
+'BranchTrain144.norm_and_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

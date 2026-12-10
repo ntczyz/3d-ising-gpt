@@ -1,0 +1,4 @@
+'EdgeMass147.moment_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdgeMass147.positive_atomic' depends on axioms: [propext, Quot.sound, Classical.choice]
+'EdgeMass147.separate_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdgeMass147.no_constructible_lead' depends on axioms: [propext, Classical.choice, Quot.sound]

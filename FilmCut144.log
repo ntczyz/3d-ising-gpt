@@ -1,0 +1,6 @@
+'FilmCut144.three_layer_det' depends on axioms: [propext, Quot.sound]
+'FilmCut144.walk_converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FilmCut144.two_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FilmCut144.three_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FilmCut144.connected_difference' depends on axioms: [propext]
+'FilmCut144.weighted_film_at_one_hundred' depends on axioms: [propext, Classical.choice, Quot.sound]

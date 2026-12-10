@@ -1,0 +1,3 @@
+'DefectTransfer139.layer_coefficients' depends on axioms: [propext, Quot.sound, Classical.choice]
+'DefectTransfer139.capped_second' depends on axioms: [propext, Quot.sound, Classical.choice]
+'DefectTransfer139.layer_all_orders' depends on axioms: [propext, Quot.sound, Classical.choice]

@@ -1,0 +1,2 @@
+'EdgeApprox147.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdgeApprox147.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

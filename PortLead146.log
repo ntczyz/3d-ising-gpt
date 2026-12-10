@@ -1,0 +1,16 @@
+PortLead146.lean:64:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PortLead146.lean:86:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'PortLead146.same_leaf_subtraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PortLead146.source_response' depends on axioms: [propext, Quot.sound]
+'PortLead146.cancelled_response' depends on axioms: [propext]
+'PortLead146.join_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PortLead146.geometric_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PortLead146.outer_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PortLead146.generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PortLead146.four_gap_checks' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'PortLead146.consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PortLead146.spectral_pair' depends on axioms: [propext, Quot.sound]
+
+exit=0; elapsed=5.7s

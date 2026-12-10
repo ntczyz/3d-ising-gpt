@@ -1,0 +1,5 @@
+'Dirichlet147.nonzero_shift_moment' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Dirichlet147.slice_coefficient' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Dirichlet147.top_degree_witness' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Dirichlet147.unbounded_boundary_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dirichlet147.rescale_recurrence' depends on axioms: [propext, Quot.sound, Classical.choice]

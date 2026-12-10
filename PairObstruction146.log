@@ -1,0 +1,5 @@
+'PairObstruction146.dipole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairObstruction146.algebraic_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairObstruction146.isolate_pole' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairObstruction146.isolate_on_infinite' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairObstruction146.ode_sample_limit' depends on axioms: [propext, Quot.sound, Classical.choice]

@@ -1,0 +1,12 @@
+'ForkTrain144.pole_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ForkTrain144.all_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ForkTrain144.quadratic_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ForkTrain144.true_spectra' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'ForkTrain144.actual_projections' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'ForkTrain144.numerator_identity' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'ForkTrain144.shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ForkTrain144.quartic_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ForkTrain144.rate_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ForkTrain144.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exit=0; elapsed=8.3s

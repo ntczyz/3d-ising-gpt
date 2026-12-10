@@ -1,0 +1,6 @@
+'BulkPortSix146.square_steps' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'BulkPortSix146.true_at_rationals' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'BulkPortSix146.classwise' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'BulkPortSix146.all_nodes' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'BulkPortSix146.enough_nodes' depends on axioms: [propext, Quot.sound, Classical.choice]
+'BulkPortSix146.collect' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'StripPort144.port_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripPort144.denominator_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripPort144.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripPort144.width_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripPort144.width_three_value' depends on axioms: [propext, Classical.choice, Quot.sound]

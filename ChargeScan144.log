@@ -1,0 +1,4 @@
+'ChargeScan144.covers_basis' depends on axioms: [propext, Lean.ofReduceBool]
+'ChargeScan144.real_lattice_rows' depends on axioms: [propext, Lean.ofReduceBool]
+'ChargeScan144.exact_inverse' depends on axioms: [propext, Quot.sound, Lean.ofReduceBool]
+'ChargeScan144.determinant_nonzero' depends on axioms: [propext, Quot.sound, Classical.choice, Lean.ofReduceBool]

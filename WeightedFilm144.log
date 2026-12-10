@@ -1,0 +1,5 @@
+'WeightedFilm144.width_three_short' depends on axioms: [propext, Lean.ofReduceBool]
+'WeightedFilm144.width_three' depends on axioms: [propext, Lean.ofReduceBool]
+'WeightedFilm144.width_four' depends on axioms: [propext, Lean.ofReduceBool]
+'WeightedFilm144.physical_history' depends on axioms: [propext, Quot.sound]
+'WeightedFilm144.factors' depends on axioms: [propext, Classical.choice, Quot.sound]

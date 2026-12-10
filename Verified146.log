@@ -1,0 +1,97 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+BulkPortSix146.lean exit=0
+'BulkPortSix146.square_steps' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'BulkPortSix146.true_at_rationals' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'BulkPortSix146.classwise' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'BulkPortSix146.all_nodes' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'BulkPortSix146.enough_nodes' depends on axioms: [propext, Quot.sound, Classical.choice]
+'BulkPortSix146.collect' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CrossPort146.lean exit=0
+'CrossPort146.physicalFourArms' depends on axioms: [propext, Lean.ofReduceBool]
+'CrossPort146.physicalThreeSwitch' depends on axioms: [propext, Lean.ofReduceBool]
+'CrossPort146.physicalFourSwitch' depends on axioms: [propext, Lean.ofReduceBool]
+'CrossPort146.squareGain' depends on axioms: [propext, Lean.ofReduceBool]
+'CrossPort146.squareMixed' depends on axioms: [propext, Lean.ofReduceBool]
+'CrossPort146.trueGridEight' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'CrossPort146.trueGridLong' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'CrossPort146.trueGridCorrection' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'CrossPort146.isolationCount' depends on axioms: [Lean.ofReduceBool]
+'CrossPort146.ambientMass' depends on axioms: [Lean.ofReduceBool]
+
+DipoleCheck146.lean exit=0
+'DipoleCheck146.integer_moments' depends on axioms: [propext, Lean.ofReduceBool]
+'DipoleCheck146.rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PairAnalytic146.lean exit=0
+'PairAnalytic146.deletionBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairAnalytic146.deletionNonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairAnalytic146.branchSecondDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairAnalytic146.relationLimit' depends on axioms: [Quot.sound, propext, Classical.choice]
+
+PairFlight146.lean exit=0
+'PairFlight146.height_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairFlight146.root_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairFlight146.collision_resolvent' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairFlight146.placement_formula' depends on axioms: [propext]
+'PairFlight146.crossing_count' depends on axioms: [propext]
+'PairFlight146.single_insertion' depends on axioms: [propext]
+'PairFlight146.all_directions' depends on axioms: [propext]
+
+PairObstruction146.lean exit=0
+'PairObstruction146.dipole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairObstruction146.algebraic_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairObstruction146.isolate_pole' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairObstruction146.isolate_on_infinite' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairObstruction146.ode_sample_limit' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+PairScaleCheck146.lean exit=0
+'PairScaleCheck146.free_anti' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairScaleCheck146.erase_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairScaleCheck146.killed_anti' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairScaleCheck146.all_walk_lengths' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairScaleCheck146.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PairWalk146.lean exit=0
+'PairWalk146.allCoefficients' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'PairWalk146.equalGapCoefficients' depends on axioms: [propext, Lean.ofReduceBool]
+'PairWalk146.geometricTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairWalk146.rationalEnclosure' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+
+PlaneFourth146.lean exit=0
+'PlaneFourth146.repeated_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneFourth146.four_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneFourth146.same_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneFourth146.adjacent_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneFourth146.pf_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneFourth146.isolated_sixth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneFourth146.two_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneFourth146.same_principal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneFourth146.combined_principal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneFourth146.nonzero_pole_denominators' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PortLead146.lean exit=0
+PortLead146.lean:64:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PortLead146.lean:86:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'PortLead146.same_leaf_subtraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PortLead146.source_response' depends on axioms: [propext, Quot.sound]
+'PortLead146.cancelled_response' depends on axioms: [propext]
+'PortLead146.join_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PortLead146.geometric_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PortLead146.outer_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PortLead146.generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PortLead146.four_gap_checks' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'PortLead146.consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PortLead146.spectral_pair' depends on axioms: [propext, Quot.sound]
+
+StringPort146.lean exit=0
+'StringPort146.jordan_pair' depends on axioms: [propext]
+'StringPort146.jordan_string' depends on axioms: [Quot.sound]
+'StringPort146.interpolation_nodes' depends on axioms: [propext, Lean.ofReduceBool]
+'StringPort146.uniform_instance' depends on axioms: [propext, Lean.ofReduceBool]
+'StringPort146.enough_nodes' depends on axioms: [propext, Quot.sound, Classical.choice]
+'StringPort146.cut_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'StringPort146.plane_rate' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'LocalBond147.plane_graphs' depends on axioms: [propext, Lean.ofReduceBool]
+'LocalBond147.momentum_comparison' depends on axioms: [Lean.ofReduceBool]
+'LocalBond147.interval_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBond147.outside_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBond147.transverse_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBond147.eight_insertions' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,3 @@
+'Support141.actual_walks' depends on axioms: [Lean.ofReduceBool]
+'Support141.embedded_multisets' depends on axioms: [propext, Quot.sound, Classical.choice, Lean.ofReduceBool]
+'Support141.embedded_sum' depends on axioms: [propext, Quot.sound]

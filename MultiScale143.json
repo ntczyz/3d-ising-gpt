@@ -1,0 +1,44 @@
+[
+  {
+    "h": 0,
+    "quadrant_vertices": 1,
+    "core_size": 1,
+    "mean_log_cost": 0.6931471805599453
+  },
+  {
+    "h": 1,
+    "quadrant_vertices": 4,
+    "core_size": 16,
+    "mean_log_cost": 2.0940670906335557
+  },
+  {
+    "h": 2,
+    "quadrant_vertices": 16,
+    "core_size": 76,
+    "mean_log_cost": 2.5321878439441075
+  },
+  {
+    "h": 3,
+    "quadrant_vertices": 64,
+    "core_size": 316,
+    "mean_log_cost": 2.7962358159904435
+  },
+  {
+    "h": 4,
+    "quadrant_vertices": 256,
+    "core_size": 1276,
+    "mean_log_cost": 2.945544152290039
+  },
+  {
+    "h": 5,
+    "quadrant_vertices": 1024,
+    "core_size": 5116,
+    "mean_log_cost": 3.0255892127758517
+  },
+  {
+    "h": 6,
+    "quadrant_vertices": 4096,
+    "core_size": 20476,
+    "mean_log_cost": 3.0671473534855833
+  }
+]

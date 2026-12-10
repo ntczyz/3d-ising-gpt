@@ -1,0 +1,226 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+
+BranchTrain144.lean exit=0
+'BranchTrain144.no_interior_turn' depends on axioms: [propext]
+'BranchTrain144.eliminate_leaves' depends on axioms: [propext, Quot.sound]
+'BranchTrain144.quadratic_estimate' depends on axioms: [propext, Quot.sound, Classical.choice]
+'BranchTrain144.dilate' depends on axioms: [propext, Quot.sound]
+'BranchTrain144.include_optional' depends on axioms: [propext]
+'BranchTrain144.norm_and_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BranchApprox144.lean exit=0
+'BranchApprox144.rotation' depends on axioms: [propext, Quot.sound]
+'BranchApprox144.interval_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BranchApprox144.resolvent_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BranchApprox144.nonbacktracking_trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BranchApprox144.approximation_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BranchCheck144.lean exit=0
+'BranchCheck144.two_inserts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BranchCheck144.split_rank_one' depends on axioms: [propext, Quot.sound]
+'BranchCheck144.all_lengths' depends on axioms: [propext, Quot.sound]
+'BranchCheck144.enough_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BranchCheck144.count_offsets' depends on axioms: [propext, Quot.sound, Classical.choice]
+'BranchCheck144.geometric_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BranchCheck144.moving_line_simple' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+BranchValue144.lean exit=0
+'BranchValue144.finiteResidual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BranchValue144.scaledObservable48' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ChargeScan144Data.lean exit=0
+
+
+ChargeScan144.lean exit=0
+'ChargeScan144.covers_basis' depends on axioms: [propext, Lean.ofReduceBool]
+'ChargeScan144.real_lattice_rows' depends on axioms: [propext, Lean.ofReduceBool]
+'ChargeScan144.exact_inverse' depends on axioms: [propext, Quot.sound, Lean.ofReduceBool]
+'ChargeScan144.determinant_nonzero' depends on axioms: [propext, Quot.sound, Classical.choice, Lean.ofReduceBool]
+
+ChargeScan144Iso.lean exit=0
+'ChargeScan144.Iso.full_certificate' depends on axioms: [propext, Quot.sound, Lean.ofReduceBool]
+'ChargeScan144.Iso.matches_lattice' depends on axioms: [propext, Quot.sound, Lean.ofReduceBool]
+'ChargeScan144.Iso.strictly_positive' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'ChargeScan144.Iso.left_inverse_polynomial' depends on axioms: [propext,
+ Quot.sound,
+ Lean.ofReduceBool,
+ Classical.choice]
+'ChargeScan144.Iso.isotropic_no_charge' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+
+ChargeScan144Pauli.lean exit=0
+'ChargeScan144.Pauli.one_letter' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ChargeScan144.Pauli.word_weight' depends on axioms: [propext, Quot.sound]
+'ChargeScan144.Pauli.bad_word' depends on axioms: [Quot.sound, propext]
+
+Defect144.lean exit=0
+'Defect144.local_spin_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Defect144.trace_det' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Defect144.ladder_quadratic' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Defect144.vacuum_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Defect144.gap_power' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Defect144.sum_placements' depends on axioms: [propext, Quot.sound]
+
+FilmBulk144.lean exit=0
+'FilmBulk144.allThickness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FilmBulk144.bulkEnclosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FilmCut144.lean exit=0
+'FilmCut144.three_layer_det' depends on axioms: [propext, Quot.sound]
+'FilmCut144.walk_converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FilmCut144.two_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FilmCut144.three_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FilmCut144.connected_difference' depends on axioms: [propext]
+'FilmCut144.weighted_film_at_one_hundred' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FilmLimit144.lean exit=0
+'FilmLimit144.column_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FilmLimit144.bulk_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FilmValue144.lean exit=0
+'FilmValue144.bondForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FilmValue144.bondPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FilmValue144.eigenPowerLePeriodicTrace' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+ForkTrain144.lean exit=0
+'ForkTrain144.pole_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ForkTrain144.all_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ForkTrain144.quadratic_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ForkTrain144.true_spectra' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'ForkTrain144.actual_projections' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'ForkTrain144.numerator_identity' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'ForkTrain144.shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ForkTrain144.quartic_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ForkTrain144.rate_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ForkTrain144.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FourCap144.lean exit=0
+'FourCap144.schur_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourCap144.modal_bounds' depends on axioms: [propext, Quot.sound, Classical.choice]
+'FourCap144.feedback_zero' depends on axioms: [propext, Quot.sound, Classical.choice]
+'FourCap144.real_variance' depends on axioms: [propext, Quot.sound, Classical.choice]
+'FourCap144.bracket' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'FourCap144.cubic_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourCap144.physical_fourth' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'FourCap144.spectral_moment' depends on axioms: [propext, Quot.sound]
+'FourCap144.resolvent_mode' depends on axioms: [propext, Quot.sound]
+
+FullTrain144.lean exit=0
+'FullTrain144.signs' depends on axioms: [propext]
+'FullTrain144.remove_two_leaves' depends on axioms: [propext, Quot.sound]
+'FullTrain144.oriented_row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTrain144.arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FullTrainValue144.lean exit=0
+'FullTrainValue144.lump' depends on axioms: [propext]
+'FullTrainValue144.collatz' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+PlaneElim144.lean exit=0
+'PlaneElim144.cavity_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneElim144.directional_elimination' depends on axioms: [propext, Quot.sound]
+'PlaneElim144.line_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneElim144.sum_enclosure' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PlaneElim144.relative_partition_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PlaneElim144.constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PrincipalXY144.lean exit=0
+'PrincipalXY144.exceptional_partial_rank' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'PrincipalXY144.genuine_stars' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'PrincipalXY144.exceptional_star' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'PrincipalXY144.only_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrincipalXY144.exceptional_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PrincipalXYPoly144.lean exit=0
+'PrincipalXYPoly144.certified' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+PrincipalXYBezout144.lean exit=0
+'PrincipalXYBezout144.normalized_certificate' depends on axioms: [propext, Lean.ofReduceBool]
+'PrincipalXYBezout144.eliminate' depends on axioms: [propext, Quot.sound, Classical.choice, Lean.ofReduceBool]
+
+PrincipalXYGraph144.lean exit=0
+'PrincipalXYGraph144.from_true_rows' depends on axioms: [propext, Lean.ofReduceBool]
+'PrincipalXYGraph144.exceptional_only' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+
+Quantum144.lean exit=0
+'Quantum144.left_gain' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Quantum144.exact_doubled_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quantum144.rayleigh_gain' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Quantum144.strict_vacuum_gain' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Quantum144.bond_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quantum144.halfstep_neighbor' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Quantum144.vacuum_mass' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Quantum144.vector_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quantum144.one_bond' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SignedTrain144.lean exit=0
+SignedTrain144.lean:80:12: warning: unused variable `hi`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'SignedTrain144.cap_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'SignedTrain144.endpoint_pos' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'SignedTrain144.one_leaf_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedTrain144.one_leaf_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedTrain144.signed_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedTrain144.signed_residue_propagation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedTrain144.signed_gram_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SignedTrain144Interval.lean exit=0
+'SignedTrain144Interval.eigen_root_brackets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Lean.ofReduceBool]
+'SignedTrain144Interval.certificate_denominators' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Lean.ofReduceBool]
+'SignedTrain144Interval.signed_extremes' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'SignedTrain144Interval.monic_quartic_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Lean.ofReduceBool]
+'SignedTrain144Interval.quartic_positive_218' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SlabCert144.lean exit=0
+'SlabCert144.seven_real_rows' depends on axioms: [propext, Lean.ofReduceBool]
+'SlabCert144.six_real_rows' depends on axioms: [propext, Lean.ofReduceBool]
+'SlabCert144.actual_rows' depends on axioms: [propext, Quot.sound]
+'SlabCert144.weighted_walks' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SlabCert144.weighted_tail' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+StripPort144.lean exit=0
+'StripPort144.port_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripPort144.denominator_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripPort144.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripPort144.width_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripPort144.width_three_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Train144.lean exit=0
+'Train144.overlap_count' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Train144.scalar_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Train144.complement_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Train144.projection_cancel' depends on axioms: [propext]
+'Train144.poisson_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Train144.convolution' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Train144.double_action' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Uniform144.lean exit=0
+'Uniform144.reverse_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Uniform144.bond_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Uniform144.edge_budget' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Uniform144.cap_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Uniform144.xy_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Uniform144.dimer_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WeightedFilm144.lean exit=0
+'WeightedFilm144.width_three_short' depends on axioms: [propext, Lean.ofReduceBool]
+'WeightedFilm144.width_three' depends on axioms: [propext, Lean.ofReduceBool]
+'WeightedFilm144.width_four' depends on axioms: [propext, Lean.ofReduceBool]
+'WeightedFilm144.physical_history' depends on axioms: [propext, Quot.sound]
+'WeightedFilm144.factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+XYBalance144.lean exit=0
+'XYBalance144.degree_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XYBalance144.degree_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XYBalance144.triple_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XYBalance144.bond_elimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XYBalance144.mixed_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XYBalance144.flip_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]

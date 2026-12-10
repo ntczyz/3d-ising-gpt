@@ -1,0 +1,3 @@
+'ProfileGrade139.sum_degree' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ProfileGrade139.size_step' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ProfileGrade139.sharp_iff' depends on axioms: [propext, Quot.sound, Classical.choice]

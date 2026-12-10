@@ -1,0 +1,97 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Audit147.lean exit=0
+'Audit147.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit147.central_difference' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Audit147.checkerboard_axis' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Audit147.odd_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit147.weighted_origin' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Audit147.momentum_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit147.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit147.square_sources' depends on axioms: [propext]
+'Audit147.odd_moments' depends on axioms: [propext, Lean.ofReduceBool]
+
+Dirichlet147.lean exit=0
+'Dirichlet147.nonzero_shift_moment' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Dirichlet147.slice_coefficient' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Dirichlet147.top_degree_witness' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Dirichlet147.unbounded_boundary_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dirichlet147.rescale_recurrence' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+EdgeApprox147.lean exit=0
+'EdgeApprox147.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdgeApprox147.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+EdgeMass147.lean exit=0
+'EdgeMass147.moment_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdgeMass147.positive_atomic' depends on axioms: [propext, Quot.sound, Classical.choice]
+'EdgeMass147.separate_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdgeMass147.no_constructible_lead' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+EnergyShell147.lean exit=0
+EnergyShell147.lean:23:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+EnergyShell147.lean:45:42: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+EnergyShell147.lean:41:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'EnergyShell147.bond_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyShell147.marked_ensemble' depends on axioms: [propext, Quot.sound, Classical.choice]
+'EnergyShell147.star_resolvent' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+EulerCusp147.lean exit=0
+'EulerCusp147.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerCusp147.no_slow_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Gregory147.lean exit=0
+'Gregory147.shifted_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gregory147.initial_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LocalBond147.lean exit=0
+'LocalBond147.plane_graphs' depends on axioms: [propext, Lean.ofReduceBool]
+'LocalBond147.momentum_comparison' depends on axioms: [Lean.ofReduceBool]
+'LocalBond147.interval_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBond147.outside_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBond147.transverse_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBond147.eight_insertions' depends on axioms: [propext, Quot.sound]
+
+LogMoment147.lean exit=0
+'LogMoment147.log_series' depends on axioms: [Quot.sound, propext, Classical.choice]
+'LogMoment147.log_harm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogMoment147.moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogMoment147.dirichlet_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Plane147.lean exit=0
+'Plane147.interval_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane147.alt_mul' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Plane147.alt_power' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Plane147.alt_trace' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Plane147.trace_cancel' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Plane147.legendre_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane147.trace_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Plane147.face_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane147.leg_odd_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane147.leg_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Transfer147.lean exit=0
+'Transfer147.local_kernel' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Transfer147.nearest_input' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Transfer147.all_heights' depends on axioms: [propext]
+'Transfer147.shell_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer147.first_resolvent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer147.diagonal_neighbor_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ShellFeedback147.lean exit=0
+'ShellFeedback147.grid_counts' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ShellFeedback147.shell_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellFeedback147.characteristic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellFeedback147.mobius_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellFeedback147.split_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellFeedback147.two_poles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellFeedback147.rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellFeedback147.elliptic_riccati' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SpectralShape147.lean exit=0
+'SpectralShape147.moment_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralShape147.fourth_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralShape147.excess' depends on axioms: [propext, Classical.choice, Quot.sound]

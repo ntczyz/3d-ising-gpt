@@ -1,0 +1,8 @@
+'ShellFeedback147.grid_counts' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ShellFeedback147.shell_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellFeedback147.characteristic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellFeedback147.mobius_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellFeedback147.split_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellFeedback147.two_poles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellFeedback147.rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellFeedback147.elliptic_riccati' depends on axioms: [propext, Classical.choice, Quot.sound]

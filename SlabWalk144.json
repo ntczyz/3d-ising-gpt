@@ -1,0 +1,164 @@
+[
+  {
+    "width": 3,
+    "memory": 1,
+    "states": 4,
+    "growth_bound_numerator": 43949,
+    "denominator": 10000,
+    "min_weight": 6525066,
+    "max_weight": 10000000
+  },
+  {
+    "width": 4,
+    "memory": 1,
+    "states": 5,
+    "growth_bound_numerator": 45944,
+    "denominator": 10000,
+    "min_weight": 5460921,
+    "max_weight": 10000000
+  },
+  {
+    "width": 5,
+    "memory": 1,
+    "states": 7,
+    "growth_bound_numerator": 47092,
+    "denominator": 10000,
+    "min_weight": 4681111,
+    "max_weight": 10000000
+  },
+  {
+    "width": 6,
+    "memory": 1,
+    "states": 8,
+    "growth_bound_numerator": 47814,
+    "denominator": 10000,
+    "min_weight": 4089613,
+    "max_weight": 10000000
+  },
+  {
+    "width": 7,
+    "memory": 1,
+    "states": 10,
+    "growth_bound_numerator": 48297,
+    "denominator": 10000,
+    "min_weight": 3627839,
+    "max_weight": 10000000
+  },
+  {
+    "width": 8,
+    "memory": 1,
+    "states": 11,
+    "growth_bound_numerator": 48636,
+    "denominator": 10000,
+    "min_weight": 3258086,
+    "max_weight": 10000000
+  },
+  {
+    "width": 3,
+    "memory": 3,
+    "states": 29,
+    "growth_bound_numerator": 42352,
+    "denominator": 10000,
+    "min_weight": 5043991,
+    "max_weight": 10000000
+  },
+  {
+    "width": 4,
+    "memory": 3,
+    "states": 41,
+    "growth_bound_numerator": 44390,
+    "denominator": 10000,
+    "min_weight": 4173649,
+    "max_weight": 10000000
+  },
+  {
+    "width": 5,
+    "memory": 3,
+    "states": 58,
+    "growth_bound_numerator": 45575,
+    "denominator": 10000,
+    "min_weight": 3553347,
+    "max_weight": 10000000
+  },
+  {
+    "width": 6,
+    "memory": 3,
+    "states": 70,
+    "growth_bound_numerator": 46326,
+    "denominator": 10000,
+    "min_weight": 3098422,
+    "max_weight": 10000000
+  },
+  {
+    "width": 7,
+    "memory": 3,
+    "states": 87,
+    "growth_bound_numerator": 46831,
+    "denominator": 10000,
+    "min_weight": 2769630,
+    "max_weight": 10000000
+  },
+  {
+    "width": 8,
+    "memory": 3,
+    "states": 99,
+    "growth_bound_numerator": 47187,
+    "denominator": 10000,
+    "min_weight": 2484627,
+    "max_weight": 10000000
+  },
+  {
+    "width": 3,
+    "memory": 5,
+    "states": 396,
+    "growth_bound_numerator": 41581,
+    "denominator": 10000,
+    "min_weight": 3276185,
+    "max_weight": 10000000
+  },
+  {
+    "width": 4,
+    "memory": 5,
+    "states": 629,
+    "growth_bound_numerator": 43660,
+    "denominator": 10000,
+    "min_weight": 2703573,
+    "max_weight": 10000000
+  },
+  {
+    "width": 5,
+    "memory": 5,
+    "states": 903,
+    "growth_bound_numerator": 44877,
+    "denominator": 10000,
+    "min_weight": 2311638,
+    "max_weight": 10000000
+  },
+  {
+    "width": 6,
+    "memory": 5,
+    "states": 1142,
+    "growth_bound_numerator": 45651,
+    "denominator": 10000,
+    "min_weight": 2015095,
+    "max_weight": 10000000
+  },
+  {
+    "width": 7,
+    "memory": 5,
+    "states": 1417,
+    "growth_bound_numerator": 46175,
+    "denominator": 10000,
+    "min_weight": 1807809,
+    "max_weight": 10000000
+  },
+  {
+    "width": 8,
+    "memory": 5,
+    "states": 1656,
+    "growth_bound_numerator": 46545,
+    "denominator": 10000,
+    "min_weight": 1621667,
+    "max_weight": 10000000
+  }
+]

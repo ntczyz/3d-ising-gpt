@@ -1,0 +1,3 @@
+'FilmValue144.bondForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FilmValue144.bondPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FilmValue144.eigenPowerLePeriodicTrace' depends on axioms: [propext, Quot.sound, Classical.choice]

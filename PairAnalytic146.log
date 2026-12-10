@@ -1,0 +1,4 @@
+'PairAnalytic146.deletionBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairAnalytic146.deletionNonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairAnalytic146.branchSecondDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairAnalytic146.relationLimit' depends on axioms: [Quot.sound, propext, Classical.choice]

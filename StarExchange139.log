@@ -1,0 +1,5 @@
+'StarExchange139.all_exchanges' does not depend on any axioms
+'StarExchange139.before_six' does not depend on any axioms
+'StarExchange139.count_and_balance' does not depend on any axioms
+'StarExchange139.exchange_signs' does not depend on any axioms
+'StarExchange139.phase_of_orientation' depends on axioms: [propext, Quot.sound, Classical.choice]
