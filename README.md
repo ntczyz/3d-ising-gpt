@@ -1,10 +1,37 @@
 # 三维 Ising 模型解析解攻坚（GPT-6.2 × Lean 4.8）
 
-**2026-12-10 更新**　新增第 139–147 轮的研究档案及第 147 轮 13 个 Lean 模块的核验记录。完整三维解析解仍待求得。下文的 132 轮统计对应 11 月首次发布。[当日文献进展与结果索引](docs/2026-12-10.md)
+**2026-12-10 更新**　已补齐第 133–138 轮归档。下方索引可逐轮查阅第 132–147 轮的说明、Lean 源码和验证记录。完整三维解析解仍待求得。[当日文献进展与结果索引](docs/2026-12-10.md)
 
 > 一个“没有解出最终答案”的研究档案：本机 Codex Desktop 中的 **GPT-6.2 Astra** 在约 31 小时内完成了 **132 轮**人机协作研究，把“三维简单立方 Ising 模型解析解”从一句口号推进成了可审计、可复现、带严格数值夹界和大量受控不可能性结果的问题地图。
 
 **结论先行：没有找到全温解析解；也没有证明“不存在”（该命题必须先限定函数类）。** 但项目留下了几类可以独立检验的硬结果：临界点附近约 **0.2%** 宽度的严格数值夹界、低温端 $\vert w\vert<1/70$ 的解析支与 48 阶系数、若干可精确求和的无限族、以及多项“在指定表示类内不可能”的定理。
+
+---
+
+## 第 132–147 轮索引
+
+点击轮次可读当轮问题、结果与证明范围。每行列出一份代表性 Lean 源码及相应的验证记录。
+
+| 轮次记录 | 研究内容 | Lean 源码 | 验证记录 |
+|---|---|---|---|
+| [第 132 轮](Resume132.md) | 低温分叉与闭环 | [BranchBulk132](BranchBulk132.lean) | [Verify132.log](Verify132.log) |
+| [第 133 轮](Resume133.md) | 开放截面的端口矩阵与线性记忆 | [PortHankel133](PortHankel133.lean) | [Verify133.log](Verify133.log) |
+| [第 134 轮](Resume134.md) | 轴置换、截面求和与面间返回 | [AxisFold134](AxisFold134.lean) | [Verify134.log](Verify134.log) |
+| [第 135 轮](Resume135.md) | 各向同性级数的模幂检验 | [Saturated135](Saturated135.lean) | [Verify135.log](Verify135.log) |
+| [第 136 轮](Resume136.md) | 层间传播与两个四键界面 | [DoubleBridge136](DoubleBridge136.lean) | [DoubleBridge136.log](DoubleBridge136.log) |
+| [第 137 轮](Resume137.md) | 相邻四键界面的接触项 | [ContactGram137](ContactGram137.lean) | [ContactGram137.log](ContactGram137.log) |
+| [第 138 轮](Resume138.md) | 任意柱长的最低横向次数与完美匹配 | [MatchingFace138](MatchingFace138.lean) | [MatchingFace138.log](MatchingFace138.log) |
+| [第 139 轮](Resume139.md) | 接缝占用与完整面内四次系数 | [AllSeams139](AllSeams139.lean) | [AllSeams139.log](AllSeams139.log) |
+| [第 140 轮](Resume140.md) | 六、八阶留数的端面格点计数 | [DirectCap140](DirectCap140.lean) | [DirectCap140.log](DirectCap140.log) |
+| [第 141 轮](Resume141.md) | 把复极点分解到逐条横向格边 | [BondJets141](BondJets141.lean) | [BondJets141.log](BondJets141.log) |
+| [第 142 轮](Resume142.md) | 三臂星的对称性与高阶极点 | [StarOrbit142](StarOrbit142.lean) | [StarOrbit142.log](StarOrbit142.log) |
+| [第 143 轮](Resume143.md) | 分叉树的连通贡献 | [TreeCumul143](TreeCumul143.lean) | [TreeCumul143.log](TreeCumul143.log) |
+| [第 144 轮](Resume144.md) | 平面切割与条带端口递推 | [StripPort144](StripPort144.lean) | [StripPort144.log](StripPort144.log) |
+| [第 145 轮](Resume145.md) | 内部端口的四点配对修正 | [PortDefect145](PortDefect145.lean) | [PortDefect145.log](PortDefect145.log) |
+| [第 146 轮](Resume146.md) | 完整晶格的四点修正与两线缩放 | [PairFlight146](PairFlight146.lean) | [Verified146.log](Verified146.log) |
+| [第 147 轮](Resume147.md) | 固定格边关联的距离递推与传递谱 | [SpectralShape147](SpectralShape147.lean) | [Verified147.log](Verified147.log) |
+
+[第 133–138 轮归档复核清单](ArchiveVerify133-138.json)列出 63 个目标模块及 52 个旧轮依赖的源码 SHA-256 和重新编译结果，并附有[逐模块编译日志](ArchiveVerify133-138.log)。第 136 轮另有[首次编译记录](Verify136.log)、[补充模块记录](Verify136-supplemental.log)和[末批记录](Verify136-final-modules.log)。下文的时间和文件统计沿用首次发布时的第 1–132 轮口径。
 
 ---
 

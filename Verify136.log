@@ -1,0 +1,262 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+SeamChain134  exit=0
+'SeamChain134.telescoping' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SeamChain134.rankOne' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SeamChain134.interval_renewal' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+
+SeamTail134  exit=0
+'SeamTail134.power_rows' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SeamTail134.seam_tail' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+
+DoubleBridge136  exit=0
+'DoubleBridge136.end_response' depends on axioms: [propext, Quot.sound, Classical.choice]
+'DoubleBridge136.bridge_renewal' depends on axioms: [propext, Quot.sound, Classical.choice]
+'DoubleBridge136.bridge_nonneg' depends on axioms: [propext, Quot.sound, Classical.choice]
+'DoubleBridge136.gram_bridge' depends on axioms: [propext, Quot.sound, Classical.choice]
+'DoubleBridge136.bridge_upper' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+
+PortMod135  exit=0
+'PortMod135.sample_unique' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PortMod135.lift_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PortMod135.certificate_height' does not depend on any axioms
+'PortMod135.fourth_residue' depends on axioms: [propext, Quot.sound]
+
+
+Fiber136  exit=0
+'Fiber136.two_planes' depends on axioms: [propext, Quot.sound]
+'Fiber136.stride_seventeen' depends on axioms: [propext, Quot.sound]
+'Fiber136.alt_cubic' depends on axioms: [propext, Quot.sound]
+'Fiber136.normalized8' depends on axioms: [propext, Quot.sound]
+'Fiber136.isolate8' depends on axioms: [propext, Quot.sound]
+'Fiber136.normalized9' depends on axioms: [propext, Quot.sound]
+'Fiber136.isolate9' depends on axioms: [propext, Quot.sound]
+
+
+HardCoreRate136  exit=0
+'HardCoreRate136.eigenvector_test' depends on axioms: [propext, Quot.sound, Classical.choice]
+'HardCoreRate136.dirichlet_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardCoreRate136.quarter_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardCoreRate136.tilted_sum' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+
+IsotropicPlane136  exit=0
+'IsotropicPlane136.hits_weight' depends on axioms: [propext]
+'IsotropicPlane136.low_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsotropicPlane136.merged_formula' depends on axioms: [propext, Quot.sound]
+'IsotropicPlane136.remove_zero_axes' depends on axioms: [propext, Quot.sound, Classical.choice]
+'IsotropicPlane136.summed_faces' depends on axioms: [propext, Quot.sound, Classical.choice]
+'IsotropicPlane136.sum_sq_le' depends on axioms: [propext, Quot.sound, Classical.choice]
+'IsotropicPlane136.orbit_point' depends on axioms: [propext, Quot.sound, Classical.choice]
+'IsotropicPlane136.images_injective' depends on axioms: [propext, Quot.sound, Classical.choice]
+'IsotropicPlane136.orbit_sq_le' depends on axioms: [propext, Quot.sound, Classical.choice]
+'IsotropicPlane136.saw_half_sq' depends on axioms: [propext, Quot.sound, Classical.choice]
+'IsotropicPlane136.saw_orbit_half_sq' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+
+PairBound136  exit=0
+'PairBound136.unordered_exact' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairBound136.lebowitz_row' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairBound136.diagonal_saves_two' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairBound136.pair_mass' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairBound136.vector_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairBound136.chain_quadratic' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairBound136.telescoping_budget' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairBound136.endpoint_partial' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairBound136.endpoint_seams' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairBound136.endpoint_summable' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairBound136.geometric_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairBound136.sample_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+PairMonodromy136  exit=0
+'PairMonodromy136.separate_shifts' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairMonodromy136.map_deriv' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairMonodromy136.map_jet' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairMonodromy136.specialize_ode' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairMonodromy136.first_return' depends on axioms: [propext, Quot.sound]
+'PairMonodromy136.reciprocal_pf' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+PairNext136  exit=0
+'PairNext136.trace_factor' depends on axioms: [propext]
+'PairNext136.leading_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairNext136.dispersion_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairNext136.amplitude_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairNext136.third_over_leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+PairPlane136  exit=0
+'PairPlane136.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairPlane136.balanced_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairPlane136.balanced_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairPlane136.smooth' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairPlane136.leading_geometric' depends on axioms: [propext, Quot.sound]
+'PairPlane136.fourth_amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairPlane136.fourth_first_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+PairRank136  exit=0
+'PairRank136.front' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairRank136.independent' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairRank136.layer_swap' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairRank136.regular_column' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+
+Reciprocal135  exit=0
+'Reciprocal135.invCoord_invert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reciprocal135.oddCoord_invert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reciprocal135.spread_diagonal_shift' depends on axioms: [propext, Quot.sound]
+'Reciprocal135.six_flip' depends on axioms: [propext, Quot.sound]
+'Reciprocal135.equal_transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reciprocal135.at_transverse_zero' depends on axioms: [propext]
+'Reciprocal135.denominator_cleared' depends on axioms: [propext, Quot.sound]
+'Reciprocal135.at_first_pole' depends on axioms: [propext, Quot.sound]
+'Reciprocal135.schur_poles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reciprocal135.log_poles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reciprocal135.half_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reciprocal135.signed_digit_unique' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Reciprocal135.seven_digit_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reciprocal135.angular_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reciprocal135.endpoint_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reciprocal135.angular_schur_poles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reciprocal135.evaluated_row_unique' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+
+RegularFreedom136  exit=0
+'RegularFreedom136.invert_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegularFreedom136.ratio_reverses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegularFreedom136.perturb_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegularFreedom136.one_plus_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegularFreedom136.arithmetic_unit' depends on axioms: [propext, Quot.sound]
+'RegularFreedom136.pole_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegularFreedom136.real_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegularFreedom136.odd_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegularFreedom136.twice_correction' depends on axioms: [propext, Quot.sound]
+
+
+SideAudit136  exit=0
+'SideAudit136.anchored_sandwich' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SideAudit136.response_eight' depends on axioms: [propext, Quot.sound]
+
+
+SideDefect136  exit=0
+'SideDefect136.connected_insertion' depends on axioms: [propext, Quot.sound]
+'SideDefect136.cancel_matching' depends on axioms: [propext, Quot.sound]
+'SideDefect136.first_product' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SideDefect136.boundary_response' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SideDefect136.central_log' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SideDefect136.square_contraction' depends on axioms: [propext, Quot.sound]
+'SideDefect136.frobenius' depends on axioms: [propext, Quot.sound]
+
+
+Split136  exit=0
+'Split136.first_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split136.second_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split136.split_exchange' depends on axioms: [propext]
+'Split136.collapse_differences' depends on axioms: [propext]
+'Split136.distinct_axes' depends on axioms: [propext]
+'Split136.rowBoundary_injective' depends on axioms: [propext]
+'Split136.saturated_ports' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Split136.low355' depends on axioms: [propext]
+'Split136.high355' depends on axioms: [propext]
+'Split136.low445' depends on axioms: [propext]
+'Split136.high445' depends on axioms: [propext]
+'Split136.separated' depends on axioms: [propext]
+'Split136.split266' depends on axioms: [propext]
+
+
+Split136Audit  exit=0
+'Split136Audit.component266_0' depends on axioms: [propext, Quot.sound]
+'Split136Audit.component266_1' depends on axioms: [propext, Quot.sound]
+'Split136Audit.coefficient266' depends on axioms: [propext]
+'Split136Audit.component446_0' depends on axioms: [propext, Quot.sound]
+'Split136Audit.component446_1' depends on axioms: [propext, Quot.sound]
+'Split136Audit.coefficient446' depends on axioms: [propext]
+'Split136Audit.component455_0' depends on axioms: [propext, Quot.sound]
+'Split136Audit.component455_1' depends on axioms: [propext, Quot.sound]
+'Split136Audit.coefficient455' depends on axioms: [propext]
+'Split136Audit.component356_0' depends on axioms: [propext, Quot.sound]
+'Split136Audit.component356_1' depends on axioms: [propext, Quot.sound]
+'Split136Audit.component356_2' depends on axioms: [propext, Quot.sound]
+'Split136Audit.coefficient356' depends on axioms: [propext]
+'Split136Audit.diagonal14' depends on axioms: [propext]
+
+
+SquarePair136  exit=0
+'SquarePair136.spin_histograms' depends on axioms: [propext]
+'SquarePair136.physical_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquarePair136.endpoint_to_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquarePair136.krylov_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquarePair136.resolvent_components' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquarePair136.generating_function' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+SquareDefect136  exit=0
+'SquareDefect136.physical_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareDefect136.mode_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareDefect136.central_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareDefect136.all_pole_amplitudes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareDefect136.position_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+TraceThree136  exit=0
+'TraceThree136.trace_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceThree136.zero_exponents' depends on axioms: [Classical.choice, propext, Quot.sound]
+'TraceThree136.weyl_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceThree136.moment_formula' depends on axioms: [propext, Quot.sound, Classical.choice]
+'TraceThree136.moment_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceThree136.moment_zero' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+
+ToeplitzCT136  exit=0
+'ToeplitzCT136.double_alternant' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ToeplitzCT136.three' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ToeplitzCT136.circle_coeff' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ToeplitzCT136.shifted_CT' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ToeplitzCT136.normalized_CT' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ToeplitzCT136.integral_CT' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ToeplitzCT136.integral_closed' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ToeplitzCT136.alternant_product' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+
+TraceDigits136  exit=0
+'TraceDigits136.valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceDigits136.mod_eight' depends on axioms: [propext, Quot.sound, Classical.choice]
+'TraceDigits136.support_powerTerm' depends on axioms: [propext, Quot.sound, Classical.choice]
+'TraceDigits136.mod_four' depends on axioms: [propext, Quot.sound, Classical.choice]
+'TraceDigits136.not_eventually_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceDigits136.series_over_rationals' depends on axioms: [propext, Quot.sound, Classical.choice]
+'TraceDigits136.reduced_four' depends on axioms: [propext, Quot.sound, Classical.choice]
+'TraceDigits136.reduced_eight' depends on axioms: [propext, Quot.sound, Classical.choice]
+'TraceDigits136.no_regular_quotient' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+
+TraceEquation136  exit=0
+'TraceEquation136.equation' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+
+TurnBound136  exit=0
+'TurnBound136.square_return' depends on axioms: [propext]
+'TurnBound136.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurnBound136.all_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurnBound136.rate_condition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurnBound136.numerical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurnBound136.tail_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+WickTrial136  exit=0
+'WickTrial136.signed_shuffle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WickTrial136.local_resummation' depends on axioms: [propext, Quot.sound]
+'WickTrial136.ising_local_all_orders' does not depend on any axioms
+'WickTrial136.two_state_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WickTrial136.two_state_degeneracy' depends on axioms: [propext, Quot.sound]
+'WickTrial136.overpass_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WickTrial136.cuboid_source_tables' depends on axioms: [propext, Lean.ofReduceBool]
+'WickTrial136.slab_excludes_pfaffian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WickTrial136.cut_size' does not depend on any axioms
+'WickTrial136.detour_cycle_sources' depends on axioms: [propext]
+'WickTrial136.cut_ratio' depends on axioms: [propext, Quot.sound, Classical.choice]

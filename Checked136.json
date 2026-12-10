@@ -1,0 +1,110 @@
+{
+  "toolchain": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "module_count": 26,
+  "modules": {
+    "DoubleBridge136": {
+      "sha256": "ed5cb66f8000f958eca72c3e04990c057befa22ce3fc112ffa7838e0bf448966",
+      "uses_native_decision": false
+    },
+    "Fiber136": {
+      "sha256": "7542680310a7b6d91e4291a9cd540f7f23d71d9cc9337cb1fca4f8addffd480d",
+      "uses_native_decision": false
+    },
+    "HardCoreRate136": {
+      "sha256": "f3367b9e621d70ed1c187e104162bf97331483a1ca8d232e492b96b7b25b317d",
+      "uses_native_decision": false
+    },
+    "IsotropicPlane136": {
+      "sha256": "328e52a61e7e67d44654249fccd721d249989fbd6064c98181ba7c8258630c56",
+      "uses_native_decision": false
+    },
+    "LebowitzPairs136": {
+      "sha256": "44b343f91bd796602477374f66d56f1ecebc1ad0e44ca04e1a744cc010acb764",
+      "uses_native_decision": false
+    },
+    "LebowitzPath136": {
+      "sha256": "9b6389ea906bdb0c84ddf6da5fd8c071ab7fab921f6e63f78b10e292e338a005",
+      "uses_native_decision": false
+    },
+    "PairBound136": {
+      "sha256": "6ff28d24124b89bc380911063e378d2995322a7a62f6e8e136ea06f260cf84bd",
+      "uses_native_decision": false
+    },
+    "PairMonodromy136": {
+      "sha256": "ab10d212f25c3f1d60e24ac778861d3a07d291f6a030dc33983663a1d1246d5f",
+      "uses_native_decision": false
+    },
+    "PairNext136": {
+      "sha256": "ed8d889e00d04a572c6c9f33d45ada36839ccc821eaf77e8f1546a1be7492b39",
+      "uses_native_decision": false
+    },
+    "PairPlane136": {
+      "sha256": "caa8133b75716ebd184e1326ad97aa335ae80c24831b9b42f61058a969dff505",
+      "uses_native_decision": false
+    },
+    "PairPrime136": {
+      "sha256": "207ed272dc1f50458a6b9322d7018def5caa8214292e6be1384e4ba44a0ad4eb",
+      "uses_native_decision": false
+    },
+    "PairRank136": {
+      "sha256": "53f96cea750bd3bb26904c04b0b1f62003bc796ea2c721f22ebd1c7f56c80e15",
+      "uses_native_decision": false
+    },
+    "PhysicalPair136": {
+      "sha256": "cab76222277fbd4fe1af2fa5d347237467c473c794d007452012d2452f94541f",
+      "uses_native_decision": false
+    },
+    "RegularFreedom136": {
+      "sha256": "4ebbe9c0d96a0f1a6457822fe03b2141f1eeaa64dbe16a606ce36ff1e21016bb",
+      "uses_native_decision": false
+    },
+    "SideAudit136": {
+      "sha256": "5ee8e20289e4c586968686f929d18e3b2f8825e9885fe8b4f1f8a6d0ac56229a",
+      "uses_native_decision": false
+    },
+    "SideDefect136": {
+      "sha256": "d3893bc9b9d8adf83647d771754b5212343bfaa62b5af401656fe5a8bdc49f2c",
+      "uses_native_decision": false
+    },
+    "Split136": {
+      "sha256": "5bda1982c25830202614ed90924e7ef4f3a85b41203763eaad1415f54a56df37",
+      "uses_native_decision": false
+    },
+    "Split136Audit": {
+      "sha256": "ecbc64230ebea05ed6445a7989fd1a0046dc8d0a9cb10b8efe0e50d8e0d78327",
+      "uses_native_decision": false
+    },
+    "SquareDefect136": {
+      "sha256": "6d3fc8d4d3411f9706eaefc1607f1fdfc7687cde05c3a11f1c811e756749f831",
+      "uses_native_decision": false
+    },
+    "SquarePair136": {
+      "sha256": "303e184427facc6e83c153ebcd43213f4177d0b9ddd19227f241950057bbec91",
+      "uses_native_decision": false
+    },
+    "ToeplitzCT136": {
+      "sha256": "0832269b8ea412f76b821fbfd9c0db41f184ea5f97b293d10b7d2a871e3d8be6",
+      "uses_native_decision": false
+    },
+    "TraceDigits136": {
+      "sha256": "d052e052ecd648fe3f59c14f94f12edddfd5bcbcf6e2b8c1534e338cd5d42f35",
+      "uses_native_decision": false
+    },
+    "TraceEquation136": {
+      "sha256": "f5196be2ef6a7808f7bd5b0d34abb488192d9b45bae2f5f2da3654591d70baaf",
+      "uses_native_decision": false
+    },
+    "TraceThree136": {
+      "sha256": "bf0f64f40c505df0c11c7289a8856662816ae8981428c4b2d13f8d03cf8e1c97",
+      "uses_native_decision": false
+    },
+    "TurnBound136": {
+      "sha256": "4a410649561eda07618cc2fc30660af8da3ca50d00223300e752513e003c1837",
+      "uses_native_decision": false
+    },
+    "WickTrial136": {
+      "sha256": "a9c6dccdb6e364a64c8c15038a3f71ce6ddc25eee22cdff89f173b4a890cefdc",
+      "uses_native_decision": true
+    }
+  }
+}

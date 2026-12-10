@@ -1,0 +1,76 @@
+[
+  {
+    "r": 1,
+    "p": 1,
+    "q": 1,
+    "dimension": 1,
+    "even_moments": [
+      1,
+      8,
+      96,
+      1280,
+      17920,
+      258048
+    ],
+    "first_difference": 4
+  },
+  {
+    "r": 2,
+    "p": 1,
+    "q": 3,
+    "dimension": 9,
+    "even_moments": [
+      1,
+      4,
+      50,
+      980,
+      24696,
+      731808
+    ],
+    "first_difference": 2
+  },
+  {
+    "r": 3,
+    "p": 3,
+    "q": 3,
+    "dimension": 17,
+    "even_moments": [
+      1,
+      4,
+      48,
+      1000,
+      30100,
+      1170792
+    ],
+    "first_difference": 40
+  },
+  {
+    "r": 4,
+    "p": 3,
+    "q": 5,
+    "dimension": 33,
+    "even_moments": [
+      1,
+      4,
+      48,
+      960,
+      26922
+    ],
+    "first_difference": 42
+  },
+  {
+    "r": 5,
+    "p": 5,
+    "q": 5,
+    "dimension": 49,
+    "even_moments": [
+      1,
+      4,
+      48,
+      960,
+      26880,
+      968184
+    ],
+    "first_difference": 504
+  }
+]

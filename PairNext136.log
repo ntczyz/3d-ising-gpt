@@ -1,0 +1,19 @@
+'PairNext136.trace_factor' depends on axioms: [propext]
+'PairNext136.leading_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairNext136.dispersion_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairNext136.amplitude_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairNext136.third_over_leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+M / central binomial cubed 4*(2*j + 1)**2/((j + 1)**3*(j + 2)**2)
+third / leading in c -(4*j**4 - 12*j**3 - 38*j**2 + 12*j + 25)/((2*j - 1)*(2*j + 1)**2)
+k,j,leading,third 3 1 1/32 1/32
+k,j,leading,third 4 2 25/1024 45/1024
+k,j,leading,third 5 3 245/8192 281/8192
+k,j,leading,third 6 4 3087/65536 1519/65536
+k,j,leading,third 7 5 22869/262144 -2835/262144
+k,j,leading,third 8 6 6073353/33554432 -4315707/33554432
+k,j,leading,third 9 7 219315525/536870912 -280049055/536870912
+k,j,leading,third 10 8 4225479115/4294967296 -7728679101/4294967296
+k,j,leading,third 11 9 42862422031/17179869184 -101628010913/17179869184
+k,j,leading,third 12 10 3627719537351/549755813888 -10540259235805/549755813888
+k,j,leading,third 13 11 79487842880537/4398046511104 -272980528736643/4398046511104
+k,j,leading,third 14 12 1793779813826875/35184372088832 -7100872369100405/35184372088832

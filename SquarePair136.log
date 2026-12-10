@@ -1,0 +1,6 @@
+'SquarePair136.spin_histograms' depends on axioms: [propext]
+'SquarePair136.physical_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquarePair136.endpoint_to_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquarePair136.krylov_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquarePair136.resolvent_components' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquarePair136.generating_function' depends on axioms: [propext, Classical.choice, Quot.sound]

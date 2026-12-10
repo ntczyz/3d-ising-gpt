@@ -1,0 +1,10 @@
+Lean 4.8.0. Replayed against the cached TraceThree136.olean. Exit 0.
+'TraceDigits136.valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceDigits136.mod_eight' depends on axioms: [propext, Quot.sound, Classical.choice]
+'TraceDigits136.support_powerTerm' depends on axioms: [propext, Quot.sound, Classical.choice]
+'TraceDigits136.mod_four' depends on axioms: [propext, Quot.sound, Classical.choice]
+'TraceDigits136.not_eventually_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceDigits136.series_over_rationals' depends on axioms: [propext, Quot.sound, Classical.choice]
+'TraceDigits136.reduced_four' depends on axioms: [propext, Quot.sound, Classical.choice]
+'TraceDigits136.reduced_eight' depends on axioms: [propext, Quot.sound, Classical.choice]
+'TraceDigits136.no_regular_quotient' depends on axioms: [propext, Quot.sound, Classical.choice]

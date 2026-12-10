@@ -1,0 +1,8 @@
+'ToeplitzCT136.double_alternant' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ToeplitzCT136.three' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ToeplitzCT136.circle_coeff' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ToeplitzCT136.shifted_CT' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ToeplitzCT136.normalized_CT' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ToeplitzCT136.integral_CT' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ToeplitzCT136.integral_closed' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ToeplitzCT136.alternant_product' depends on axioms: [propext, Quot.sound, Classical.choice]

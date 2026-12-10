@@ -1,0 +1,5 @@
+'ContactGram137.second_product' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ContactGram137.normalized' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ContactGram137.contact' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ContactGram137.gram_entry' depends on axioms: [propext, Quot.sound, Classical.choice]
+

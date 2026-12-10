@@ -1,0 +1,6 @@
+'SquareContact137.physical_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareContact137.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareContact137.unique_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareContact137.in_activity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareContact137.wider_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+

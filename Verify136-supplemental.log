@@ -1,0 +1,80 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+PairRank136  exit=0
+'PairRank136.front' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairRank136.independent' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairRank136.layer_swap' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairRank136.regular_column' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+
+FourFunctions102  exit=0
+
+
+WordMass102  exit=0
+
+
+Bands34  exit=0
+
+
+Collective38  exit=0
+
+
+Collective39  exit=0
+
+
+Hidden42  exit=0
+
+
+Pole42  exit=0
+
+
+Kink44  exit=0
+
+
+Line44  exit=0
+
+
+Local46  exit=0
+
+
+Excess47  exit=0
+
+
+Reciprocal48  exit=0
+
+
+Poles49  exit=0
+
+
+Trees50  exit=0
+
+
+Bulk51  exit=0
+
+
+Channel52  exit=0
+
+
+Quintic53  exit=0
+
+
+Spatial55  exit=0
+
+
+Columns56  exit=0
+
+
+Sparse57  exit=0
+
+
+Incident102  exit=0
+
+
+GraphSources105  exit=0
+
+
+SourceTrail105  exit=0
+
+
+LebowitzPath136  exit=0
+'LebowitzPath136.partner' depends on axioms: [propext, Quot.sound, Classical.choice]

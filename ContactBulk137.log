@@ -1,0 +1,3 @@
+'ContactBulk137.remove_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactBulk137.square_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+

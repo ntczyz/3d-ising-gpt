@@ -1,0 +1,4 @@
+'MatchingFace138.sharp' depends on axioms: [Classical.choice, propext, Quot.sound]
+'MatchingFace138.take_face' depends on axioms: [propext, Quot.sound, Classical.choice]
+'MatchingFace138.straight' depends on axioms: [propext]
+

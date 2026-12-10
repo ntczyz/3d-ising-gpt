@@ -1,0 +1,48 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+PlaneRenewal120.lean exit=0 sha256=ec5af52d3836192da63b93357dfb629b14b8b47be0a3e96af613be5f7f662b70
+AxisCube134.lean exit=0 sha256=5c5ac9050890b7ad8436bd6e927945b3deb1525febb58286e5c731809f067c5f
+'AxisCube134.partition_cycle' depends on axioms: [propext, Quot.sound, Classical.choice]
+'AxisCube134.high_cycle' depends on axioms: [propext, Quot.sound, Classical.choice]
+'AxisCube134.cubePoly_fixed' depends on axioms: [propext, Quot.sound, Classical.choice]
+'AxisCube134.logCoeff_cycle' depends on axioms: [propext, Quot.sound, Classical.choice]
+'AxisCube134.shellCoeff_cycle' depends on axioms: [propext, Quot.sound, Classical.choice]
+AxisFold134.lean exit=0 sha256=272fc9cb828e4eedd44d19f8ba05d09f27537ce68fd206c1edd5c381bbec124b
+'AxisFold134.rep_bounds' depends on axioms: [Classical.choice, propext, Quot.sound]
+'AxisFold134.recover' depends on axioms: [propext, Quot.sound, Classical.choice]
+'AxisFold134.sharp_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxisFold134.recover_two' depends on axioms: [propext, Quot.sound, Classical.choice]
+CyclotomicAlgebra134.lean exit=0 sha256=b4c614a1ea9ef0172f871a2c8d4d0b80ad2b147fb306c3d62c8a81f9ea437303
+'CyclotomicAlgebra134.orderTwoRoot5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclotomicAlgebra134.orderThreeRoot5' depends on axioms: [propext, Quot.sound]
+'CyclotomicAlgebra134.orderTwoRoot6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclotomicAlgebra134.orderThreeRoot6' depends on axioms: [propext, Quot.sound]
+DirectionalBox134.lean exit=0 sha256=b11d890b9e319755a9564fce2adeb7cf9671fddd54286ae2c2968c7c9a01b9d6
+'DirectionalBox134.fourcut_histogram' depends on axioms: [propext, Quot.sound, Classical.choice]
+'DirectionalBox134.fourcut_log' depends on axioms: [propext, Quot.sound]
+PlaneLibrary134.lean exit=0 sha256=04083ace544972c967cee7d0c9fb307bd4c347c0ee6c6f25f96c445925b295e4
+'PlaneLibrary134.pair_covariance_nonneg' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PlaneLibrary134.oddSites_add' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PlaneLibrary134.spinProduct_oddSites' depends on axioms: [propext, Quot.sound, Classical.choice]
+PlaneSlice134.lean exit=0 sha256=78c115b5d276572c686e6a5298fe85a6add871c5ddf3d81fb625da4ed0607126
+'PlaneSlice134.union_cell' depends on axioms: [propext]
+'PlaneSlice134.reached' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneSlice134.first_missed' depends on axioms: [Classical.choice, propext, Quot.sound]
+PlaneVariance134.lean exit=0 sha256=f452fd677b15a5c3e28dbec3b5bc09825984f654be5a9f9d70d159c2a35ced58
+'PlaneVariance134.char_mul' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PlaneVariance134.variance' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PlaneVariance134.nonneg' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PlaneVariance134.positive' depends on axioms: [propext, Quot.sound, Classical.choice]
+PortInverse134.lean exit=0 sha256=43f98fef92983b7b851bf054b188364e4e044b5cf871107afa9054f51939d7fc
+'PortInverse134.bond_cancel' depends on axioms: [Quot.sound, propext]
+'PortInverse134.cancel_layer' depends on axioms: [Quot.sound, propext]
+'PortInverse134.transfer_cancel' depends on axioms: [Quot.sound, propext]
+'PortInverse134.eigen_reverse' depends on axioms: [Quot.sound, propext]
+SeamChain134.lean exit=0 sha256=27d19f94de8d51f0a127dde3cef323d5b695a4b5f3ce8ccf5317b22ad44b1202
+'SeamChain134.telescoping' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SeamChain134.rankOne' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SeamChain134.interval_renewal' depends on axioms: [propext, Quot.sound, Classical.choice]
+SeamDensity134.lean exit=0 sha256=3bada8626ceb5fb603739c5c8698087502990afe1bc4d4739d93c6cb524a6565
+'SeamDensity134.diagonal_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+SeamTail134.lean exit=0 sha256=3d83682a13e04346000825a28dba19919fecaef0fc30d6bce8b47556ceeb7166
+'SeamTail134.power_rows' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SeamTail134.seam_tail' depends on axioms: [propext, Quot.sound, Classical.choice]

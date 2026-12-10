@@ -1,0 +1,11 @@
+'WickTrial136.signed_shuffle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WickTrial136.local_resummation' depends on axioms: [propext, Quot.sound]
+'WickTrial136.ising_local_all_orders' does not depend on any axioms
+'WickTrial136.two_state_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WickTrial136.two_state_degeneracy' depends on axioms: [propext, Quot.sound]
+'WickTrial136.overpass_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WickTrial136.cuboid_source_tables' depends on axioms: [propext, Lean.ofReduceBool]
+'WickTrial136.slab_excludes_pfaffian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WickTrial136.cut_size' does not depend on any axioms
+'WickTrial136.detour_cycle_sources' depends on axioms: [propext]
+'WickTrial136.cut_ratio' depends on axioms: [propext, Quot.sound, Classical.choice]

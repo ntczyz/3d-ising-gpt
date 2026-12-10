@@ -1,0 +1,95 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+PortInverse134.lean exit=0 sha256=43f98fef92983b7b851bf054b188364e4e044b5cf871107afa9054f51939d7fc
+'PortInverse134.bond_cancel' depends on axioms: [Quot.sound, propext]
+'PortInverse134.cancel_layer' depends on axioms: [Quot.sound, propext]
+'PortInverse134.transfer_cancel' depends on axioms: [Quot.sound, propext]
+'PortInverse134.eigen_reverse' depends on axioms: [Quot.sound, propext]
+AxisDiagonal135.lean exit=0 sha256=c9d391db417ae03ad855ef6d083cfc5a2fafa5411f0ba0bb2e9af596e13272f7
+'AxisDiagonal135.row_split' depends on axioms: [propext, Quot.sound]
+'AxisDiagonal135.leading_missing' depends on axioms: [Classical.choice, propext, Quot.sound]
+'AxisDiagonal135.fourth_pole_transfer' depends on axioms: [propext, Quot.sound]
+'AxisDiagonal135.recovered_next_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+MarkedSource135.lean exit=0 sha256=414633c2c73020384f80830b51419143d64090e1f5a2a2b6dfebb086e2834827
+'MarkedSource135.removeMarked' depends on axioms: [propext, Quot.sound, Classical.choice]
+'MarkedSource135.weight' depends on axioms: [propext, Quot.sound, Classical.choice]
+'MarkedSource135.marked_partition' depends on axioms: [propext, Quot.sound, Classical.choice]
+MixedLog135.lean exit=0 sha256=0c59f7db8fb7fce8e6526aa68164b477c20ab4ee7049cae21c9a486a78f50db6
+'MixedLog135.quadratic' depends on axioms: [propext, Quot.sound, Classical.choice]
+MixedSeam135.lean exit=0 sha256=eb186cb71978f93cf8afcbdc732359c9a7912942ae6d6e1bd9e0391cbda616f3
+'MixedSeam135.flank_allocation' depends on axioms: [propext, Quot.sound, Classical.choice]
+'MixedSeam135.crossed_pairings' depends on axioms: [propext, Quot.sound, Classical.choice]
+'MixedSeam135.cycle_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+PlaneShell135.lean exit=0 sha256=9c9fee94a55834b056d0fdb90d065029a7d16ea6b9ca978f5f156320f2e02259
+'PlaneShell135.transfer_first' depends on axioms: [propext, Quot.sound]
+'PlaneShell135.planar_discriminant' depends on axioms: [propext, Quot.sound]
+'PlaneShell135.planar_radical' depends on axioms: [propext, Quot.sound]
+'PlaneShell135.seventh_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneShell135.cubic_log' depends on axioms: [propext]
+'PlaneShell135.cubic_expectation' depends on axioms: [propext]
+'PlaneShell135.double_gap' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PlaneShell135.seventh_feedback_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+PortMod135.lean exit=0 sha256=6696a46c345e291775e4c9a126b47f83fb0d1433eaf72d7a1082b6cfe75a2ca8
+'PortMod135.sample_unique' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PortMod135.lift_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PortMod135.certificate_height' does not depend on any axioms
+'PortMod135.fourth_residue' depends on axioms: [propext, Quot.sound]
+Reciprocal135.lean exit=0 sha256=8ef6957f14f75e84d6787fbe127fcdce20b8c06e365b30b93602e53db0e5a800
+'Reciprocal135.invCoord_invert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reciprocal135.oddCoord_invert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reciprocal135.spread_diagonal_shift' depends on axioms: [propext, Quot.sound]
+'Reciprocal135.six_flip' depends on axioms: [propext, Quot.sound]
+'Reciprocal135.equal_transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reciprocal135.at_transverse_zero' depends on axioms: [propext]
+'Reciprocal135.denominator_cleared' depends on axioms: [propext, Quot.sound]
+'Reciprocal135.at_first_pole' depends on axioms: [propext, Quot.sound]
+'Reciprocal135.schur_poles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reciprocal135.log_poles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reciprocal135.half_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reciprocal135.signed_digit_unique' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Reciprocal135.seven_digit_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reciprocal135.angular_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reciprocal135.endpoint_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reciprocal135.angular_schur_poles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reciprocal135.evaluated_row_unique' depends on axioms: [propext, Quot.sound, Classical.choice]
+Reciprocal135Residues.lean exit=0 sha256=bee33f73be762ffbda4cfbfa09082bc3ba092bb72de849f44819214c5cd6b361
+'Reciprocal135Residues.leading2' depends on axioms: [propext, Quot.sound]
+'Reciprocal135Residues.leading3' depends on axioms: [propext, Quot.sound]
+'Reciprocal135Residues.leading4' depends on axioms: [propext, Quot.sound]
+Saturated135.lean exit=0 sha256=af70c775af5eed61819889a4a86a438650dd8fa0f3734b7f37a0fdd7262c245e
+'Saturated135.local_values' does not depend on any axioms
+'Saturated135.quartic_weight' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Saturated135.axis_propagation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Saturated135.first_mark' depends on axioms: [propext, Quot.sound]
+'Saturated135.reflected_product' depends on axioms: [propext]
+'Saturated135.burnside_eight' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Saturated135.minimal_star' depends on axioms: [propext]
+'Saturated135.first_discrepancy' depends on axioms: [propext]
+'Saturated135.class_congruence' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Saturated135.root_at_precision' depends on axioms: [propext, Quot.sound, Classical.choice]
+SaturatedBox135.lean exit=0 sha256=67fa9ecac4ddda0cac64f39c7b585ef79a9cc0b2b5e42aa6eaff4fc7a6a9ff84
+'SaturatedBox135.geometry' does not depend on any axioms
+'SaturatedBox135.table_constraints' does not depend on any axioms
+'SaturatedBox135.all_coefficients' depends on axioms: [propext, Lean.ofReduceBool]
+SaturatedReflection135.lean exit=0 sha256=921a956a5d63873feb20d102ab84c9027eab762ce7198bbea4784ab81b729864
+'SaturatedReflection135.glue_split' depends on axioms: [Quot.sound, propext, Classical.choice]
+'SaturatedReflection135.glue_fixed' depends on axioms: [Quot.sound, propext, Classical.choice]
+'SaturatedReflection135.even_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SaturatedReflection135.star_glue' depends on axioms: [propext]
+'SaturatedReflection135.markedEquiv' depends on axioms: [Quot.sound, propext, Classical.choice]
+'SaturatedReflection135.plane_no_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SaturatedReflection135.upper_no_halfTurn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SaturatedReflection135.quarter_squared' does not depend on any axioms
+'SaturatedReflection135.halfTurn_squared' depends on axioms: [Quot.sound, propext]
+'SaturatedReflection135.flip_squared' depends on axioms: [Quot.sound, propext]
+'SaturatedReflection135.flip_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SaturatedReflection135.quarter_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SaturatedReflection135.grade_glue' depends on axioms: [propext, Quot.sound, Classical.choice]
+SaturatedSpin135.lean exit=0 sha256=2e49a4c58094989125392324c4aeb903b90f25c178b6b46057d15266a4532087
+'SaturatedSpin135.source_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SaturatedSpin135.source_congruence' depends on axioms: [propext, Quot.sound]
+'SaturatedSpin135.derivative_gain' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SaturatedSpin135.energy_first_terms' does not depend on any axioms
+AdjacentStars135.lean exit=0 sha256=3b9980dc1719c33743d1b8644f36ae3734c22281ec77f12f18dd62f4d52b6613
+'AdjacentStars135.ends' depends on axioms: [propext]
+'AdjacentStars135.vertical_pairs' depends on axioms: [propext]
+'AdjacentStars135.minimal_counts' depends on axioms: [propext]

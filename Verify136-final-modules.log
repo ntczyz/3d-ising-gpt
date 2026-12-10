@@ -1,0 +1,21 @@
+LebowitzPath136
+'LebowitzPath136.partner' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+LebowitzPairs136
+'LebowitzPairs136.gibbs_four' depends on axioms: [propext, Quot.sound, Classical.choice]
+'LebowitzPairs136.degree_split' depends on axioms: [propext, Quot.sound, Classical.choice]
+'LebowitzPairs136.chosen' depends on axioms: [propext, Quot.sound, Classical.choice]
+'LebowitzPairs136.involution' depends on axioms: [propext, Quot.sound, Classical.choice]
+'LebowitzPairs136.card_preserved' depends on axioms: [propext, Quot.sound, Classical.choice]
+'LebowitzPairs136.transfer' depends on axioms: [propext, Quot.sound, Classical.choice]
+'LebowitzPairs136.triangle' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+PairPrime136
+'Ising.PairPrime136.reciprocalPrime' depends on axioms: [propext]
+'Ising.PairPrime136.centralDigits' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+PhysicalPair136
+'PhysicalPair136.covariance_bounds' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PhysicalPair136.two_nonneg' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PhysicalPair136.physical_row' depends on axioms: [propext, Quot.sound, Classical.choice]
+

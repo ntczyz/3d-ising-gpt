@@ -1,0 +1,7 @@
+'LebowitzPairs136.gibbs_four' depends on axioms: [propext, Quot.sound, Classical.choice]
+'LebowitzPairs136.degree_split' depends on axioms: [propext, Quot.sound, Classical.choice]
+'LebowitzPairs136.chosen' depends on axioms: [propext, Quot.sound, Classical.choice]
+'LebowitzPairs136.involution' depends on axioms: [propext, Quot.sound, Classical.choice]
+'LebowitzPairs136.card_preserved' depends on axioms: [propext, Quot.sound, Classical.choice]
+'LebowitzPairs136.transfer' depends on axioms: [propext, Quot.sound, Classical.choice]
+'LebowitzPairs136.triangle' depends on axioms: [propext, Quot.sound, Classical.choice]

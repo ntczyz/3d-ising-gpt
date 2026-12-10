@@ -1,0 +1,21 @@
+'PairPlane136.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairPlane136.balanced_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairPlane136.balanced_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairPlane136.smooth' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairPlane136.leading_geometric' depends on axioms: [propext, Quot.sound]
+'PairPlane136.fourth_amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairPlane136.fourth_first_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+exact prior row 1
+exact prior row 2
+exact prior row 3
+exact prior row 4
+exact prior row 5
+exact prior row 6
+exact prior row 7
+complete mod 50000017 row 8 roots 478 fourth normalized (1, 1/2)
+complete mod 50000017 row 9 roots 610 fourth normalized (3, 2)
+r 2 k0 2 first three [(2, (1, 1/2)), (3, (3, 2)), (4, (5, 25))]
+r 3 k0 4 first three [(4, (1, 16/81)), (5, (3, 64/81)), (6, (5, 256/27))]
+r 4 k0 8 first three [(8, (1, 1/2)), (9, (3, 2)), (10, (5, 24))]
+r 5 k0 12 first three [(12, (1, -36864*q**3/15625 - 36864*q**2/15625 + 22784/15625)), (13, (3, -147456*q**3/15625 - 147456*q**2/15625 + 91136/15625)), (14, (5, -1769472*q**3/15625 - 1769472*q**2/15625 + 1093632/15625))]
+r 6 k0 18 first three [(18, (1, 2048)), (19, (3, 8192)), (20, (5, 98304))]

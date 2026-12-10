@@ -1,0 +1,6 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+'SaturatedBox135.geometry' does not depend on any axioms
+'SaturatedBox135.table_constraints' does not depend on any axioms
+'SaturatedBox135.all_coefficients' depends on axioms: [propext, Lean.ofReduceBool]
+all coefficients [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 168, 0, 1608, 0, 9616, 0, 42120, 0, 147864, 0, 422600, 0, 947424, 0, 1591512, 0, 1939032, 0, 1681560, 0, 1027728, 0, 437400, 0, 122472, 0, 17496, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+sum 8388608 degrees not divisible by 16 [12, 14, 16, 20, 22, 24, 28, 30, 32, 36, 38, 40]

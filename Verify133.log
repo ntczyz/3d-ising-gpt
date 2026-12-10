@@ -1,0 +1,46 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+PortSubsetTransfer exit=0 sha256=736d003bf14ee7f96e5baa9b1e2abc4b003f8c61f8d52d74f82b0196d71aea48
+'IsingPort.layer_empty' depends on axioms: [propext, Quot.sound, Classical.choice]
+'IsingPort.layer_insert' depends on axioms: [propext, Quot.sound, Classical.choice]
+'IsingPort.kernel_insert' depends on axioms: [propext, Quot.sound, Classical.choice]
+'IsingPort.square_return' depends on axioms: [propext, Quot.sound, Classical.choice]
+FirstPoleAlgebra exit=0 sha256=81bdb1be2641f9c3fdee289c984ee0d6ba904af0c752b89778312019124ac370
+'FirstPoleAlgebra.directionSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPoleAlgebra.clearedNormalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPoleAlgebra.valueAfterCancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPoleAlgebra.treeAmplitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPoleAlgebra.translationClassSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPoleAlgebra.fourBoxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPoleAlgebra.doubleSupportCorrection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPoleAlgebra.rFiveCorrection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPoleAlgebra.finiteFieldDiagnostic' depends on axioms: [propext]
+FirstPoleTail exit=0 sha256=0b1a6fff83707ace5cb82019049fd25dbc7c82d4d572fb01cc178a3c5fa0c4cd
+'FirstPoleTail.spine_spine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPoleTail.tooth_spine' depends on axioms: [propext]
+'FirstPoleTail.tooth_tooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPoleTail.square_to_spine' depends on axioms: [Classical.choice, propext, Quot.sound]
+'FirstPoleTail.square_to_tooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPoleTail.doubleGadget' does not depend on any axioms
+'FirstPoleTail.disjointBands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPoleTail.blockSize' depends on axioms: [Classical.choice, propext, Quot.sound]
+ModFourPairing exit=0 sha256=e1304b3fba0627bef0f8f3c7716e7d3b033a6656187f38e7a9a03bb73d3495aa
+'ModFourPairing.alternating_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModFourPairing.recover_coefficient' depends on axioms: [propext, Quot.sound]
+'ModFourPairing.recover_sum' depends on axioms: [propext, Quot.sound]
+'ModFourPairing.square_pfaffian_terms' does not depend on any axioms
+CliffordFrontier exit=0 sha256=ea7189820f78ceae794b6180bdd6b5b13bb76fc365950ca150bb8e789bc806c6
+'CliffordFrontier.degree_step' depends on axioms: [propext, Quot.sound, Classical.choice]
+'CliffordFrontier.orbit_front' depends on axioms: [propext, Quot.sound, Classical.choice]
+'CliffordFrontier.intactFront' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CliffordFrontier.distinctFront' depends on axioms: [propext, Classical.choice, Quot.sound]
+CliffordGramBound exit=0 sha256=8d70ee1ec8d932fabf20434384b73c6186b56ce34b6e14f2c7525ef643917908
+'CliffordGram.row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CliffordGram.det_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+PortHankel133 exit=0 sha256=6a7b3c1772b53697dccdffb6bada23dd89b109a744e628ab29bf2fb35c769b11
+'PortHankel133.hankelMinor' depends on axioms: [propext]
+HopSupport133 exit=0 sha256=1a458b8a49427de8538ed1074821607f833806c0a0eb6bee554c6af31f59c813
+'HopSupport133.beyond' depends on axioms: [propext, Quot.sound, Classical.choice]
+'HopSupport133.along' depends on axioms: [propext, Quot.sound, Classical.choice]
+HardCoreFront133 exit=0 sha256=76c2f7e42d891368c0f5b17f6db58f732d4ceb6ae137080b2cdc98de7bb44b3d
+'HardCoreFront133.triangular_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardCoreFront133.independent_gram_no_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]

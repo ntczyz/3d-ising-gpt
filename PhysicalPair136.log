@@ -1,0 +1,4 @@
+'PhysicalPair136.covariance_bounds' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PhysicalPair136.two_nonneg' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PhysicalPair136.physical_row' depends on axioms: [propext, Quot.sound, Classical.choice]
+

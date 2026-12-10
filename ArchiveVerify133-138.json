@@ -1,0 +1,1275 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "scope": "Fresh compilation of the archived local sources in rounds 133 through 138 and their transitive local imports, against the Lean 4.8.0 Mathlib cache. Each object directory started empty. Printed axioms are from explicit source print commands only.",
+  "target_count": 63,
+  "local_imports_only_count": 52,
+  "module_count": 115,
+  "compile_flags": [
+    "-j",
+    "1",
+    "-o"
+  ],
+  "targets": [
+    "AdjacentStars135.lean",
+    "AxisCube134.lean",
+    "AxisDiagonal135.lean",
+    "AxisFold134.lean",
+    "CliffordFrontier.lean",
+    "CliffordGramBound.lean",
+    "ContactBulk137.lean",
+    "ContactGram137.lean",
+    "CyclotomicAlgebra134.lean",
+    "DirectionalBox134.lean",
+    "DoubleBridge136.lean",
+    "Fiber136.lean",
+    "FirstPoleAlgebra.lean",
+    "FirstPoleTail.lean",
+    "HardCoreFront133.lean",
+    "HardCoreRate136.lean",
+    "HopSupport133.lean",
+    "IsotropicPlane136.lean",
+    "LebowitzPairs136.lean",
+    "LebowitzPath136.lean",
+    "MarkedSource135.lean",
+    "MatchingFace138.lean",
+    "MixedLog135.lean",
+    "MixedSeam135.lean",
+    "ModFourPairing.lean",
+    "PairBound136.lean",
+    "PairMonodromy136.lean",
+    "PairNext136.lean",
+    "PairPlane136.lean",
+    "PairPrime136.lean",
+    "PairRank136.lean",
+    "PhysicalPair136.lean",
+    "PlaneLibrary134.lean",
+    "PlaneShell135.lean",
+    "PlaneSlice134.lean",
+    "PlaneVariance134.lean",
+    "PortHankel133.lean",
+    "PortInverse134.lean",
+    "PortMod135.lean",
+    "PortSubsetTransfer.lean",
+    "Reciprocal135.lean",
+    "Reciprocal135Residues.lean",
+    "RegularFreedom136.lean",
+    "Saturated135.lean",
+    "SaturatedBox135.lean",
+    "SaturatedReflection135.lean",
+    "SaturatedSpin135.lean",
+    "SeamChain134.lean",
+    "SeamDensity134.lean",
+    "SeamTail134.lean",
+    "SideAudit136.lean",
+    "SideDefect136.lean",
+    "Split136.lean",
+    "Split136Audit.lean",
+    "SquareContact137.lean",
+    "SquareDefect136.lean",
+    "SquarePair136.lean",
+    "ToeplitzCT136.lean",
+    "TraceDigits136.lean",
+    "TraceEquation136.lean",
+    "TraceThree136.lean",
+    "TurnBound136.lean",
+    "WickTrial136.lean"
+  ],
+  "modules": {
+    "AdjacentStars135.lean": {
+      "source_sha256": "3b9980dc1719c33743d1b8644f36ae3734c22281ec77f12f18dd62f4d52b6613",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "AxisCube134.lean": {
+      "source_sha256": "5c5ac9050890b7ad8436bd6e927945b3deb1525febb58286e5c731809f067c5f",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "AxisDiagonal135.lean": {
+      "source_sha256": "c9d391db417ae03ad855ef6d083cfc5a2fafa5411f0ba0bb2e9af596e13272f7",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "AxisFold134.lean": {
+      "source_sha256": "272fc9cb828e4eedd44d19f8ba05d09f27537ce68fd206c1edd5c381bbec124b",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "Bands34.lean": {
+      "source_sha256": "78ee44bfedc030d93351344c7f402e240e84bfccdc770d2604b19547ca30e621",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "BesselSample104.lean": {
+      "source_sha256": "bd6eae954a99105bf4e9db1f92eca5166fe2b12a8a6428ac6c48b813f46eaedd",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "Bulk51.lean": {
+      "source_sha256": "9a91786c7ddccc1cd954f53bb0e3f7c5bc9af2d49d590602ee1b8d51dcef66fa",
+      "source_imports": [
+        "Trees50"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "Bypass102.lean": {
+      "source_sha256": "2a5da7aee870b7a4a8bb5ad09a4583bd2ba38870d1dbee35bdd0b67397fa1841",
+      "source_imports": [
+        "Walk98"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "Cauchy105.lean": {
+      "source_sha256": "edcf0bfb90dd4d73fd13b5912b39c6ecb8a5db191c35b3986c97508185445921",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "Channel52.lean": {
+      "source_sha256": "b949c8d5dfcb0e0b62f69e0b1846900690c46f256848766cd04b390f8f68b1c4",
+      "source_imports": [
+        "Bulk51"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "CliffordFrontier.lean": {
+      "source_sha256": "ea7189820f78ceae794b6180bdd6b5b13bb76fc365950ca150bb8e789bc806c6",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "CliffordGramBound.lean": {
+      "source_sha256": "8d70ee1ec8d932fabf20434384b73c6186b56ce34b6e14f2c7525ef643917908",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "Collective38.lean": {
+      "source_sha256": "6bb35308fbdde832fd95fc23bda88037a6a185b7446a914a60cc95c64d58d39e",
+      "source_imports": [
+        "Bands34"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "Collective39.lean": {
+      "source_sha256": "ee16bdd06a4f2b9516806690198dc61b6cd9eff95843a2090e7f7c7da558c9d6",
+      "source_imports": [
+        "Collective38"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": true
+    },
+    "Columns56.lean": {
+      "source_sha256": "c8fd71610e0970cfb9c5ace4c00f7ee31cf8e5b3ff91cd538242a10f6da30f30",
+      "source_imports": [
+        "Spatial55"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "Condition103.lean": {
+      "source_sha256": "48e94506159efeaacadb62a630e6ad68a034fd9a3a56e24b9aa222bd0e318795",
+      "source_imports": [
+        "Incident102",
+        "Bypass102"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "ContactBulk137.lean": {
+      "source_sha256": "c795349c105d8c301b05d9c4176d62d671492511cf7683dd95b76755fe31685f",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "ContactGram137.lean": {
+      "source_sha256": "c60753b1ec6790a1ee1324a5ed92a50a02bf626dcf7e91f09f797971a97ccc0a",
+      "source_imports": [
+        "SideDefect136"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "CoreBox105.lean": {
+      "source_sha256": "e4d4e9b31d39991ba2cbdeef53f157cc5a870d20cc0c16977b21f37819b23220",
+      "source_imports": [
+        "CoreIndex105",
+        "StarDelete105"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "CoreGeometry105.lean": {
+      "source_sha256": "61f83d33099f67de9b93f59541759458ff896a7b023f1b761b5a0715daff076b",
+      "source_imports": [
+        "Degree103",
+        "Isolated105"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "CoreIndex105.lean": {
+      "source_sha256": "0f95c7b2821a2ca5eb4b7f880cedd9ffc684ae3500fc3104f20f6ac5aff373bb",
+      "source_imports": [
+        "CoreParity105",
+        "CoreLimit105"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "CoreLimit105.lean": {
+      "source_sha256": "b97fcf1c2a82eb73c1799d0b7ddb86f7b52063610d4acf7a0c6bfcfc8d0cce3c",
+      "source_imports": [
+        "Tannery105",
+        "Cauchy105",
+        "Return100",
+        "RealGram104"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "CoreParity105.lean": {
+      "source_sha256": "ff5ae5e6857bf1c93c4e0f5867f9c47e6a3a83f99000802ab3a2b6a7645fef41",
+      "source_imports": [
+        "CoreGeometry105",
+        "Return100"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "CutBessel104.lean": {
+      "source_sha256": "2535962bf555395317f2d396b58014081ffcc9d8555f337cc59ff4c12523f94b",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "CyclotomicAlgebra134.lean": {
+      "source_sha256": "b4c614a1ea9ef0172f871a2c8d4d0b80ad2b147fb306c3d62c8a81f9ea437303",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "Degree103.lean": {
+      "source_sha256": "f41056a8bfa54c05555ef16476523c3dcb992ad04b6412a56cab94b11e10204c",
+      "source_imports": [
+        "Condition103"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "DirectionalBox134.lean": {
+      "source_sha256": "b11d890b9e319755a9564fce2adeb7cf9671fddd54286ae2c2968c7c9a01b9d6",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "Double105.lean": {
+      "source_sha256": "1aa508b938b84e5d49f47514dae946b09614b7dfd97df64d2f1772659f91639d",
+      "source_imports": [
+        "GraphSources105"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "DoubleBridge136.lean": {
+      "source_sha256": "ed5cb66f8000f958eca72c3e04990c057befa22ce3fc112ffa7838e0bf448966",
+      "source_imports": [
+        "SeamChain134",
+        "SeamTail134"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "Excess47.lean": {
+      "source_sha256": "0cef58e27a19e86e9a3ff79837d49cca11f8fdf40d1798dc4d8af359863cb60f",
+      "source_imports": [
+        "Local46"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "Fiber136.lean": {
+      "source_sha256": "7542680310a7b6d91e4291a9cd540f7f23d71d9cc9337cb1fca4f8addffd480d",
+      "source_imports": [
+        "PortMod135"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "FirstPoleAlgebra.lean": {
+      "source_sha256": "81bdb1be2641f9c3fdee289c984ee0d6ba904af0c752b89778312019124ac370",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "FirstPoleTail.lean": {
+      "source_sha256": "0b1a6fff83707ace5cb82019049fd25dbc7c82d4d572fb01cc178a3c5fa0c4cd",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "FourFunctions102.lean": {
+      "source_sha256": "d0cb7df46e81b3cc7fa1e02dbbb5384665dd21bf2e84bb3857e64c9aa8bb1fb6",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "GibbsMono105.lean": {
+      "source_sha256": "d72dd0cde42342526e4c9aa0b10c9f5f97e0ada68fe3f945b5b9151ac64fcd51",
+      "source_imports": [
+        "Double105",
+        "Interval105"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "GraphSources105.lean": {
+      "source_sha256": "5d20fdbd1e7236b8a0bd3cdda8e7b7dae4569e103cbdc362f4eb2012a98a35b8",
+      "source_imports": [
+        "Incident102"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "HardCoreFront133.lean": {
+      "source_sha256": "76c2f7e42d891368c0f5b17f6db58f732d4ceb6ae137080b2cdc98de7bb44b3d",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "HardCoreRate136.lean": {
+      "source_sha256": "f3367b9e621d70ed1c187e104162bf97331483a1ca8d232e492b96b7b25b317d",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "Hidden42.lean": {
+      "source_sha256": "7f3738894432ac7a20237e2675d67d56cb0a79366288c55d03b5e5f1b3f942d1",
+      "source_imports": [
+        "Collective39"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": true
+    },
+    "HopSupport133.lean": {
+      "source_sha256": "1a458b8a49427de8538ed1074821607f833806c0a0eb6bee554c6af31f59c813",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "Incident102.lean": {
+      "source_sha256": "dd38b1fa8d8d827a351b6d65697c178efd03e6a240d4b4860caa2291e510c2d1",
+      "source_imports": [
+        "WordMass102",
+        "Sparse57"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "Interval105.lean": {
+      "source_sha256": "c22901c65d6869f11a2aea0ee7259937486621050b7a58f4b3cf07e52a53613e",
+      "source_imports": [
+        "PhysicalScale105"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "Isolated105.lean": {
+      "source_sha256": "6f3df4be13261fbef891842c668d68be14b8319c9aa82ff85a4c582e4005869e",
+      "source_imports": [
+        "SourceTrail105"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "IsotropicPlane136.lean": {
+      "source_sha256": "328e52a61e7e67d44654249fccd721d249989fbd6064c98181ba7c8258630c56",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "Kink44.lean": {
+      "source_sha256": "4105be5149928a7200cf0ef53f3e7ef154b8e05d590b28a59254e13ba928a310",
+      "source_imports": [
+        "Pole42"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "LebowitzPairs136.lean": {
+      "source_sha256": "44b343f91bd796602477374f66d56f1ecebc1ad0e44ca04e1a744cc010acb764",
+      "source_imports": [
+        "LebowitzPath136"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "LebowitzPath136.lean": {
+      "source_sha256": "9b6389ea906bdb0c84ddf6da5fd8c071ab7fab921f6e63f78b10e292e338a005",
+      "source_imports": [
+        "SourceTrail105"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "Line44.lean": {
+      "source_sha256": "600c251af0b9dbbcf17b8e3469ba36621203dd020b9db37a581e59ba8eb10d90",
+      "source_imports": [
+        "Kink44"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "Local46.lean": {
+      "source_sha256": "e279d8c4755378ae94bb4a0334e736f7e71b2a4a64ed14c8a36ce4746efad5c7",
+      "source_imports": [
+        "Line44"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "MarkedSource135.lean": {
+      "source_sha256": "414633c2c73020384f80830b51419143d64090e1f5a2a2b6dfebb086e2834827",
+      "source_imports": [
+        "GraphSources105"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "MatchingFace138.lean": {
+      "source_sha256": "40567d288ab752be977de07df02cdb281bafc26c3f08e6b53f6b8caf7d2b7571",
+      "source_imports": [
+        "PairMonodromy136"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "MixedLog135.lean": {
+      "source_sha256": "0c59f7db8fb7fce8e6526aa68164b477c20ab4ee7049cae21c9a486a78f50db6",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "MixedSeam135.lean": {
+      "source_sha256": "eb186cb71978f93cf8afcbdc732359c9a7912942ae6d6e1bd9e0391cbda616f3",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "ModFourPairing.lean": {
+      "source_sha256": "e1304b3fba0627bef0f8f3c7716e7d3b033a6656187f38e7a9a03bb73d3495aa",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "PairBound136.lean": {
+      "source_sha256": "6ff28d24124b89bc380911063e378d2995322a7a62f6e8e136ea06f260cf84bd",
+      "source_imports": [
+        "SeamTail134"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "PairMonodromy136.lean": {
+      "source_sha256": "ab10d212f25c3f1d60e24ac778861d3a07d291f6a030dc33983663a1d1246d5f",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "PairNext136.lean": {
+      "source_sha256": "ed8d889e00d04a572c6c9f33d45ada36839ccc821eaf77e8f1546a1be7492b39",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "PairPlane136.lean": {
+      "source_sha256": "caa8133b75716ebd184e1326ad97aa335ae80c24831b9b42f61058a969dff505",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "PairPrime136.lean": {
+      "source_sha256": "207ed272dc1f50458a6b9322d7018def5caa8214292e6be1384e4ba44a0ad4eb",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "PairRank136.lean": {
+      "source_sha256": "53f96cea750bd3bb26904c04b0b1f62003bc796ea2c721f22ebd1c7f56c80e15",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "PathSqueeze105.lean": {
+      "source_sha256": "c2f49ccb34f7db2cb1604bc86cbec8ea72d12728fbfd3c1ad4a523b3e5440731",
+      "source_imports": [
+        "ThinPaths105",
+        "CoreLimit105"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "PhysicalPair136.lean": {
+      "source_sha256": "cab76222277fbd4fe1af2fa5d347237467c473c794d007452012d2452f94541f",
+      "source_imports": [
+        "LebowitzPairs136",
+        "PlaneLibrary134",
+        "PairBound136"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "PhysicalScale105.lean": {
+      "source_sha256": "bd44027c6c2545182cba2ccae4377340446e04b990a030ec43d0ac730a4b3272",
+      "source_imports": [
+        "Reindex105",
+        "TransferLimit104"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "PlaneLibrary134.lean": {
+      "source_sha256": "04083ace544972c967cee7d0c9fb307bd4c347c0ee6c6f25f96c445925b295e4",
+      "source_imports": [
+        "GibbsMono105",
+        "PlaneRenewal120"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "PlaneRenewal120.lean": {
+      "source_sha256": "ec5af52d3836192da63b93357dfb629b14b8b47be0a3e96af613be5f7f662b70",
+      "source_imports": [
+        "Double105"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "PlaneShell135.lean": {
+      "source_sha256": "9c9fee94a55834b056d0fdb90d065029a7d16ea6b9ca978f5f156320f2e02259",
+      "source_imports": [
+        "PortInverse134"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "PlaneSlice134.lean": {
+      "source_sha256": "78c115b5d276572c686e6a5298fe85a6add871c5ddf3d81fb625da4ed0607126",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "PlaneVariance134.lean": {
+      "source_sha256": "f452fd677b15a5c3e28dbec3b5bc09825984f654be5a9f9d70d159c2a35ced58",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "Pole42.lean": {
+      "source_sha256": "ce6c6f5d17fd9953247d1e6e1e86af6739ee8bfeb987768590ea0b26d2a2a5e0",
+      "source_imports": [
+        "Hidden42"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "Poles49.lean": {
+      "source_sha256": "debcfa148698c3c2cf5201aeffda47c755abb68ad111e37056842409dff77f12",
+      "source_imports": [
+        "Reciprocal48"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "PortHankel133.lean": {
+      "source_sha256": "6a7b3c1772b53697dccdffb6bada23dd89b109a744e628ab29bf2fb35c769b11",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "PortInverse134.lean": {
+      "source_sha256": "43f98fef92983b7b851bf054b188364e4e044b5cf871107afa9054f51939d7fc",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "PortMod135.lean": {
+      "source_sha256": "6696a46c345e291775e4c9a126b47f83fb0d1433eaf72d7a1082b6cfe75a2ca8",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "PortSubsetTransfer.lean": {
+      "source_sha256": "736d003bf14ee7f96e5baa9b1e2abc4b003f8c61f8d52d74f82b0196d71aea48",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "Quintic53.lean": {
+      "source_sha256": "3c316d7f9f67014d5d1a025a9e407f9d2d39ef7c182e5e46d927384c64a5df13",
+      "source_imports": [
+        "Channel52"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": true
+    },
+    "RealGram104.lean": {
+      "source_sha256": "797a8b71e842ba822d583d470566b522f456848608333bcc5ed364b727973efc",
+      "source_imports": [
+        "CutBessel104",
+        "BesselSample104"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "Reciprocal135.lean": {
+      "source_sha256": "8ef6957f14f75e84d6787fbe127fcdce20b8c06e365b30b93602e53db0e5a800",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "Reciprocal135Residues.lean": {
+      "source_sha256": "bee33f73be762ffbda4cfbfa09082bc3ba092bb72de849f44819214c5cd6b361",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "Reciprocal48.lean": {
+      "source_sha256": "441e6a8865d49015e8ce725de970d80fa8977d409a3e957cb3d244180b875e88",
+      "source_imports": [
+        "Excess47"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "RegularFreedom136.lean": {
+      "source_sha256": "4ebbe9c0d96a0f1a6457822fe03b2141f1eeaa64dbe16a606ce36ff1e21016bb",
+      "source_imports": [
+        "Reciprocal135"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "Reindex105.lean": {
+      "source_sha256": "363410a1e1abd4373fd72295ae0c17644886ba677535e078a5653171173e660d",
+      "source_imports": [
+        "WalkSum105"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "Return100.lean": {
+      "source_sha256": "c1b8fff379b9b87aaec4d77c8101a5c18d6a8d2bd5a50d94fbdc6aed28967088",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "Saturated135.lean": {
+      "source_sha256": "af70c775af5eed61819889a4a86a438650dd8fa0f3734b7f37a0fdd7262c245e",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "SaturatedBox135.lean": {
+      "source_sha256": "67fa9ecac4ddda0cac64f39c7b585ef79a9cc0b2b5e42aa6eaff4fc7a6a9ff84",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Lean.ofReduceBool",
+        "propext"
+      ],
+      "uses_native_decide_syntax": true
+    },
+    "SaturatedReflection135.lean": {
+      "source_sha256": "921a956a5d63873feb20d102ab84c9027eab762ce7198bbea4784ab81b729864",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "SaturatedSpin135.lean": {
+      "source_sha256": "2e49a4c58094989125392324c4aeb903b90f25c178b6b46057d15266a4532087",
+      "source_imports": [
+        "Saturated135"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "SeamChain134.lean": {
+      "source_sha256": "27d19f94de8d51f0a127dde3cef323d5b695a4b5f3ce8ccf5317b22ad44b1202",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "SeamDensity134.lean": {
+      "source_sha256": "3bada8626ceb5fb603739c5c8698087502990afe1bc4d4739d93c6cb524a6565",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "SeamTail134.lean": {
+      "source_sha256": "3d83682a13e04346000825a28dba19919fecaef0fc30d6bce8b47556ceeb7166",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "SideAudit136.lean": {
+      "source_sha256": "5ee8e20289e4c586968686f929d18e3b2f8825e9885fe8b4f1f8a6d0ac56229a",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "SideDefect136.lean": {
+      "source_sha256": "d3893bc9b9d8adf83647d771754b5212343bfaa62b5af401656fe5a8bdc49f2c",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "SourceTrail105.lean": {
+      "source_sha256": "eb5fc0a63e5715c7b5023369379d39887d53a76920ed16b5b403329a614b09be",
+      "source_imports": [
+        "GraphSources105"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "Sparse57.lean": {
+      "source_sha256": "1b1dac0610b7f41cdf597dcc5ebae95f81ad23fe95c1224f866fd3917ac36795",
+      "source_imports": [
+        "Columns56"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": true
+    },
+    "Spatial55.lean": {
+      "source_sha256": "638f3c5d11aa202bafe4f9bc432a7586be4bbcd469788e4accf38ff11b7d99b5",
+      "source_imports": [
+        "Quintic53"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "Split136.lean": {
+      "source_sha256": "5bda1982c25830202614ed90924e7ef4f3a85b41203763eaad1415f54a56df37",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "Split136Audit.lean": {
+      "source_sha256": "ecbc64230ebea05ed6445a7989fd1a0046dc8d0a9cb10b8efe0e50d8e0d78327",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "SquareContact137.lean": {
+      "source_sha256": "e3f3b7ad79ad2ecce372d1df5a6abc63f5abde914d68defa6ff9755a8fc55e1b",
+      "source_imports": [
+        "ContactGram137",
+        "SquarePair136"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "SquareDefect136.lean": {
+      "source_sha256": "6d3fc8d4d3411f9706eaefc1607f1fdfc7687cde05c3a11f1c811e756749f831",
+      "source_imports": [
+        "SquarePair136"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "SquarePair136.lean": {
+      "source_sha256": "303e184427facc6e83c153ebcd43213f4177d0b9ddd19227f241950057bbec91",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "StarDelete105.lean": {
+      "source_sha256": "7a61bd2b085bbba13c381dc69ee4b48d38132211972415151218babe6ee04121",
+      "source_imports": [
+        "GraphSources105",
+        "ThinPaths105",
+        "Isolated105"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "Tannery105.lean": {
+      "source_sha256": "61e0833992d3efc2983d6dd6983ccb5c376d2d8127f3d71152744913e370f407",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "ThinPaths105.lean": {
+      "source_sha256": "3394b3662ea1306ec8636aa4c196bf0b320bdedc557d61d80c825736e31b243f",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "ToeplitzCT136.lean": {
+      "source_sha256": "0832269b8ea412f76b821fbfd9c0db41f184ea5f97b293d10b7d2a871e3d8be6",
+      "source_imports": [
+        "TraceThree136"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "TraceDigits136.lean": {
+      "source_sha256": "d052e052ecd648fe3f59c14f94f12edddfd5bcbcf6e2b8c1534e338cd5d42f35",
+      "source_imports": [
+        "TraceThree136"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "TraceEquation136.lean": {
+      "source_sha256": "f5196be2ef6a7808f7bd5b0d34abb488192d9b45bae2f5f2da3654591d70baaf",
+      "source_imports": [
+        "TraceThree136"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "TraceThree136.lean": {
+      "source_sha256": "bf0f64f40c505df0c11c7289a8856662816ae8981428c4b2d13f8d03cf8e1c97",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "TransferLimit104.lean": {
+      "source_sha256": "53fb79924199ed0c07423f11c48813dee0d32cb9fc54857009988aacc6c697c7",
+      "source_imports": [
+        "RealGram104"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "Trees50.lean": {
+      "source_sha256": "96333b021c2402d97506fb829d33d1b2b88c845f7c0d45653fc4c7c0c18d4d73",
+      "source_imports": [
+        "Poles49"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "TurnBound136.lean": {
+      "source_sha256": "4a410649561eda07618cc2fc30660af8da3ca50d00223300e752513e003c1837",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": false
+    },
+    "Walk98.lean": {
+      "source_sha256": "9bb73b034d2cd5d30410b592ab733ea2a5410b0fcd97c1e60b79dd8086863e68",
+      "source_imports": [
+        "Sparse57"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "WalkSum105.lean": {
+      "source_sha256": "d0c3039ecffd0062ac27a7c98dea9f5baccc6ea57e458f4655f60f95ca96b8c4",
+      "source_imports": [
+        "WordCount105",
+        "PathSqueeze105"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "WalkWords105.lean": {
+      "source_sha256": "2c32e8fef4979aa9e77ca1428684dc02b0c8214ec632e0d03060c70dcf6c0242",
+      "source_imports": [
+        "CoreBox105"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "WickTrial136.lean": {
+      "source_sha256": "a9c6dccdb6e364a64c8c15038a3f71ce6ddc25eee22cdff89f173b4a890cefdc",
+      "source_imports": [],
+      "exit_code": 0,
+      "printed_axioms": [
+        "Classical.choice",
+        "Lean.ofReduceBool",
+        "Quot.sound",
+        "propext"
+      ],
+      "uses_native_decide_syntax": true
+    },
+    "WordCount105.lean": {
+      "source_sha256": "9012339f046099ec93f6399991a0f34fb86bbae830ce19a7a6ae2ef94b4d3a28",
+      "source_imports": [
+        "WalkWords105"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    },
+    "WordMass102.lean": {
+      "source_sha256": "ad8292b93c2534652fe9d9a4a4f4fb7928b3eb83a132cdf6477ff1b4f572df2c",
+      "source_imports": [
+        "FourFunctions102"
+      ],
+      "exit_code": 0,
+      "printed_axioms": [],
+      "uses_native_decide_syntax": false
+    }
+  },
+  "failed": [],
+  "blocked": []
+}

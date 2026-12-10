@@ -1,0 +1,179 @@
+{
+  "variable": "x=tanh(K)^2",
+  "additional_families_above_P7": {
+    "14": [],
+    "15": [
+      {
+        "index": [
+          1,
+          7,
+          7
+        ],
+        "multiplicity": 3,
+        "coefficient": "22082432784"
+      }
+    ],
+    "16": [
+      {
+        "index": [
+          0,
+          8,
+          8
+        ],
+        "multiplicity": 3,
+        "coefficient": "193519205/8"
+      },
+      {
+        "index": [
+          1,
+          7,
+          8
+        ],
+        "multiplicity": 6,
+        "coefficient": "116910910466"
+      }
+    ],
+    "17": [
+      {
+        "index": [
+          0,
+          8,
+          9
+        ],
+        "multiplicity": 6,
+        "coefficient": "105098075"
+      },
+      {
+        "index": [
+          1,
+          7,
+          9
+        ],
+        "multiplicity": 6,
+        "coefficient": "524923850896"
+      },
+      {
+        "index": [
+          1,
+          8,
+          8
+        ],
+        "multiplicity": 3,
+        "coefficient": "747222760376"
+      }
+    ],
+    "18": [
+      {
+        "index": [
+          0,
+          8,
+          10
+        ],
+        "multiplicity": 6,
+        "coefficient": "803083151/2"
+      },
+      {
+        "index": [
+          0,
+          9,
+          9
+        ],
+        "multiplicity": 3,
+        "coefficient": "4870485505/9"
+      },
+      {
+        "index": [
+          1,
+          7,
+          10
+        ],
+        "multiplicity": 6,
+        "coefficient": "2055991477322"
+      },
+      {
+        "index": [
+          1,
+          8,
+          9
+        ],
+        "multiplicity": 6,
+        "coefficient": "4001581970214"
+      }
+    ]
+  },
+  "additional_coefficients_above_P7": {
+    "14": "0",
+    "15": "66247298352",
+    "16": "5612304259983/8",
+    "17": "5391841974954",
+    "18": "109048420289512/3"
+  },
+  "corrected_diagonal_through_18": [
+    "0",
+    "0",
+    "3",
+    "22",
+    "375/2",
+    "1980",
+    "24044",
+    "319170",
+    "18059031/4",
+    "201010408/3",
+    "5162283633/5",
+    "16397040750",
+    "266958797382",
+    "4437596650548",
+    "525549581866326/7",
+    "156162978525526/5",
+    "929537722324323/8",
+    "384655076892600",
+    "3484197246193585/3"
+  ],
+  "P7_residual_at_14_filled_from_directional_boxes": "67802809864614",
+  "first_residual_degree": 15,
+  "residual_at_15": "6292121384965676/5",
+  "unknown_orbits_at_15": [
+    [
+      2,
+      6,
+      7
+    ],
+    [
+      3,
+      5,
+      7
+    ],
+    [
+      3,
+      6,
+      6
+    ],
+    [
+      4,
+      4,
+      7
+    ],
+    [
+      4,
+      5,
+      6
+    ],
+    [
+      5,
+      5,
+      5
+    ]
+  ],
+  "rigorous_bounds_at_t=109/500_displayed_as_floats": {
+    "10": {
+      "S_tail": 0.0006507373630349593,
+      "S_tail_with_rotation": 0.00016268434075873982,
+      "whole_projector_tail_with_rotation": 2.3194231830655054e-05
+    },
+    "20": {
+      "S_tail": 1.333400794575335e-07,
+      "S_tail_with_rotation": 3.3335019864383375e-08,
+      "whole_projector_tail_with_rotation": 4.752640452104866e-09
+    }
+  }
+}

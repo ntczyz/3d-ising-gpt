@@ -1,0 +1,22 @@
+[
+  {
+    "module": "LebowitzPath136",
+    "sha256": "9b6389ea906bdb0c84ddf6da5fd8c071ab7fab921f6e63f78b10e292e338a005",
+    "output": "'LebowitzPath136.partner' depends on axioms: [propext, Quot.sound, Classical.choice]\r\n"
+  },
+  {
+    "module": "LebowitzPairs136",
+    "sha256": "44b343f91bd796602477374f66d56f1ecebc1ad0e44ca04e1a744cc010acb764",
+    "output": "'LebowitzPairs136.gibbs_four' depends on axioms: [propext, Quot.sound, Classical.choice]\r\n'LebowitzPairs136.degree_split' depends on axioms: [propext, Quot.sound, Classical.choice]\r\n'LebowitzPairs136.chosen' depends on axioms: [propext, Quot.sound, Classical.choice]\r\n'LebowitzPairs136.involution' depends on axioms: [propext, Quot.sound, Classical.choice]\r\n'LebowitzPairs136.card_preserved' depends on axioms: [propext, Quot.sound, Classical.choice]\r\n'LebowitzPairs136.transfer' depends on axioms: [propext, Quot.sound, Classical.choice]\r\n'LebowitzPairs136.triangle' depends on axioms: [propext, Quot.sound, Classical.choice]\r\n"
+  },
+  {
+    "module": "PairPrime136",
+    "sha256": "207ed272dc1f50458a6b9322d7018def5caa8214292e6be1384e4ba44a0ad4eb",
+    "output": "'Ising.PairPrime136.reciprocalPrime' depends on axioms: [propext]\r\n'Ising.PairPrime136.centralDigits' depends on axioms: [propext, Quot.sound, Classical.choice]\r\n"
+  },
+  {
+    "module": "PhysicalPair136",
+    "sha256": "cab76222277fbd4fe1af2fa5d347237467c473c794d007452012d2452f94541f",
+    "output": "'PhysicalPair136.covariance_bounds' depends on axioms: [propext, Quot.sound, Classical.choice]\r\n'PhysicalPair136.two_nonneg' depends on axioms: [propext, Quot.sound, Classical.choice]\r\n'PhysicalPair136.physical_row' depends on axioms: [propext, Quot.sound, Classical.choice]\r\n"
+  }
+]

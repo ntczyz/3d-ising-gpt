@@ -1,0 +1,13 @@
+'SaturatedReflection135.glue_split' depends on axioms: [Quot.sound, propext, Classical.choice]
+'SaturatedReflection135.glue_fixed' depends on axioms: [Quot.sound, propext, Classical.choice]
+'SaturatedReflection135.even_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SaturatedReflection135.star_glue' depends on axioms: [propext]
+'SaturatedReflection135.markedEquiv' depends on axioms: [Quot.sound, propext, Classical.choice]
+'SaturatedReflection135.plane_no_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SaturatedReflection135.upper_no_halfTurn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SaturatedReflection135.quarter_squared' does not depend on any axioms
+'SaturatedReflection135.halfTurn_squared' depends on axioms: [Quot.sound, propext]
+'SaturatedReflection135.flip_squared' depends on axioms: [Quot.sound, propext]
+'SaturatedReflection135.flip_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SaturatedReflection135.quarter_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SaturatedReflection135.grade_glue' depends on axioms: [propext, Quot.sound, Classical.choice]

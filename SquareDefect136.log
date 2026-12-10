@@ -1,0 +1,5 @@
+'SquareDefect136.physical_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareDefect136.mode_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareDefect136.central_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareDefect136.all_pole_amplitudes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareDefect136.position_trace' depends on axioms: [propext, Classical.choice, Quot.sound]

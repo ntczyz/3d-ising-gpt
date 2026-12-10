@@ -1,0 +1,1 @@
+'LebowitzPath136.partner' depends on axioms: [propext, Quot.sound, Classical.choice]
