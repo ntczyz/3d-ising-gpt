@@ -6,7 +6,9 @@
 
 **2026-12-12 形式化桥接、零依赖复验与论文整理**　在第 148 轮基础上新增 **5 个纯内核 Lean 4.8.0 桥接模块**（[SampleWeak148.lean](SampleWeak148.lean)、[WitnessPoly148.lean](WitnessPoly148.lean)、[CylinderLimit148.lean](CylinderLimit148.lean)、[GridTransfer148.lean](GridTransfer148.lean)、[DiffTransform148.lean](DiffTransform148.lean)，共 2,315 行、22 条导出定理，零 `sorry`、零警告、零 `native_decide`），将 Part I 的主定理直接推进至任意非零复系数常微分方程多项式排除（`DiffTransform148.no_complex_ode_samples`），并补齐跨平台无本地路径依赖的标准 Lake / Python 复验入口（[Ising148Pure.lean](Ising148Pure.lean)、[Ising148All.lean](Ising148All.lean)、[verify_all.py](verify_all.py)、[CheckedAll148.json](CheckedAll148.json)、[VerifiedAll148.log](VerifiedAll148.log)）。任何终端可执行 `lake exe cache get && lake build Ising148Pure`、`python verify_all.py` 或无 Lean 离线审计 `python verify_all.py --audit-only`。
 
-完整英文论文与全库溯源报告：[Markdown 版](paper/round148_paper_en.md) · [LaTeX 源码](paper/round148_paper_en.tex) · [编译 PDF](paper/round148_paper_en.pdf)
+标准学术期刊格式论文（脱离内部轮次编号，完整 35 篇文献证明链条引用）：[编译 PDF](paper/ising3d_distance_gf_paper.pdf) · [LaTeX 源码](paper/ising3d_distance_gf_paper.tex)
+
+第 148 轮全库溯源与验证对照版：[Markdown 版](paper/round148_paper_en.md) · [LaTeX 源码](paper/round148_paper_en.tex) · [编译 PDF](paper/round148_paper_en.pdf)
 
 **2026-12-10 更新**　已补齐第 133–138 轮归档。下方索引可逐轮查阅第 132–147 轮的说明、Lean 源码和验证记录。完整三维解析解仍待求得。[当日文献进展与结果索引](docs/2026-12-10.md)
 
