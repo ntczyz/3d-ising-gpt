@@ -1,0 +1,30 @@
+{
+  "title": "Differential Transcendence of the Fixed-Temperature Distance Generating Function, Exact Inverse-Transfer Spectral Tails, and Forward-Transfer Structure in the Three-Dimensional Simple-Cubic Ising Model (Preprint & Lean 4.8.0 Formalization)",
+  "upload_type": "software",
+  "description": "Companion reproducible Lean 4.8.0 formalization, exact arbitrary-precision Python verification scripts, and Zenodo-compliant preprint (paper/ising3d_distance_gf_zenodo.pdf) studying the zero-field uniform nearest-neighbor ferromagnetic Ising model on Z^3. Main results: (I) differential transcendence over C(z) of the fixed-temperature aligned horizontal bond-energy distance generating function G_K(z) at every 0 < K < infinity; (II) exact stretched-exponential zero-edge spectral tail -log nu([0, e^{-x}]) ~ (2/3) sqrt(2/s) x^{3/2} and an all-temperature positive-weight telescoping series for the bulk pressure p(K); (III) pair-space first-return Schur resolvent (+24 deviation at t^{2n+8}), high-temperature expansions through t^8 and w^6/w^8, infinite-rank 4-point single-plane response, contact-free nonzero-momentum channels, and joint (u,w) algebraic independence via binary-tree bands. Formal verification: 31 compiled Lean 4.8.0 modules (26 pure-kernel modules depending strictly on [propext, Quot.sound, Classical.choice] with zero sorry and zero native_decide; 5 isolated finite-enumeration modules). AI Assistance Disclosure: GPT-6.2 / GPT-6.3 performed mathematical reasoning, derivations, and core Lean 4.8.0 formalization; Gemini 4 Neon performed independent formal verification auditing, pure-kernel Lean 4.8.0 bridge extensions, and manuscript preparation. Human author Tony ntc Zhang directed the research program, verified reproducibility, and assumes full scholarly and legal responsibility for this deposit.",
+  "creators": [
+    {
+      "name": "Zhang, Tony ntc"
+    }
+  ],
+  "keywords": [
+    "3D Ising model",
+    "differential transcendence",
+    "inverse transfer matrix",
+    "spectral tail asymptotics",
+    "high-temperature expansion",
+    "Lean 4",
+    "Mathlib",
+    "formal verification",
+    "statistical mechanics"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/ntczyz/3d-ising-gpt",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

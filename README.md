@@ -12,6 +12,8 @@
 
 标准学术期刊格式论文（脱离内部轮次编号，完整 35 篇文献证明链条引用）：[编译 PDF](paper/ising3d_distance_gf_paper.pdf) · [LaTeX 源码](paper/ising3d_distance_gf_paper.tex)
 
+Zenodo 合规投稿版（人类责任作者署名 + COPE/DataCite 规范 AI 贡献披露 + CC BY 4.0）：[编译 PDF](paper/ising3d_distance_gf_zenodo.pdf) · [LaTeX 源码](paper/ising3d_distance_gf_zenodo.tex) · [LICENSE](LICENSE) · [CITATION.cff](CITATION.cff)
+
 第 148 轮全库溯源与验证对照版：[Markdown 版](paper/round148_paper_en.md) · [LaTeX 源码](paper/round148_paper_en.tex) · [编译 PDF](paper/round148_paper_en.pdf)
 
 **2026-12-10 更新**　已补齐第 133–138 轮归档。下方索引可逐轮查阅第 132–147 轮的说明、Lean 源码和验证记录。完整三维解析解仍待求得。[当日文献进展与结果索引](docs/2026-12-10.md)

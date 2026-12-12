@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this preprint or the Lean 4.8.0 formalization package, please cite it as below."
+type: software
+title: "Differential Transcendence of the Fixed-Temperature Distance Generating Function, Exact Inverse-Transfer Spectral Tails, and Forward-Transfer Structure in the Three-Dimensional Simple-Cubic Ising Model"
+authors:
+  - family-names: "Zhang"
+    given-names: "Tony ntc"
+    email: "ntc.zyz2022@gmail.com"
+date-released: 2026-12-12
+license: MIT
+repository-code: "https://github.com/ntczyz/3d-ising-gpt"
+keywords:
+  - 3D Ising model
+  - differential transcendence
+  - inverse transfer matrix
+  - spectral tail asymptotics
+  - Lean 4
+  - formal verification
+abstract: >-
+  Companion reproducible Lean 4.8.0 formalization (31 verified modules, including 26 pure-kernel
+  modules free of sorry and native_decide), exact rational Python checks, and preprint establishing
+  differential transcendence over C(z) of the fixed-temperature aligned horizontal bond-energy
+  distance generating function G_K(z) in the 3D simple-cubic Ising model at every 0 < K < infinity,
+  together with exact zero-edge stretched-exponential spectral tail asymptotics and an all-temperature
+  positive-weight bulk pressure series. AI assistance disclosure: GPT-6.2/6.3 assisted with
+  mathematical reasoning and core Lean formalization; Gemini 4 Neon assisted with formal verification
+  auditing, pure-kernel Lean bridge extensions, and manuscript drafting.
