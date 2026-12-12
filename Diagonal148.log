@@ -1,0 +1,13 @@
+'Diagonal148.vertical_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal148.vertical_flips' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal148.horizontal_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal148.persistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal148.checker_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal148.crossing_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal148.degree_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal148.two_round_witness' does not depend on any axioms
+'Diagonal148.rib_injective' depends on axioms: [Classical.choice, propext, Quot.sound]
+'Diagonal148.rib_outside' depends on axioms: [Classical.choice, propext, Quot.sound]
+'Diagonal148.rib_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal148.site_step' depends on axioms: [propext]
+'Diagonal148.gain_cubic' depends on axioms: [propext]

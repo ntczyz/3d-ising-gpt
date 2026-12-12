@@ -1,0 +1,5 @@
+'Excursion148.seam_cancel' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Excursion148.shift' depends on axioms: [propext]
+'Excursion148.two_free' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Excursion148.star_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Excursion148.center_bound' depends on axioms: [propext, Quot.sound, Classical.choice]

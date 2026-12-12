@@ -1,0 +1,220 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+BinaryBand148.lean exit=0
+'BinaryBand148.conditional_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryBand148.child_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryBand148.node_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryBand148.top_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryBand148.comb_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MovingPole148.lean exit=0
+'MovingPole148.expand' depends on axioms: [propext, Quot.sound]
+'MovingPole148.gradient' depends on axioms: [propext, Quot.sound, Classical.choice]
+'MovingPole148.initial_product' depends on axioms: [propext, Quot.sound, Classical.choice]
+'MovingPole148.first_pole_equation' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+BoundaryJet148.lean exit=0
+'BoundaryJet148.times' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryJet148.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryJet148.formal_relation' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Tile148.lean exit=0
+'Tile148.boltzmann_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tile148.boltzmann_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tile148.actual_normalized' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Tile148.V_inverse' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Tile148.full_inverse' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Tile148.actual_cone_step' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Tile148.gram_trace' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Tile148.mass_lower' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Tile148.normalized_lower' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Tile148.gram_step' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Tile148.tile_return' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Tile148.U_orthogonal' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Tile148.inverse_step' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+ConeProduct148.lean exit=0
+'ConeProduct148.inactive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConeProduct148.reverse_vertical' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ConeProduct148.step' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ConeProduct148.undo' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ConeProduct148.all_steps' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ConeProduct148.cone' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Diagonal148.lean exit=0
+'Diagonal148.vertical_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal148.vertical_flips' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal148.horizontal_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal148.persistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal148.checker_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal148.crossing_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal148.degree_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal148.two_round_witness' does not depend on any axioms
+'Diagonal148.rib_injective' depends on axioms: [Classical.choice, propext, Quot.sound]
+'Diagonal148.rib_outside' depends on axioms: [Classical.choice, propext, Quot.sound]
+'Diagonal148.rib_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal148.site_step' depends on axioms: [propext]
+'Diagonal148.gain_cubic' depends on axioms: [propext]
+
+Excursion148.lean exit=0
+'Excursion148.seam_cancel' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Excursion148.shift' depends on axioms: [propext]
+'Excursion148.two_free' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Excursion148.star_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Excursion148.center_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+LocalBond147.lean exit=0
+'LocalBond147.plane_graphs' depends on axioms: [propext, Lean.ofReduceBool]
+'LocalBond147.momentum_comparison' depends on axioms: [Lean.ofReduceBool]
+'LocalBond147.interval_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBond147.outside_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBond147.transverse_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBond147.eight_insertions' depends on axioms: [propext, Quot.sound]
+
+Excursion148Table.lean exit=0
+'Excursion148Table.contractions' depends on axioms: [propext, Lean.ofReduceBool]
+'Excursion148Table.combine' depends on axioms: [propext, Quot.sound]
+
+Growth148.lean exit=0
+'Growth148.product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Growth148.too_fast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Growth148.remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Growth148.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Growth148.polynomial_lower' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Growth148.euler_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+InverseLimit148.lean exit=0
+'InverseLimit148.even_bounds' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.eventual_lower' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.eventual_upper' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.shifted_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseLimit148.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseLimit148.uniform_error' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.approx_limit' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.inv_nonneg' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.inv_monotone' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.inv_logconvex' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.inv_cauchy' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.inverse_limit' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.limit_properties' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Minimal148.lean exit=0
+'Minimal148.decreases' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Minimal148.chain' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Minimal148.reduce' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Minimal148.euler_free' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Minimal148.injective_eval' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+ThermoTail148.lean exit=0
+'ThermoTail148.inner_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermoTail148.outer_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermoTail148.missing_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermoTail148.lower_assembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermoTail148.upper_assembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermoTail148.exact_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermoTail148.tilt_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermoTail148.tail_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermoTail148.tilted_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermoTail148.tilted_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermoTail148.excludes' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Witness148.lean exit=0
+'Witness148.event_choice' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Witness148.factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witness148.counts' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Witness148.step_sites' depends on axioms: [propext]
+'Witness148.resting_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witness148.signed_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witness148.one_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witness148.sum_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witness148.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witness148.lower_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witness148.excludes' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+KernelJet148.lean exit=0
+'KernelJet148.at_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KernelJet148.remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KernelJet148.kernel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KernelJet148.mult_choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KernelJet148.euler_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KernelJet148.kernel_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KernelJet148.kernel_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Isotropic148.lean exit=0
+'Isotropic148.sample_step' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Isotropic148.sample_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Isotropic148.rest_limit' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Isotropic148.sample_jet' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Isotropic148.no_relation' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Momentum148.lean exit=0
+'Momentum148.scalar_elim' depends on axioms: [propext, Quot.sound]
+'Momentum148.null_channel' depends on axioms: [propext, Quot.sound]
+'Momentum148.rotate_first' depends on axioms: [propext, Quot.sound]
+'Momentum148.rotation_exact' depends on axioms: [propext, Quot.sound]
+'Momentum148.contact_first_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Momentum148.weighted_kernel' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Momentum148.shell_diag' depends on axioms: [propext, Quot.sound]
+'Momentum148.shell_turn' depends on axioms: [propext]
+'Momentum148.contact_form' depends on axioms: [propext, Quot.sound]
+'Momentum148.contact_det' depends on axioms: [propext, Quot.sound]
+'Momentum148.shell_inverse' depends on axioms: [propext, Quot.sound]
+'Momentum148.shell_moment' depends on axioms: [propext, Quot.sound]
+'Momentum148.fourth_walk' depends on axioms: [propext, Quot.sound]
+'Momentum148.dispersion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Momentum148.energy_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Momentum148.boundary_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Momentum148.boundary_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Momentum148Loops.lean exit=0
+'Momentum148Loops.transfer_recurrence' depends on axioms: [propext, Quot.sound]
+'Momentum148Loops.candidate_recurrence' depends on axioms: [propext, Quot.sound]
+'Momentum148Loops.extend_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Momentum148Loops.missing_feedback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Momentum148Loops.loop_table' depends on axioms: [propext, Quot.sound, Lean.ofReduceBool]
+'Momentum148Loops.overlap_table' depends on axioms: [propext, Quot.sound, Lean.ofReduceBool]
+'Momentum148Loops.actual_scalar' depends on axioms: [propext, Quot.sound, Lean.ofReduceBool]
+'Momentum148Loops.effective_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NoEquation148.lean exit=0
+'NoEquation148.standard' depends on axioms: [propext, Quot.sound, Classical.choice]
+'NoEquation148.positive_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoEquation148.separation' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Orders148.lean exit=0
+'Orders148.geometry' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'Orders148.fourth_order_grid' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'Orders148.cubic_six_sites' depends on axioms: [propext, Lean.ofReduceBool]
+'Orders148.sum_squares' depends on axioms: [propext]
+
+PairMemory148.lean exit=0
+'PairMemory148.projected_return' depends on axioms: [propext, Quot.sound]
+'PairMemory148.cut_inverse' does not depend on any axioms
+'PairMemory148.first_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairMemory148.short_zero' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairMemory148.unique_sign' depends on axioms: [propext, Quot.sound]
+
+RibFill148.lean exit=0
+'RibFill148.coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RibFill148.nearest_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RibFill148.neighbours' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RibFill148.unique_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RibFill148.arrival_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RibFill148.flip_time' depends on axioms: [Classical.choice, propext, Quot.sound]
+'RibFill148.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RibFill148.released' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RibFill148.no_touch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RibFill148.separator' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ScalarCone148.lean exit=0
+'ScalarCone148.error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCone148.doubled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarCone148.series' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+StarLeak148.lean exit=0
+'StarLeak148.surviving' depends on axioms: [propext, Classical.choice, Quot.sound, Lean.ofReduceBool]
+'StarLeak148.square_labels' depends on axioms: [propext]
+'StarLeak148.cavity_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarLeak148.return_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarLeak148.delayed_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarLeak148.delayed_second' depends on axioms: [propext, Classical.choice, Quot.sound]

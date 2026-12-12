@@ -1,0 +1,11 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Momentum148Loops  exit=0
+'Momentum148Loops.transfer_recurrence' depends on axioms: [propext, Quot.sound]
+'Momentum148Loops.candidate_recurrence' depends on axioms: [propext, Quot.sound]
+'Momentum148Loops.extend_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Momentum148Loops.missing_feedback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Momentum148Loops.loop_table' depends on axioms: [propext, Quot.sound, Lean.ofReduceBool]
+'Momentum148Loops.overlap_table' depends on axioms: [propext, Quot.sound, Lean.ofReduceBool]
+'Momentum148Loops.actual_scalar' depends on axioms: [propext, Quot.sound, Lean.ofReduceBool]
+'Momentum148Loops.effective_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]

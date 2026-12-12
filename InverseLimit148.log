@@ -1,0 +1,16 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+InverseLimit148  exit=0
+'InverseLimit148.even_bounds' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.eventual_lower' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.eventual_upper' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.shifted_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseLimit148.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseLimit148.uniform_error' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.approx_limit' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.inv_nonneg' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.inv_monotone' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.inv_logconvex' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.inv_cauchy' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.inverse_limit' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.limit_properties' depends on axioms: [propext, Quot.sound, Classical.choice]

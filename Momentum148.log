@@ -1,0 +1,20 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Momentum148  exit=0
+'Momentum148.scalar_elim' depends on axioms: [propext, Quot.sound]
+'Momentum148.null_channel' depends on axioms: [propext, Quot.sound]
+'Momentum148.rotate_first' depends on axioms: [propext, Quot.sound]
+'Momentum148.rotation_exact' depends on axioms: [propext, Quot.sound]
+'Momentum148.contact_first_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Momentum148.weighted_kernel' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Momentum148.shell_diag' depends on axioms: [propext, Quot.sound]
+'Momentum148.shell_turn' depends on axioms: [propext]
+'Momentum148.contact_form' depends on axioms: [propext, Quot.sound]
+'Momentum148.contact_det' depends on axioms: [propext, Quot.sound]
+'Momentum148.shell_inverse' depends on axioms: [propext, Quot.sound]
+'Momentum148.shell_moment' depends on axioms: [propext, Quot.sound]
+'Momentum148.fourth_walk' depends on axioms: [propext, Quot.sound]
+'Momentum148.dispersion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Momentum148.energy_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Momentum148.boundary_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Momentum148.boundary_first' depends on axioms: [propext, Classical.choice, Quot.sound]

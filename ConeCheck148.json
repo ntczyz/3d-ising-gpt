@@ -1,0 +1,80 @@
+[
+  {
+    "t": "1/4",
+    "level": 1,
+    "N": 2,
+    "V": 2,
+    "edges": 0,
+    "free_Z_over_cosh": 4,
+    "sum_A_squared": "16",
+    "frobenius_squared": "289/256",
+    "pauli_coefficient": "289/64",
+    "eq7_lower": "4",
+    "ratio": "289/256"
+  },
+  {
+    "t": "1/2",
+    "level": 1,
+    "N": 2,
+    "V": 2,
+    "edges": 0,
+    "free_Z_over_cosh": 4,
+    "sum_A_squared": "16",
+    "frobenius_squared": "25/16",
+    "pauli_coefficient": "25/16",
+    "eq7_lower": "1",
+    "ratio": "25/16"
+  },
+  {
+    "t": "2/3",
+    "level": 1,
+    "N": 2,
+    "V": 2,
+    "edges": 0,
+    "free_Z_over_cosh": 4,
+    "sum_A_squared": "16",
+    "frobenius_squared": "169/81",
+    "pauli_coefficient": "169/144",
+    "eq7_lower": "9/16",
+    "ratio": "169/81"
+  },
+  {
+    "t": "1/4",
+    "level": 2,
+    "N": 8,
+    "V": 10,
+    "edges": 8,
+    "free_Z_over_cosh": "1024",
+    "sum_A_squared": "1099511627776/11390625",
+    "frobenius_squared": "38481616146788484289/12524124635136000000",
+    "pauli_coefficient": "38481616146788484289/3057647616000000",
+    "eq7_lower": "68719476736/11390625",
+    "ratio": "38481616146788484289/18446744073709551616"
+  },
+  {
+    "t": "1/2",
+    "level": 2,
+    "N": 8,
+    "V": 10,
+    "edges": 8,
+    "free_Z_over_cosh": "1024",
+    "sum_A_squared": "268435456/729",
+    "frobenius_squared": "70556640625/764411904",
+    "pauli_coefficient": "70556640625/191102976",
+    "eq7_lower": "16384/729",
+    "ratio": "70556640625/4294967296"
+  },
+  {
+    "t": "2/3",
+    "level": 2,
+    "N": 8,
+    "V": 10,
+    "edges": 8,
+    "free_Z_over_cosh": "1024",
+    "sum_A_squared": "34828517376/15625",
+    "frobenius_squared": "219211682917423729/54481006265625",
+    "pauli_coefficient": "219211682917423729/241864704000000",
+    "eq7_lower": "31381059609/4096000000",
+    "ratio": "219211682917423729/1853020188851841"
+  }
+]

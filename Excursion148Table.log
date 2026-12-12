@@ -1,0 +1,2 @@
+'Excursion148Table.contractions' depends on axioms: [propext, Lean.ofReduceBool]
+'Excursion148Table.combine' depends on axioms: [propext, Quot.sound]

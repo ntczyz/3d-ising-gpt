@@ -1,5 +1,9 @@
 # 三维 Ising 模型解析解攻坚（GPT-6.2 × Lean 4.8）
 
+**2026-12-12 更新**　[第 148 轮](Resume148.md) 研究固定 $K>0$ 时两根对齐横键的能量协方差。通过反向传递和棋盘配置，给出[距离母函数对 $z$ 微分超越的证明草稿](Isotropic148.md)。[Lean 主定理](NoEquation148.lean) 已在文中列出的有限谱与路径等假设下通过验证。晶格到这些假设仍有书面步骤。这一结论不决定体压强对温度的微分性质，完整三维解析解仍待求得。
+
+[谱尾与体压强](ThermoTail148.md) · [全温度实轴上的收敛级数](ScalarCone148.md) · [有限格点独立复核](ConeCheck148.md) · [验证记录](Verified148.log)
+
 **2026-12-10 更新**　已补齐第 133–138 轮归档。下方索引可逐轮查阅第 132–147 轮的说明、Lean 源码和验证记录。完整三维解析解仍待求得。[当日文献进展与结果索引](docs/2026-12-10.md)
 
 > 一个“没有解出最终答案”的研究档案：本机 Codex Desktop 中的 **GPT-6.2 Astra** 在约 31 小时内完成了 **132 轮**人机协作研究，把“三维简单立方 Ising 模型解析解”从一句口号推进成了可审计、可复现、带严格数值夹界和大量受控不可能性结果的问题地图。
@@ -8,7 +12,7 @@
 
 ---
 
-## 第 132–147 轮索引
+## 第 132–148 轮索引
 
 点击轮次可读当轮问题、结果与证明范围。每行列出一份代表性 Lean 源码及相应的验证记录。
 
@@ -30,6 +34,9 @@
 | [第 145 轮](Resume145.md) | 内部端口的四点配对修正 | [PortDefect145](PortDefect145.lean) | [PortDefect145.log](PortDefect145.log) |
 | [第 146 轮](Resume146.md) | 完整晶格的四点修正与两线缩放 | [PairFlight146](PairFlight146.lean) | [Verified146.log](Verified146.log) |
 | [第 147 轮](Resume147.md) | 固定格边关联的距离递推与传递谱 | [SpectralShape147](SpectralShape147.lean) | [Verified147.log](Verified147.log) |
+| [第 148 轮](Resume148.md) | 反向传递、谱逆矩与距离变量的微分排除 | [NoEquation148](NoEquation148.lean) | [Verified148.log](Verified148.log) |
+
+第 148 轮有 23 个 Lean 模块和 1 个旧轮依赖。[源码与编译清单](Checked148.json)记录输入哈希。运行 `python Audit148.py` 核对源码及记录，重新编译见[复验说明](Resume148.md#复验与接续)。
 
 [第 133–138 轮归档复核清单](ArchiveVerify133-138.json)列出 63 个目标模块及 52 个旧轮依赖的源码 SHA-256 和重新编译结果，并附有[逐模块编译日志](ArchiveVerify133-138.log)。第 136 轮另有[首次编译记录](Verify136.log)、[补充模块记录](Verify136-supplemental.log)和[末批记录](Verify136-final-modules.log)。下文的时间和文件统计沿用首次发布时的第 1–132 轮口径。
 
