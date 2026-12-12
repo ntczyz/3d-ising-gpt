@@ -4,6 +4,10 @@
 
 [谱尾与体压强](ThermoTail148.md) · [全温度实轴上的收敛级数](ScalarCone148.md) · [有限格点独立复核](ConeCheck148.md) · [验证记录](Verified148.log)
 
+**2026-12-12 形式化桥接、零依赖复验与论文整理**　在第 148 轮基础上新增 **5 个纯内核 Lean 4.8.0 桥接模块**（[SampleWeak148.lean](SampleWeak148.lean)、[WitnessPoly148.lean](WitnessPoly148.lean)、[CylinderLimit148.lean](CylinderLimit148.lean)、[GridTransfer148.lean](GridTransfer148.lean)、[DiffTransform148.lean](DiffTransform148.lean)，共 2,315 行、22 条导出定理，零 `sorry`、零警告、零 `native_decide`），将 Part I 的主定理直接推进至任意非零复系数常微分方程多项式排除（`DiffTransform148.no_complex_ode_samples`），并补齐跨平台无本地路径依赖的标准 Lake / Python 复验入口（[Ising148Pure.lean](Ising148Pure.lean)、[Ising148All.lean](Ising148All.lean)、[verify_all.py](verify_all.py)、[CheckedAll148.json](CheckedAll148.json)、[VerifiedAll148.log](VerifiedAll148.log)）。任何终端可执行 `lake exe cache get && lake build Ising148Pure`、`python verify_all.py` 或无 Lean 离线审计 `python verify_all.py --audit-only`。
+
+完整英文论文与全库溯源报告：[Markdown 版](paper/round148_paper_en.md) · [LaTeX 源码](paper/round148_paper_en.tex) · [编译 PDF](paper/round148_paper_en.pdf)
+
 **2026-12-10 更新**　已补齐第 133–138 轮归档。下方索引可逐轮查阅第 132–147 轮的说明、Lean 源码和验证记录。完整三维解析解仍待求得。[当日文献进展与结果索引](docs/2026-12-10.md)
 
 > 一个“没有解出最终答案”的研究档案：本机 Codex Desktop 中的 **GPT-6.2 Astra** 在约 31 小时内完成了 **132 轮**人机协作研究，把“三维简单立方 Ising 模型解析解”从一句口号推进成了可审计、可复现、带严格数值夹界和大量受控不可能性结果的问题地图。

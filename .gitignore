@@ -7,6 +7,7 @@ __pycache__/
 
 # Lean 构建产物
 .lake/
+build/
 *.olean
 *.ilean
 *.c

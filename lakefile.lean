@@ -11,3 +11,6 @@ lean_lib SizeFlow
 lean_lib PerronSeam
 lean_lib LowerDimensional
 lean_lib TiltedVariational
+
+lean_lib Ising148Pure
+lean_lib Ising148All
