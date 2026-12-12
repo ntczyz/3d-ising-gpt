@@ -1,0 +1,7 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Flip159  exit=0
+'Flip159.atom_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flip159.atom_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flip159.V_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flip159.free_fermion' depends on axioms: [propext, Classical.choice, Quot.sound]

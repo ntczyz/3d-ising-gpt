@@ -1,0 +1,7 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Single154Schur  exit=0
+'Single154.push_response' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Single154.schur_positive' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Single154.schur_reduce' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Single154.schur_solve' depends on axioms: [propext, Quot.sound, Classical.choice]

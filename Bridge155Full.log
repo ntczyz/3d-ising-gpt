@@ -1,0 +1,2 @@
+'Bridge155.tri_full' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge155.forget' depends on axioms: [propext, Quot.sound, Classical.choice]

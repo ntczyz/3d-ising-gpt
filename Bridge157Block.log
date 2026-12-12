@@ -1,0 +1,3 @@
+'Bridge157.cut_left' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge157.cut_right' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge157.blocks_ortho' depends on axioms: [propext, Quot.sound, Classical.choice]

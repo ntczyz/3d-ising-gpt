@@ -1,0 +1,82 @@
+[
+  {
+    "half_lengths": [
+      1,
+      1,
+      1
+    ],
+    "t": [
+      0,
+      1
+    ],
+    "closed": 128,
+    "outer": 8,
+    "inner": 16,
+    "positive_sign": 16,
+    "negative_sign": 0,
+    "plus": 16,
+    "minus": 0,
+    "high_temperature_numerator": 1,
+    "high_temperature_denominator": 1
+  },
+  {
+    "half_lengths": [
+      1,
+      1,
+      1
+    ],
+    "t": [
+      1,
+      3
+    ],
+    "closed": 128,
+    "outer": 8,
+    "inner": 16,
+    "positive_sign": 82,
+    "negative_sign": 0,
+    "plus": 42804183040000,
+    "minus": 0,
+    "high_temperature_numerator": 2675261440000,
+    "high_temperature_denominator": 282429536481
+  },
+  {
+    "half_lengths": [
+      1,
+      1,
+      1
+    ],
+    "t": [
+      -2,
+      5
+    ],
+    "closed": 128,
+    "outer": 8,
+    "inner": 16,
+    "positive_sign": 82,
+    "negative_sign": 0,
+    "plus": 25697727404032464656,
+    "minus": 0,
+    "high_temperature_numerator": 1606107962752029041,
+    "high_temperature_denominator": 59604644775390625
+  },
+  {
+    "half_lengths": [
+      2,
+      1,
+      1
+    ],
+    "t": [
+      1,
+      3
+    ],
+    "closed": 8192,
+    "outer": 128,
+    "inner": 1024,
+    "positive_sign": 18158,
+    "negative_sign": 8652,
+    "plus": 3884571225363584837119639552,
+    "minus": 208290616714669897398878208,
+    "high_temperature_numerator": 3590117781883705995821056,
+    "high_temperature_denominator": 79766443076872509863361
+  }
+]

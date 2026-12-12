@@ -1,0 +1,3 @@
+'Bridge152.bill_read' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.shape_tv' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.joint_tv' depends on axioms: [propext, Quot.sound, Classical.choice]

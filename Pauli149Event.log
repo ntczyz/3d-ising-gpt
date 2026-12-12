@@ -1,0 +1,3 @@
+'Pauli149.flip_sum' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.event_lower' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.law_lower' depends on axioms: [propext, Quot.sound, Classical.choice]

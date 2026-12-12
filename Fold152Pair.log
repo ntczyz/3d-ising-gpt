@@ -1,0 +1,6 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Fold152Pair  exit=0
+'Fold152.diag_fkg' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold152.ising_diagonal' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold152.ising_pair' depends on axioms: [propext, Quot.sound, Classical.choice]

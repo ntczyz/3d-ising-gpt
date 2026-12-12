@@ -1,0 +1,735 @@
+{
+  "arithmetic": "fractions.Fraction",
+  "cases": [
+    {
+      "m": 2,
+      "E": [],
+      "n": 2,
+      "G": [
+        [
+          0,
+          1
+        ]
+      ],
+      "R": 0,
+      "q": "9/4",
+      "t": "65/97",
+      "z": "4/5",
+      "prefix_shape": [
+        4,
+        4
+      ],
+      "checks": [
+        "union",
+        "direct_prefix",
+        "word_weight",
+        "all_word_entries",
+        "word_suffix",
+        "matrix_triangle",
+        "scalar_triangle",
+        "triangle_suffix"
+      ],
+      "word_count_by_length": {},
+      "full_sha256": "dcb58e08ec2db04bd574ef322d0a8f26d37c0332a4aa5f796abe430bf68fd2a5"
+    },
+    {
+      "m": 2,
+      "E": [],
+      "n": 2,
+      "G": [
+        [
+          0,
+          1
+        ]
+      ],
+      "R": 0,
+      "q": "25/16",
+      "t": "369/881",
+      "z": "7/6",
+      "prefix_shape": [
+        4,
+        4
+      ],
+      "checks": [
+        "union",
+        "direct_prefix",
+        "word_weight",
+        "all_word_entries",
+        "word_suffix",
+        "matrix_triangle",
+        "scalar_triangle",
+        "triangle_suffix"
+      ],
+      "word_count_by_length": {},
+      "full_sha256": "dcb58e08ec2db04bd574ef322d0a8f26d37c0332a4aa5f796abe430bf68fd2a5"
+    },
+    {
+      "m": 2,
+      "E": [],
+      "n": 2,
+      "G": [
+        [
+          0,
+          1
+        ]
+      ],
+      "R": 1,
+      "q": "9/4",
+      "t": "65/97",
+      "z": "4/5",
+      "prefix_shape": [
+        4,
+        4
+      ],
+      "checks": [
+        "union",
+        "direct_prefix",
+        "word_weight",
+        "all_word_entries",
+        "word_suffix",
+        "matrix_triangle",
+        "scalar_triangle",
+        "triangle_suffix"
+      ],
+      "word_count_by_length": {
+        "1": 1
+      },
+      "full_sha256": "1a5d01f384695e082b0362e48fb8426e53508deffb909e891fde5a08beab4d86"
+    },
+    {
+      "m": 2,
+      "E": [],
+      "n": 2,
+      "G": [
+        [
+          0,
+          1
+        ]
+      ],
+      "R": 1,
+      "q": "25/16",
+      "t": "369/881",
+      "z": "7/6",
+      "prefix_shape": [
+        4,
+        4
+      ],
+      "checks": [
+        "union",
+        "direct_prefix",
+        "word_weight",
+        "all_word_entries",
+        "word_suffix",
+        "matrix_triangle",
+        "scalar_triangle",
+        "triangle_suffix"
+      ],
+      "word_count_by_length": {
+        "1": 1
+      },
+      "full_sha256": "e1913f6b48ae9a740aa8931af7ecf975fc932449cb94346242032f78c7cada01"
+    },
+    {
+      "m": 2,
+      "E": [],
+      "n": 2,
+      "G": [
+        [
+          0,
+          1
+        ]
+      ],
+      "R": 2,
+      "q": "9/4",
+      "t": "65/97",
+      "z": "4/5",
+      "prefix_shape": [
+        4,
+        4
+      ],
+      "checks": [
+        "union",
+        "direct_prefix",
+        "word_weight",
+        "all_word_entries",
+        "word_suffix",
+        "matrix_triangle",
+        "scalar_triangle",
+        "triangle_suffix"
+      ],
+      "word_count_by_length": {
+        "1": 1,
+        "2": 3,
+        "3": 4,
+        "4": 4
+      },
+      "full_sha256": "1cbd9b89ad992edf97ee0cc2f30980c37245f9fa02bce7c9f803b9954621ff67"
+    },
+    {
+      "m": 2,
+      "E": [],
+      "n": 2,
+      "G": [
+        [
+          0,
+          1
+        ]
+      ],
+      "R": 2,
+      "q": "25/16",
+      "t": "369/881",
+      "z": "7/6",
+      "prefix_shape": [
+        4,
+        4
+      ],
+      "checks": [
+        "union",
+        "direct_prefix",
+        "word_weight",
+        "all_word_entries",
+        "word_suffix",
+        "matrix_triangle",
+        "scalar_triangle",
+        "triangle_suffix"
+      ],
+      "word_count_by_length": {
+        "1": 1,
+        "2": 3,
+        "3": 4,
+        "4": 4
+      },
+      "full_sha256": "8cf60a02afde90b549a86dcdfc8740cd88511a4df53b91b2ed21e1a012d13f5a"
+    },
+    {
+      "m": 2,
+      "E": [],
+      "n": 2,
+      "G": [
+        [
+          0,
+          1
+        ]
+      ],
+      "R": 3,
+      "q": "9/4",
+      "t": "65/97",
+      "z": "4/5",
+      "prefix_shape": [
+        4,
+        4
+      ],
+      "checks": [
+        "union",
+        "direct_prefix",
+        "word_weight",
+        "all_word_entries",
+        "word_suffix",
+        "matrix_triangle",
+        "scalar_triangle",
+        "triangle_suffix"
+      ],
+      "word_count_by_length": {
+        "1": 1,
+        "2": 3,
+        "3": 9,
+        "4": 18,
+        "5": 40,
+        "6": 72,
+        "7": 96,
+        "8": 96,
+        "9": 64
+      },
+      "full_sha256": "4d79ba8bd143f28a0cd4e1343f12dee2b31d49a7621c48faf17527abb7a4fc6e"
+    },
+    {
+      "m": 2,
+      "E": [],
+      "n": 2,
+      "G": [
+        [
+          0,
+          1
+        ]
+      ],
+      "R": 3,
+      "q": "25/16",
+      "t": "369/881",
+      "z": "7/6",
+      "prefix_shape": [
+        4,
+        4
+      ],
+      "checks": [
+        "union",
+        "direct_prefix",
+        "word_weight",
+        "all_word_entries",
+        "word_suffix",
+        "matrix_triangle",
+        "scalar_triangle",
+        "triangle_suffix"
+      ],
+      "word_count_by_length": {
+        "1": 1,
+        "2": 3,
+        "3": 9,
+        "4": 18,
+        "5": 40,
+        "6": 72,
+        "7": 96,
+        "8": 96,
+        "9": 64
+      },
+      "full_sha256": "e9c6b20d07a90c1a7f8fe5e21d71d72dbdd00c45be949279ea6f9d76a28b5a62"
+    },
+    {
+      "m": 2,
+      "E": [
+        [
+          0,
+          1
+        ]
+      ],
+      "n": 2,
+      "G": [
+        [
+          0,
+          1
+        ]
+      ],
+      "R": 0,
+      "q": "9/4",
+      "t": "65/97",
+      "z": "4/5",
+      "prefix_shape": [
+        4,
+        4
+      ],
+      "checks": [
+        "union",
+        "direct_prefix",
+        "word_weight",
+        "all_word_entries",
+        "word_suffix"
+      ],
+      "word_count_by_length": {},
+      "full_sha256": "dcb58e08ec2db04bd574ef322d0a8f26d37c0332a4aa5f796abe430bf68fd2a5"
+    },
+    {
+      "m": 2,
+      "E": [
+        [
+          0,
+          1
+        ]
+      ],
+      "n": 2,
+      "G": [
+        [
+          0,
+          1
+        ]
+      ],
+      "R": 0,
+      "q": "25/16",
+      "t": "369/881",
+      "z": "7/6",
+      "prefix_shape": [
+        4,
+        4
+      ],
+      "checks": [
+        "union",
+        "direct_prefix",
+        "word_weight",
+        "all_word_entries",
+        "word_suffix"
+      ],
+      "word_count_by_length": {},
+      "full_sha256": "dcb58e08ec2db04bd574ef322d0a8f26d37c0332a4aa5f796abe430bf68fd2a5"
+    },
+    {
+      "m": 2,
+      "E": [
+        [
+          0,
+          1
+        ]
+      ],
+      "n": 2,
+      "G": [
+        [
+          0,
+          1
+        ]
+      ],
+      "R": 1,
+      "q": "9/4",
+      "t": "65/97",
+      "z": "4/5",
+      "prefix_shape": [
+        4,
+        4
+      ],
+      "checks": [
+        "union",
+        "direct_prefix",
+        "word_weight",
+        "all_word_entries",
+        "word_suffix"
+      ],
+      "word_count_by_length": {
+        "1": 1
+      },
+      "full_sha256": "f54b4119816c7580e06b69fe86eb9ceeb02cb44b174d64fe92bc1545fb53a23d"
+    },
+    {
+      "m": 2,
+      "E": [
+        [
+          0,
+          1
+        ]
+      ],
+      "n": 2,
+      "G": [
+        [
+          0,
+          1
+        ]
+      ],
+      "R": 1,
+      "q": "25/16",
+      "t": "369/881",
+      "z": "7/6",
+      "prefix_shape": [
+        4,
+        4
+      ],
+      "checks": [
+        "union",
+        "direct_prefix",
+        "word_weight",
+        "all_word_entries",
+        "word_suffix"
+      ],
+      "word_count_by_length": {
+        "1": 1
+      },
+      "full_sha256": "559faae708e6e023bdb0e8c1280cbbede68bd8bfe8ed14b3e1e8e132dff7bf2c"
+    },
+    {
+      "m": 2,
+      "E": [
+        [
+          0,
+          1
+        ]
+      ],
+      "n": 2,
+      "G": [
+        [
+          0,
+          1
+        ]
+      ],
+      "R": 2,
+      "q": "9/4",
+      "t": "65/97",
+      "z": "4/5",
+      "prefix_shape": [
+        4,
+        4
+      ],
+      "checks": [
+        "union",
+        "direct_prefix",
+        "word_weight",
+        "all_word_entries",
+        "word_suffix"
+      ],
+      "word_count_by_length": {
+        "1": 1,
+        "2": 3,
+        "3": 4,
+        "4": 4
+      },
+      "full_sha256": "e59e31989f00322e87cb55ba6110653874ead6d396eab4e465c47675ba616125"
+    },
+    {
+      "m": 2,
+      "E": [
+        [
+          0,
+          1
+        ]
+      ],
+      "n": 2,
+      "G": [
+        [
+          0,
+          1
+        ]
+      ],
+      "R": 2,
+      "q": "25/16",
+      "t": "369/881",
+      "z": "7/6",
+      "prefix_shape": [
+        4,
+        4
+      ],
+      "checks": [
+        "union",
+        "direct_prefix",
+        "word_weight",
+        "all_word_entries",
+        "word_suffix"
+      ],
+      "word_count_by_length": {
+        "1": 1,
+        "2": 3,
+        "3": 4,
+        "4": 4
+      },
+      "full_sha256": "bfcb23fac87ffe08c64fdcd79d8efaecf13c2fb6fb337b63c52b3fa58f231336"
+    },
+    {
+      "m": 2,
+      "E": [
+        [
+          0,
+          1
+        ]
+      ],
+      "n": 2,
+      "G": [
+        [
+          0,
+          1
+        ]
+      ],
+      "R": 3,
+      "q": "9/4",
+      "t": "65/97",
+      "z": "4/5",
+      "prefix_shape": [
+        4,
+        4
+      ],
+      "checks": [
+        "union",
+        "direct_prefix",
+        "word_weight",
+        "all_word_entries",
+        "word_suffix"
+      ],
+      "word_count_by_length": {
+        "1": 1,
+        "2": 3,
+        "3": 9,
+        "4": 18,
+        "5": 40,
+        "6": 72,
+        "7": 96,
+        "8": 96,
+        "9": 64
+      },
+      "full_sha256": "e567476923d111b04f4f5796fff862b1f037eb12a664f8cddb77d35f70b29fe0"
+    },
+    {
+      "m": 2,
+      "E": [
+        [
+          0,
+          1
+        ]
+      ],
+      "n": 2,
+      "G": [
+        [
+          0,
+          1
+        ]
+      ],
+      "R": 3,
+      "q": "25/16",
+      "t": "369/881",
+      "z": "7/6",
+      "prefix_shape": [
+        4,
+        4
+      ],
+      "checks": [
+        "union",
+        "direct_prefix",
+        "word_weight",
+        "all_word_entries",
+        "word_suffix"
+      ],
+      "word_count_by_length": {
+        "1": 1,
+        "2": 3,
+        "3": 9,
+        "4": 18,
+        "5": 40,
+        "6": 72,
+        "7": 96,
+        "8": 96,
+        "9": 64
+      },
+      "full_sha256": "d1eea95f9a253fe3fd88c3a482949e6b4a3093e06ab668b2dfbec7ecf2f3c77e"
+    },
+    {
+      "m": 0,
+      "E": [],
+      "n": 2,
+      "G": [
+        [
+          0,
+          1
+        ]
+      ],
+      "R": 2,
+      "q": "9/4",
+      "t": "65/97",
+      "z": "5/6",
+      "prefix_shape": [
+        4,
+        4
+      ],
+      "checks": [
+        "union",
+        "direct_prefix",
+        "word_weight",
+        "all_word_entries",
+        "word_suffix",
+        "matrix_triangle",
+        "scalar_triangle",
+        "triangle_suffix"
+      ],
+      "word_count_by_length": {
+        "1": 1
+      },
+      "full_sha256": "625f9053e4fb4f42c272afd20e07d6e7d887f471ff7de3d2dfac93d75b28f0ab"
+    },
+    {
+      "m": 2,
+      "E": [],
+      "n": 0,
+      "G": [],
+      "R": 2,
+      "q": "9/4",
+      "t": "65/97",
+      "z": "4/7",
+      "prefix_shape": [
+        1,
+        1
+      ],
+      "checks": [
+        "union",
+        "direct_prefix",
+        "word_weight",
+        "all_word_entries",
+        "word_suffix",
+        "matrix_triangle",
+        "scalar_triangle",
+        "triangle_suffix"
+      ],
+      "word_count_by_length": {
+        "1": 1,
+        "2": 3,
+        "3": 4,
+        "4": 4
+      },
+      "full_sha256": "ff223b85d488bba0975269fd3b6c8ffa86dfb9a994ee40b7fa30800b4b51b532"
+    },
+    {
+      "m": 3,
+      "E": [],
+      "n": 2,
+      "G": [
+        [
+          0,
+          1
+        ]
+      ],
+      "R": 2,
+      "q": "16/9",
+      "t": "175/337",
+      "z": "6/5",
+      "prefix_shape": [
+        4,
+        4
+      ],
+      "checks": [
+        "union",
+        "direct_prefix",
+        "matrix_triangle",
+        "scalar_triangle",
+        "triangle_suffix"
+      ],
+      "word_count_by_length": null,
+      "full_sha256": "f90499e5bb28bc11d0d14bfdcee03e1d141202a83706db824986840602450deb"
+    },
+    {
+      "m": 4,
+      "E": [],
+      "n": 2,
+      "G": [
+        [
+          0,
+          1
+        ]
+      ],
+      "R": 2,
+      "q": "9/4",
+      "t": "65/97",
+      "z": "5/7",
+      "prefix_shape": [
+        4,
+        4
+      ],
+      "checks": [
+        "union",
+        "direct_prefix",
+        "matrix_triangle",
+        "scalar_triangle",
+        "triangle_suffix"
+      ],
+      "word_count_by_length": null,
+      "full_sha256": "4095874e92220bcdeb78953e6d26324f3bee3bdbc44caf72891496d234418f28"
+    },
+    {
+      "m": 3,
+      "E": [],
+      "n": 2,
+      "G": [
+        [
+          0,
+          1
+        ]
+      ],
+      "R": 3,
+      "q": "25/16",
+      "t": "369/881",
+      "z": "2/3",
+      "prefix_shape": [
+        4,
+        4
+      ],
+      "checks": [
+        "union",
+        "direct_prefix",
+        "matrix_triangle",
+        "scalar_triangle",
+        "triangle_suffix"
+      ],
+      "word_count_by_length": null,
+      "full_sha256": "890f9e470fed4054d35a4e963481ca11cfcc75f4f3d586431ac2ada9d368017a"
+    }
+  ],
+  "case_count": 21,
+  "passed_checks": 135
+}

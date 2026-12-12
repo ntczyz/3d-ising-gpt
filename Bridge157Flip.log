@@ -1,0 +1,3 @@
+'Bridge157.wire_neg' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge157.square_neg' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge157.dressed_neg' depends on axioms: [propext, Quot.sound, Classical.choice]

@@ -1,0 +1,5 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Words160Components.lean exit=0
+'Words160.canonical' depends on axioms: [propext, Quot.sound]
+'Words160.canonical_sum' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words160.strictly_smaller' depends on axioms: [propext, Quot.sound, Classical.choice]

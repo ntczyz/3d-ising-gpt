@@ -1,0 +1,3 @@
+'Bridge156.site_decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge156.all_score' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge156.read_points' depends on axioms: [propext, Quot.sound, Classical.choice]

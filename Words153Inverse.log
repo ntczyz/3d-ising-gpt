@@ -1,0 +1,6 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Words153Inverse.lean exit=0
+'Words153.inverse_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Words153.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Words153.inverse_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Words153.scalar_pair' depends on axioms: [propext, Classical.choice, Quot.sound]

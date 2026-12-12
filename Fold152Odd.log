@@ -1,0 +1,7 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Fold152Odd  exit=0
+'Fold152.Good.single' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold152.Good.pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold152.Good.block' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold152.Good.odd' depends on axioms: [propext, Quot.sound, Classical.choice]

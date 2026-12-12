@@ -1,0 +1,6 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Channel154Kernel.lean exit=0
+'Channel154.Mixed.squared' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Channel154.Mixed.action_nonzero' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Channel154.Mixed.nonempty' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Channel154.Mixed.support' depends on axioms: [propext, Quot.sound, Classical.choice]

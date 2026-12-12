@@ -1,0 +1,104 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Gate165Sign.lean exit=0
+'Gate165.sign_turn' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.transport' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Cross.lean exit=0
+'Gate165.offsite' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.double' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Ends.lean exit=0
+'Gate165.left_end' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.right_end' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.ends' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Stable.lean exit=0
+'Gate165.mixed' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.preserve' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.ground' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Wick.lean exit=0
+'Gate165.wick' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Plain.lean exit=0
+'Gate165.free_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.bond_balanced' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Cube.lean exit=0
+'Gate165.cut_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate165.extended' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate165.physical_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate165.two_sectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Gate165Walsh.lean exit=0
+'Gate165.walsh_bond' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.inverse' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Network.lean exit=0
+'Gate165.project' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.network' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Path172.lean exit=0
+'Path172.even_boundary' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Perron172.lean exit=0
+'Perron172.extremal' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Perron172.support' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Modes171Walsh.lean exit=0
+'Modes171.eigen' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Modes171.transformed' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Modes171.mix' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Modes171Layer.lean exit=0
+'Modes171.full' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Modes171.propagation' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Modes171.restricted' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Physical.lean exit=0
+'Gate165.physical_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate165.cube_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate165.response' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Modes171Face.lean exit=0
+'Modes171.resolve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Modes171.local_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Modes171.fourier_edge' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Modes171Dual.lean exit=0
+'Modes171.project' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Modes171.dual' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Perron172Project.lean exit=0
+'Perron172.restriction' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Perron172.preserved' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Perron172.required' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Perron172Horizontal.lean exit=0
+'Perron172.characters' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Perron172.all_nn' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Perron172.strict_even' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Perron172Transform.lean exit=0
+'Perron172.parseval' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Perron172.conjugate' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Perron172.eigen_transform' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Perron172.top_transform' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Ray172.lean exit=0
+'Ray172.identity' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ray172.nonneg' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ray172.eq_zero_iff' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Perron172Full.lean exit=0
+'Perron172.ray_top' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Perron172.odd_zero' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Perron172.front' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Perron172.restricted_main' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Perron172Delete.lean exit=0
+'Perron172.reflected' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Perron172.delete' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Perron172.physical' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Perron172.cannot_omit' depends on axioms: [propext, Quot.sound, Classical.choice]

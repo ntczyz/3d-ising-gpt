@@ -1,0 +1,7 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Channel154Residue.lean exit=0
+'Channel154.residue_step' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Channel154.expansion' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Channel154.persistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Channel154.fails' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Channel154.no_rule' depends on axioms: [propext, Quot.sound, Classical.choice]

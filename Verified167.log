@@ -1,0 +1,230 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Gate165Sign.lean exit=0
+'Gate165.sign_turn' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.transport' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Cross.lean exit=0
+'Gate165.offsite' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.double' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Ends.lean exit=0
+'Gate165.left_end' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.right_end' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.ends' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Stable.lean exit=0
+'Gate165.mixed' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.preserve' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.ground' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Wick.lean exit=0
+'Gate165.wick' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Plain.lean exit=0
+'Gate165.free_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.bond_balanced' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Cube.lean exit=0
+'Gate165.cut_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate165.extended' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate165.physical_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate165.two_sectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Gate165Walsh.lean exit=0
+'Gate165.walsh_bond' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.inverse' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Network.lean exit=0
+'Gate165.project' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.network' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Vacuum166.lean exit=0
+'Vacuum166.coeff_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vacuum166.nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Vacuum166Modes.lean exit=0
+'Vacuum166.on_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vacuum166.across' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Vacuum166Average.lean exit=0
+'Vacuum166.along' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vacuum166.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Vacuum166Rep.lean exit=0
+
+Gate166Bijection.lean exit=0
+'Grid166.code_bij' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Physical.lean exit=0
+'Gate165.physical_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate165.cube_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate165.response' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Gate165Grid.lean exit=0
+'Grid165.adjacent' depends on axioms: [Quot.sound]
+'Grid165.origins' depends on axioms: [Quot.sound, propext, Classical.choice]
+
+Gate165Cover.lean exit=0
+'Grid165.local_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid165.coverage' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Torus.lean exit=0
+'Grid165.partition' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Grid165.axis_independent' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Grid165.real_grid' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Frame.lean exit=0
+'Grid165.bij' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Grid165.frame' depends on axioms: [Quot.sound, Classical.choice, propext]
+
+Gate165Interface.lean exit=0
+'Grid165.same_side' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Grid165.glue' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Shared.lean exit=0
+'Grid165.shared' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate166Adaptive.lean exit=0
+'Grid166.local_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid166.adaptive' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate166Filter.lean exit=0
+'Grid166.fiber_sum' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Grid166.eliminate' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Grid166.coset' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate166Palette.lean exit=0
+'Grid166.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid166.split_terms' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Grid166.project_terms' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate166Orbit.lean exit=0
+'Grid166.integrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid166.compressed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid166.local_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Gate166Gluing.lean exit=0
+'Grid166.sector' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Grid166.partition' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Grid166.collect' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Grid166.original' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Vacuum166Rows.lean exit=0
+'Vacuum166.rowX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vacuum166.rowY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vacuum166.rowZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Vacuum166Coeff.lean exit=0
+'Vacuum166.eval_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vacuum166.triple_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vacuum166.triple_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Vacuum166Reduce.lean exit=0
+'Vacuum166.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Gate166Closed.lean exit=0
+'Grid166.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid166.local_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid166.local_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid166.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid166.closed_sector' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate167Test.lean exit=0
+'Grid167.sum_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid167.lift_average' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate167Lift.lean exit=0
+'Grid167.match_count' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Grid167.can_lift' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Grid167.shared_lift' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate167Self.lean exit=0
+'Grid167.orth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid167.read_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid167.character' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Gate167Word.lean exit=0
+'Grid167.allowed' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Grid167.reindex' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Grid167.right_inverse' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Grid167.unit_phase' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Hyper167.lean exit=0
+'Hyper167.axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hyper167.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hyper167.from_amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hyper167.local_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Hyper167Grid.lean exit=0
+'Hyper167.scale_kept' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Hyper167.scale_reduced' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Hyper167.summed' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Hyper167.original' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate167Both.lean exit=0
+'Grid167.tag_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid167.row' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Grid167.reassembled' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Grid167.ising' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate167Response.lean exit=0
+'Grid167.boltz_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid167.response_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid167.response_layer' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Grid167.dual_sum' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate167Column.lean exit=0
+'Grid167.column' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Grid167.positive' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Grid167.real_box' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Hyper167Gram.lean exit=0
+'Hyper167.orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hyper167.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hyper167.extracted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hyper167.signed_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Hyper167Rank.lean exit=0
+'Hyper167.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hyper167.minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hyper167.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Local167Scan.lean exit=0
+'Local167.origin' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Local167.terminal' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Local167.cyclic' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Local167.causal' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Local167.adjoint' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Local167Coords.lean exit=0
+'Local167.diag_D' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Local167.diag_P' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Local167.dom_inj' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Local167.cod_inj' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Local167Dual.lean exit=0
+'Local167.terminal_adj' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Local167.one_scan' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Local167.telescoping' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Local167Mode.lean exit=0
+'Local167.test_exact' does not depend on any axioms
+'Local167.section_on_image' does not depend on any axioms
+
+Phase167Patch.lean exit=0
+'Phase167.tag_stripe' depends on axioms: [Quot.sound, Classical.choice, propext]
+'Phase167.tag_plate' depends on axioms: [Quot.sound, Classical.choice, propext]
+'Phase167.phaseA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Phase167.phaseB' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Transport165Flux.lean exit=0
+'Transport165.flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport165.orthogonal' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Transport165.transform' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Transport165.reconstruct' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Transport165.every_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Transport165.minimal' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Phase167Rank.lean exit=0
+'Phase167.weighted' depends on axioms: [propext, Quot.sound, Classical.choice]

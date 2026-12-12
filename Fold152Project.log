@@ -1,0 +1,6 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Fold152Project  exit=0
+'Fold152.Split.gap' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold152.Split.plus' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold152.Split.minus' depends on axioms: [propext, Quot.sound, Classical.choice]

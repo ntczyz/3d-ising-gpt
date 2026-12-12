@@ -1,0 +1,308 @@
+{
+  "interfaces": [
+    {
+      "size": [
+        4,
+        4
+      ],
+      "blocks": 4,
+      "rank": 7,
+      "bits_per_fiber": 9,
+      "distinct_pairs": 128,
+      "fiber_size": 512
+    },
+    {
+      "size": [
+        4,
+        6
+      ],
+      "blocks": 6,
+      "rank": 11,
+      "bits_per_fiber": 13
+    },
+    {
+      "size": [
+        6,
+        8
+      ],
+      "blocks": 12,
+      "rank": 23,
+      "bits_per_fiber": 25
+    },
+    {
+      "size": [
+        8,
+        8
+      ],
+      "blocks": 16,
+      "rank": 31,
+      "bits_per_fiber": 33
+    }
+  ],
+  "geometry": [
+    {
+      "cross_section": [
+        4,
+        4
+      ],
+      "layers": 2,
+      "periodic": false,
+      "fix_vertical_total": false,
+      "vertices": 48,
+      "cubes": 8,
+      "cycle_dimension": 49,
+      "p_rank": 0,
+      "pc_rank": 8,
+      "polar_rank": 0,
+      "tree_plaquettes": 0,
+      "disjoint_target_pairs": 0,
+      "frequencies": 256,
+      "raw_spectrum": {
+        "0": 255,
+        "256": 1
+      }
+    },
+    {
+      "cross_section": [
+        4,
+        4
+      ],
+      "layers": 3,
+      "periodic": false,
+      "fix_vertical_total": false,
+      "vertices": 64,
+      "cubes": 12,
+      "cycle_dimension": 81,
+      "p_rank": 3,
+      "pc_rank": 15,
+      "polar_rank": 6,
+      "tree_plaquettes": 3,
+      "disjoint_target_pairs": 2,
+      "frequencies": 32768,
+      "raw_spectrum": {
+        "-4096": 28,
+        "0": 32704,
+        "4096": 36
+      }
+    },
+    {
+      "cross_section": [
+        4,
+        4
+      ],
+      "layers": 4,
+      "periodic": false,
+      "fix_vertical_total": false,
+      "vertices": 80,
+      "cubes": 16,
+      "cycle_dimension": 113,
+      "p_rank": 6,
+      "pc_rank": 22,
+      "polar_rank": 12,
+      "tree_plaquettes": 6,
+      "disjoint_target_pairs": 4
+    },
+    {
+      "cross_section": [
+        4,
+        4
+      ],
+      "layers": 5,
+      "periodic": false,
+      "fix_vertical_total": false,
+      "vertices": 96,
+      "cubes": 20,
+      "cycle_dimension": 145,
+      "p_rank": 9,
+      "pc_rank": 29,
+      "polar_rank": 18,
+      "tree_plaquettes": 9,
+      "disjoint_target_pairs": 6
+    },
+    {
+      "cross_section": [
+        4,
+        4
+      ],
+      "layers": 6,
+      "periodic": false,
+      "fix_vertical_total": false,
+      "vertices": 112,
+      "cubes": 24,
+      "cycle_dimension": 177,
+      "p_rank": 12,
+      "pc_rank": 36,
+      "polar_rank": 24,
+      "tree_plaquettes": 12,
+      "disjoint_target_pairs": 8
+    },
+    {
+      "cross_section": [
+        4,
+        4
+      ],
+      "layers": 4,
+      "periodic": true,
+      "fix_vertical_total": false,
+      "vertices": 64,
+      "cubes": 16,
+      "cycle_dimension": 129,
+      "p_rank": 13,
+      "pc_rank": 29,
+      "polar_rank": 26,
+      "tree_plaquettes": 12,
+      "disjoint_target_pairs": 8
+    },
+    {
+      "cross_section": [
+        4,
+        4
+      ],
+      "layers": 4,
+      "periodic": true,
+      "fix_vertical_total": true,
+      "vertices": 64,
+      "cubes": 16,
+      "cycle_dimension": 128,
+      "p_rank": 12,
+      "pc_rank": 28,
+      "polar_rank": 24,
+      "tree_plaquettes": 12,
+      "disjoint_target_pairs": 8
+    },
+    {
+      "cross_section": [
+        4,
+        6
+      ],
+      "layers": 6,
+      "periodic": true,
+      "fix_vertical_total": false,
+      "vertices": 144,
+      "cubes": 36,
+      "cycle_dimension": 289,
+      "p_rank": 31,
+      "pc_rank": 67,
+      "polar_rank": 62,
+      "tree_plaquettes": 30,
+      "disjoint_target_pairs": 18
+    },
+    {
+      "cross_section": [
+        4,
+        6
+      ],
+      "layers": 6,
+      "periodic": true,
+      "fix_vertical_total": true,
+      "vertices": 144,
+      "cubes": 36,
+      "cycle_dimension": 288,
+      "p_rank": 30,
+      "pc_rank": 66,
+      "polar_rank": 60,
+      "tree_plaquettes": 30,
+      "disjoint_target_pairs": 18
+    },
+    {
+      "cross_section": [
+        8,
+        8
+      ],
+      "layers": 4,
+      "periodic": true,
+      "fix_vertical_total": false,
+      "vertices": 256,
+      "cubes": 64,
+      "cycle_dimension": 513,
+      "p_rank": 61,
+      "pc_rank": 125,
+      "polar_rank": 122,
+      "tree_plaquettes": 60,
+      "disjoint_target_pairs": 32
+    },
+    {
+      "cross_section": [
+        8,
+        8
+      ],
+      "layers": 4,
+      "periodic": true,
+      "fix_vertical_total": true,
+      "vertices": 256,
+      "cubes": 64,
+      "cycle_dimension": 512,
+      "p_rank": 60,
+      "pc_rank": 124,
+      "polar_rank": 120,
+      "tree_plaquettes": 60,
+      "disjoint_target_pairs": 32
+    }
+  ],
+  "contraction": {
+    "t": "1/2",
+    "shape": [
+      4,
+      4,
+      3
+    ],
+    "denominator": "2^144",
+    "internal_pairs": 2097152,
+    "physical": 308281888470838733247591000172309214832801873920000,
+    "fixed_even": 44182131086204484981494092614704573297459200000000,
+    "absolute": 49285316409349178886073853075689119632588800000000,
+    "absolute_ratio": 0.15987094361533086,
+    "best_loss_bound": 0.7875828714613462,
+    "all_phase_bound": "23512801/24137569",
+    "parts": [
+      {
+        "flags": 0,
+        "physical": 40858251377983170389576467766594776760320000000000,
+        "fixed_even": 40858251377983170389576467766594776760320000000000,
+        "absolute": 40858251377983170389576467766594776760320000000000
+      },
+      {
+        "flags": 3,
+        "physical": 38518341934683833491001630413359263248285696000000,
+        "fixed_even": 560005574715865337498247170337976457625600000000,
+        "absolute": 1398228784606065424164631948296067114598400000000
+      },
+      {
+        "flags": 5,
+        "physical": 38518341934683833491001630413359263248285696000000,
+        "fixed_even": 546819672142453868559430552979409626726400000000,
+        "absolute": 1398228784606065424164631948296067114598400000000
+      },
+      {
+        "flags": 6,
+        "physical": 38513638167905256572849475696069133994033152000000,
+        "fixed_even": 547495944104189520994506694452373251686400000000,
+        "absolute": 1391337233487292009282992835595273974579200000000
+      },
+      {
+        "flags": 9,
+        "physical": 38513638167905256572849475696069133994033152000000,
+        "fixed_even": 547495944104189520994506694452373251686400000000,
+        "absolute": 1391337233487292009282992835595273974579200000000
+      },
+      {
+        "flags": 10,
+        "physical": 38518341934683833491001630413359263248285696000000,
+        "fixed_even": 546819672142453868559430552979409626726400000000,
+        "absolute": 1398228784606065424164631948296067114598400000000
+      },
+      {
+        "flags": 12,
+        "physical": 38518341934683833491001630413359263248285696000000,
+        "fixed_even": 560005574715865337498247170337976457625600000000,
+        "absolute": 1398228784606065424164631948296067114598400000000
+      },
+      {
+        "flags": 15,
+        "physical": 36322993018309715748309059360139117091272785920000,
+        "fixed_even": 15237326296297137813256012570277865062400000000,
+        "absolute": 51475425967162781272871844719526464716800000000
+      }
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+'Bridge151.Square.core_iff' depends on axioms: [propext, Quot.sound]
+'Bridge151.Square.core_card' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge151.Square.boundary_count' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge151.Square.all_centers' depends on axioms: [propext, Quot.sound, Classical.choice]

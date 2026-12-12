@@ -1,0 +1,2 @@
+'Bridge158.encoded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge158.count' depends on axioms: [propext, Classical.choice, Quot.sound]

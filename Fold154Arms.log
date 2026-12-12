@@ -1,0 +1,6 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Fold154Arms  exit=0
+'Fold154.two_arms' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold154.pair_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold154.slab' depends on axioms: [propext, Classical.choice, Quot.sound]

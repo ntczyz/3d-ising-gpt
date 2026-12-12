@@ -1,0 +1,1 @@
+'Bridge155.strip_cons' depends on axioms: [propext, Classical.choice, Quot.sound]

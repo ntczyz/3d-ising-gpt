@@ -1,0 +1,3 @@
+'Bridge151.Square.adjacent' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge151.Square.four' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge151.Square.local_square' depends on axioms: [propext, Classical.choice, Quot.sound]

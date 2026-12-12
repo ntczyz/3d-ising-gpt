@@ -1,0 +1,6 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Channel154Mixed.lean exit=0
+'Channel154.Mixed.readout' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Channel154.Mixed.necessary' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Channel154.Mixed.target' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Channel154.Mixed.all_targets' depends on axioms: [propext, Quot.sound, Classical.choice]

@@ -1,0 +1,5 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Fold151Rank  exit=0
+'Fold151Rank.rank_positive' depends on axioms: [Classical.choice, propext, Quot.sound]
+'Fold151Rank.rank_upper' depends on axioms: [propext, Classical.choice, Quot.sound]

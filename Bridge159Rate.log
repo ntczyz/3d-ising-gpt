@@ -1,0 +1,2 @@
+'Bridge159.slope_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge159.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]

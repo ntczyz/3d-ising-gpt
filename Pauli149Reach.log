@@ -1,0 +1,5 @@
+'Pauli149.grouped' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.gate_allowed' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.gate_back' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.decompose' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.reach_iff' depends on axioms: [propext, Quot.sound, Classical.choice]

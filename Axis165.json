@@ -1,0 +1,210 @@
+{
+  "port_orders": {
+    "x": [
+      0,
+      3,
+      4,
+      7,
+      6,
+      5,
+      2,
+      1
+    ],
+    "y": [
+      0,
+      7,
+      6,
+      1,
+      2,
+      5,
+      4,
+      3
+    ],
+    "z": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "tests": [
+    {
+      "side": [
+        4,
+        4,
+        4
+      ],
+      "cubes": 16,
+      "fixed_rank": [
+        13,
+        13,
+        13
+      ],
+      "mixed_rank_histogram": {
+        "13": 6
+      },
+      "tube_axis": "x",
+      "tubes": 4,
+      "points_per_tube": 16,
+      "optimum_rank": 13,
+      "saved_flags": 0
+    },
+    {
+      "side": [
+        4,
+        6,
+        4
+      ],
+      "cubes": 24,
+      "fixed_rank": [
+        21,
+        19,
+        21
+      ],
+      "mixed_rank_histogram": {
+        "19": 4,
+        "21": 2
+      },
+      "tube_axis": "x",
+      "tubes": 6,
+      "points_per_tube": 16,
+      "optimum_rank": 19,
+      "saved_flags": 0
+    },
+    {
+      "side": [
+        6,
+        6,
+        4
+      ],
+      "cubes": 36,
+      "fixed_rank": [
+        31,
+        31,
+        33
+      ],
+      "mixed_rank_histogram": {
+        "28": 2,
+        "31": 4
+      },
+      "tube_axis": "z",
+      "tubes": 9,
+      "points_per_tube": 16,
+      "optimum_rank": 28,
+      "saved_flags": 3
+    },
+    {
+      "side": [
+        6,
+        6,
+        6
+      ],
+      "cubes": 54,
+      "fixed_rank": [
+        49,
+        49,
+        49
+      ],
+      "mixed_rank_histogram": {
+        "46": 6
+      },
+      "tube_axis": "x",
+      "tubes": 9,
+      "points_per_tube": 24,
+      "optimum_rank": 46,
+      "saved_flags": 3
+    },
+    {
+      "side": [
+        6,
+        8,
+        4
+      ],
+      "cubes": 48,
+      "fixed_rank": [
+        43,
+        41,
+        45
+      ],
+      "mixed_rank_histogram": {
+        "37": 2,
+        "41": 2,
+        "43": 2
+      },
+      "tube_axis": "z",
+      "tubes": 12,
+      "points_per_tube": 16,
+      "optimum_rank": 37,
+      "saved_flags": 4
+    },
+    {
+      "side": [
+        8,
+        8,
+        8
+      ],
+      "cubes": 128,
+      "fixed_rank": [
+        121,
+        121,
+        121
+      ],
+      "mixed_rank_histogram": {
+        "113": 6
+      },
+      "tube_axis": "x",
+      "tubes": 16,
+      "points_per_tube": 32,
+      "optimum_rank": 113,
+      "saved_flags": 8
+    },
+    {
+      "side": [
+        10,
+        10,
+        10
+      ],
+      "cubes": 250,
+      "fixed_rank": [
+        241,
+        241,
+        241
+      ],
+      "mixed_rank_histogram": {
+        "226": 6
+      },
+      "tube_axis": "x",
+      "tubes": 25,
+      "points_per_tube": 40,
+      "optimum_rank": 226,
+      "saved_flags": 15
+    },
+    {
+      "side": [
+        8,
+        12,
+        6
+      ],
+      "cubes": 144,
+      "fixed_rank": [
+        137,
+        133,
+        139
+      ],
+      "mixed_rank_histogram": {
+        "121": 2,
+        "127": 2,
+        "133": 2
+      },
+      "tube_axis": "z",
+      "tubes": 24,
+      "points_per_tube": 24,
+      "optimum_rank": 121,
+      "saved_flags": 12
+    }
+  ]
+}

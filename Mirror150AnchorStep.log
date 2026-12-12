@@ -1,0 +1,3 @@
+'Mirror150.Anchor.Bias.reduce' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror150.Anchor.Bias.eigen' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror150.Anchor.Bias.hit' depends on axioms: [propext, Quot.sound, Classical.choice]

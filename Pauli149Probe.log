@@ -1,0 +1,4 @@
+'Pauli149.sector_transpose' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.sector_flip' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.probe_parity' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.probe_skew' depends on axioms: [propext, Quot.sound, Classical.choice]

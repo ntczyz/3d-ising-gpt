@@ -1,0 +1,3 @@
+'Bridge154.cost_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge154.seek_back' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge154.narrow_back' depends on axioms: [propext, Quot.sound, Classical.choice]

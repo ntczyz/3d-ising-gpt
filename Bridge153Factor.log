@@ -1,0 +1,4 @@
+'Bridge153.factor_readout' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge153.isolated_factor' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge153.compressed_eigen' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge153.iterate_eigen' depends on axioms: [propext, Quot.sound, Classical.choice]

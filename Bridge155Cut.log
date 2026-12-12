@@ -1,0 +1,3 @@
+'Bridge155.weighted_left' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge155.corner_weight' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge155.tri_cons' depends on axioms: [propext, Quot.sound, Classical.choice]

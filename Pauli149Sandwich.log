@@ -1,0 +1,5 @@
+'Pauli149.plane_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pauli149.scalar_cancel' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.undo_left' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.half_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pauli149.sandwich' depends on axioms: [propext, Quot.sound, Classical.choice]

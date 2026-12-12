@@ -1,0 +1,4 @@
+'Mirror149.h_symm' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.v_symm' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.symmetric' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.collision' depends on axioms: [propext, Quot.sound, Classical.choice]

@@ -1,0 +1,4 @@
+'Bridge153.isolated_wave' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge153.isolated' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge153.isolated_readout' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge153.isolated_two' depends on axioms: [propext, Quot.sound, Classical.choice]

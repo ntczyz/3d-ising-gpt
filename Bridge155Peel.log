@@ -1,0 +1,2 @@
+'Bridge155.tri_column' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge155.tri_peel' depends on axioms: [propext, Quot.sound, Classical.choice]

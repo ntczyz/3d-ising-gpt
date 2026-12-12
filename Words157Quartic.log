@@ -1,0 +1,6 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Words157Quartic.lean exit=0
+'Words157.asymmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Words157.split_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Words157.split_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Words157.split_binary' depends on axioms: [propext, Classical.choice, Quot.sound]

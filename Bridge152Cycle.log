@@ -1,0 +1,4 @@
+'Bridge152.cyclic_weight' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.end_plus' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.actual' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.fixed_sum' depends on axioms: [propext, Quot.sound, Classical.choice]

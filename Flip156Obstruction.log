@@ -1,0 +1,7 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Flip156Obstruction  exit=0
+'Flip156.independent_reciprocal' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Flip156.reciprocal_trace' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Flip156.no_reciprocal' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Flip156.no_independent' depends on axioms: [propext, Quot.sound, Classical.choice]

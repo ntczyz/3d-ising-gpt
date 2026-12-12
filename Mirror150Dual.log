@@ -1,0 +1,4 @@
+'Mirror150.gate_map' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror150.double_map' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror150.trunc_map' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror150.twin_stable' depends on axioms: [propext, Classical.choice, Quot.sound]

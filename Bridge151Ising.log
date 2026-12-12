@@ -1,0 +1,2 @@
+'Bridge151.slab_weight' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge151.bridge_group' depends on axioms: [propext, Quot.sound, Classical.choice]

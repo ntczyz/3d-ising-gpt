@@ -1,0 +1,6 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Channel154Physical.lean exit=0
+'Channel154.edge_move' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Channel154.different' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Channel154.initial' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Channel154.impossible' depends on axioms: [propext, Quot.sound, Classical.choice]

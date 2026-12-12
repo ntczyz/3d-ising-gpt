@@ -1,0 +1,7 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Single154Eighth  exit=0
+'Single154.test_safe' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Single154.lift_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Single154.eighth_root' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Single154.eighth_perron' depends on axioms: [propext, Quot.sound, Classical.choice]

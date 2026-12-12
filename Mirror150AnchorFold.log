@@ -1,0 +1,3 @@
+'Mirror150.Anchor.even_state' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror150.Anchor.anchor_bias' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror150.Anchor.anchor_eigen' depends on axioms: [propext, Quot.sound, Classical.choice]

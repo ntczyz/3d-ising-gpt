@@ -1,0 +1,3 @@
+'Bridge153.degree_left' depends on axioms: [propext, Quot.sound]
+'Bridge153.degree_right' depends on axioms: [propext, Quot.sound]
+'Bridge153.degree_bound' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,538 @@
+[
+  {
+    "n": 1,
+    "c": null,
+    "d": 1,
+    "nodes": [
+      0,
+      1
+    ],
+    "tests": 3,
+    "dim_const": 4,
+    "upper": 8,
+    "extra": 0
+  },
+  {
+    "n": 1,
+    "c": 0,
+    "d": 1,
+    "nodes": [
+      0,
+      1
+    ],
+    "tests": 3,
+    "dim_const": 2,
+    "upper": 4,
+    "extra": 0
+  },
+  {
+    "n": 1,
+    "c": 1,
+    "d": 1,
+    "nodes": [
+      0,
+      1
+    ],
+    "tests": 3,
+    "dim_const": 1,
+    "upper": 2,
+    "extra": 0
+  },
+  {
+    "n": 1,
+    "c": 2,
+    "d": 1,
+    "nodes": [
+      0,
+      1
+    ],
+    "tests": 3,
+    "dim_const": 2,
+    "upper": 4,
+    "extra": 0
+  },
+  {
+    "n": 1,
+    "c": null,
+    "d": 2,
+    "nodes": [
+      0,
+      1,
+      2
+    ],
+    "tests": 4,
+    "dim_const": 4,
+    "upper": 12,
+    "extra": 0
+  },
+  {
+    "n": 1,
+    "c": 0,
+    "d": 2,
+    "nodes": [
+      0,
+      1,
+      2
+    ],
+    "tests": 4,
+    "dim_const": 2,
+    "upper": 6,
+    "extra": 0
+  },
+  {
+    "n": 1,
+    "c": 1,
+    "d": 2,
+    "nodes": [
+      0,
+      1,
+      2
+    ],
+    "tests": 4,
+    "dim_const": 1,
+    "upper": 3,
+    "extra": 0
+  },
+  {
+    "n": 1,
+    "c": 2,
+    "d": 2,
+    "nodes": [
+      0,
+      1,
+      2
+    ],
+    "tests": 4,
+    "dim_const": 2,
+    "upper": 6,
+    "extra": 0
+  },
+  {
+    "n": 1,
+    "c": null,
+    "d": 3,
+    "nodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "tests": 5,
+    "dim_const": 4,
+    "upper": 16,
+    "extra": 0
+  },
+  {
+    "n": 1,
+    "c": 0,
+    "d": 3,
+    "nodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "tests": 18,
+    "dim_const": 2,
+    "upper": 9,
+    "extra": 1
+  },
+  {
+    "n": 1,
+    "c": 1,
+    "d": 3,
+    "nodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "tests": 5,
+    "dim_const": 1,
+    "upper": 4,
+    "extra": 0
+  },
+  {
+    "n": 1,
+    "c": 2,
+    "d": 3,
+    "nodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "tests": 18,
+    "dim_const": 2,
+    "upper": 9,
+    "extra": 1
+  },
+  {
+    "n": 1,
+    "c": null,
+    "d": 4,
+    "nodes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "tests": 20,
+    "dim_const": 4,
+    "upper": 22,
+    "extra": 2
+  },
+  {
+    "n": 1,
+    "c": 0,
+    "d": 4,
+    "nodes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "tests": 20,
+    "dim_const": 2,
+    "upper": 12,
+    "extra": 2
+  },
+  {
+    "n": 1,
+    "c": 1,
+    "d": 4,
+    "nodes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "tests": 6,
+    "dim_const": 1,
+    "upper": 5,
+    "extra": 0
+  },
+  {
+    "n": 1,
+    "c": 2,
+    "d": 4,
+    "nodes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "tests": 20,
+    "dim_const": 2,
+    "upper": 12,
+    "extra": 2
+  },
+  {
+    "n": 2,
+    "c": null,
+    "d": 1,
+    "nodes": [
+      0,
+      1
+    ],
+    "tests": 3,
+    "dim_const": 4,
+    "upper": 8,
+    "extra": 0
+  },
+  {
+    "n": 2,
+    "c": 0,
+    "d": 1,
+    "nodes": [
+      0,
+      1
+    ],
+    "tests": 3,
+    "dim_const": 2,
+    "upper": 4,
+    "extra": 0
+  },
+  {
+    "n": 2,
+    "c": 1,
+    "d": 1,
+    "nodes": [
+      0,
+      1
+    ],
+    "tests": 3,
+    "dim_const": 1,
+    "upper": 2,
+    "extra": 0
+  },
+  {
+    "n": 2,
+    "c": 2,
+    "d": 1,
+    "nodes": [
+      0,
+      1
+    ],
+    "tests": 3,
+    "dim_const": 2,
+    "upper": 4,
+    "extra": 0
+  },
+  {
+    "n": 2,
+    "c": null,
+    "d": 2,
+    "nodes": [
+      0,
+      1,
+      2
+    ],
+    "tests": 4,
+    "dim_const": 4,
+    "upper": 12,
+    "extra": 0
+  },
+  {
+    "n": 2,
+    "c": 0,
+    "d": 2,
+    "nodes": [
+      0,
+      1,
+      2
+    ],
+    "tests": 4,
+    "dim_const": 2,
+    "upper": 6,
+    "extra": 0
+  },
+  {
+    "n": 2,
+    "c": 1,
+    "d": 2,
+    "nodes": [
+      0,
+      1,
+      2
+    ],
+    "tests": 4,
+    "dim_const": 1,
+    "upper": 3,
+    "extra": 0
+  },
+  {
+    "n": 2,
+    "c": 2,
+    "d": 2,
+    "nodes": [
+      0,
+      1,
+      2
+    ],
+    "tests": 4,
+    "dim_const": 2,
+    "upper": 6,
+    "extra": 0
+  },
+  {
+    "n": 2,
+    "c": null,
+    "d": 3,
+    "nodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "tests": 5,
+    "dim_const": 4,
+    "upper": 16,
+    "extra": 0
+  },
+  {
+    "n": 2,
+    "c": 0,
+    "d": 3,
+    "nodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "tests": 5,
+    "dim_const": 2,
+    "upper": 8,
+    "extra": 0
+  },
+  {
+    "n": 2,
+    "c": 1,
+    "d": 3,
+    "nodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "tests": 5,
+    "dim_const": 1,
+    "upper": 4,
+    "extra": 0
+  },
+  {
+    "n": 2,
+    "c": 2,
+    "d": 3,
+    "nodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "tests": 5,
+    "dim_const": 2,
+    "upper": 8,
+    "extra": 0
+  },
+  {
+    "n": 2,
+    "c": null,
+    "d": 4,
+    "nodes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "tests": 6,
+    "dim_const": 4,
+    "upper": 20,
+    "extra": 0
+  },
+  {
+    "n": 2,
+    "c": 0,
+    "d": 4,
+    "nodes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "tests": 6,
+    "dim_const": 2,
+    "upper": 10,
+    "extra": 0
+  },
+  {
+    "n": 2,
+    "c": 1,
+    "d": 4,
+    "nodes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "tests": 6,
+    "dim_const": 1,
+    "upper": 5,
+    "extra": 0
+  },
+  {
+    "n": 2,
+    "c": 2,
+    "d": 4,
+    "nodes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "tests": 6,
+    "dim_const": 2,
+    "upper": 10,
+    "extra": 0
+  },
+  {
+    "n": 2,
+    "c": null,
+    "d": 6,
+    "nodes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "tests": 8,
+    "dim_const": 4,
+    "upper": 28,
+    "extra": 0
+  },
+  {
+    "n": 2,
+    "c": 0,
+    "d": 6,
+    "nodes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "tests": 8,
+    "dim_const": 2,
+    "upper": 14,
+    "extra": 0
+  },
+  {
+    "n": 2,
+    "c": 1,
+    "d": 6,
+    "nodes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "tests": 8,
+    "dim_const": 1,
+    "upper": 7,
+    "extra": 0
+  },
+  {
+    "n": 2,
+    "c": 2,
+    "d": 6,
+    "nodes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "tests": 8,
+    "dim_const": 2,
+    "upper": 14,
+    "extra": 0
+  }
+]

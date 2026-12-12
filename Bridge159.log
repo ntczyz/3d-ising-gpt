@@ -1,0 +1,4 @@
+'Bridge159.involutive' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge159.commute' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge159.moved' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge159.wire_move' depends on axioms: [propext, Classical.choice, Quot.sound]

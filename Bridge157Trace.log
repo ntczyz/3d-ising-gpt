@@ -1,0 +1,3 @@
+'Bridge157.S_trace' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge157.Q_mass' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge157.Spectral.mass' depends on axioms: [propext, Quot.sound, Classical.choice]

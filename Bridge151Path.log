@@ -1,0 +1,2 @@
+'Bridge151.reindex' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge151.path_transfer' depends on axioms: [propext, Quot.sound, Classical.choice]

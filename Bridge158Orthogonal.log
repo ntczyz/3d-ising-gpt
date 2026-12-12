@@ -1,0 +1,3 @@
+'Bridge158.atom_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge158.orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge158.diagonalized' depends on axioms: [propext, Classical.choice, Quot.sound]

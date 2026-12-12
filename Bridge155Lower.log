@@ -1,0 +1,4 @@
+'Bridge155.lower_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge155.lower_step' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge155.lower_zero' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge155.lower_one' depends on axioms: [propext, Quot.sound, Classical.choice]

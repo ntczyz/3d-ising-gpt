@@ -1,0 +1,12 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Fold149Pure  exit=0
+'Fold149Pure.spectral_dominance' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold149Pure.positive_source' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold149Pure.recover_root' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold149Pure.recover' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold149Pure.defect' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold149Pure.mixed_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold149Pure.invert' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold149Pure.convolution' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold149Pure.ambiguity' depends on axioms: [propext, Quot.sound, Classical.choice]

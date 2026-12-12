@@ -1,0 +1,10 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Words154.lean exit=0
+'Words154.direct_word' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words154.linear_floor' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words154.square_floor' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words154.certificate' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words154.even_sym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Words154.even_eig' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words154.even_mass' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words154.regular' depends on axioms: [propext, Quot.sound, Classical.choice]

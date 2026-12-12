@@ -1,0 +1,7 @@
+'Mirror149.doubling' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.upper_deficit' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.concat' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.coef_nonneg' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.lower_product' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.upper_product' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.brackets' depends on axioms: [propext, Quot.sound, Classical.choice]

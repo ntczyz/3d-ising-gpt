@@ -1,0 +1,13 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Words151RankGap.lean exit=0
+'Words151Rank.site_zero' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151Rank.safe_zero' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151Rank.charged' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151Rank.per_layer' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151Rank.all_layers' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151Rank.selected_sum' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151Rank.rank_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Words151Rank.separate_single' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151Rank.fixed_length' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151Rank.rank_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151Rank.physical_bound' depends on axioms: [propext, Quot.sound, Classical.choice]

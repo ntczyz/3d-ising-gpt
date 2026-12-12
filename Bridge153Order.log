@@ -1,0 +1,5 @@
+'Bridge153.order_all' depends on axioms: [propext, Quot.sound]
+'Bridge153.order_nodup' depends on axioms: [propext, Quot.sound]
+'Bridge153.prefix_eq' depends on axioms: [propext]
+'Bridge153.suffix_eq' depends on axioms: [propext]
+'Bridge153.prefix_aux' depends on axioms: [propext, Quot.sound]

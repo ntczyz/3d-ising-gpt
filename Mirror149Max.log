@@ -1,0 +1,4 @@
+'Mirror149.shifted_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.folded' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.neutral_survival' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.maximum' depends on axioms: [propext, Quot.sound, Classical.choice]

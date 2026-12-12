@@ -1,0 +1,17 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Fold149  exit=0
+'Fold149.star_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold149.split_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold149.noise_spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold149.full_surface' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold149.amplitude_mass' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold149.edge_update' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold149.update_positive' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold149.seam_step' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold149.single_copy' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold149.overlap_positive' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold149.erase_initial' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold149.kernel_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold149.fold_exact' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold149.coincident_seam' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'Bridge151.Square.average_error' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge151.Square.scale_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge151.Square.full_square' depends on axioms: [propext, Classical.choice, Quot.sound]

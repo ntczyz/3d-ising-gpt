@@ -1,0 +1,2 @@
+'Pauli149.localized' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.route_lower' depends on axioms: [propext, Quot.sound, Classical.choice]

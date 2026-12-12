@@ -1,0 +1,8 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Fold151RankBlock  exit=0
+'Fold151Rank.conditional_identity' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151Rank.event_identity' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151Rank.exact_block' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151Rank.block_gap' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151Rank.actual_block' depends on axioms: [propext, Quot.sound, Classical.choice]

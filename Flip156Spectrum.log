@@ -1,0 +1,5 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Flip156Spectrum  exit=0
+'Flip156.Modes.fixed_scale' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Flip156.Modes.same_trace' depends on axioms: [propext, Quot.sound, Classical.choice]

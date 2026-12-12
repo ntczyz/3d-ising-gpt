@@ -1,0 +1,4 @@
+'Pauli149.mixture_mode' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.y_mixture' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.eigen_sandwich' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.probe_mode' depends on axioms: [propext, Quot.sound, Classical.choice]

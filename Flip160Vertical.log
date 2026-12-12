@@ -1,0 +1,8 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Flip160Vertical  exit=0
+'Flip160.orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flip160.vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flip160.single_vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flip160.flip_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flip160.reflection' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Words159Error.lean exit=0
+'Words159.lower_error' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words159.upper_error' depends on axioms: [propext, Quot.sound, Classical.choice]

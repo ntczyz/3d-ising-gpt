@@ -1,0 +1,3 @@
+'Bridge159.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge159.Stops.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge159.starts' depends on axioms: [propext, Classical.choice, Quot.sound]

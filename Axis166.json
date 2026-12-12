@@ -1,0 +1,988 @@
+[
+ {
+  "half": [
+   2,
+   2,
+   2
+  ],
+  "vertices": 64,
+  "dimension": 16,
+  "constraint_rank": 48,
+  "sector_rank": 33,
+  "plane_dimension": 7,
+  "labels": [
+   [
+    "g",
+    "xy",
+    0,
+    0
+   ],
+   [
+    "g",
+    "xy",
+    0,
+    1
+   ],
+   [
+    "g",
+    "xy",
+    1,
+    0
+   ],
+   [
+    "g",
+    "xy",
+    1,
+    1
+   ],
+   [
+    "g",
+    "yz",
+    0,
+    1
+   ],
+   [
+    "g",
+    "yz",
+    1,
+    1
+   ],
+   [
+    "g",
+    "zx",
+    1,
+    1
+   ],
+   [
+    "h",
+    "xy",
+    0,
+    1
+   ],
+   [
+    "h",
+    "xy",
+    1,
+    0
+   ],
+   [
+    "h",
+    "xy",
+    1,
+    1
+   ],
+   [
+    "h",
+    "yz",
+    0,
+    1
+   ],
+   [
+    "h",
+    "yz",
+    1,
+    1
+   ],
+   [
+    "h",
+    "zx",
+    1,
+    1
+   ],
+   [
+    "wind",
+    "x"
+   ],
+   [
+    "wind",
+    "y"
+   ],
+   [
+    "wind",
+    "z"
+   ]
+  ],
+  "vertex_rows_in_xyz_lexicographic_order": [
+   "0xe584",
+   "0x6184",
+   "0x79a4",
+   "0x7da4",
+   "0xa504",
+   "0x2104",
+   "0x3514",
+   "0x3114",
+   "0xaa08",
+   "0x2208",
+   "0x3618",
+   "0x3e18",
+   "0xaa88",
+   "0x2288",
+   "0x3aa8",
+   "0x32a8",
+   "0xc481",
+   "0x4081",
+   "0x48a1",
+   "0x4ca1",
+   "0x8401",
+   "0x1",
+   "0x411",
+   "0x11",
+   "0x8882",
+   "0x82",
+   "0x492",
+   "0xc92",
+   "0x8802",
+   "0x2",
+   "0x822",
+   "0x22",
+   "0xd641",
+   "0x4201",
+   "0x4a21",
+   "0x5e61",
+   "0x9541",
+   "0x101",
+   "0x511",
+   "0x1151",
+   "0x99c2",
+   "0x182",
+   "0x592",
+   "0x1dd2",
+   "0x9ac2",
+   "0x282",
+   "0xaa2",
+   "0x12e2",
+   "0xd744",
+   "0x4304",
+   "0x5b24",
+   "0x4f64",
+   "0x9444",
+   "0x4",
+   "0x1414",
+   "0x54",
+   "0x9b48",
+   "0x308",
+   "0x1718",
+   "0xf58",
+   "0x9848",
+   "0x8",
+   "0x1828",
+   "0x68"
+  ]
+ },
+ {
+  "half": [
+   2,
+   2,
+   3
+  ],
+  "vertices": 96,
+  "dimension": 22,
+  "constraint_rank": 74,
+  "sector_rank": 51,
+  "plane_dimension": 10
+ },
+ {
+  "half": [
+   2,
+   2,
+   4
+  ],
+  "vertices": 128,
+  "dimension": 28,
+  "constraint_rank": 100,
+  "sector_rank": 69,
+  "plane_dimension": 13
+ },
+ {
+  "half": [
+   2,
+   2,
+   5
+  ],
+  "vertices": 160,
+  "dimension": 34,
+  "constraint_rank": 126,
+  "sector_rank": 87,
+  "plane_dimension": 16
+ },
+ {
+  "half": [
+   2,
+   3,
+   2
+  ],
+  "vertices": 96,
+  "dimension": 22,
+  "constraint_rank": 74,
+  "sector_rank": 51,
+  "plane_dimension": 10
+ },
+ {
+  "half": [
+   2,
+   3,
+   3
+  ],
+  "vertices": 144,
+  "dimension": 30,
+  "constraint_rank": 114,
+  "sector_rank": 79,
+  "plane_dimension": 14
+ },
+ {
+  "half": [
+   2,
+   3,
+   4
+  ],
+  "vertices": 192,
+  "dimension": 38,
+  "constraint_rank": 154,
+  "sector_rank": 107,
+  "plane_dimension": 18
+ },
+ {
+  "half": [
+   2,
+   3,
+   5
+  ],
+  "vertices": 240,
+  "dimension": 46,
+  "constraint_rank": 194,
+  "sector_rank": 135,
+  "plane_dimension": 22
+ },
+ {
+  "half": [
+   2,
+   4,
+   2
+  ],
+  "vertices": 128,
+  "dimension": 28,
+  "constraint_rank": 100,
+  "sector_rank": 69,
+  "plane_dimension": 13
+ },
+ {
+  "half": [
+   2,
+   4,
+   3
+  ],
+  "vertices": 192,
+  "dimension": 38,
+  "constraint_rank": 154,
+  "sector_rank": 107,
+  "plane_dimension": 18
+ },
+ {
+  "half": [
+   2,
+   4,
+   4
+  ],
+  "vertices": 256,
+  "dimension": 48,
+  "constraint_rank": 208,
+  "sector_rank": 145,
+  "plane_dimension": 23
+ },
+ {
+  "half": [
+   2,
+   4,
+   5
+  ],
+  "vertices": 320,
+  "dimension": 58,
+  "constraint_rank": 262,
+  "sector_rank": 183,
+  "plane_dimension": 28
+ },
+ {
+  "half": [
+   2,
+   5,
+   2
+  ],
+  "vertices": 160,
+  "dimension": 34,
+  "constraint_rank": 126,
+  "sector_rank": 87,
+  "plane_dimension": 16
+ },
+ {
+  "half": [
+   2,
+   5,
+   3
+  ],
+  "vertices": 240,
+  "dimension": 46,
+  "constraint_rank": 194,
+  "sector_rank": 135,
+  "plane_dimension": 22
+ },
+ {
+  "half": [
+   2,
+   5,
+   4
+  ],
+  "vertices": 320,
+  "dimension": 58,
+  "constraint_rank": 262,
+  "sector_rank": 183,
+  "plane_dimension": 28
+ },
+ {
+  "half": [
+   2,
+   5,
+   5
+  ],
+  "vertices": 400,
+  "dimension": 70,
+  "constraint_rank": 330,
+  "sector_rank": 231,
+  "plane_dimension": 34
+ },
+ {
+  "half": [
+   3,
+   2,
+   2
+  ],
+  "vertices": 96,
+  "dimension": 22,
+  "constraint_rank": 74,
+  "sector_rank": 51,
+  "plane_dimension": 10
+ },
+ {
+  "half": [
+   3,
+   2,
+   3
+  ],
+  "vertices": 144,
+  "dimension": 30,
+  "constraint_rank": 114,
+  "sector_rank": 79,
+  "plane_dimension": 14
+ },
+ {
+  "half": [
+   3,
+   2,
+   4
+  ],
+  "vertices": 192,
+  "dimension": 38,
+  "constraint_rank": 154,
+  "sector_rank": 107,
+  "plane_dimension": 18
+ },
+ {
+  "half": [
+   3,
+   2,
+   5
+  ],
+  "vertices": 240,
+  "dimension": 46,
+  "constraint_rank": 194,
+  "sector_rank": 135,
+  "plane_dimension": 22
+ },
+ {
+  "half": [
+   3,
+   3,
+   2
+  ],
+  "vertices": 144,
+  "dimension": 30,
+  "constraint_rank": 114,
+  "sector_rank": 79,
+  "plane_dimension": 14
+ },
+ {
+  "half": [
+   3,
+   3,
+   3
+  ],
+  "vertices": 216,
+  "dimension": 40,
+  "constraint_rank": 176,
+  "sector_rank": 123,
+  "plane_dimension": 19
+ },
+ {
+  "half": [
+   3,
+   3,
+   4
+  ],
+  "vertices": 288,
+  "dimension": 50,
+  "constraint_rank": 238,
+  "sector_rank": 167,
+  "plane_dimension": 24
+ },
+ {
+  "half": [
+   3,
+   3,
+   5
+  ],
+  "vertices": 360,
+  "dimension": 60,
+  "constraint_rank": 300,
+  "sector_rank": 211,
+  "plane_dimension": 29
+ },
+ {
+  "half": [
+   3,
+   4,
+   2
+  ],
+  "vertices": 192,
+  "dimension": 38,
+  "constraint_rank": 154,
+  "sector_rank": 107,
+  "plane_dimension": 18
+ },
+ {
+  "half": [
+   3,
+   4,
+   3
+  ],
+  "vertices": 288,
+  "dimension": 50,
+  "constraint_rank": 238,
+  "sector_rank": 167,
+  "plane_dimension": 24
+ },
+ {
+  "half": [
+   3,
+   4,
+   4
+  ],
+  "vertices": 384,
+  "dimension": 62,
+  "constraint_rank": 322,
+  "sector_rank": 227,
+  "plane_dimension": 30
+ },
+ {
+  "half": [
+   3,
+   4,
+   5
+  ],
+  "vertices": 480,
+  "dimension": 74,
+  "constraint_rank": 406,
+  "sector_rank": 287,
+  "plane_dimension": 36
+ },
+ {
+  "half": [
+   3,
+   5,
+   2
+  ],
+  "vertices": 240,
+  "dimension": 46,
+  "constraint_rank": 194,
+  "sector_rank": 135,
+  "plane_dimension": 22
+ },
+ {
+  "half": [
+   3,
+   5,
+   3
+  ],
+  "vertices": 360,
+  "dimension": 60,
+  "constraint_rank": 300,
+  "sector_rank": 211,
+  "plane_dimension": 29
+ },
+ {
+  "half": [
+   3,
+   5,
+   4
+  ],
+  "vertices": 480,
+  "dimension": 74,
+  "constraint_rank": 406,
+  "sector_rank": 287,
+  "plane_dimension": 36
+ },
+ {
+  "half": [
+   3,
+   5,
+   5
+  ],
+  "vertices": 600,
+  "dimension": 88,
+  "constraint_rank": 512,
+  "sector_rank": 363,
+  "plane_dimension": 43
+ },
+ {
+  "half": [
+   4,
+   2,
+   2
+  ],
+  "vertices": 128,
+  "dimension": 28,
+  "constraint_rank": 100,
+  "sector_rank": 69,
+  "plane_dimension": 13
+ },
+ {
+  "half": [
+   4,
+   2,
+   3
+  ],
+  "vertices": 192,
+  "dimension": 38,
+  "constraint_rank": 154,
+  "sector_rank": 107,
+  "plane_dimension": 18
+ },
+ {
+  "half": [
+   4,
+   2,
+   4
+  ],
+  "vertices": 256,
+  "dimension": 48,
+  "constraint_rank": 208,
+  "sector_rank": 145,
+  "plane_dimension": 23
+ },
+ {
+  "half": [
+   4,
+   2,
+   5
+  ],
+  "vertices": 320,
+  "dimension": 58,
+  "constraint_rank": 262,
+  "sector_rank": 183,
+  "plane_dimension": 28
+ },
+ {
+  "half": [
+   4,
+   3,
+   2
+  ],
+  "vertices": 192,
+  "dimension": 38,
+  "constraint_rank": 154,
+  "sector_rank": 107,
+  "plane_dimension": 18
+ },
+ {
+  "half": [
+   4,
+   3,
+   3
+  ],
+  "vertices": 288,
+  "dimension": 50,
+  "constraint_rank": 238,
+  "sector_rank": 167,
+  "plane_dimension": 24
+ },
+ {
+  "half": [
+   4,
+   3,
+   4
+  ],
+  "vertices": 384,
+  "dimension": 62,
+  "constraint_rank": 322,
+  "sector_rank": 227,
+  "plane_dimension": 30
+ },
+ {
+  "half": [
+   4,
+   3,
+   5
+  ],
+  "vertices": 480,
+  "dimension": 74,
+  "constraint_rank": 406,
+  "sector_rank": 287,
+  "plane_dimension": 36
+ },
+ {
+  "half": [
+   4,
+   4,
+   2
+  ],
+  "vertices": 256,
+  "dimension": 48,
+  "constraint_rank": 208,
+  "sector_rank": 145,
+  "plane_dimension": 23
+ },
+ {
+  "half": [
+   4,
+   4,
+   3
+  ],
+  "vertices": 384,
+  "dimension": 62,
+  "constraint_rank": 322,
+  "sector_rank": 227,
+  "plane_dimension": 30
+ },
+ {
+  "half": [
+   4,
+   4,
+   4
+  ],
+  "vertices": 512,
+  "dimension": 76,
+  "constraint_rank": 436,
+  "sector_rank": 309,
+  "plane_dimension": 37
+ },
+ {
+  "half": [
+   4,
+   4,
+   5
+  ],
+  "vertices": 640,
+  "dimension": 90,
+  "constraint_rank": 550,
+  "sector_rank": 391,
+  "plane_dimension": 44
+ },
+ {
+  "half": [
+   4,
+   5,
+   2
+  ],
+  "vertices": 320,
+  "dimension": 58,
+  "constraint_rank": 262,
+  "sector_rank": 183,
+  "plane_dimension": 28
+ },
+ {
+  "half": [
+   4,
+   5,
+   3
+  ],
+  "vertices": 480,
+  "dimension": 74,
+  "constraint_rank": 406,
+  "sector_rank": 287,
+  "plane_dimension": 36
+ },
+ {
+  "half": [
+   4,
+   5,
+   4
+  ],
+  "vertices": 640,
+  "dimension": 90,
+  "constraint_rank": 550,
+  "sector_rank": 391,
+  "plane_dimension": 44
+ },
+ {
+  "half": [
+   4,
+   5,
+   5
+  ],
+  "vertices": 800,
+  "dimension": 106,
+  "constraint_rank": 694,
+  "sector_rank": 495,
+  "plane_dimension": 52
+ },
+ {
+  "half": [
+   5,
+   2,
+   2
+  ],
+  "vertices": 160,
+  "dimension": 34,
+  "constraint_rank": 126,
+  "sector_rank": 87,
+  "plane_dimension": 16
+ },
+ {
+  "half": [
+   5,
+   2,
+   3
+  ],
+  "vertices": 240,
+  "dimension": 46,
+  "constraint_rank": 194,
+  "sector_rank": 135,
+  "plane_dimension": 22
+ },
+ {
+  "half": [
+   5,
+   2,
+   4
+  ],
+  "vertices": 320,
+  "dimension": 58,
+  "constraint_rank": 262,
+  "sector_rank": 183,
+  "plane_dimension": 28
+ },
+ {
+  "half": [
+   5,
+   2,
+   5
+  ],
+  "vertices": 400,
+  "dimension": 70,
+  "constraint_rank": 330,
+  "sector_rank": 231,
+  "plane_dimension": 34
+ },
+ {
+  "half": [
+   5,
+   3,
+   2
+  ],
+  "vertices": 240,
+  "dimension": 46,
+  "constraint_rank": 194,
+  "sector_rank": 135,
+  "plane_dimension": 22
+ },
+ {
+  "half": [
+   5,
+   3,
+   3
+  ],
+  "vertices": 360,
+  "dimension": 60,
+  "constraint_rank": 300,
+  "sector_rank": 211,
+  "plane_dimension": 29
+ },
+ {
+  "half": [
+   5,
+   3,
+   4
+  ],
+  "vertices": 480,
+  "dimension": 74,
+  "constraint_rank": 406,
+  "sector_rank": 287,
+  "plane_dimension": 36
+ },
+ {
+  "half": [
+   5,
+   3,
+   5
+  ],
+  "vertices": 600,
+  "dimension": 88,
+  "constraint_rank": 512,
+  "sector_rank": 363,
+  "plane_dimension": 43
+ },
+ {
+  "half": [
+   5,
+   4,
+   2
+  ],
+  "vertices": 320,
+  "dimension": 58,
+  "constraint_rank": 262,
+  "sector_rank": 183,
+  "plane_dimension": 28
+ },
+ {
+  "half": [
+   5,
+   4,
+   3
+  ],
+  "vertices": 480,
+  "dimension": 74,
+  "constraint_rank": 406,
+  "sector_rank": 287,
+  "plane_dimension": 36
+ },
+ {
+  "half": [
+   5,
+   4,
+   4
+  ],
+  "vertices": 640,
+  "dimension": 90,
+  "constraint_rank": 550,
+  "sector_rank": 391,
+  "plane_dimension": 44
+ },
+ {
+  "half": [
+   5,
+   4,
+   5
+  ],
+  "vertices": 800,
+  "dimension": 106,
+  "constraint_rank": 694,
+  "sector_rank": 495,
+  "plane_dimension": 52
+ },
+ {
+  "half": [
+   5,
+   5,
+   2
+  ],
+  "vertices": 400,
+  "dimension": 70,
+  "constraint_rank": 330,
+  "sector_rank": 231,
+  "plane_dimension": 34
+ },
+ {
+  "half": [
+   5,
+   5,
+   3
+  ],
+  "vertices": 600,
+  "dimension": 88,
+  "constraint_rank": 512,
+  "sector_rank": 363,
+  "plane_dimension": 43
+ },
+ {
+  "half": [
+   5,
+   5,
+   4
+  ],
+  "vertices": 800,
+  "dimension": 106,
+  "constraint_rank": 694,
+  "sector_rank": 495,
+  "plane_dimension": 52
+ },
+ {
+  "half": [
+   5,
+   5,
+   5
+  ],
+  "vertices": 1000,
+  "dimension": 124,
+  "constraint_rank": 876,
+  "sector_rank": 627,
+  "plane_dimension": 61
+ },
+ {
+  "half": [
+   2,
+   6,
+   11
+  ],
+  "vertices": 1056,
+  "dimension": 166,
+  "constraint_rank": 890,
+  "sector_rank": 627,
+  "plane_dimension": 82
+ },
+ {
+  "half": [
+   8,
+   7,
+   6
+  ],
+  "vertices": 2688,
+  "dimension": 254,
+  "constraint_rank": 2434,
+  "sector_rank": 1763,
+  "plane_dimension": 126
+ },
+ {
+  "half": [
+   12,
+   12,
+   12
+  ],
+  "vertices": 13824,
+  "dimension": 796,
+  "constraint_rank": 13028,
+  "sector_rank": 9573,
+  "plane_dimension": 397
+ },
+ {
+  "half": [
+   1,
+   1,
+   1
+  ],
+  "vertices": 8,
+  "dimension": 4,
+  "constraint_rank": 4,
+  "sector_rank": 3,
+  "plane_dimension": 1
+ },
+ {
+  "half": [
+   1,
+   2,
+   7
+  ],
+  "vertices": 112,
+  "dimension": 30,
+  "constraint_rank": 82,
+  "sector_rank": 55,
+  "plane_dimension": 14
+ }
+]

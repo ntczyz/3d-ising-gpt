@@ -1,0 +1,7 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Words156.lean exit=0
+'Words156.upper' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words156.lower' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words156.sparse' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words156.compare' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words156.trace_iff' depends on axioms: [propext, Quot.sound, Classical.choice]

@@ -1,0 +1,12 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Fold149Collision  exit=0
+'Fold149Collision.exponential_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold149Collision.weighted_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold149Collision.quantitative_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold149Collision.collision_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold149Collision.even_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold149Collision.normalize' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold149Collision.fail_one' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold149Collision.fail_all' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold149Collision.survival_bound' depends on axioms: [propext, Quot.sound, Classical.choice]

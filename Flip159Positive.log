@@ -1,0 +1,5 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Flip159Positive  exit=0
+'Flip159.links_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flip159.links_bar' depends on axioms: [propext, Classical.choice, Quot.sound]

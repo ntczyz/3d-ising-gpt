@@ -1,0 +1,7 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Words154Clock.lean exit=0
+'Words154.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Words154.unit_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Words154.attenuate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Words154.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Words154.split_clock' depends on axioms: [propext, Classical.choice, Quot.sound]

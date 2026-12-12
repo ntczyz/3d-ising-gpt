@@ -1,0 +1,152 @@
+{
+  "tests": [
+    {
+      "shape": [
+        1,
+        1,
+        1
+      ],
+      "tag_rank": 4,
+      "check_rank": 4,
+      "unit_tests": 8,
+      "negative_of_100": 16
+    },
+    {
+      "shape": [
+        2,
+        1,
+        1
+      ],
+      "tag_rank": 10,
+      "check_rank": 6,
+      "unit_tests": 16,
+      "negative_of_100": 37
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2
+      ],
+      "tag_rank": 48,
+      "check_rank": 16,
+      "unit_tests": 64,
+      "negative_of_100": 51
+    },
+    {
+      "shape": [
+        2,
+        3,
+        4
+      ],
+      "tag_rank": 154,
+      "check_rank": 38,
+      "unit_tests": 192,
+      "negative_of_100": 45
+    },
+    {
+      "shape": [
+        3,
+        3,
+        3
+      ],
+      "tag_rank": 176,
+      "check_rank": 40,
+      "unit_tests": 216,
+      "negative_of_100": 43
+    },
+    {
+      "shape": [
+        4,
+        4,
+        4
+      ],
+      "tag_rank": 436,
+      "check_rank": 76,
+      "unit_tests": 512,
+      "negative_of_100": 49
+    },
+    {
+      "shape": [
+        5,
+        4,
+        3
+      ],
+      "tag_rank": 406,
+      "check_rank": 74,
+      "unit_tests": 480,
+      "negative_of_100": 45
+    },
+    {
+      "shape": [
+        4,
+        6,
+        6
+      ],
+      "tag_rank": 1012,
+      "check_rank": 140,
+      "unit_tests": 1152,
+      "negative_of_100": 47
+    },
+    {
+      "shape": [
+        6,
+        6,
+        6
+      ],
+      "tag_rank": 1544,
+      "check_rank": 184,
+      "unit_tests": 1728,
+      "negative_of_100": 63
+    },
+    {
+      "shape": [
+        5,
+        7,
+        8
+      ],
+      "tag_rank": 2014,
+      "check_rank": 226,
+      "unit_tests": 2240,
+      "negative_of_100": 50
+    }
+  ],
+  "obstruction": [
+    {
+      "shape": [
+        2,
+        4,
+        4
+      ],
+      "radius": 0,
+      "corner_xor": 1
+    },
+    {
+      "shape": [
+        2,
+        12,
+        12
+      ],
+      "radius": 2,
+      "corner_xor": 1
+    },
+    {
+      "shape": [
+        2,
+        24,
+        24
+      ],
+      "radius": 5,
+      "corner_xor": 1
+    },
+    {
+      "shape": [
+        2,
+        40,
+        40
+      ],
+      "radius": 9,
+      "corner_xor": 1
+    }
+  ]
+}

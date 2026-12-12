@@ -1,0 +1,3 @@
+'Bridge154.top_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge154.physical_match' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge154.physical_adaptive' depends on axioms: [propext, Quot.sound, Classical.choice]

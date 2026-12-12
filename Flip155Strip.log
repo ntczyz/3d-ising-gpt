@@ -1,0 +1,6 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Flip155Strip  exit=0
+'Flip155.strip_corn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flip155.prod_corn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flip155.corn_sum' depends on axioms: [propext, Quot.sound, Classical.choice]

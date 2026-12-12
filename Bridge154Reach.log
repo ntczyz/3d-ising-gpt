@@ -1,0 +1,4 @@
+'Bridge154.raw_starts' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge154.reach_succ' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge154.reach_stable' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge154.raw_stable' depends on axioms: [propext, Quot.sound, Classical.choice]

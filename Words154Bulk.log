@@ -1,0 +1,10 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Words154Bulk.lean exit=0
+'Words154.one_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Words154.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Words154.bilinear' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words154.block_pressure' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words154.local_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Words154.site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Words154.contracts_scale' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words154.contracts_kron' depends on axioms: [propext, Quot.sound, Classical.choice]

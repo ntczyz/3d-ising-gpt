@@ -1,0 +1,6 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Channel154Failure.lean exit=0
+'Channel154.uniform_walk' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Channel154.trial_action' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Channel154.hidden_failure' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Channel154.multi_failure' depends on axioms: [propext, Quot.sound, Classical.choice]

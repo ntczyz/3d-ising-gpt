@@ -1,0 +1,4 @@
+'Mirror149.half_preserves' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.V_chi' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.V_preserves' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.cone_power' depends on axioms: [propext, Quot.sound, Classical.choice]

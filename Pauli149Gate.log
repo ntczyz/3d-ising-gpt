@@ -1,0 +1,3 @@
+'Pauli149.colored_step' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.coef_pos' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.grade_fixed' depends on axioms: [propext, Quot.sound, Classical.choice]

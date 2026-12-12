@@ -1,0 +1,2 @@
+'Bridge157.grow_S' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge157.grow_G' depends on axioms: [propext, Quot.sound, Classical.choice]

@@ -1,0 +1,2 @@
+'Bridge158.sum_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge158.product_weight' depends on axioms: [propext, Classical.choice, Quot.sound]

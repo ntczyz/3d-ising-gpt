@@ -1,0 +1,3 @@
+'Bridge153.glue_mul' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge153.series_via' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge153.glue_run' depends on axioms: [propext, Quot.sound, Classical.choice]

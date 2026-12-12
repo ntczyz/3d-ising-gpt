@@ -1,0 +1,2 @@
+'Mirror150.Anchor.increase' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror150.Anchor.certified' depends on axioms: [propext, Quot.sound, Classical.choice]

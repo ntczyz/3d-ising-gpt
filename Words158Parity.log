@@ -1,0 +1,5 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Words158Parity.lean exit=0
+'Words158.core_decompose' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words158.branch_reduce' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words158.parity' depends on axioms: [propext, Quot.sound, Classical.choice]

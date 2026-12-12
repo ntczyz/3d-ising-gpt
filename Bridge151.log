@@ -1,0 +1,2 @@
+'Bridge151.field_fixed' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge151.factor' depends on axioms: [propext, Quot.sound, Classical.choice]

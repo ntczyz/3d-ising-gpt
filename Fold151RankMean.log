@@ -1,0 +1,8 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Fold151RankMean  exit=0
+'Fold151Rank.law_mass' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151Rank.span_pos' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151Rank.general_sum' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151Rank.general_mean' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151Rank.physical_mean' depends on axioms: [propext, Quot.sound, Classical.choice]

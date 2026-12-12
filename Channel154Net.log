@@ -1,0 +1,6 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Channel154Net.lean exit=0
+'Channel154.Mixed.choose' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Channel154.Mixed.survives' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Channel154.Mixed.fit_step' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Channel154.Mixed.expanded' depends on axioms: [propext, Quot.sound, Classical.choice]

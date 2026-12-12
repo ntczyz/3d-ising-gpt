@@ -1,0 +1,3 @@
+'Bridge151.Square.group' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge151.Square.delete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge151.Square.extension' depends on axioms: [propext, Classical.choice, Quot.sound]

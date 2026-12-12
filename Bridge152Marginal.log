@@ -1,0 +1,3 @@
+'Bridge152.marginal_prob' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.contraction' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.block_tv' depends on axioms: [propext, Quot.sound, Classical.choice]

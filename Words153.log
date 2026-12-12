@@ -1,0 +1,6 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Words153.lean exit=0
+'Words153.compression' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words153.eigen' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words153.step_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Words153.suppression' depends on axioms: [propext, Classical.choice, Quot.sound]

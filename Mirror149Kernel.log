@@ -1,0 +1,5 @@
+'Mirror149.hActs' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.vActs' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.physical' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.normalized' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.paths' depends on axioms: [propext, Quot.sound, Classical.choice]

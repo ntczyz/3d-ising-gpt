@@ -1,0 +1,6 @@
+'Bridge155.scale_ne' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge155.attach_row' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge155.history_rect' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge155.history_square' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge155.history_div' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge155.history_swap' depends on axioms: [propext, Quot.sound, Classical.choice]

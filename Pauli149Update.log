@@ -1,0 +1,5 @@
+'Pauli149.next_conj' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.start' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.positive_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pauli149.update' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.amp_nonneg' depends on axioms: [propext, Quot.sound, Classical.choice]

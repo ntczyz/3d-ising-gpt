@@ -1,0 +1,6 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Fold151RankLaw  exit=0
+'Fold151Rank.at_length' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151Rank.error_total' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151Rank.block_average' depends on axioms: [propext, Quot.sound, Classical.choice]

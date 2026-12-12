@@ -1,0 +1,98 @@
+{
+  "q": "2349/1882",
+  "K": 0.22165466451358784,
+  "profiles": 65536,
+  "orbits": 1036,
+  "even_count": 8323072,
+  "odd_count": 8388608,
+  "pair_count": 1835008,
+  "plus_m": 0.8231759499452779,
+  "plus_adjacent": 0.7089742797754663,
+  "even_edge_bound": 1.3552372891366213,
+  "max_gap": {
+    "even_4": {
+      "delta": 0.732204711807808,
+      "mask": 135,
+      "exterior_negative_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        3,
+        3
+      ]
+    },
+    "even_6": {
+      "delta": 0.5134063854164709,
+      "mask": 119,
+      "exterior_negative_counts": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "even_8": {
+      "delta": 0.33410404434475305,
+      "mask": 255,
+      "exterior_negative_counts": [
+        0,
+        0,
+        0,
+        3,
+        3,
+        3,
+        3,
+        0
+      ]
+    },
+    "pair_L1_1": {
+      "delta": 1.0444235148902865,
+      "mask": 17,
+      "exterior_negative_counts": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "pair_L1_2": {
+      "delta": 1.0653224888106092,
+      "mask": 18,
+      "exterior_negative_counts": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "pair_L1_3": {
+      "delta": 1.1918155701580302,
+      "mask": 129,
+      "exterior_negative_counts": [
+        0,
+        0,
+        0,
+        3,
+        0,
+        3,
+        3,
+        3
+      ]
+    }
+  }
+}

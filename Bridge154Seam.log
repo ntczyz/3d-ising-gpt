@@ -1,0 +1,4 @@
+'Bridge154.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge154.seam' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge154.peel' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge154.reach_bound' depends on axioms: [propext, Quot.sound, Classical.choice]

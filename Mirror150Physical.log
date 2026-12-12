@@ -1,0 +1,4 @@
+'Mirror150.physical_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mirror150.half_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mirror150.entry_pos' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror150.actual' depends on axioms: [propext, Quot.sound, Classical.choice]

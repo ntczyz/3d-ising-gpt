@@ -1,0 +1,7 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Flip155Wire  exit=0
+'Flip155.alt_sq' depends on axioms: [Quot.sound, propext, Classical.choice]
+'Flip155.wire_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Flip155.kernel_fix' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Flip155.kernel_signed' depends on axioms: [propext, Quot.sound, Classical.choice]

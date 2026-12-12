@@ -1,0 +1,5 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Words155Strip.lean exit=0
+'Words155.touch_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Words155.strip_back' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words155.slice_pick' depends on axioms: [propext, Quot.sound, Classical.choice]

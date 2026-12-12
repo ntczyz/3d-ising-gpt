@@ -1,0 +1,4 @@
+'Bridge155.Full.tr' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge155.weighted_matrix' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge155.free_full' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge155.weighted_full' depends on axioms: [propext, Quot.sound, Classical.choice]

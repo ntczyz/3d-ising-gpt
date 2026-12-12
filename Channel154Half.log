@@ -1,0 +1,7 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Channel154Half.lean exit=0
+'Channel154.row_span' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Channel154.closed' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Channel154.observed_closed' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Channel154.doubled' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Channel154.keep_spans' depends on axioms: [propext, Quot.sound, Classical.choice]

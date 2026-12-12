@@ -1,0 +1,4 @@
+'Bridge156.physical_K' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge156.partition' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge156.total_pos' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge156.read_center' depends on axioms: [propext, Quot.sound, Classical.choice]

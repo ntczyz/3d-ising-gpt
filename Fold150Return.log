@@ -1,0 +1,8 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Fold150Return  exit=0
+'Fold150Return.visit_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold150Return.cut_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold150Return.chain_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold150Return.minor_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold150Return.physical_chain' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Fold149Rates  exit=0
+'Fold149Rates.signed_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold149Rates.global_grade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold149Rates.signed_return' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold149Rates.return_formula' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold149Rates.positive_projection' depends on axioms: [propext, Quot.sound, Classical.choice]

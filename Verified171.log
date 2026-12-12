@@ -1,0 +1,74 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Gate165Sign.lean exit=0
+'Gate165.sign_turn' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.transport' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Cross.lean exit=0
+'Gate165.offsite' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.double' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Ends.lean exit=0
+'Gate165.left_end' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.right_end' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.ends' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Stable.lean exit=0
+'Gate165.mixed' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.preserve' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.ground' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Wick.lean exit=0
+'Gate165.wick' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Plain.lean exit=0
+'Gate165.free_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.bond_balanced' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Cube.lean exit=0
+'Gate165.cut_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate165.extended' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate165.physical_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate165.two_sectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Gate165Walsh.lean exit=0
+'Gate165.walsh_bond' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.inverse' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Network.lean exit=0
+'Gate165.project' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.network' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Modes171Walsh.lean exit=0
+'Modes171.eigen' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Modes171.transformed' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Modes171.mix' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Modes171Layer.lean exit=0
+'Modes171.full' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Modes171.propagation' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Modes171.restricted' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Physical.lean exit=0
+'Gate165.physical_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate165.cube_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate165.response' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Modes171Face.lean exit=0
+'Modes171.resolve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Modes171.local_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Modes171.fourier_edge' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Modes171Dual.lean exit=0
+'Modes171.project' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Modes171.dual' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Modes171Strip.lean exit=0
+'Strip171.comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strip171.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strip171.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Modes171Physical.lean exit=0
+'Strip171.square_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strip171.physical_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strip171.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]

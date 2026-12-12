@@ -1,0 +1,5 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Flip158Kernel  exit=0
+'Flip158.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flip158.kernel_comm' depends on axioms: [propext, Classical.choice, Quot.sound]

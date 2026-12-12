@@ -1,0 +1,3 @@
+'Bridge151.independent_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge151.extract_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge151.physical_group' depends on axioms: [propext, Quot.sound, Classical.choice]

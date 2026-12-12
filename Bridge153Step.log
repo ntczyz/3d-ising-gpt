@@ -1,0 +1,4 @@
+'Bridge153.pairStep_sum' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge153.pairStep_two' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge153.change_basis' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge153.block_return' depends on axioms: [propext, Quot.sound, Classical.choice]

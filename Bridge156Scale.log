@@ -1,0 +1,2 @@
+'Bridge156.lattice_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge156.lattice_K' depends on axioms: [propext, Quot.sound, Classical.choice]

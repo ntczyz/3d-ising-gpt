@@ -1,0 +1,5 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Flip160Fold  exit=0
+'Flip160.ket_rev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flip160.Q_ket' depends on axioms: [propext, Classical.choice, Quot.sound]

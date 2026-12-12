@@ -1,0 +1,12 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Fold150  exit=0
+'Fold150.branch_cancel' depends on axioms: [propext, Quot.sound]
+'Fold150.message_identity' depends on axioms: [propext, Quot.sound]
+'Fold150.lift_edge' depends on axioms: [propext]
+'Fold150.final_leaf' depends on axioms: [propext, Quot.sound]
+'Fold150.tree_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold150.comb_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold150.row_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold150.induced_comb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold150.edge_budget' depends on axioms: [Classical.choice, propext, Quot.sound]

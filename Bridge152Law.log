@@ -1,0 +1,4 @@
+'Bridge152.expectation' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.normalized' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.update_action' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.after_mass' depends on axioms: [propext, Quot.sound, Classical.choice]

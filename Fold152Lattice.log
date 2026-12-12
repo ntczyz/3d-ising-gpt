@@ -1,0 +1,5 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Fold152Lattice  exit=0
+'Fold152.four' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold152.reverse_fkg' depends on axioms: [propext, Quot.sound, Classical.choice]

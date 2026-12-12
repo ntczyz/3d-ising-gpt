@@ -1,0 +1,8 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Single154Root  exit=0
+'Single154.eig_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Single154.root_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Single154.reduce' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Single154.rebuild' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Single154.root_pencil' depends on axioms: [propext, Quot.sound, Classical.choice]

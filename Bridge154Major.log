@@ -1,0 +1,3 @@
+'Bridge154.back_mono' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge154.narrow_major' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge154.run_major' depends on axioms: [propext, Quot.sound, Classical.choice]

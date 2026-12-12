@@ -1,0 +1,9 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Words160Asym.lean exit=0
+'Words160Asym.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Words160Asym.active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Words160Asym.zero_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Words160Asym.all_ranges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Words160Asym.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Words160Asym.active_product' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words160Asym.hard_product' depends on axioms: [propext, Quot.sound, Classical.choice]

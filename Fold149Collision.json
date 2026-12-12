@@ -1,0 +1,222 @@
+{
+  "path2": {
+    "vertices": 2,
+    "diameter": 1,
+    "edges": [
+      [
+        0,
+        1
+      ]
+    ],
+    "t": "9/41",
+    "diameter_collision": "81/1681",
+    "worst_pair_collision": "81/1681",
+    "strict_ratio_upper_bound": "1600/1681",
+    "numerical_even_odd_ratio": 0.6399999999999992,
+    "numerical_upper_bound": 0.9518143961927424
+  },
+  "star": {
+    "vertices": 4,
+    "diameter": 2,
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "t": "9/41",
+    "diameter_collision": "6561/2825761",
+    "worst_pair_collision": "6561/2825761",
+    "strict_ratio_upper_bound": "2819200/2825761",
+    "numerical_even_odd_ratio": 0.703228853072413,
+    "numerical_upper_bound": 0.99767814758573
+  },
+  "plus5": {
+    "vertices": 5,
+    "diameter": 2,
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "t": "9/41",
+    "diameter_collision": "6561/2825761",
+    "worst_pair_collision": "6561/2825761",
+    "strict_ratio_upper_bound": "2819200/2825761",
+    "numerical_even_odd_ratio": 0.6893434349754981,
+    "numerical_upper_bound": 0.99767814758573
+  },
+  "2x3": {
+    "vertices": 6,
+    "diameter": 3,
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "t": "9/41",
+    "diameter_collision": "531441/4750104241",
+    "worst_pair_collision": "12719318588124562161/37929227194915558802161",
+    "strict_ratio_upper_bound": "37916507876327434240000/37929227194915558802161",
+    "numerical_even_odd_ratio": 0.7160546145218487,
+    "numerical_upper_bound": 0.9996646565319467
+  },
+  "2x4": {
+    "vertices": 8,
+    "diameter": 4,
+    "edges": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "t": "9/41",
+    "diameter_collision": "43046721/7984925229121",
+    "worst_pair_collision": "3886514930600481196617264801/180167782956420929503029846064801",
+    "strict_ratio_upper_bound": "180163896441490329021833228800000/180167782956420929503029846064801",
+    "numerical_even_odd_ratio": 0.7573786289586077,
+    "numerical_upper_bound": 0.9999784283579072
+  },
+  "3x3": {
+    "vertices": 9,
+    "diameter": 4,
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "t": "9/41",
+    "diameter_collision": "43046721/7984925229121",
+    "worst_pair_collision": "16451333190713876926919787609018561/509111094534718962173411120845918138561",
+    "strict_ratio_upper_bound": "509094643201528248296484201058309120000/509111094534718962173411120845918138561",
+    "numerical_even_odd_ratio": 0.7321736646657805,
+    "numerical_upper_bound": 0.9999676861624756
+  }
+}

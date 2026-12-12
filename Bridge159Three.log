@@ -1,0 +1,4 @@
+'Bridge159.R_sq' depends on axioms: [Quot.sound, propext]
+'Bridge159.wire_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge159.square_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge159.dressed_move' depends on axioms: [propext, Classical.choice, Quot.sound]

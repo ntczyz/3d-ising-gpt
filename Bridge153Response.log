@@ -1,0 +1,6 @@
+'Bridge153.tilted_triangle' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge153.response_slope' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge153.response_span' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge153.physical_ratio' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge153.response_pos' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge153.pair_response' depends on axioms: [propext, Quot.sound, Classical.choice]

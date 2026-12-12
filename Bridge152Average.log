@@ -1,0 +1,4 @@
+'Bridge152.read_track' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge152.fixed_weight' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.by_period' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.total_estimate' depends on axioms: [propext, Quot.sound, Classical.choice]

@@ -1,5 +1,9 @@
 # 三维 Ising 模型解析解攻坚（GPT-6.2 × Lean 4.8）
 
+**2026-12-12 新增第 149–173 轮**　[第 169 轮](Resume169.md)将有限周期格的配分函数精确化为两个半边长模型的乘积之和，仍需对指数多个共享符号代表求和。[第 172 轮](Resume172.md)证明删去任一指定偶模式会使试探向量的瑞利商严格下降，[第 173 轮](Resume173.md)给出保留温参 $K$ 的系数下界。无限三维模型的通用闭式仍未获得。
+
+[研究路线与证明范围](docs/2026-12-12.md) · [第 132–173 轮索引](#round-index) · [批量复验](verify_rounds.py) · [最新验证记录](Verified173.log)
+
 **2026-12-12 更新**　[第 148 轮](Resume148.md) 研究固定 $K>0$ 时两根对齐横键的能量协方差。通过反向传递和棋盘配置，给出[距离母函数对 $z$ 微分超越的证明草稿](Isotropic148.md)。[Lean 主定理](NoEquation148.lean) 已在文中列出的有限谱与路径等假设下通过验证。晶格到这些假设仍有书面步骤。这一结论不决定体压强对温度的微分性质，完整三维解析解仍待求得。
 
 [谱尾与体压强](ThermoTail148.md) · [全温度实轴上的收敛级数](ScalarCone148.md) · [有限格点独立复核](ConeCheck148.md) · [验证记录](Verified148.log)
@@ -18,7 +22,9 @@
 
 ---
 
-## 第 132–148 轮索引
+<a id="round-index"></a>
+
+## 第 132–173 轮索引
 
 点击轮次可读当轮问题、结果与证明范围。每行列出一份代表性 Lean 源码及相应的验证记录。
 
@@ -41,6 +47,33 @@
 | [第 146 轮](Resume146.md) | 完整晶格的四点修正与两线缩放 | [PairFlight146](PairFlight146.lean) | [Verified146.log](Verified146.log) |
 | [第 147 轮](Resume147.md) | 固定格边关联的距离递推与传递谱 | [SpectralShape147](SpectralShape147.lean) | [Verified147.log](Verified147.log) |
 | [第 148 轮](Resume148.md) | 反向传递、谱逆矩与距离变量的微分排除 | [NoEquation148](NoEquation148.lean) | [Verified148.log](Verified148.log) |
+| [第 149 轮](Resume149.md) | 固定截面无限长柱的连通相关正和 | [OrbitPhysical149](OrbitPhysical149.lean) | [Verified149.log](Verified149.log) |
+| [第 150 轮](Resume150.md) | 逐点首次回返与主特征值误差界 | [ReturnSpectral150](ReturnSpectral150.lean) | [Verified150.log](Verified150.log) |
+| [第 151 轮](Resume151.md) | 前缀命中概率的指数尾界 | [Tail151](Tail151.lean) | [Verified151.log](Verified151.log) |
+| [第 152 轮](Resume152.md) | 部分消元后主根的上下界 | [PrefixBracket152](PrefixBracket152.lean) | [Verified152.log](Verified152.log) |
+| [第 153 轮](Resume153.md) | 借助辅助孤立点重建固定截面的多层分布 | [Solution153](Solution153.lean) | [Verified153.log](Verified153.log) |
+| [第 154 轮](Resume154.md) | 自由初态下须保留的行配置数下界 | [Half154](Half154.lean) | [Verified154.log](Verified154.log) |
+| [第 155 轮](Resume155.md) | 重建主向量所需的观测数下界 | [Corner155Static](Corner155Static.lean) | [Verified155.log](Verified155.log) |
+| [第 156 轮](Resume156.md) | 带中心行的角传递与配分函数求和 | [Corner156Sum](Corner156Sum.lean) | [Verified156.log](Verified156.log) |
+| [第 157 轮](Resume157.md) | 从正反传递之和恢复角矩阵 | [Corner157Recover](Corner157Recover.lean) | [Verified157.log](Verified157.log) |
+| [第 158 轮](Resume158.md) | 双行截面主态所在的守恒块及其维数 | [Corner158Sector](Corner158Sector.lean) | [Verified158.log](Verified158.log) |
+| [第 159 轮](Resume159.md) | 双行角矩阵的非负递推 | [Corner159Positive](Corner159Positive.lean) | [Verified159.log](Verified159.log) |
+| [第 160 轮](Resume160.md) | 自由边界长方体的格雷码编码与逐位消元 | [Corner160Box](Corner160Box.lean) | [Verified160.log](Verified160.log) |
+| [第 161 轮](Resume161.md) | 消去点场与圈空间递推 | [Fold161Cycles](Fold161Cycles.lean) | [Verified161.log](Verified161.log) |
+| [第 162 轮](Resume162.md) | 非负系数下的正贡献判据 | [Fold162Dual](Fold162Dual.lean) | [Verified162.log](Verified162.log) |
+| [第 163 轮](Resume163.md) | 非零温参下同层正贡献分支数的一致性 | [Fold163Tree](Fold163Tree.lean) | [Verified163.log](Verified163.log) |
+| [第 164 轮](Resume164.md) | 圈空间跨层计数与局部权重合并 | [Fold164Ledger](Fold164Ledger.lean) | [Verified164.log](Verified164.log) |
+| [第 165 轮](Resume165.md) | 周期格逐块选轴与配对递推 | [Gate165Torus](Gate165Torus.lean) | [Verified165.log](Verified165.log) |
+| [第 166 轮](Resume166.md) | 三面奇偶标志与特征标消项 | [Gate166Closed](Gate166Closed.lean) | [Verified166.log](Verified166.log) |
+| [第 167 轮](Resume167.md) | 从双重求和到严格为正的列权 | [Gate167Column](Gate167Column.lean) | [Verified167.log](Verified167.log) |
+| [第 168 轮](Resume168.md) | 固定标志下的六平面传递与环迹 | [Hex168Trace](Hex168Trace.lean) | [Verified168.log](Verified168.log) |
+| [第 169 轮](Resume169.md) | 周期格配分函数的半边长递推 | [Coarse169Recur](Coarse169Recur.lean) | [Verified169.log](Verified169.log) |
+| [第 170 轮](Resume170.md) | 粗格符号重建的歧义与可求和的一维子族 | [Gram170Lines](Gram170Lines.lean) | [Verified170.log](Verified170.log) |
+| [第 171 轮](Resume171.md) | 完整层传递的混合模式与受限截面 | [Modes171Layer](Modes171Layer.lean) | [Verified171.log](Verified171.log) |
+| [第 172 轮](Resume172.md) | 删去偶模式后瑞利商严格下降 | [Perron172Delete](Perron172Delete.lean) | [Verified172.log](Verified172.log) |
+| [第 173 轮](Resume173.md) | 正主特征向量的偶模式系数下界 | [Ratio173Main](Ratio173Main.lean) | [Verified173.log](Verified173.log) |
+
+第 149–173 轮合计 560 个 Lean 目标，含依赖去重后为 566 个本地模块。运行 `python verify_rounds.py` 可离线核对 25 轮记录。重新编译方法、原生求值涉及的两份文件及各轮证明范围见[复验指南](docs/2026-12-12.md)。
 
 第 148 轮有 23 个 Lean 模块和 1 个旧轮依赖。[源码与编译清单](Checked148.json)记录输入哈希。运行 `python Audit148.py` 核对源码及记录，重新编译见[复验说明](Resume148.md#复验与接续)。
 

@@ -1,0 +1,7 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Fold152GKS  exit=0
+'Fold152.chi_char' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold152.Cone.total_nonneg' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold152.Ferro.first' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold152.Ferro.second' depends on axioms: [propext, Quot.sound, Classical.choice]

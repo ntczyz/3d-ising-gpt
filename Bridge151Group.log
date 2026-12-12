@@ -1,0 +1,3 @@
+'Bridge151.conditional' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge151.regroup' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge151.weighted' depends on axioms: [propext, Quot.sound, Classical.choice]

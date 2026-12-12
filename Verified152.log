@@ -1,0 +1,612 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Tile148.lean exit=0
+'Tile148.boltzmann_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tile148.boltzmann_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tile148.actual_normalized' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Tile148.V_inverse' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Tile148.full_inverse' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Tile148.actual_cone_step' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Tile148.gram_trace' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Tile148.mass_lower' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Tile148.normalized_lower' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Tile148.gram_step' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Tile148.tile_return' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Tile148.U_orthogonal' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Tile148.inverse_step' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Diagonal148.lean exit=0
+'Diagonal148.vertical_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal148.vertical_flips' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal148.horizontal_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal148.persistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal148.checker_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal148.crossing_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal148.degree_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal148.two_round_witness' does not depend on any axioms
+'Diagonal148.rib_injective' depends on axioms: [Classical.choice, propext, Quot.sound]
+'Diagonal148.rib_outside' depends on axioms: [Classical.choice, propext, Quot.sound]
+'Diagonal148.rib_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal148.site_step' depends on axioms: [propext]
+'Diagonal148.gain_cubic' depends on axioms: [propext]
+
+MovingPole148.lean exit=0
+'MovingPole148.expand' depends on axioms: [propext, Quot.sound]
+'MovingPole148.gradient' depends on axioms: [propext, Quot.sound, Classical.choice]
+'MovingPole148.initial_product' depends on axioms: [propext, Quot.sound, Classical.choice]
+'MovingPole148.first_pole_equation' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Growth148.lean exit=0
+'Growth148.product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Growth148.too_fast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Growth148.remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Growth148.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Growth148.polynomial_lower' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Growth148.euler_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ThermoTail148.lean exit=0
+'ThermoTail148.inner_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermoTail148.outer_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermoTail148.missing_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermoTail148.lower_assembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermoTail148.upper_assembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermoTail148.exact_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermoTail148.tilt_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermoTail148.tail_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermoTail148.tilted_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermoTail148.tilted_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermoTail148.excludes' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Witness148.lean exit=0
+'Witness148.event_choice' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Witness148.factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witness148.counts' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Witness148.step_sites' depends on axioms: [propext]
+'Witness148.resting_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witness148.signed_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witness148.one_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witness148.sum_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witness148.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witness148.lower_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Witness148.excludes' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Pauli149Site.lean exit=0
+'Pauli149.local_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pauli149.local_plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Pauli149.lean exit=0
+'Pauli149.vertical' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Pauli149H.lean exit=0
+'Pauli149.divided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pauli149.chi_set' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.horizontal' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.back_forward' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.step' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Pauli149Update.lean exit=0
+'Pauli149.next_conj' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.start' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.positive_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pauli149.update' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.amp_nonneg' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Pauli149Gate.lean exit=0
+'Pauli149.colored_step' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.coef_pos' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.grade_fixed' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Pauli149Reach.lean exit=0
+'Pauli149.grouped' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.gate_allowed' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.gate_back' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.decompose' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.reach_iff' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Pauli149Sector.lean exit=0
+'Pauli149.all_plus_row' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.all_plus_positive' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.positive_mixture' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.coded' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.shifted_transpose' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.simultaneous' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.dressed_transpose' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.dressed_flip' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.plane_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Pauli149Sandwich.lean exit=0
+'Pauli149.plane_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pauli149.scalar_cancel' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.undo_left' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.half_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pauli149.sandwich' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Mirror149.lean exit=0
+'Mirror149.v_expand' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.half_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mirror149.h_expand' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Mirror149Kernel.lean exit=0
+'Mirror149.hActs' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.vActs' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.physical' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.normalized' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.paths' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Mirror149Survival.lean exit=0
+'Mirror149.h_total' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.v_total' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.killH_total' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.process' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.all_steps' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.survival_bounds' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.survival_decrease' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.read_survival' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Pauli149Route.lean exit=0
+'Pauli149.localized' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.route_lower' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Pauli149Law.lean exit=0
+'Pauli149.vertical_ratio' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.plane_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pauli149.eigen_ratio' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.law_ratio' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Pauli149Event.lean exit=0
+'Pauli149.flip_sum' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.event_lower' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.law_lower' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Pauli149Moment.lean exit=0
+'Pauli149.undo' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.conjugate_centered' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.moment_eq' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.pointwise' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Mirror149Walsh.lean exit=0
+'Mirror149.half_preserves' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.V_chi' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.V_preserves' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.cone_power' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Mirror149Max.lean exit=0
+'Mirror149.shifted_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.folded' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.neutral_survival' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.maximum' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Mirror149Bounds.lean exit=0
+'Mirror149.doubling' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.upper_deficit' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.concat' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.coef_nonneg' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.lower_product' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.upper_product' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.brackets' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Mirror150Renew.lean exit=0
+'Mirror150.partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mirror150.renewal' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror150.positive_first' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Mirror150Stable.lean exit=0
+'Mirror150.Stable.excursion' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror150.Stable.sandwich' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Mirror150Trunc.lean exit=0
+'Mirror150.Stable.truncation' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror150.Stable.vec' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror150.Stable.eigen' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror150.Stable.hit' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Mirror150Physical.lean exit=0
+'Mirror150.physical_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mirror150.half_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mirror150.entry_pos' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror150.actual' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Fold151Rank.lean exit=0
+'Fold151Rank.rank_positive' depends on axioms: [Classical.choice, propext, Quot.sound]
+'Fold151Rank.rank_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Return150.lean exit=0
+'Return150.upper' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Return150.supported_cut' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+ReturnLower150.lean exit=0
+'Return150.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Return150.lower_visit' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Return150.lower' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+ReturnChain150.lean exit=0
+'Return150.pass_major' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Return150.pass_minor' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Return150.scalar_read' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Perron150.lean exit=0
+'Perron150.compact' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Perron150.attained' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Perron150.bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Rayleigh150.lean exit=0
+'Perron150.no_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Perron150.eigen' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Perron150.positive_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+OrbitInsert149.lean exit=0
+'OrbitInsert149.trace_word' depends on axioms: [propext, Quot.sound, Classical.choice]
+'OrbitInsert149.mark_action' depends on axioms: [propext, Quot.sound, Classical.choice]
+'OrbitInsert149.return_trace' depends on axioms: [propext, Quot.sound, Classical.choice]
+'OrbitInsert149.observable' depends on axioms: [propext, Quot.sound, Classical.choice]
+'OrbitInsert149.cylinder' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+OrbitDouble149.lean exit=0
+'OrbitInsert149.double_mark' depends on axioms: [propext, Quot.sound, Classical.choice]
+'OrbitInsert149.commutator' depends on axioms: [propext, Quot.sound, Classical.choice]
+'OrbitInsert149.signed_trace' depends on axioms: [propext, Quot.sound, Classical.choice]
+'OrbitInsert149.mixed_observable' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+OrbitGap149.lean exit=0
+'OrbitInsert149.close_mark' depends on axioms: [propext, Quot.sound, Classical.choice]
+'OrbitInsert149.select_trace' depends on axioms: [propext, Quot.sound, Classical.choice]
+'OrbitInsert149.gap' depends on axioms: [propext, Quot.sound, Classical.choice]
+'OrbitInsert149.monotonicity' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Mirror149Symm.lean exit=0
+'Mirror149.h_symm' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.v_symm' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.symmetric' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.collision' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+OrbitProject149.lean exit=0
+'OrbitInsert149.read_amplitude' depends on axioms: [propext, Quot.sound, Classical.choice]
+'OrbitInsert149.expand_even' depends on axioms: [propext, Quot.sound, Classical.choice]
+'OrbitInsert149.pass_limit' depends on axioms: [propext, Quot.sound, Classical.choice]
+'OrbitInsert149.physical_expansion' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+OrbitConnected149.lean exit=0
+'OrbitInsert149.rank_slide' depends on axioms: [propext, Quot.sound, Classical.choice]
+'OrbitInsert149.truncate' depends on axioms: [propext, Quot.sound, Classical.choice]
+'OrbitInsert149.positive_cov' depends on axioms: [propext, Quot.sound, Classical.choice]
+'OrbitInsert149.ising_cov' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+OrbitMix149.lean exit=0
+'OrbitInsert149.minorant' depends on axioms: [propext, Quot.sound, Classical.choice]
+'OrbitInsert149.mix_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'OrbitInsert149.convergence' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+OrbitPhysical149.lean exit=0
+'OrbitInsert149.T_positive' depends on axioms: [propext, Quot.sound, Classical.choice]
+'OrbitInsert149.ordinary' depends on axioms: [propext, Quot.sound, Classical.choice]
+'OrbitInsert149.connected_ising' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+IsingPair150.lean exit=0
+'IsingPair150.exists_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+'IsingPair150.single_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+'IsingPair150.all_moments' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+ReturnTest150.lean exit=0
+'Return150.below' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Return150.above' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Return150.bracket' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Fold151RankMGF.lean exit=0
+'Fold151Rank.compare_mass' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151Rank.moment' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151Rank.boosted_row' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151Rank.boosted_test' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151Rank.factor_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Words151.lean exit=0
+'Words151.split_first' depends on axioms: [propext]
+'Words151.seek_spec' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151.valid_narrow' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151.direct_disjoint' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151.cross' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151.via_eval' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151.valid_run' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151.eval_run' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151.word_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151.first_return_sum' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151.decode' depends on axioms: [propext, Quot.sound]
+'Words151.spell_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Words151.pack_iff' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151.unique_word_count' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151.product_spell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Words151.power_sum' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151.pack_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151.pack_ends' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151.bridge_iff' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151.bridge_sum' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151.pack_subset' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151.bridge_major' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151.by_length' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151.half_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Fold151RankGeneral.lean exit=0
+'Fold151Rank.general_row' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151Rank.general_test' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151Rank.boost_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold151Rank.tilted_pack' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Fold151RankMean.lean exit=0
+'Fold151Rank.law_mass' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151Rank.span_pos' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151Rank.general_sum' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151Rank.general_mean' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151Rank.physical_mean' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Local151.lean exit=0
+'Local151.centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Local151.independent' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Bridge151.lean exit=0
+'Bridge151.field_fixed' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge151.factor' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Bridge151Group.lean exit=0
+'Bridge151.conditional' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge151.regroup' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge151.weighted' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Bridge151Path.lean exit=0
+'Bridge151.reindex' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge151.path_transfer' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Bridge151Ising.lean exit=0
+'Bridge151.slab_weight' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge151.bridge_group' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Words151Rank.lean exit=0
+'Words151Rank.map_cut' depends on axioms: [propext]
+'Words151Rank.seek_same' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151Rank.narrow_same' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151Rank.run_same' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151Rank.word_same' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151Rank.pin_prefix' depends on axioms: [Quot.sound, propext, Classical.choice]
+'Words151Rank.full_anchor' depends on axioms: [Quot.sound, propext, Classical.choice]
+'Words151Rank.pack_same' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151Rank.prefix_fixed' depends on axioms: [Classical.choice, propext, Quot.sound]
+'Words151Rank.later_free' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151Rank.later_flip' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151Rank.replace_layer' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151Rank.equal_layers' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151Rank.safe_changes' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151Rank.safe_invariant' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151Rank.safe_fill' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words151Rank.unsafe_count' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Fold151RankBlock.lean exit=0
+'Fold151Rank.conditional_identity' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151Rank.event_identity' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151Rank.exact_block' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151Rank.block_gap' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151Rank.actual_block' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Mirror150Support.lean exit=0
+'Mirror150.trunc_symmetric' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror150.trunc_strict' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror150.trunc_support' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+ReturnRoot150.lean exit=0
+'Return150.continuous_test' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Return150.strict_test' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Return150.unique_root' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+ReturnSpectral150.lean exit=0
+'Return150.certified' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Return150.any_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Return150.solve' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Restart151.lean exit=0
+'Restart151.supported_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Restart151.restart' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Restart151.stable_prefix' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Prefix151.lean exit=0
+'Restart151.still_valid' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Restart151.prefix_upper' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Lift151.lean exit=0
+'Restart151.decorated' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Restart151.transport' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Restart151.tilt_test' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Cost151.lean exit=0
+'Restart151.weight_path' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Restart151.prefix_cost' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+PrefixDecay151.lean exit=0
+'Restart151.mean_prefix' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Restart151.contribution_split' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Restart151.count_le' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Tail151.lean exit=0
+'Restart151.budget_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restart151.ratio_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restart151.decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restart151.tail_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Bridge152.lean exit=0
+'Bridge152.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge152.ranks_same' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.charged' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Bridge152Event.lean exit=0
+'Bridge152.exact_good' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.fixed_start' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.all_starts' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Bridge151Field.lean exit=0
+'Bridge151.balance' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge151.total_field' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge151.slab_ising' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Bridge151Centers.lean exit=0
+'Bridge151.independent_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge151.extract_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge151.physical_group' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Bridge152Cycle.lean exit=0
+'Bridge152.cyclic_weight' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.end_plus' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.actual' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.fixed_sum' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Bridge152Average.lean exit=0
+'Bridge152.read_track' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge152.fixed_weight' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.by_period' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.total_estimate' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Bridge152Bound.lean exit=0
+'Bridge152.prefix_error' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.solve_block' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.entire_suffix' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Bridge152Law.lean exit=0
+'Bridge152.expectation' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.normalized' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.update_action' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.after_mass' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Bridge152TV.lean exit=0
+'Bridge152.dual' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.prob_prior' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.prob_posterior' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.tv' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Bridge152Marginal.lean exit=0
+'Bridge152.marginal_prob' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.contraction' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.block_tv' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Bridge152Shape.lean exit=0
+'Bridge152.prior_density' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.good_integral' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.one_tv' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Bridge152Joint.lean exit=0
+'Bridge152.bill_read' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.shape_tv' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.joint_tv' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Fold152Lattice.lean exit=0
+'Fold152.four' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold152.reverse_fkg' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Fold152GKS.lean exit=0
+'Fold152.chi_char' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold152.Cone.total_nonneg' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold152.Ferro.first' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold152.Ferro.second' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Fold152Support.lean exit=0
+'Fold152.bond_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold152.block_lat' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold152.onSet_inc' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold152.color_lat' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Fold152Odd.lean exit=0
+'Fold152.Good.single' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold152.Good.pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold152.Good.block' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold152.Good.odd' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Fold152Split.lean exit=0
+'Fold152.split_mom' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold152.Split.norm' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold152.Split.project' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Fold152Project.lean exit=0
+'Fold152.Split.gap' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold152.Split.plus' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold152.Split.minus' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Fold152Bound.lean exit=0
+'Fold152.bound_point' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold152.Split.bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold152.combined' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Fold152Ising.lean exit=0
+'Fold152.Term.product' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold152.ising_split' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold152.ising_even' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold152.ising_even_simple' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Fold152Pair.lean exit=0
+'Fold152.diag_fkg' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold152.ising_diagonal' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold152.ising_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Fold152Read.lean exit=0
+'Fold152.ising_read' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold152.high_temp_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Peak152.lean exit=0
+'PrefixRoot152.gap' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PrefixRoot152.top_flow' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PrefixRoot152.top_eigen' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+PrefixRoot152.lean exit=0
+'PrefixRoot152.diag_lower' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PrefixRoot152.exists_root' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+PrefixOrder152.lean exit=0
+'PrefixRoot152.prefix_mono' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PrefixRoot152.unique_existence' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PrefixRoot152.terminal' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PrefixRoot152.empty' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+PrefixLength152.lean exit=0
+'PrefixRoot152.Scaled.visit_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PrefixRoot152.length_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Miss152.lean exit=0
+'PrefixRoot152.missed' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PrefixRoot152.loss_one' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PrefixRoot152.local_loss' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Strict152.lean exit=0
+'PrefixRoot152.step_price' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PrefixRoot152.price_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixRoot152.strict_price' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Words152.lean exit=0
+'Words152.as_rows' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words152.convex_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Words152.convex' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words152.cert_of_major' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words152.strictly_live' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words152.cert_prefix' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words152.mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Words152.iteration' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words152.reduced' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words152.partial_cert' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words152.decrease' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words152.ordered' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words152.exclude' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words152.compare_root' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words152.lower_ratio' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words152.ratio_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words152.ratio_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Words152.final_cost' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words152.uniform_gap' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+PrefixSeries152.lean exit=0
+'PrefixRoot152.debt_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixRoot152.chain_price' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PrefixRoot152.both_bounds' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Words152One.lean exit=0
+'Words152.end_scaled' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words152.end_cert' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words152.tau_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Words152.next_step' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words152.tau_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+PrefixBracket152.lean exit=0
+'PrefixRoot152.full_bracket' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PrefixRoot152.absolute_cost' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PrefixRoot152.order_bound' depends on axioms: [propext, Quot.sound, Classical.choice]

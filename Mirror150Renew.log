@@ -1,0 +1,3 @@
+'Mirror150.partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mirror150.renewal' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror150.positive_first' depends on axioms: [propext, Quot.sound, Classical.choice]

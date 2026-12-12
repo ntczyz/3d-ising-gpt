@@ -1,0 +1,6 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Words158Physical.lean exit=0
+'Words158.split_tau' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words158.diagonal_reduce' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words158.split' depends on axioms: [Classical.choice, propext, Quot.sound]
+'Words158.split_square' depends on axioms: [propext, Quot.sound, Classical.choice]

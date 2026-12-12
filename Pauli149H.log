@@ -1,0 +1,5 @@
+'Pauli149.divided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pauli149.chi_set' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.horizontal' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.back_forward' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pauli149.step' depends on axioms: [propext, Quot.sound, Classical.choice]

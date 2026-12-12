@@ -1,0 +1,10 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Words155Invariant.lean exit=0
+'Words155.no_fixed' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words155.no_coord' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words155.touch_inj' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words155.strip_inj' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words155.coords' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words155.invariant_preimage' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words155.same' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words155.thinner' depends on axioms: [propext, Quot.sound, Classical.choice]

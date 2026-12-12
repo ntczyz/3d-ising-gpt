@@ -1,0 +1,12 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Fold149Orbit  exit=0
+'Fold149Orbit.minorization' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold149Orbit.interval_contraction' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold149Orbit.ratio_update' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold149Orbit.rank_step' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold149Orbit.rank_return' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold149Orbit.mass_pf' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold149Orbit.pair_lower' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold149Orbit.energy_upper' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold149Orbit.pf_upper' depends on axioms: [propext, Quot.sound, Classical.choice]

@@ -1,0 +1,3 @@
+'Mirror150.Cone.bracket' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror150.Cone.anti' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror150.mixed_nonneg' depends on axioms: [propext, Quot.sound, Classical.choice]

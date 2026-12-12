@@ -1,0 +1,4 @@
+'Bridge153.edges' depends on axioms: [propext, Quot.sound]
+'Bridge153.plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge153.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge153.tensor' depends on axioms: [propext, Quot.sound, Classical.choice]

@@ -1,0 +1,2 @@
+'Pauli149.local_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pauli149.local_plain' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,252 @@
+{
+  "q": 2,
+  "t": "3/5",
+  "R": 2,
+  "fixed_length_cases": 16,
+  "results": [
+    {
+      "sites": 2,
+      "edges": [
+        [
+          0,
+          1
+        ]
+      ],
+      "word_count": 2,
+      "prefix": 1,
+      "b": 2,
+      "shape": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "cases": [
+        {
+          "period": 2,
+          "paths": 1,
+          "clear_starts": 0,
+          "prior_support": 2,
+          "posterior_support": 8,
+          "full_tv": "3/35",
+          "marginal_tv": "3/35",
+          "b_times_prefix": "2"
+        },
+        {
+          "period": 3,
+          "paths": 6,
+          "clear_starts": 0,
+          "prior_support": 18,
+          "posterior_support": 52,
+          "full_tv": "52001/121635",
+          "marginal_tv": "1759/7155",
+          "b_times_prefix": "44/27"
+        },
+        {
+          "period": 4,
+          "paths": 17,
+          "clear_starts": 0,
+          "prior_support": 68,
+          "posterior_support": 176,
+          "full_tv": "171409893/278201770",
+          "marginal_tv": "34133534/139100885",
+          "b_times_prefix": "597/401"
+        },
+        {
+          "period": 5,
+          "paths": 32,
+          "clear_starts": 0,
+          "prior_support": 160,
+          "posterior_support": 400,
+          "full_tv": "36844119/65908150",
+          "marginal_tv": "73943/387695",
+          "b_times_prefix": "122/95"
+        },
+        {
+          "period": 6,
+          "paths": 40,
+          "clear_starts": 0,
+          "prior_support": 240,
+          "posterior_support": 576,
+          "full_tv": "20961454/29485225",
+          "marginal_tv": "602589/1734425",
+          "b_times_prefix": "21/17"
+        },
+        {
+          "period": 7,
+          "paths": 32,
+          "clear_starts": 0,
+          "prior_support": 224,
+          "posterior_support": 512,
+          "full_tv": "8805348/12140975",
+          "marginal_tv": "246878/714175",
+          "b_times_prefix": "8/7"
+        },
+        {
+          "period": 8,
+          "paths": 16,
+          "clear_starts": 0,
+          "prior_support": 128,
+          "posterior_support": 256,
+          "full_tv": "95/154",
+          "marginal_tv": "39/154",
+          "b_times_prefix": "1"
+        }
+      ]
+    },
+    {
+      "sites": 3,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "word_count": 1,
+      "prefix": 2,
+      "b": 1,
+      "shape": [
+        [
+          0,
+          2
+        ]
+      ],
+      "cases": [
+        {
+          "period": 1,
+          "paths": 1,
+          "clear_starts": 0,
+          "prior_support": 1,
+          "posterior_support": 2,
+          "full_tv": "1/5",
+          "marginal_tv": "1/5",
+          "b_times_prefix": "1"
+        },
+        {
+          "period": 2,
+          "paths": 7,
+          "clear_starts": 6,
+          "prior_support": 14,
+          "posterior_support": 22,
+          "full_tv": "391/1001",
+          "marginal_tv": "93/5005",
+          "b_times_prefix": "109/154"
+        },
+        {
+          "period": 3,
+          "paths": 28,
+          "clear_starts": 44,
+          "prior_support": 84,
+          "posterior_support": 124,
+          "full_tv": "5393/14475",
+          "marginal_tv": "2567/37635",
+          "b_times_prefix": "337/579"
+        },
+        {
+          "period": 4,
+          "paths": 100,
+          "clear_starts": 232,
+          "prior_support": 400,
+          "posterior_support": 568,
+          "full_tv": "2422233/7911085",
+          "marginal_tv": "1809091/39555425",
+          "b_times_prefix": "231213/486836"
+        },
+        {
+          "period": 5,
+          "paths": 256,
+          "clear_starts": 768,
+          "prior_support": 1280,
+          "posterior_support": 1792,
+          "full_tv": "4006013/17772625",
+          "marginal_tv": "641379/17772625",
+          "b_times_prefix": "2/5"
+        }
+      ]
+    },
+    {
+      "sites": 3,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "word_count": 1,
+      "prefix": 1,
+      "b": 2,
+      "shape": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "cases": [
+        {
+          "period": 1,
+          "paths": 1,
+          "clear_starts": 0,
+          "prior_support": 1,
+          "posterior_support": 4,
+          "full_tv": "3/19",
+          "marginal_tv": "3/19",
+          "b_times_prefix": "2"
+        },
+        {
+          "period": 2,
+          "paths": 7,
+          "clear_starts": 0,
+          "prior_support": 14,
+          "posterior_support": 48,
+          "full_tv": "19563222961537/31341443860181",
+          "marginal_tv": "214626880625607/501463101762896",
+          "b_times_prefix": "85/52"
+        },
+        {
+          "period": 3,
+          "paths": 28,
+          "clear_starts": 0,
+          "prior_support": 84,
+          "posterior_support": 264,
+          "full_tv": "474575956917546217562922/685784669024983904513137",
+          "marginal_tv": "3439549346310254755053001/8229416028299806854157644",
+          "b_times_prefix": "220/149"
+        },
+        {
+          "period": 4,
+          "paths": 100,
+          "clear_starts": 0,
+          "prior_support": 400,
+          "posterior_support": 1232,
+          "full_tv": "6119160485589345099989209030328500227729/9127942821853285877384873791159611987680",
+          "marginal_tv": "5906800643719916629031937769334805179423/19885875433323229947159903616454868973160",
+          "b_times_prefix": "31009/22265"
+        }
+      ]
+    }
+  ]
+}

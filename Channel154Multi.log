@@ -1,0 +1,6 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Channel154Multi.lean exit=0
+'Channel154.choose_next' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Channel154.survives' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Channel154.defect_step' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Channel154.expanded_multi' depends on axioms: [propext, Quot.sound, Classical.choice]

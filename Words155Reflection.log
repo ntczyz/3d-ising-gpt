@@ -1,0 +1,6 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Words155Reflection.lean exit=0
+'Words155.even_pf' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words155.odd_pf' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words155.even_spd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Words155.odd_spd' depends on axioms: [propext, Classical.choice, Quot.sound]

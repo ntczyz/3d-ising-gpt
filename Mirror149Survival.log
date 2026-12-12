@@ -1,0 +1,8 @@
+'Mirror149.h_total' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.v_total' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.killH_total' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.process' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.all_steps' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.survival_bounds' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.survival_decrease' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.read_survival' depends on axioms: [propext, Quot.sound, Classical.choice]

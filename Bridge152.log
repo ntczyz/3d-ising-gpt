@@ -1,0 +1,3 @@
+'Bridge152.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge152.ranks_same' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.charged' depends on axioms: [propext, Quot.sound, Classical.choice]

@@ -1,0 +1,4 @@
+'Bridge156.fixed_axes' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge156.trace_four' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge156.fixed_trace' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge156.physical' depends on axioms: [propext, Quot.sound, Classical.choice]

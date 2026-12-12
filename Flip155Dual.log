@@ -1,0 +1,6 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Flip155Dual  exit=0
+'Flip155.rho_step' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Flip155.sandwich' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Flip155.duality' depends on axioms: [propext, Quot.sound, Classical.choice]

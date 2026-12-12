@@ -1,0 +1,8 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Words155Form.lean exit=0
+'Words155.form_null' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words155.form_back' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words155.PSD.congr' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words155.PSD.strict' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words155.positive_avoids' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words155.sum_null' depends on axioms: [propext, Quot.sound, Classical.choice]

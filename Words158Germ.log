@@ -1,0 +1,4 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Words158Germ.lean exit=0
+'Words158.germ' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words158.germ_closed' depends on axioms: [propext, Quot.sound, Classical.choice]

@@ -1,0 +1,3 @@
+'Bridge160.box_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge160.box_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge160.cover' depends on axioms: [propext, Classical.choice, Quot.sound]

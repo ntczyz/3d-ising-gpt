@@ -1,0 +1,5 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Words155Physical.lean exit=0
+'Words155.gram' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words155.dual' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words155.physical' depends on axioms: [propext, Quot.sound, Classical.choice]

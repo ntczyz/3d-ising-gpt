@@ -1,0 +1,4 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Flip155Core  exit=0
+'Flip155.paired_core' depends on axioms: [propext, Quot.sound, Classical.choice]

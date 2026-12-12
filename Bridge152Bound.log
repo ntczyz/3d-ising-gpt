@@ -1,0 +1,3 @@
+'Bridge152.prefix_error' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.solve_block' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.entire_suffix' depends on axioms: [propext, Quot.sound, Classical.choice]

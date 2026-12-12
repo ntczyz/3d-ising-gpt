@@ -1,0 +1,4 @@
+'Mirror149.h_positive' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.v_positive' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.step_positive' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.path_positive' depends on axioms: [propext, Quot.sound, Classical.choice]

@@ -1,0 +1,137 @@
+{
+  "K": "log(2)/4",
+  "tests": [
+    {
+      "half": [
+        2,
+        2,
+        2
+      ],
+      "dimension": 16,
+      "brute": true,
+      "all_sector_count": 4,
+      "forest_sector_count": 3,
+      "physical_contribution": "427008"
+    },
+    {
+      "half": [
+        2,
+        3,
+        3
+      ],
+      "dimension": 30,
+      "brute": true,
+      "all_sector_count": 64,
+      "forest_sector_count": 28,
+      "physical_contribution": "234438787072"
+    },
+    {
+      "half": [
+        3,
+        3,
+        2
+      ],
+      "dimension": 30,
+      "brute": true,
+      "all_sector_count": 256,
+      "forest_sector_count": 85,
+      "physical_contribution": "443011661824"
+    },
+    {
+      "half": [
+        3,
+        4,
+        2
+      ],
+      "dimension": 38,
+      "brute": true,
+      "all_sector_count": 4096,
+      "forest_sector_count": 829,
+      "physical_contribution": "1691866516946944"
+    },
+    {
+      "half": [
+        4,
+        3,
+        2
+      ],
+      "dimension": 38,
+      "brute": true,
+      "all_sector_count": 4096,
+      "forest_sector_count": 421,
+      "physical_contribution": "854990503939072"
+    },
+    {
+      "half": [
+        4,
+        2,
+        4
+      ],
+      "dimension": 48,
+      "brute": true,
+      "all_sector_count": 4096,
+      "forest_sector_count": 29,
+      "physical_contribution": "23597752915066880"
+    },
+    {
+      "half": [
+        5,
+        2,
+        3
+      ],
+      "dimension": 46,
+      "brute": true,
+      "all_sector_count": 4096,
+      "forest_sector_count": 46,
+      "physical_contribution": "11515785499377664"
+    },
+    {
+      "half": [
+        2,
+        5,
+        3
+      ],
+      "dimension": 46,
+      "brute": true,
+      "all_sector_count": 4096,
+      "forest_sector_count": 1096,
+      "physical_contribution": "2774791961385631744"
+    },
+    {
+      "half": [
+        5,
+        8,
+        4
+      ],
+      "dimension": 154,
+      "brute": false,
+      "all_sector_count": 5192296858534827628530496329220096,
+      "forest_sector_count": 769904302571521,
+      "physical_contribution": "15480296190094723171369822365808259202053706125108324947128745984"
+    },
+    {
+      "half": [
+        8,
+        8,
+        8
+      ],
+      "dimension": 340,
+      "brute": false,
+      "all_sector_count": 10086913586276986678343434265636765134100413253239154346994763111486904773503285916522052161250538404046496765518544896,
+      "forest_sector_count": 15182500155948560193834945,
+      "physical_contribution": "20451337525330353763350921788041774722780980273119004990445093707773473529699544438750666669380211146682390468899562746571244812894208"
+    },
+    {
+      "half": [
+        10,
+        10,
+        10
+      ],
+      "dimension": 544,
+      "brute": false,
+      "all_sector_count": 6828046779268970776657768233698567984276232522051489956245767999246374131525255241237946573692471593720760228447675638216590132893818229842292076597586769967201441361422350907866192164773697561322460176523147880429251325990375896362151810433024,
+      "forest_sector_count": 3173263327821784991325978415962006924911,
+      "physical_contribution": "361605370058451862202031054803245901978760214490871728085815765601426752040018968265764682935687189500651206873101762925857613569735776612434827296078498079244971422563504067711705811536604404261465253752472600576"
+    }
+  ]
+}

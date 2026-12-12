@@ -1,0 +1,7 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Words160.lean exit=0
+'Words160.active_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Words160.descend' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words160.push' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words160.contract' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words160.double_contract' depends on axioms: [propext, Quot.sound, Classical.choice]

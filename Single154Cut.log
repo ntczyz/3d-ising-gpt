@@ -1,0 +1,6 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Single154Cut  exit=0
+'Single154.gap_blocks' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Single154.cut_safe' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Single154.cut_solve' depends on axioms: [propext, Quot.sound, Classical.choice]

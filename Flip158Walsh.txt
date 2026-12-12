@@ -1,0 +1,23 @@
+t=2/9, raw log M, excluding the two sector means
+W 1 n 1 charge sector distribution {0: 2}
+  degree 1 nonzero 1 of 1 min 1.53195445 max 1.53195445
+W 1 n 2 charge sector distribution {0: 4}
+  degree 1 nonzero 2 of 2 min 1.45700477 max 3.1670333
+  degree 2 nonzero 0 of 1 min 1.58518064e-98 max 1.58518064e-98
+W=1 n=3 reversed the order-3 tie
+W 1 n 3 charge sector distribution {0: 8}
+  degree 1 nonzero 3 of 3 min 1.44840276 max 4.88022964
+  degree 2 nonzero 0 of 3 min 1.4563231e-96 max 2.38854361e-96
+  degree 3 nonzero 0 of 1 min 2.30307673e-96 max 2.30307673e-96
+W 2 n 1 charge sector distribution {-3: 1, 1: 3}
+  degree 1 nonzero 2 of 2 min 1.34196983 max 1.77838023
+  degree 3 nonzero 1 of 1 min 0.0155747197 max 0.0155747197
+W 2 n 2 charge sector distribution {-3: 5, 1: 10, 5: 1}
+  degree 1 nonzero 4 of 4 min 1.32124353 max 3.1864443
+  degree 3 nonzero 10 of 10 min 0.0010956925 max 0.267812688
+  degree 5 nonzero 1 of 1 min 0.169738607 max 0.169738607
+W 2 n 3 charge sector distribution {-7: 1, -3: 21, 1: 35, 5: 7}
+  degree 1 nonzero 6 of 6 min 1.61958802 max 4.73252628
+  degree 3 nonzero 35 of 35 min 0.00167515606 max 0.174902443
+  degree 5 nonzero 21 of 21 min 0.00147090833 max 0.213327279
+  degree 7 nonzero 1 of 1 min 0.157040984 max 0.157040984

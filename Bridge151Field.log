@@ -1,0 +1,3 @@
+'Bridge151.balance' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge151.total_field' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge151.slab_ising' depends on axioms: [propext, Classical.choice, Quot.sound]

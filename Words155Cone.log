@@ -1,0 +1,6 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Words155Cone.lean exit=0
+'Words155.psd_limit' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words155.strip_pos' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words155.better' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words155.approximate' depends on axioms: [propext, Quot.sound, Classical.choice]

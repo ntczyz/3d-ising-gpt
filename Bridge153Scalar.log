@@ -1,0 +1,6 @@
+'Bridge153.scalar_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge153.scalar_matrix' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge153.auxiliary_test' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge153.scalar_words' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge153.scalar_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge153.matrix_triangle' depends on axioms: [propext, Quot.sound, Classical.choice]

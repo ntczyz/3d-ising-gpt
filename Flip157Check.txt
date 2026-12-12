@@ -1,0 +1,9 @@
+Rabin test for degree 48 modulo 3 passed
+2 9 D exponent 0 1012 checks passed gcd degrees [992, 482, 2, 0]
+R sha256 = 6103e6980452130b63ec37ee5f93bade54a42ba2eb017e6f42a05ba704230cff
+2 9 D exponent 1 1012 checks passed gcd degrees [992, 480, 0]
+R sha256 = 120a451cbaeafd8873005bdd9a124ba93c6511dd87462f7b007bfa1acdf713f1
+166 168 D exponent 0 1012 checks passed gcd degrees [992, 480, 0]
+R sha256 = e690ce1f13a68a451a0403e542c0821c2b638f3970ac0ca4802e345efaf4503a
+166 168 D exponent 1 1012 checks passed gcd degrees [992, 480, 0]
+R sha256 = a6982b536aa3a312410288e7ba20c83fcac39f054136ddfd10ddc32fb8a43703

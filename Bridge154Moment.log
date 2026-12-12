@@ -1,0 +1,3 @@
+'Bridge154.spin_product' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge154.spin_norm' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge154.direct_eq' depends on axioms: [propext, Quot.sound, Classical.choice]

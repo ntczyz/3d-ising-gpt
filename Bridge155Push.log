@@ -1,0 +1,2 @@
+'Bridge155.tri_push' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge155.tri_glow' depends on axioms: [propext, Quot.sound, Classical.choice]

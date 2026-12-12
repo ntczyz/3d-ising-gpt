@@ -1,0 +1,233 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "Ratio173.lean",
+    "Ratio173Main.lean",
+    "Ratio173Vector.lean"
+  ],
+  "sources": {
+    "Gate165Sign.lean": {
+      "source": "062c26240d970a9003563f5f3de581bb47eb990e940786355b4003949a8c39b9",
+      "inputs": {},
+      "deps": {},
+      "object": "b2154e916ee3f48c25195dd2ee4dbf7cbd80b4cd12e45f7ff1faf6e72f8d910a",
+      "log": "'Gate165.sign_turn' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Gate165.transport' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Gate165Cross.lean": {
+      "source": "2f65c01e352bb02c0ca6a978851fe32d23ed218ceac8e134129da137a5ac2f2a",
+      "inputs": {},
+      "deps": {
+        "Gate165Sign.lean": "b2154e916ee3f48c25195dd2ee4dbf7cbd80b4cd12e45f7ff1faf6e72f8d910a"
+      },
+      "object": "0df6999a36a7d0712e4adb8d417db8f83aad37d3da3afe8cc32964469c44dcb0",
+      "log": "'Gate165.offsite' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Gate165.double' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Gate165Ends.lean": {
+      "source": "f6fd8b825e6e2bf285eddf2eeff78b572e0b461a7424b1759edb2927e39a2ec4",
+      "inputs": {},
+      "deps": {
+        "Gate165Cross.lean": "0df6999a36a7d0712e4adb8d417db8f83aad37d3da3afe8cc32964469c44dcb0"
+      },
+      "object": "35ae2f7d847d3c4fa11bfe81944eb17d363c17f3c43f7974bb0a76326ccce232",
+      "log": "'Gate165.left_end' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Gate165.right_end' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Gate165.ends' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Gate165Stable.lean": {
+      "source": "eaa6abcd29a34cac8ac0af6ec2b44be3afb2b9d048b632732d6556e2efc296c9",
+      "inputs": {},
+      "deps": {
+        "Gate165Ends.lean": "35ae2f7d847d3c4fa11bfe81944eb17d363c17f3c43f7974bb0a76326ccce232"
+      },
+      "object": "8b5ab87a63f10ed7f689673fb59d4170f8f590314e2a40f3b35249f9535d8366",
+      "log": "'Gate165.mixed' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Gate165.preserve' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Gate165.ground' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Gate165Wick.lean": {
+      "source": "dcb0e057146eba31b40621dea13a66f198a73e8779f2b5dd4cfb45fb2d66b153",
+      "inputs": {},
+      "deps": {
+        "Gate165Stable.lean": "8b5ab87a63f10ed7f689673fb59d4170f8f590314e2a40f3b35249f9535d8366"
+      },
+      "object": "f39444e6f36fc48def23458e7f3edf39cbe35d2e4d5e19b5e7be4371d20609dc",
+      "log": "'Gate165.wick' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Gate165Plain.lean": {
+      "source": "e8f98dcf6c1ff418393601f94ea5a82d13a260892d90eac22670b0bec42e826c",
+      "inputs": {},
+      "deps": {
+        "Gate165Wick.lean": "f39444e6f36fc48def23458e7f3edf39cbe35d2e4d5e19b5e7be4371d20609dc"
+      },
+      "object": "a27848a87d52b7abcd183c29ab1389961a96b0786a4afb73fc9ac5c2ea0e8bb5",
+      "log": "'Gate165.free_pair' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Gate165.bond_balanced' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Gate165Cube.lean": {
+      "source": "7258dc35963ed1fbc5d174e44821160e2dd60edce934595d49a761d68c6b09d2",
+      "inputs": {},
+      "deps": {
+        "Gate165Plain.lean": "a27848a87d52b7abcd183c29ab1389961a96b0786a4afb73fc9ac5c2ea0e8bb5"
+      },
+      "object": "91235a6539afed770e17fab481f58ed3a41ebe25fa9b228d59ada6f758221fc9",
+      "log": "'Gate165.cut_match' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Gate165.extended' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Gate165.physical_parity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Gate165.two_sectors' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Gate165Walsh.lean": {
+      "source": "aac21945aae1c7a2ddb3530d0bec364f98e07eceb66002d9eb671f1ba47db90b",
+      "inputs": {},
+      "deps": {
+        "Gate165Cube.lean": "91235a6539afed770e17fab481f58ed3a41ebe25fa9b228d59ada6f758221fc9"
+      },
+      "object": "42f357aaa3b84aaef2c71482e7fa52931debb4669132cfe19482b1f99fe00903",
+      "log": "'Gate165.walsh_bond' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Gate165.inverse' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Gate165Network.lean": {
+      "source": "5e36407f3efecb9c0f195996910f8be82c1d64121261eefff0552485f8e163a4",
+      "inputs": {},
+      "deps": {
+        "Gate165Walsh.lean": "42f357aaa3b84aaef2c71482e7fa52931debb4669132cfe19482b1f99fe00903"
+      },
+      "object": "993bc7670901f520b8cb46f68960af77d89aea6546291cb1ee729b2840a21c29",
+      "log": "'Gate165.project' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Gate165.network' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Path172.lean": {
+      "source": "b3db621ff47f59c2292ca60c39868680003b1afc5ad15c9a1d29fa749ddcfbb2",
+      "inputs": {},
+      "deps": {
+        "Gate165Network.lean": "993bc7670901f520b8cb46f68960af77d89aea6546291cb1ee729b2840a21c29"
+      },
+      "object": "45554e62e69d9662124003946723a352d6f2f8d095f20414bb958ad45287fc2c",
+      "log": "'Path172.even_boundary' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Perron172.lean": {
+      "source": "79b80901e2da9c12423c9d605c7a01defa77dfbdfed48cd61fb0050e3f91fdb4",
+      "inputs": {},
+      "deps": {},
+      "object": "7a463f9de1210a034e8bbcbafc221d881fdec39798a2ff821cd43682df9c4e69",
+      "log": "'Perron172.extremal' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Perron172.support' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Modes171Walsh.lean": {
+      "source": "4dbc5da2ee6ca4607d78502c811e92d40706dcac24d6656ae37fc7ba73f279e7",
+      "inputs": {},
+      "deps": {
+        "Gate165Network.lean": "993bc7670901f520b8cb46f68960af77d89aea6546291cb1ee729b2840a21c29"
+      },
+      "object": "bc2abf617176990f23aeccc529776e1e64f580f120967f8b4945dbf14adecae2",
+      "log": "'Modes171.eigen' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Modes171.transformed' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Modes171.mix' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Modes171Layer.lean": {
+      "source": "c9b4202d15c86d2d2891b48b08d50c2e4e4deada225004e7fb13ed052812ea56",
+      "inputs": {},
+      "deps": {
+        "Modes171Walsh.lean": "bc2abf617176990f23aeccc529776e1e64f580f120967f8b4945dbf14adecae2"
+      },
+      "object": "aebb9c1d4c60581e6e6f926220f1f24644f19c210c1f2f62e634a6458fd37f40",
+      "log": "'Modes171.full' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Modes171.propagation' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Modes171.restricted' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Gate165Physical.lean": {
+      "source": "329f42a8a9d838f6120d55cb4c9daaf04bf5cd4fde473bc77b816451b0ab8d9a",
+      "inputs": {},
+      "deps": {
+        "Gate165Walsh.lean": "42f357aaa3b84aaef2c71482e7fa52931debb4669132cfe19482b1f99fe00903"
+      },
+      "object": "07b7ee5fe3bfdd6a186d05d110705c6b0b9cec68f907383bdfb94da847b44112",
+      "log": "'Gate165.physical_edge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Gate165.cube_physical' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Gate165.response' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Modes171Face.lean": {
+      "source": "23f3fd39323f2b57c5501118ab3f1c1131b0c9a1fe9c34ed268b5d97486cacc5",
+      "inputs": {},
+      "deps": {
+        "Modes171Layer.lean": "aebb9c1d4c60581e6e6f926220f1f24644f19c210c1f2f62e634a6458fd37f40",
+        "Gate165Physical.lean": "07b7ee5fe3bfdd6a186d05d110705c6b0b9cec68f907383bdfb94da847b44112"
+      },
+      "object": "21e06904e20b72a61426b06865e8a72dc69c91dcb64f17233b0661ebf58739e9",
+      "log": "'Modes171.resolve' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Modes171.local_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Modes171.fourier_edge' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Modes171Dual.lean": {
+      "source": "5de1be0f81a65139b69639b981244980e40efba81c390c6884600fa1bc8321c1",
+      "inputs": {},
+      "deps": {
+        "Modes171Face.lean": "21e06904e20b72a61426b06865e8a72dc69c91dcb64f17233b0661ebf58739e9"
+      },
+      "object": "2f8b6ced9dd7e031048352032e4939773f5b6eee168f1dd5700eaf58a06cb782",
+      "log": "'Modes171.project' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Modes171.dual' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Perron172Project.lean": {
+      "source": "ecdb7bf4cb0e92620bf010a81b664daa03c157669ea60d797fa35abe7d2f4162",
+      "inputs": {},
+      "deps": {
+        "Perron172.lean": "7a463f9de1210a034e8bbcbafc221d881fdec39798a2ff821cd43682df9c4e69",
+        "Modes171Dual.lean": "2f8b6ced9dd7e031048352032e4939773f5b6eee168f1dd5700eaf58a06cb782"
+      },
+      "object": "46d8bcf24003d6953551ef65cf486e9aa3d82a07202e969447255c391b59427c",
+      "log": "'Perron172.restriction' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Perron172.preserved' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Perron172.required' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Perron172Horizontal.lean": {
+      "source": "777978b9f906aff522f750b99cefb7a1e47b4a8f3fd269609ad1714f10e91065",
+      "inputs": {},
+      "deps": {
+        "Path172.lean": "45554e62e69d9662124003946723a352d6f2f8d095f20414bb958ad45287fc2c",
+        "Perron172Project.lean": "46d8bcf24003d6953551ef65cf486e9aa3d82a07202e969447255c391b59427c"
+      },
+      "object": "7cd48a8ab6518fc106efaccbae34829cec1e79b0359d73a7878cb8debca7217d",
+      "log": "'Perron172.characters' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Perron172.all_nn' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Perron172.strict_even' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Perron172Transform.lean": {
+      "source": "8557b1c63137f259f4e7ca2bec69b0acd0e09a19c91b605f7e764187ab22dab5",
+      "inputs": {},
+      "deps": {
+        "Perron172Horizontal.lean": "7cd48a8ab6518fc106efaccbae34829cec1e79b0359d73a7878cb8debca7217d"
+      },
+      "object": "fad75e5ac2eb2bdb2ace4a0321fa99e20be1d6d4f7f8fa93e45280dc215f1f70",
+      "log": "'Perron172.parseval' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Perron172.conjugate' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Perron172.eigen_transform' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Perron172.top_transform' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Ray172.lean": {
+      "source": "37d224243a5bb2900628bfeb884db34d89ab2725d6f0b0d25e5d475fdcdc1910",
+      "inputs": {},
+      "deps": {},
+      "object": "23b0c5e36947be2e7e406a2f8270c733d3b485ebd99d0c5173aecf5340169758",
+      "log": "'Ray172.identity' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ray172.nonneg' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ray172.eq_zero_iff' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Perron172Full.lean": {
+      "source": "895d5e669c465dd33620c0e2dbb86e9081b370266bf05afe79caf8803e9c1c92",
+      "inputs": {},
+      "deps": {
+        "Perron172Transform.lean": "fad75e5ac2eb2bdb2ace4a0321fa99e20be1d6d4f7f8fa93e45280dc215f1f70",
+        "Ray172.lean": "23b0c5e36947be2e7e406a2f8270c733d3b485ebd99d0c5173aecf5340169758"
+      },
+      "object": "c9e4445e7606e0ad41cb9d57c53b57ff1c759010310c4cc364d8a24fad17a5bd",
+      "log": "'Perron172.ray_top' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Perron172.odd_zero' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Perron172.front' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Perron172.restricted_main' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Perron172Delete.lean": {
+      "source": "9305851e813ef9fb3aaa73b504ecf1e141c935cee29a0b680b9461798e501c1b",
+      "inputs": {},
+      "deps": {
+        "Perron172Full.lean": "c9e4445e7606e0ad41cb9d57c53b57ff1c759010310c4cc364d8a24fad17a5bd"
+      },
+      "object": "65e9ba0350e895b0729e93c9597fd93365976bdff11f56b38e4597c2ad3ff42f",
+      "log": "'Perron172.reflected' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Perron172.delete' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Perron172.physical' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Perron172.cannot_omit' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Ratio173.lean": {
+      "source": "cb75ef2499c2d44f964f17b00587a83c2dc017001885483ff9419383f208478d",
+      "inputs": {},
+      "deps": {
+        "Perron172Delete.lean": "65e9ba0350e895b0729e93c9597fd93365976bdff11f56b38e4597c2ad3ff42f"
+      },
+      "object": "04fd9d1668866ef1f061f49d25de52fb45da3dd8449904f0f5b1b1f95ceb74ef",
+      "log": "'Ratio173.coeff_le' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ratio173.shift_char' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ratio173.compare' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ratio173.row' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Ratio173Vector.lean": {
+      "source": "d18e4638a4c5d2462aa87edfc9b59f332cbe087c3d8c115d87ec4814fe3b51c0",
+      "inputs": {},
+      "deps": {
+        "Ratio173.lean": "04fd9d1668866ef1f061f49d25de52fb45da3dd8449904f0f5b1b1f95ceb74ef"
+      },
+      "object": "52300ea3a99ae2b3b7cb7a509991b3c8fd43ef7c642101764af4abd1c112b382",
+      "log": "'Ratio173.transfer_bound' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ratio173.project_bound' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ratio173.quantitative' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Ratio173Main.lean": {
+      "source": "f215b56618628cb8fabaa30f360f7a3e276669173c94e42200375c33a4eddcd6",
+      "inputs": {},
+      "deps": {
+        "Ratio173Vector.lean": "52300ea3a99ae2b3b7cb7a509991b3c8fd43ef7c642101764af4abd1c112b382"
+      },
+      "object": "490bf3ed632a0e4ceea56bba6a8cc4f9423850d5a550e9bf586c8fc2a6606460",
+      "log": "'Ratio173.eigen_flip' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ratio173.lower_bound' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    }
+  }
+}

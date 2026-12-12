@@ -1,0 +1,3 @@
+'Bridge154.direct_error' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge154.direct_uniform' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge154.direct_solution' depends on axioms: [propext, Quot.sound, Classical.choice]

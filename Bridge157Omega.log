@@ -1,0 +1,4 @@
+'Bridge157.grow_omega' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge157.spectral_zero' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge157.omega_zero' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge157.spectral_step' depends on axioms: [propext, Quot.sound, Classical.choice]

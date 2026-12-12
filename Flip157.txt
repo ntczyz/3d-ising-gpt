@@ -1,0 +1,18 @@
+Words157 residual degree 48 irreducible modulo 3
+residual( 588 ) = 0 mod 1013 and q^8 = 167
+t = 2 / 9 mod 1013 reduced 563
+  D exponent 0 N = 32 gcd degrees = [992, 482, 2, 0] max multiplicity = 3
+R sha256 = 6103e6980452130b63ec37ee5f93bade54a42ba2eb017e6f42a05ba704230cff
+  D exponent 1 N = 32 gcd degrees = [992, 480, 0] max multiplicity = 2
+R sha256 = 120a451cbaeafd8873005bdd9a124ba93c6511dd87462f7b007bfa1acdf713f1
+t = 166 / 168 mod 1013 reduced 206
+  D exponent 0 N = 32 gcd degrees = [992, 480, 0] max multiplicity = 2
+R sha256 = e690ce1f13a68a451a0403e542c0821c2b638f3970ac0ca4802e345efaf4503a
+  D exponent 1 N = 32 gcd degrees = [992, 480, 0] max multiplicity = 2
+R sha256 = a6982b536aa3a312410288e7ba20c83fcac39f054136ddfd10ddc32fb8a43703
+W=1 n=2 N = 4 gcd degrees = [12, 4, 0] max multiplicity = 2
+R sha256 = 6fb355a62bdce0113a9ecf1b7e2c8613c5657024ac7df15aa11526bc8b571bed
+W=1 n=3 N = 8 gcd degrees = [56, 30, 12, 6, 0] max multiplicity = 4
+R sha256 = 17b1a482af45fcfd4e63f0a1d4295413a6a9ab170880e5f5d9349f0275a71ddc
+W=1 n=4 N = 16 gcd degrees = [240, 160, 96, 64, 32, 24, 16, 8, 0] max multiplicity = 8
+R sha256 = ab2b76efce556fc19692c30778f8d6a62c269d6aff7d94cdc6c0ed6fc9d4ead6

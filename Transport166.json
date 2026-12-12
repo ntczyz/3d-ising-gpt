@@ -1,0 +1,115 @@
+{
+  "local": [
+    {
+      "d": 0,
+      "balanced": 32,
+      "zero": 16
+    },
+    {
+      "d": 1,
+      "balanced": 32,
+      "zero": 16
+    }
+  ],
+  "tori": [
+    {
+      "m": 2,
+      "n": 2,
+      "p": 2,
+      "cubes": 16,
+      "tracks": 8,
+      "components": [
+        4,
+        4
+      ],
+      "potts": 0,
+      "full_rank_bits": 13,
+      "triangular_rank_bits": 10,
+      "histories": 1024,
+      "zero_certificates": 8192,
+      "complement_free_bits": 18
+    },
+    {
+      "m": 2,
+      "n": 2,
+      "p": 3,
+      "cubes": 24,
+      "tracks": 4,
+      "components": [
+        4
+      ],
+      "potts": 960,
+      "full_rank_bits": 21,
+      "triangular_rank_bits": 21,
+      "histories": 278,
+      "zero_certificates": 3538,
+      "complement_free_bits": 25
+    },
+    {
+      "m": 2,
+      "n": 2,
+      "p": 4,
+      "cubes": 32,
+      "tracks": 8,
+      "components": [
+        4,
+        4
+      ],
+      "potts": 0,
+      "full_rank_bits": 29,
+      "triangular_rank_bits": 26,
+      "histories": 283,
+      "zero_certificates": 4854,
+      "complement_free_bits": 34
+    },
+    {
+      "m": 2,
+      "n": 4,
+      "p": 3,
+      "cubes": 48,
+      "tracks": 8,
+      "components": [
+        8
+      ],
+      "potts": 1920,
+      "full_rank_bits": 41,
+      "triangular_rank_bits": 41,
+      "histories": 298,
+      "zero_certificates": 8058,
+      "complement_free_bits": 49
+    },
+    {
+      "m": 4,
+      "n": 4,
+      "p": 4,
+      "cubes": 128,
+      "tracks": 32,
+      "components": [
+        16,
+        16
+      ],
+      "potts": 0,
+      "full_rank_bits": 113,
+      "triangular_rank_bits": 98,
+      "histories": 355,
+      "zero_certificates": 28806,
+      "complement_free_bits": 130
+    },
+    {
+      "m": 4,
+      "n": 4,
+      "p": 5,
+      "cubes": 160,
+      "tracks": 16,
+      "components": [
+        16
+      ],
+      "potts": 6400,
+      "full_rank_bits": 145,
+      "triangular_rank_bits": 145,
+      "histories": 402,
+      "zero_certificates": 43342,
+      "complement_free_bits": 161
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+'Bridge152.dual' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.prob_prior' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.prob_posterior' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge152.tv' depends on axioms: [propext, Quot.sound, Classical.choice]

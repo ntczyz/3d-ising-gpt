@@ -1,0 +1,98 @@
+[
+  {
+    "n": 1,
+    "c": null,
+    "size": 8,
+    "known": 4,
+    "cyclic": 8,
+    "upper": 4
+  },
+  {
+    "n": 1,
+    "c": 0,
+    "size": 8,
+    "known": 2,
+    "cyclic": 8,
+    "upper": 2
+  },
+  {
+    "n": 1,
+    "c": 1,
+    "size": 8,
+    "known": 1,
+    "cyclic": 8,
+    "upper": 1
+  },
+  {
+    "n": 1,
+    "c": 2,
+    "size": 8,
+    "known": 2,
+    "cyclic": 8,
+    "upper": 2
+  },
+  {
+    "n": 2,
+    "c": null,
+    "size": 64,
+    "known": 4,
+    "cyclic": 64,
+    "upper": 4
+  },
+  {
+    "n": 2,
+    "c": 0,
+    "size": 64,
+    "known": 2,
+    "cyclic": 64,
+    "upper": 2
+  },
+  {
+    "n": 2,
+    "c": 1,
+    "size": 64,
+    "known": 1,
+    "cyclic": 64,
+    "upper": 1
+  },
+  {
+    "n": 2,
+    "c": 2,
+    "size": 64,
+    "known": 2,
+    "cyclic": 64,
+    "upper": 2
+  },
+  {
+    "n": 3,
+    "c": null,
+    "size": 512,
+    "known": 4,
+    "cyclic": 512,
+    "upper": 4
+  },
+  {
+    "n": 3,
+    "c": 0,
+    "size": 512,
+    "known": 2,
+    "cyclic": 512,
+    "upper": 2
+  },
+  {
+    "n": 3,
+    "c": 1,
+    "size": 512,
+    "known": 1,
+    "cyclic": 512,
+    "upper": 1
+  },
+  {
+    "n": 3,
+    "c": 2,
+    "size": 512,
+    "known": 2,
+    "cyclic": 512,
+    "upper": 2
+  }
+]

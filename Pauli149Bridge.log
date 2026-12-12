@@ -1,0 +1,3 @@
+'Pauli149.transfer_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pauli149.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pauli149.excludes' depends on axioms: [propext, Quot.sound, Classical.choice]

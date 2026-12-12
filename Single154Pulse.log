@@ -1,0 +1,6 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Single154Pulse  exit=0
+'Single154.dual_equations' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Single154.cycle_even' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Single154.cycle_root' depends on axioms: [propext, Quot.sound, Classical.choice]

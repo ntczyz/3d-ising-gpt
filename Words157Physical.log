@@ -1,0 +1,5 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Words157Physical.lean exit=0
+'Words157.code' depends on axioms: [propext, Quot.sound]
+'Words157.sum_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Words157.physical_raw' depends on axioms: [propext, Classical.choice, Quot.sound]

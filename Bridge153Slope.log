@@ -1,0 +1,4 @@
+'Bridge153.test_slope' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge153.test_span' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge153.total_scale' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge153.average_slope' depends on axioms: [propext, Quot.sound, Classical.choice]

@@ -1,0 +1,4 @@
+'Bridge155.slab_split' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge155.slab_disjoint' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge155.vertical' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge155.slab_plane' depends on axioms: [propext, Quot.sound, Classical.choice]

@@ -1,0 +1,3 @@
+'Mirror149.v_expand' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Mirror149.half_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mirror149.h_expand' depends on axioms: [propext, Quot.sound, Classical.choice]

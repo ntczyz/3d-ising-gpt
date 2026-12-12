@@ -1,0 +1,13 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Fold151  exit=0
+'Fold151.inverse_am' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151.path_test' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151.occupation_rayleigh' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151.positive_upper' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151.fidelity' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151.gram_diagonal' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151.entry_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold151.obs_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151.temple' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151.residual_angle' depends on axioms: [propext, Quot.sound, Classical.choice]

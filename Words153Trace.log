@@ -1,0 +1,8 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Words153Trace.lean exit=0
+'Words153.trace_ratio' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words153.trace_pressure' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words153.difference' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words153.residual' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words153.schur' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words153.gram_bound' depends on axioms: [propext, Quot.sound, Classical.choice]

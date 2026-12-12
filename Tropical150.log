@@ -1,0 +1,14 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Tropical150.lean exit=0
+'Tropical150.survival_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tropical150.inward' depends on axioms: [Classical.choice, propext, Quot.sound]
+'Tropical150.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tropical150.bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tropical150.block_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tropical150.span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tropical150.closed_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tropical150.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tropical150.gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tropical150.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tropical150.first_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tropical150.norm_density' depends on axioms: [propext, Classical.choice, Quot.sound]

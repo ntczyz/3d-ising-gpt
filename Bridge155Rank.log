@@ -1,0 +1,3 @@
+'Bridge155.rect_independent' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge155.square_kernel' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge155.square_injective' depends on axioms: [propext, Quot.sound, Classical.choice]

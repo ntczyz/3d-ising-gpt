@@ -1,0 +1,2 @@
+'Bridge157.thermal' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge157.wire_head' depends on axioms: [propext, Quot.sound, Classical.choice]

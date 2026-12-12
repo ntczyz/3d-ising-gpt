@@ -1,0 +1,7 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Single154Perron  exit=0
+'Single154.conjugate' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Single154.value' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Single154.perron' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Single154.general_perron' depends on axioms: [propext, Quot.sound, Classical.choice]

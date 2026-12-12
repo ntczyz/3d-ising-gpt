@@ -1,0 +1,483 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "Fold149.lean",
+    "Fold149Collision.lean",
+    "Fold149Orbit.lean",
+    "Fold149Pure.lean",
+    "Fold149Rates.lean",
+    "Mirror149.lean",
+    "Mirror149Bounds.lean",
+    "Mirror149Kernel.lean",
+    "Mirror149Max.lean",
+    "Mirror149Path.lean",
+    "Mirror149Survival.lean",
+    "Mirror149Symm.lean",
+    "Mirror149Walsh.lean",
+    "Orbit149.lean",
+    "OrbitConnected149.lean",
+    "OrbitDouble149.lean",
+    "OrbitGap149.lean",
+    "OrbitGraph149.lean",
+    "OrbitInsert149.lean",
+    "OrbitMix149.lean",
+    "OrbitPeak149.lean",
+    "OrbitPhysical149.lean",
+    "OrbitProject149.lean",
+    "OrbitRead149.lean",
+    "OrbitStar149.lean",
+    "Pauli149.lean",
+    "Pauli149Bridge.lean",
+    "Pauli149Event.lean",
+    "Pauli149Gate.lean",
+    "Pauli149H.lean",
+    "Pauli149Law.lean",
+    "Pauli149Moment.lean",
+    "Pauli149Peak.lean",
+    "Pauli149Probe.lean",
+    "Pauli149Reach.lean",
+    "Pauli149Route.lean",
+    "Pauli149Sandwich.lean",
+    "Pauli149Sector.lean",
+    "Pauli149Site.lean",
+    "Pauli149Update.lean",
+    "Tropical149.lean",
+    "Tropical149Barrier.lean",
+    "Tropical149Next.lean"
+  ],
+  "sources": {
+    "Tile148.lean": {
+      "source": "17ad9e9ca79d997b8fcc8e1fe065dfcbdcb1d229373013eec6ed05eab648e094",
+      "inputs": {},
+      "deps": {},
+      "object": "1c5ec9b613db523d319d5b45abd767086a6bfcf4deab471f5bf7db4370fbba81",
+      "log": "'Tile148.boltzmann_flip' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tile148.boltzmann_ne' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tile148.actual_normalized' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Tile148.V_inverse' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Tile148.full_inverse' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Tile148.actual_cone_step' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Tile148.gram_trace' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Tile148.mass_lower' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Tile148.normalized_lower' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Tile148.gram_step' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Tile148.tile_return' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Tile148.U_orthogonal' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Tile148.inverse_step' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Fold149.lean": {
+      "source": "d10477c0c3809484af4450bd608c6c6ba9b7be3539ea75e2a75121ed3f9d79f1",
+      "inputs": {},
+      "deps": {
+        "Tile148.lean": "1c5ec9b613db523d319d5b45abd767086a6bfcf4deab471f5bf7db4370fbba81"
+      },
+      "object": "035847c22d4e23560cb54caf94b53ebef05bf1db66d5ac9b1ec01a96507906bd",
+      "log": "'Fold149.star_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Fold149.split_path' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Fold149.noise_spin' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Fold149.full_surface' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Fold149.amplitude_mass' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Fold149.edge_update' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Fold149.update_positive' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Fold149.seam_step' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Fold149.single_copy' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Fold149.overlap_positive' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Fold149.erase_initial' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Fold149.kernel_pair' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Fold149.fold_exact' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Fold149.coincident_seam' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Fold149Collision.lean": {
+      "source": "a5652f37d254e61e53c07f8ad2d5209a9a668c9a6048028d15a5a6a1f7cfeedc",
+      "inputs": {},
+      "deps": {},
+      "object": "1114d2f7d4d6ee132bb996ada0772d8078ad7778edb35495aec09f07e3211928",
+      "log": "'Fold149Collision.exponential_compare' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Fold149Collision.weighted_bound' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Fold149Collision.quantitative_gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Fold149Collision.collision_gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Fold149Collision.even_edge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Fold149Collision.normalize' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Fold149Collision.fail_one' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Fold149Collision.fail_all' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Fold149Collision.survival_bound' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Fold149Orbit.lean": {
+      "source": "810755cbdf89d07de1718bb54bb9eed7b4014c40970a455af3b59f33f0ea2014",
+      "inputs": {},
+      "deps": {
+        "Tile148.lean": "1c5ec9b613db523d319d5b45abd767086a6bfcf4deab471f5bf7db4370fbba81"
+      },
+      "object": "92542c99312468eeb9759c6326e29bd738ca5faf3332740dadd36fc56ca608d2",
+      "log": "'Fold149Orbit.minorization' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Fold149Orbit.interval_contraction' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Fold149Orbit.ratio_update' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Fold149Orbit.rank_step' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Fold149Orbit.rank_return' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Fold149Orbit.mass_pf' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Fold149Orbit.pair_lower' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Fold149Orbit.energy_upper' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Fold149Orbit.pf_upper' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Fold149Pure.lean": {
+      "source": "29d67b0d8491ab367d4defdc67b070cbcb3272062adedd8d42903254de27930e",
+      "inputs": {},
+      "deps": {
+        "Fold149.lean": "035847c22d4e23560cb54caf94b53ebef05bf1db66d5ac9b1ec01a96507906bd"
+      },
+      "object": "4ad64b816f6809f6f4be65d82e1f67854a8769bd4e545fc76becf19c8ae33c7c",
+      "log": "'Fold149Pure.spectral_dominance' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Fold149Pure.positive_source' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Fold149Pure.recover_root' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Fold149Pure.recover' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Fold149Pure.defect' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Fold149Pure.mixed_bound' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Fold149Pure.invert' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Fold149Pure.convolution' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Fold149Pure.ambiguity' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Fold149Rates.lean": {
+      "source": "1d3f51321e069cb90124080a9c75cd816ce4eeb41298b49078d8447881d471db",
+      "inputs": {},
+      "deps": {
+        "Tile148.lean": "1c5ec9b613db523d319d5b45abd767086a6bfcf4deab471f5bf7db4370fbba81"
+      },
+      "object": "6f861cf7abba7e4e13cd3875f695f4272e5391bfed9d110420b68b11901466da",
+      "log": "'Fold149Rates.signed_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Fold149Rates.global_grade' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Fold149Rates.signed_return' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Fold149Rates.return_formula' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Fold149Rates.positive_projection' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Diagonal148.lean": {
+      "source": "5dae0fab7cb1201756d2b3410eee8ecc34550c7681a250f06dae9848c8560aec",
+      "inputs": {},
+      "deps": {},
+      "object": "16db611fff6d48a1f2a7b41685c37964a504b9bf1b8acf21f38d2196e15be914",
+      "log": "'Diagonal148.vertical_power' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Diagonal148.vertical_flips' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Diagonal148.horizontal_flip' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Diagonal148.persistent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Diagonal148.checker_sign' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Diagonal148.crossing_sign' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Diagonal148.degree_three' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Diagonal148.two_round_witness' does not depend on any axioms\n'Diagonal148.rib_injective' depends on axioms: [Classical.choice, propext, Quot.sound]\n'Diagonal148.rib_outside' depends on axioms: [Classical.choice, propext, Quot.sound]\n'Diagonal148.rib_steps' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Diagonal148.site_step' depends on axioms: [propext]\n'Diagonal148.gain_cubic' depends on axioms: [propext]\n"
+    },
+    "MovingPole148.lean": {
+      "source": "f8fe254132118038d5cff2738a626991749d122d06de18180b4b3afdbfffa1d7",
+      "inputs": {},
+      "deps": {},
+      "object": "20fd31e79c56caedb037adb1e501fe99890584e88a7cf985e93f560eba01e837",
+      "log": "'MovingPole148.expand' depends on axioms: [propext, Quot.sound]\n'MovingPole148.gradient' depends on axioms: [propext, Quot.sound, Classical.choice]\n'MovingPole148.initial_product' depends on axioms: [propext, Quot.sound, Classical.choice]\n'MovingPole148.first_pole_equation' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Growth148.lean": {
+      "source": "6d796f35196bdd7fa0d7404b107941979f2d01fb11f59846b920d87e46834695",
+      "inputs": {},
+      "deps": {
+        "MovingPole148.lean": "20fd31e79c56caedb037adb1e501fe99890584e88a7cf985e93f560eba01e837"
+      },
+      "object": "05c577668676686dc8afa91f71d7ac1123a761f931f778ee320aeaa8b4961e28",
+      "log": "'Growth148.product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Growth148.too_fast' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Growth148.remainder' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Growth148.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Growth148.polynomial_lower' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Growth148.euler_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "ThermoTail148.lean": {
+      "source": "5bc532997ff9768493e4da60e78ead2fbfd78667cfe95fdf9e80ec49deb2bf7b",
+      "inputs": {},
+      "deps": {
+        "Growth148.lean": "05c577668676686dc8afa91f71d7ac1123a761f931f778ee320aeaa8b4961e28"
+      },
+      "object": "e38b174e6544304d7b4fe5cc2dc09ed2b725475ba45e98dadafd0a18d01d14cf",
+      "log": "'ThermoTail148.inner_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ThermoTail148.outer_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ThermoTail148.missing_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ThermoTail148.lower_assembly' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ThermoTail148.upper_assembly' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ThermoTail148.exact_rate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ThermoTail148.tilt_delta' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ThermoTail148.tail_constant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ThermoTail148.tilted_moment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ThermoTail148.tilted_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ThermoTail148.excludes' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Witness148.lean": {
+      "source": "9b743677eb509bdf7c8e9a54b3505f9d1a67b6527aec5998dbb481fe4d41c81b",
+      "inputs": {},
+      "deps": {
+        "Diagonal148.lean": "16db611fff6d48a1f2a7b41685c37964a504b9bf1b8acf21f38d2196e15be914",
+        "ThermoTail148.lean": "e38b174e6544304d7b4fe5cc2dc09ed2b725475ba45e98dadafd0a18d01d14cf"
+      },
+      "object": "2cbb07a7556e5a4d41675d4b5315e8e501d257f4538bb99cd81971e90e54454b",
+      "log": "'Witness148.event_choice' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Witness148.factors' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Witness148.counts' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Witness148.step_sites' depends on axioms: [propext]\n'Witness148.resting_ge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Witness148.signed_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Witness148.one_path' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Witness148.sum_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Witness148.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Witness148.lower_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Witness148.excludes' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Pauli149Site.lean": {
+      "source": "94dedbb1508bf961bbbf725c9ddc74a46ba73f1ecce50a490046ff975bccb19a",
+      "inputs": {},
+      "deps": {
+        "Tile148.lean": "1c5ec9b613db523d319d5b45abd767086a6bfcf4deab471f5bf7db4370fbba81",
+        "Witness148.lean": "2cbb07a7556e5a4d41675d4b5315e8e501d257f4538bb99cd81971e90e54454b"
+      },
+      "object": "5d55842e453fcf019f870a2fb061ae7fec213d7a0a962069032ba3f424e186ff",
+      "log": "'Pauli149.local_signed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Pauli149.local_plain' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Pauli149.lean": {
+      "source": "392df86d73eadd58ff4c1cdb4284b02c72643d2a394c042230748c82309514bb",
+      "inputs": {},
+      "deps": {
+        "Pauli149Site.lean": "5d55842e453fcf019f870a2fb061ae7fec213d7a0a962069032ba3f424e186ff"
+      },
+      "object": "9f402e38589afbd320734c3fba6545b383505f5f25aa95c7149ab0807694beda",
+      "log": "'Pauli149.vertical' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Pauli149H.lean": {
+      "source": "ce86e5c01d1ca1c7c73528dba8d059ce7cab9b560273a4985631a69df43d2aa8",
+      "inputs": {},
+      "deps": {
+        "Pauli149.lean": "9f402e38589afbd320734c3fba6545b383505f5f25aa95c7149ab0807694beda"
+      },
+      "object": "8b157a788793c20f333e933ef953469d48fa0db33e83c2290ada2055e60631a5",
+      "log": "'Pauli149.divided' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Pauli149.chi_set' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.horizontal' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.back_forward' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.step' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Pauli149Update.lean": {
+      "source": "841606f6be11083e3939ecaeccea4997487739944959596c7417e8d7b180ad6d",
+      "inputs": {},
+      "deps": {
+        "Pauli149H.lean": "8b157a788793c20f333e933ef953469d48fa0db33e83c2290ada2055e60631a5"
+      },
+      "object": "936a334b42916ecd9fc175ad120a74f1b2b2100675f838ecd24290f4abc3d7d4",
+      "log": "'Pauli149.next_conj' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.start' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.positive_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Pauli149.update' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.amp_nonneg' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Pauli149Gate.lean": {
+      "source": "bfb44f432b55bed53c1995c7d10a5b2abde8172d23f32f2c870af257892b95dd",
+      "inputs": {},
+      "deps": {
+        "Pauli149Update.lean": "936a334b42916ecd9fc175ad120a74f1b2b2100675f838ecd24290f4abc3d7d4"
+      },
+      "object": "10c9f3ac8e882a396a76b5c0b7a3e914ee45584de2ff3ba898b82c093ebeafda",
+      "log": "'Pauli149.colored_step' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.coef_pos' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.grade_fixed' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Pauli149Reach.lean": {
+      "source": "18aba2ff4e852f396a7121f9dc68af2c0a3281618c004bd34004b4e4750cf973",
+      "inputs": {},
+      "deps": {
+        "Pauli149Gate.lean": "10c9f3ac8e882a396a76b5c0b7a3e914ee45584de2ff3ba898b82c093ebeafda"
+      },
+      "object": "5350922162ad60c3d5a5ef69a7976e9f6fed51a72e4b5f3d033d11fd14577181",
+      "log": "'Pauli149.grouped' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.gate_allowed' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.gate_back' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.decompose' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.reach_iff' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Pauli149Sector.lean": {
+      "source": "f120bca807cead29dfd0dac70488815757aefc25ae6fb565f5faa539c3561a61",
+      "inputs": {},
+      "deps": {
+        "Pauli149Reach.lean": "5350922162ad60c3d5a5ef69a7976e9f6fed51a72e4b5f3d033d11fd14577181"
+      },
+      "object": "b58d687e709ab38890169d7112eb365892f9f45f656faf66382d8eba9b6b656d",
+      "log": "'Pauli149.all_plus_row' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.all_plus_positive' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.positive_mixture' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.coded' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.shifted_transpose' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.simultaneous' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.dressed_transpose' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.dressed_flip' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.plane_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Pauli149Sandwich.lean": {
+      "source": "c5412cab5720a78d745f780721d7c1f4c3ffc79360475b2e35bc45c182e0f692",
+      "inputs": {},
+      "deps": {
+        "Pauli149Sector.lean": "b58d687e709ab38890169d7112eb365892f9f45f656faf66382d8eba9b6b656d"
+      },
+      "object": "1ebb6ed57042800cc371b2385d5bc0a53bc19ae3bacff6bc941914390ff16ebf",
+      "log": "'Pauli149.plane_scale' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Pauli149.scalar_cancel' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.undo_left' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.half_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Pauli149.sandwich' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Mirror149.lean": {
+      "source": "576c1e7496f455176cac6e963837b3072e332d6243f61240fc8ab2cc8231a04a",
+      "inputs": {},
+      "deps": {
+        "Pauli149Sandwich.lean": "1ebb6ed57042800cc371b2385d5bc0a53bc19ae3bacff6bc941914390ff16ebf"
+      },
+      "object": "7b8ac9e76914db13657bad3d047e44dcf5447402dfa38371f24e7708f709f0a8",
+      "log": "'Mirror149.v_expand' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Mirror149.half_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mirror149.h_expand' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Mirror149Kernel.lean": {
+      "source": "df58bad43f2c6bcfe91d55d297b1ac7bbb7765e55d231ca90621adfd62088104",
+      "inputs": {},
+      "deps": {
+        "Mirror149.lean": "7b8ac9e76914db13657bad3d047e44dcf5447402dfa38371f24e7708f709f0a8"
+      },
+      "object": "5b9696a57e31936faebae2c4cd801501bb7e31a45bbbff09b6ab38bc12e6a786",
+      "log": "'Mirror149.hActs' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Mirror149.vActs' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Mirror149.physical' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Mirror149.normalized' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Mirror149.paths' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Mirror149Survival.lean": {
+      "source": "bb0dce063e163543463ae456c266ad41c637cebed99bada6c5f0666d6b701b3e",
+      "inputs": {},
+      "deps": {
+        "Mirror149Kernel.lean": "5b9696a57e31936faebae2c4cd801501bb7e31a45bbbff09b6ab38bc12e6a786"
+      },
+      "object": "9abb8ff552b21d996a4035a51a7c832edc622bf8f49896779831f5d3d0056d68",
+      "log": "'Mirror149.h_total' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Mirror149.v_total' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Mirror149.killH_total' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Mirror149.process' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Mirror149.all_steps' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Mirror149.survival_bounds' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Mirror149.survival_decrease' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Mirror149.read_survival' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Pauli149Route.lean": {
+      "source": "bb18b2d36dbab2b3c0b2c074fb47a455f93db0ba8c74c47154d6e83b2bd40d0b",
+      "inputs": {},
+      "deps": {
+        "Pauli149Update.lean": "936a334b42916ecd9fc175ad120a74f1b2b2100675f838ecd24290f4abc3d7d4"
+      },
+      "object": "1502c9a6d6cc0d0d325564b7a3ed328377fa09ee42e82330e4bded53ff4e0a59",
+      "log": "'Pauli149.localized' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.route_lower' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Pauli149Law.lean": {
+      "source": "99b80e0025798eadcb5d0a1a36f5983a12c4aeab7b05e8811d2d1e93c9b71663",
+      "inputs": {},
+      "deps": {
+        "Pauli149Route.lean": "1502c9a6d6cc0d0d325564b7a3ed328377fa09ee42e82330e4bded53ff4e0a59"
+      },
+      "object": "a2dab1a6f42623d92a5bba09ded96d3f6e9439e0da140eb22c4f61a4384336d5",
+      "log": "'Pauli149.vertical_ratio' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.plane_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Pauli149.eigen_ratio' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.law_ratio' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Pauli149Event.lean": {
+      "source": "ff1bb19fe86454b38a6ae2235816222e5586a3b62be5f995960f6f8294a1938f",
+      "inputs": {},
+      "deps": {
+        "Pauli149Law.lean": "a2dab1a6f42623d92a5bba09ded96d3f6e9439e0da140eb22c4f61a4384336d5"
+      },
+      "object": "ed7d5a9393ee8a98b1c8683d83392872af07e069e582b3e294709a7d20091af0",
+      "log": "'Pauli149.flip_sum' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.event_lower' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.law_lower' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Pauli149Moment.lean": {
+      "source": "96f60a4eff37b60a0865abcb17fbcedc5b65e03edcce4f36a6efa24dd00db3c7",
+      "inputs": {},
+      "deps": {
+        "Pauli149Event.lean": "ed7d5a9393ee8a98b1c8683d83392872af07e069e582b3e294709a7d20091af0"
+      },
+      "object": "54c0795390e34a9a50c298723020a872b7479e3df9f7c82eb29dc22c1323d57d",
+      "log": "'Pauli149.undo' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.conjugate_centered' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.moment_eq' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.pointwise' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Mirror149Walsh.lean": {
+      "source": "8e5fdab294bb5c693a5a1f3eb02c23f2dc1e7c8fe8da4d0b1f524a012798375d",
+      "inputs": {},
+      "deps": {
+        "Mirror149Survival.lean": "9abb8ff552b21d996a4035a51a7c832edc622bf8f49896779831f5d3d0056d68",
+        "Pauli149Moment.lean": "54c0795390e34a9a50c298723020a872b7479e3df9f7c82eb29dc22c1323d57d"
+      },
+      "object": "6af8362d5f9ccddc0c21a4df1b64457d4626fa5d1cc6ff7d2d3eee8a92687916",
+      "log": "'Mirror149.half_preserves' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Mirror149.V_chi' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Mirror149.V_preserves' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Mirror149.cone_power' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Mirror149Max.lean": {
+      "source": "55aa641f6228ef9975a6ddb3c2872ff26129611b83a4edb49fbe1a33f1d5531f",
+      "inputs": {},
+      "deps": {
+        "Mirror149Walsh.lean": "6af8362d5f9ccddc0c21a4df1b64457d4626fa5d1cc6ff7d2d3eee8a92687916"
+      },
+      "object": "45b500d66ee2569c1def0b79839e2a14881122907b50425f748e2e519e7f7065",
+      "log": "'Mirror149.shifted_bound' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Mirror149.folded' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Mirror149.neutral_survival' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Mirror149.maximum' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Mirror149Bounds.lean": {
+      "source": "a55a112acc1c4d664a810240c2a4b5643e1616ebbbf77653485259c4c1964858",
+      "inputs": {},
+      "deps": {
+        "Mirror149Max.lean": "45b500d66ee2569c1def0b79839e2a14881122907b50425f748e2e519e7f7065",
+        "Pauli149Event.lean": "ed7d5a9393ee8a98b1c8683d83392872af07e069e582b3e294709a7d20091af0"
+      },
+      "object": "d0b9a7e999b8cf0b4f0da15a9507a45f138ee246a01d00b0a69c9d9573214e57",
+      "log": "'Mirror149.doubling' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Mirror149.upper_deficit' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Mirror149.concat' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Mirror149.coef_nonneg' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Mirror149.lower_product' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Mirror149.upper_product' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Mirror149.brackets' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Mirror149Symm.lean": {
+      "source": "7397e44d5d53aee54e0b4a57a1f7101257e292541f8226c965b7de02bb122c35",
+      "inputs": {},
+      "deps": {
+        "Mirror149Survival.lean": "9abb8ff552b21d996a4035a51a7c832edc622bf8f49896779831f5d3d0056d68"
+      },
+      "object": "7123ab1f72ff5dccf026bdcc4f0b44b7b769a3d4b8b0ad9c886b4bff5f96b180",
+      "log": "'Mirror149.h_symm' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Mirror149.v_symm' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Mirror149.symmetric' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Mirror149.collision' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Mirror149Path.lean": {
+      "source": "efd8b4188b8ce399a31e4f8b03b9e07662da7673da74cda1a62b86e523ece4d2",
+      "inputs": {},
+      "deps": {
+        "Mirror149Symm.lean": "7123ab1f72ff5dccf026bdcc4f0b44b7b769a3d4b8b0ad9c886b4bff5f96b180"
+      },
+      "object": "8195cabce2072bb5f8760873ba8daa5b6dc13b0f02760bd3eded245c1083e3b6",
+      "log": "'Mirror149.h_positive' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Mirror149.v_positive' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Mirror149.step_positive' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Mirror149.path_positive' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Orbit149.lean": {
+      "source": "87f2c71c0a279b424086bcf5780edb67d81dbd95ef055dc926d7e2b30c56ea41",
+      "inputs": {},
+      "deps": {},
+      "object": "f60ac904ba8649f88cdaa4ac3fdf35fabfaa77e938fc1dacce0252a262706050",
+      "log": "'Orbit149.valid_grow' depends on axioms: [propext, Quot.sound]\n'Orbit149.full_grow' depends on axioms: [propext, Quot.sound]\n'Orbit149.lift_fits' depends on axioms: [propext, Quot.sound]\n'Orbit149.last_fits' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "OrbitInsert149.lean": {
+      "source": "f83a7720764d9430545107df4596aa9c0015eeec01eed834cdfdb8756a88b7c7",
+      "inputs": {},
+      "deps": {
+        "Pauli149Sector.lean": "b58d687e709ab38890169d7112eb365892f9f45f656faf66382d8eba9b6b656d"
+      },
+      "object": "ac5ffaa3a8eddb0ba4e15ae27f6cd6a596ba1c5ff53106dc2aed8d263cf6b84b",
+      "log": "'OrbitInsert149.trace_word' depends on axioms: [propext, Quot.sound, Classical.choice]\n'OrbitInsert149.mark_action' depends on axioms: [propext, Quot.sound, Classical.choice]\n'OrbitInsert149.return_trace' depends on axioms: [propext, Quot.sound, Classical.choice]\n'OrbitInsert149.observable' depends on axioms: [propext, Quot.sound, Classical.choice]\n'OrbitInsert149.cylinder' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "OrbitDouble149.lean": {
+      "source": "e1b50f3da978ca58b9840c51abf030cac7bf9439121253acc72f4bcbf935655f",
+      "inputs": {},
+      "deps": {
+        "OrbitInsert149.lean": "ac5ffaa3a8eddb0ba4e15ae27f6cd6a596ba1c5ff53106dc2aed8d263cf6b84b"
+      },
+      "object": "72a85a5ba47ef6b3a40a34412bb23c65dd765b832d8d8971b08acb888acf7731",
+      "log": "'OrbitInsert149.double_mark' depends on axioms: [propext, Quot.sound, Classical.choice]\n'OrbitInsert149.commutator' depends on axioms: [propext, Quot.sound, Classical.choice]\n'OrbitInsert149.signed_trace' depends on axioms: [propext, Quot.sound, Classical.choice]\n'OrbitInsert149.mixed_observable' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "OrbitGap149.lean": {
+      "source": "db6c7764a678214e39373cf2e490360c1b40dd97f25714be6aa6fb1c96953878",
+      "inputs": {},
+      "deps": {
+        "OrbitDouble149.lean": "72a85a5ba47ef6b3a40a34412bb23c65dd765b832d8d8971b08acb888acf7731",
+        "Mirror149Survival.lean": "9abb8ff552b21d996a4035a51a7c832edc622bf8f49896779831f5d3d0056d68"
+      },
+      "object": "61737c2c79d333bbfe7d7ec60350c6ae51a803225023c8981023e3fdaf785774",
+      "log": "'OrbitInsert149.close_mark' depends on axioms: [propext, Quot.sound, Classical.choice]\n'OrbitInsert149.select_trace' depends on axioms: [propext, Quot.sound, Classical.choice]\n'OrbitInsert149.gap' depends on axioms: [propext, Quot.sound, Classical.choice]\n'OrbitInsert149.monotonicity' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "OrbitProject149.lean": {
+      "source": "72d5fbcfdcc24b3f2281167ce3929fa6515e9afdba2afafc1feb4ea118af216f",
+      "inputs": {},
+      "deps": {
+        "OrbitGap149.lean": "61737c2c79d333bbfe7d7ec60350c6ae51a803225023c8981023e3fdaf785774",
+        "Mirror149Symm.lean": "7123ab1f72ff5dccf026bdcc4f0b44b7b769a3d4b8b0ad9c886b4bff5f96b180"
+      },
+      "object": "4afd68d22daa371e8025fb3567842d81041614c46662734193c98325efa2ca7b",
+      "log": "'OrbitInsert149.read_amplitude' depends on axioms: [propext, Quot.sound, Classical.choice]\n'OrbitInsert149.expand_even' depends on axioms: [propext, Quot.sound, Classical.choice]\n'OrbitInsert149.pass_limit' depends on axioms: [propext, Quot.sound, Classical.choice]\n'OrbitInsert149.physical_expansion' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "OrbitConnected149.lean": {
+      "source": "e709aaedf2aa3ad1dede4b3a2135f8f02bde2cb5389a3f5aa7567d7ab36cb3f4",
+      "inputs": {},
+      "deps": {
+        "OrbitProject149.lean": "4afd68d22daa371e8025fb3567842d81041614c46662734193c98325efa2ca7b"
+      },
+      "object": "319c1a73f7b5dd09b9787354c2648e642a9a0b0bfdaa919743dff85b72635923",
+      "log": "'OrbitInsert149.rank_slide' depends on axioms: [propext, Quot.sound, Classical.choice]\n'OrbitInsert149.truncate' depends on axioms: [propext, Quot.sound, Classical.choice]\n'OrbitInsert149.positive_cov' depends on axioms: [propext, Quot.sound, Classical.choice]\n'OrbitInsert149.ising_cov' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "OrbitStar149.lean": {
+      "source": "db8b3f75d505fe91fe96f0f9f33d884eab52503daffe5baf8be920c7872de1c4",
+      "inputs": {},
+      "deps": {
+        "Orbit149.lean": "f60ac904ba8649f88cdaa4ac3fdf35fabfaa77e938fc1dacce0252a262706050"
+      },
+      "object": "e46c26413ed461989bae783ba0c628a1305ce9091e95a7e76c60ac2af6c1b003",
+      "log": "'Orbit149.Star.valid' depends on axioms: [propext, Quot.sound]\n'Orbit149.Star.fits' depends on axioms: [propext, Quot.sound]\n'Orbit149.Star.full' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "OrbitGraph149.lean": {
+      "source": "e4aab69a2ff08594919205f1dceb1acc0376a817d7dde9d82d15a148192be721",
+      "inputs": {},
+      "deps": {
+        "OrbitStar149.lean": "e46c26413ed461989bae783ba0c628a1305ce9091e95a7e76c60ac2af6c1b003"
+      },
+      "object": "dc130623b0921e3417c2b3461e0efd2d9e3e7a7b10b1d458396a7c93cac8dfa0",
+      "log": "'Orbit149.star' depends on axioms: [propext, Quot.sound]\n'Orbit149.Kit.attach' depends on axioms: [propext, Quot.sound]\n'Orbit149.Kit.close' depends on axioms: [propext, Quot.sound]\n'Orbit149.Kit.orbit_iff' does not depend on any axioms\n"
+    },
+    "OrbitMix149.lean": {
+      "source": "17300587cbbe5341bc962bbbdd46611c3e74a314fcf378ddad7e56f6816d791d",
+      "inputs": {},
+      "deps": {
+        "OrbitConnected149.lean": "319c1a73f7b5dd09b9787354c2648e642a9a0b0bfdaa919743dff85b72635923"
+      },
+      "object": "f0297478221b3468d7ca34b385bd14d12582c7b1680a7e6010c2f7b57f0647be",
+      "log": "'OrbitInsert149.minorant' depends on axioms: [propext, Quot.sound, Classical.choice]\n'OrbitInsert149.mix_bound' depends on axioms: [propext, Quot.sound, Classical.choice]\n'OrbitInsert149.convergence' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "OrbitPeak149.lean": {
+      "source": "94c46af39a5ca80e35992cd8763214948535b41b65caee950f2596f06a15d78d",
+      "inputs": {},
+      "deps": {},
+      "object": "7fdc0b65f6e093849ceae833dcc5ae6aabdc02ed03c8466f657f13fbd4ce3fe7",
+      "log": "'OrbitPeak149.extract' depends on axioms: [propext, Quot.sound, Classical.choice]\n'OrbitPeak149.simple' depends on axioms: [propext, Quot.sound, Classical.choice]\n'OrbitPeak149.dominate' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "OrbitPhysical149.lean": {
+      "source": "8c7bf9d0e83397b43e8c43919803b1a1222fea09d35112fcc9a2d56f574d787e",
+      "inputs": {},
+      "deps": {
+        "OrbitMix149.lean": "f0297478221b3468d7ca34b385bd14d12582c7b1680a7e6010c2f7b57f0647be",
+        "Pauli149Law.lean": "a2dab1a6f42623d92a5bba09ded96d3f6e9439e0da140eb22c4f61a4384336d5"
+      },
+      "object": "0475b058f2b632b007dab367f10e700f98a2698d98345043c6bd5ec21bfb8fe5",
+      "log": "'OrbitInsert149.T_positive' depends on axioms: [propext, Quot.sound, Classical.choice]\n'OrbitInsert149.ordinary' depends on axioms: [propext, Quot.sound, Classical.choice]\n'OrbitInsert149.connected_ising' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "OrbitRead149.lean": {
+      "source": "5414af8a1619b3db45e3d5cb778dd38fb131ebb4d496884fcb32f6ea57f348d5",
+      "inputs": {},
+      "deps": {
+        "OrbitPeak149.lean": "7fdc0b65f6e093849ceae833dcc5ae6aabdc02ed03c8466f657f13fbd4ce3fe7"
+      },
+      "object": "f80aa53916edfe79a3e749d2b3ee72d5ef93c5255961156b06c83cfc33ef5112",
+      "log": "'OrbitPeak149.map_mode' depends on axioms: [propext, Quot.sound, Classical.choice]\n'OrbitPeak149.witness' depends on axioms: [propext, Quot.sound, Classical.choice]\n'OrbitPeak149.readout' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Pauli149Bridge.lean": {
+      "source": "29bfd8b910f8a0957329f7b990cd31336fcf29bd20dca2ae1aa9d0674141adc0",
+      "inputs": {},
+      "deps": {
+        "Pauli149Moment.lean": "54c0795390e34a9a50c298723020a872b7479e3df9f7c82eb29dc22c1323d57d"
+      },
+      "object": "52da5efe46c1d84041b845deceaa1b601ff4e6ed9c32af770321ad954f19df7f",
+      "log": "'Pauli149.transfer_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Pauli149.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Pauli149.excludes' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Pauli149Peak.lean": {
+      "source": "454622ec4ac5e9cb0903f721b11bf0796626a72ebce5fd94ca11cd0f06e63d9b",
+      "inputs": {},
+      "deps": {
+        "Pauli149Sandwich.lean": "1ebb6ed57042800cc371b2385d5bc0a53bc19ae3bacff6bc941914390ff16ebf",
+        "Pauli149Moment.lean": "54c0795390e34a9a50c298723020a872b7479e3df9f7c82eb29dc22c1323d57d"
+      },
+      "object": "e1a5d55517a50f316374d00bc2c77aef8f2820a5794b92d56d0636df930aa9a6",
+      "log": "'Pauli149.mixture_mode' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.y_mixture' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.eigen_sandwich' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.probe_mode' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Pauli149Probe.lean": {
+      "source": "e254796bf056bdcd94e7d9a707c0245e15475055e59f5a6d0d148af923bcf392",
+      "inputs": {},
+      "deps": {
+        "Pauli149Peak.lean": "e1a5d55517a50f316374d00bc2c77aef8f2820a5794b92d56d0636df930aa9a6"
+      },
+      "object": "948952f7e7c8de704a376ce4ffd0b47fb5eda0e157279dd3448e81d0bb9fdead",
+      "log": "'Pauli149.sector_transpose' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.sector_flip' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.probe_parity' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pauli149.probe_skew' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Tropical149.lean": {
+      "source": "0263a4f648b297d79d4debed1aaba51b81a7eba1a78bd2005db4a559965ceb74",
+      "inputs": {},
+      "deps": {},
+      "object": "0bb115fb8b31f914cc8af5548f04d54301e28191d0fef494ca1dfd41b2559422",
+      "log": "'Tropical149.pair_step' depends on axioms: [Classical.choice, propext, Quot.sound]\n'Tropical149.pair_unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tropical149.cover_shell' depends on axioms: [Classical.choice, propext, Quot.sound]\n'Tropical149.terminal_parity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tropical149.inward' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tropical149.prefix_bound' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Tropical149.volume_poly' depends on axioms: [propext, Quot.sound]\n'Tropical149.exact_budget' depends on axioms: [propext, Quot.sound]\n'Tropical149.end_range' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Tropical149.end_top' depends on axioms: [propext, Quot.sound]\n'Tropical149.all_heights' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tropical149.multiplicity' depends on axioms: [propext, Quot.sound]\n'Tropical149.arm_closed' depends on axioms: [propext, Quot.sound]\n'Tropical149.boundary' depends on axioms: [propext, Quot.sound]\n'Tropical149.local_weights' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tropical149.bulk_gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Tropical149Barrier.lean": {
+      "source": "9c62afcdada2bd95cc12ee250aa3add63306d3a35b7f137c9c86ab023be60eb9",
+      "inputs": {},
+      "deps": {},
+      "object": "a9460c453aea66cea6a686481bddb747c4a8c7c7a0fcc48a33e34bf6c8be8b45",
+      "log": "'Tropical149Barrier.third' depends on axioms: [propext, Quot.sound]\n'Tropical149Barrier.leading_kernel' depends on axioms: [Classical.choice, propext, Quot.sound]\n'Tropical149Barrier.aligned' depends on axioms: [propext, Quot.sound]\n'Tropical149Barrier.leading_power' depends on axioms: [propext, Quot.sound]\n'Tropical149Barrier.nonconstant' depends on axioms: [propext, Quot.sound]\n'Tropical149Barrier.homogeneous' depends on axioms: [propext, Quot.sound]\n'Tropical149Barrier.minimum_total' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tropical149Barrier.temperature_width' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tropical149Barrier.close_record' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tropical149Barrier.far_record' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Tropical149Next.lean": {
+      "source": "5475bcbbf5975beb978481802e25194c28f11a81f9392689066e6c407b86357d",
+      "inputs": {},
+      "deps": {
+        "Tropical149.lean": "0bb115fb8b31f914cc8af5548f04d54301e28191d0fef494ca1dfd41b2559422"
+      },
+      "object": "c9ff3e56d5c33eddd1e22ad1fbd095bc0fc65c9f1681e77ef3d4ca9c19cf6590",
+      "log": "'Tropical149Next.iterate_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tropical149Next.retained_ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tropical149Next.flip_bijection' depends on axioms: [Quot.sound]\n'Tropical149Next.third_step' depends on axioms: [propext, Quot.sound, Classical.choice, Lean.ofReduceBool]\n'Tropical149Next.lengths' depends on axioms: [Classical.choice, propext, Quot.sound]\n'Tropical149Next.pair' depends on axioms: [Classical.choice, propext, Quot.sound]\n'Tropical149Next.gap_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tropical149Next.missed_parent' depends on axioms: [Classical.choice, propext, Quot.sound]\n'Tropical149Next.restore' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tropical149Next.branches' depends on axioms: [propext]\n'Tropical149Next.supergeometric' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tropical149Next.relative' depends on axioms: [propext]\n'Tropical149Next.linear_variation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tropical149Next.distinct_order' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  }
+}

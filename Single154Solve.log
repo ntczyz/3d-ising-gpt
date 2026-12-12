@@ -1,0 +1,5 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Single154Solve  exit=0
+'Single154.Safe.bij' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Single154.Safe.positive' depends on axioms: [propext, Quot.sound, Classical.choice]

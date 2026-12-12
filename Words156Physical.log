@@ -1,0 +1,7 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Words156Physical.lean exit=0
+'Words156.weighted_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words156.dressed_pos' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words156.dressed_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words156.dressed_compare' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words156.checker' depends on axioms: [propext, Quot.sound, Classical.choice]

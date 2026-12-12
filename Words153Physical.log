@@ -1,0 +1,6 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Words153Physical.lean exit=0
+'Words153.vertical' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words153.power_gram' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words153.root_lower' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Words153.physical' depends on axioms: [propext, Quot.sound, Classical.choice]

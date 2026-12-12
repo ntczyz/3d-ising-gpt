@@ -1,0 +1,7 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Fold151RankCover  exit=0
+'Fold151Rank.budget_sites' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151Rank.touch_le' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151Rank.cover' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Fold151Rank.error_sum' depends on axioms: [propext, Quot.sound, Classical.choice]

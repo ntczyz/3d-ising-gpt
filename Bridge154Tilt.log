@@ -1,0 +1,2 @@
+'Bridge154.adaptive_mean' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge154.single_eq' depends on axioms: [propext, Quot.sound, Classical.choice]

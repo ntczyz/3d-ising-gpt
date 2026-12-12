@@ -1,0 +1,5 @@
+'Bridge153.plug_suffix' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge153.series_restrict' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge153.physical_prefix' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge153.physical_entry' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge153.readout' depends on axioms: [propext, Quot.sound, Classical.choice]

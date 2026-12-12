@@ -1,0 +1,4 @@
+'Bridge154.chain_words' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge154.glue_mul' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge154.series_via' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge154.glue_run' depends on axioms: [propext, Quot.sound, Classical.choice]
