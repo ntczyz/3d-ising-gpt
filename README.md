@@ -1,6 +1,6 @@
 # 三维 Ising 模型的解析解研究
 
-**简体中文** · [English](README.en.md)　|　[英文预印本](paper/ising3d_distance_gf_zenodo.pdf) · [失败与修正](docs/FAILURES.md) · [复验](#verify) · [逐轮索引](#round-index) · [研究计划](docs/next-187.md)
+**简体中文** · [English](README.en.md)　|　[英文预印本](paper/ising3d_distance_gf_zenodo.pdf) · [失败与修正](docs/FAILURES.md) · [节省推理 token](docs/TOKEN-USE.md) · [复验](#verify) · [逐轮索引](#round-index) · [研究计划](docs/next-187.md)
 
 **截至 2026 年 12 月 13 日，研究记录更新至第 187 轮。** 本项目研究简单立方格上零场、均匀最近邻的铁磁 Ising 模型，目标是寻找全温区的解析解，同时检验哪些数学表示能够描述它。全温闭式仍未得到。现有的排除结果各有适用范围，无法据此断言所有解析解都不存在。
 
