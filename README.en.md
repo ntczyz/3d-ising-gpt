@@ -1,8 +1,10 @@
 # The three-dimensional Ising model and the search for an exact solution
 
-[简体中文](README.md) · **English**　|　[Preprint](paper/ising3d_distance_gf_zenodo.pdf) · [Verification](#verify) · [Round index](#round-index) · [Research plan](docs/next-187.md)
+[简体中文](README.md) · **English**　|　[Preprint](paper/ising3d_distance_gf_zenodo.pdf) · [Failed approaches](docs/FAILURES.en.md) · [Verification](#verify) · [Round index](#round-index) · [Research plan](docs/next-187.md)
 
 **Updated 13 December 2026 through round 187.** This project studies the zero-field ferromagnetic Ising model on the simple cubic lattice with uniform nearest-neighbor coupling. We seek an exact solution at all temperatures and investigate which classes of functions can represent it. An all-temperature closed form remains open. The exclusions obtained so far apply to specific classes of representations.
+
+**[Failed approaches and corrections, rounds 1–187](docs/FAILURES.en.md)**　Which conjectures have counterexamples, and which still lack a proof? The review covers the small-section quartic, a ranking reversal caused by shared spins, a missing denominator term in round 182 and the recurring line 11 diagnostic in Lean runs.
 
 ## Why zero distance matters
 
