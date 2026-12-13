@@ -1,41 +1,89 @@
-# 三维 Ising 模型解析解攻坚（GPT-6.2 × Lean 4.8）
+# 三维 Ising 模型的解析解研究
 
-**2026-12-13 新增第 174–187 轮**　[第 186 轮](Temperature186.md)给出固定超越数 $0<z<1$ 时，横键协方差母函数 $G(K,z)$ 关于温度参数 $K$ 微分超越的高温论证。[第 187 轮](Resume187.md)检验了为什么这一步不能直接推到 $z=0$，并给出[用正距离数据逐阶恢复零距离的公式](Recover187.md)。这些结果有分段 Lean 核验，仍有书面证明待审。三维 Ising 模型的完整解析解与体压强的微分超越性均未解决。
+**简体中文** · [English](README.en.md)　|　[英文预印本](paper/ising3d_distance_gf_zenodo.pdf) · [复验](#verify) · [逐轮索引](#round-index) · [研究计划](docs/next-187.md)
 
-[本次结果与复验](docs/2026-12-13.md) · [接下来的研究方向](docs/next-187.md) · [第 132–187 轮索引](#round-index) · [批量复验](verify_rounds.py) · [最新验证记录](Verified187.log)
+**截至 2026 年 12 月 13 日，研究记录更新至第 187 轮。** 本项目研究简单立方格上零场、均匀最近邻的铁磁 Ising 模型，目标是寻找全温区的解析解，同时检验哪些数学表示能够描述它。全温闭式仍未得到。现有的排除结果各有适用范围，无法据此断言所有解析解都不存在。
 
-**2026-12-12 新增第 149–173 轮**　[第 169 轮](Resume169.md)将有限周期格的配分函数精确化为两个半边长模型的乘积之和，仍需对指数多个共享符号代表求和。[第 172 轮](Resume172.md)证明删去任一指定偶模式会使试探向量的瑞利商严格下降，[第 173 轮](Resume173.md)给出保留温参 $K$ 的系数下界。无限三维模型的通用闭式仍未获得。
+## 为什么要研究零距离
 
-[研究路线与证明范围](docs/2026-12-12.md) · [第 173 轮验证记录](Verified173.log)
+取相隔 $n$ 层、位置对齐的两根横键。用 $\varepsilon_n$ 表示第 $n$ 层那根键两端自旋的乘积，$K=\beta J$ 表示无量纲耦合。不同距离的键协方差可以写成下面的母函数。
 
-**2026-12-12 更新**　[第 148 轮](Resume148.md) 研究固定 $K>0$ 时两根对齐横键的能量协方差。通过反向传递和棋盘配置，给出[距离母函数对 $z$ 微分超越的证明草稿](Isotropic148.md)。[Lean 主定理](NoEquation148.lean) 已在文中列出的有限谱与路径等假设下通过验证。晶格到这些假设仍有书面步骤。这一结论不决定体压强对温度的微分性质，完整三维解析解仍待求得。
+$$
+c_n(K)=\operatorname{Cov}_K(\varepsilon_0,\varepsilon_n),
+\qquad G(K,z)=\sum_{n\ge0}c_n(K)z^n .
+$$
 
-[谱尾与体压强](ThermoTail148.md) · [全温度实轴上的收敛级数](ScalarCone148.md) · [有限格点独立复核](ConeCheck148.md) · [验证记录](Verified148.log)
+当 $z=0$ 时，只剩同一根键的方差。由 $\varepsilon_0^2=1$ 得 $G(K,0)=1-u(K)^2$，其中 $u(K)=\langle\varepsilon_0\rangle_K$ 是最近邻相关。若能求出这一项，就能在高温分支上确定 $u$，再求出压强 $p$，即每点对数配分函数。这里利用的是 $p'(K)=3u(K)$ 和 $p(0)=\log 2$。
 
-**2026-12-12 形式化桥接、零依赖复验与论文整理**　在第 148 轮基础上新增 **5 个纯内核 Lean 4.8.0 桥接模块**（[SampleWeak148.lean](SampleWeak148.lean)、[WitnessPoly148.lean](WitnessPoly148.lean)、[CylinderLimit148.lean](CylinderLimit148.lean)、[GridTransfer148.lean](GridTransfer148.lean)、[DiffTransform148.lean](DiffTransform148.lean)，共 2,315 行、22 条导出定理，零 `sorry`、零警告、零 `native_decide`），将 Part I 的主定理直接推进至任意非零复系数常微分方程多项式排除（`DiffTransform148.no_complex_ode_samples`），并补齐跨平台无本地路径依赖的标准 Lake / Python 复验入口（[Ising148Pure.lean](Ising148Pure.lean)、[Ising148All.lean](Ising148All.lean)、[verify_all.py](verify_all.py)、[CheckedAll148.json](CheckedAll148.json)、[VerifiedAll148.log](VerifiedAll148.log)）。任何终端可执行 `lake exe cache get && lake build Ising148Pure`、`python verify_all.py` 或无 Lean 离线审计 `python verify_all.py --audit-only`。
+| 固定的量 | 研究的变量 | 已有结果与缺口 |
+| --- | --- | --- |
+| $0<K<\infty$ | 距离权重 $z$ | [第 148 轮预印本](paper/ising3d_distance_gf_zenodo.pdf)给出 $G$ 对 $z$ 微分超越的论证。[Lean 定理](DiffTransform148.lean)列出了所需的谱和路径假设。 |
+| 超越数 $0<z<1$ | 耦合 $K$ | [第 186 轮](Temperature186.md)在高温区靠近展开点处论证 $G$ 对 $K$ 微分超越。[关键形式步骤](Shell186Order.lean)已用 Lean 核验。 |
+| $z=0$ | 耦合 $K$ | [第 187 轮](Resume187.md)得到逐阶恢复公式。$G(K,0)$ 与 $p(K)$ 对 $K$ 是否微分超越仍未解决。 |
 
-标准学术期刊格式论文（脱离内部轮次编号，完整 35 篇文献证明链条引用）：[编译 PDF](paper/ising3d_distance_gf_paper.pdf) · [LaTeX 源码](paper/ising3d_distance_gf_paper.tex)
+这里的**微分超越**指函数与它的有限阶导数之间不存在系数属于指定基域的非零多项式关系。第 186 轮的论证依赖于超越数不会使有理系数非零多项式变为零。取 $z=0$ 时，所有含因子 $z$ 的项都会消失，原论证失效。
 
-Zenodo 合规投稿版（人类责任作者署名 + COPE/DataCite 规范 AI 贡献披露 + CC BY 4.0）：[编译 PDF](paper/ising3d_distance_gf_zenodo.pdf) · [LaTeX 源码](paper/ising3d_distance_gf_zenodo.tex) · [LICENSE](LICENSE) · [CITATION.cff](CITATION.cff)
+### 下一项可以独立核对的计算
 
-第 148 轮全库溯源与验证对照版：[Markdown 版](paper/round148_paper_en.md) · [LaTeX 源码](paper/round148_paper_en.tex) · [编译 PDF](paper/round148_paper_en.pdf)
+令 $t=\tanh K$。[第 187 轮的八阶公式](Recover187.md)给出了零距离系数与九个正距离系数的关系。
 
-**2026-12-10 更新**　已补齐第 133–138 轮归档。下方索引可逐轮查阅第 132–147 轮的说明、Lean 源码和验证记录。完整三维解析解仍待求得。[当日文献进展与结果索引](docs/2026-12-10.md)
+$$
+[t^8]c_0=24+\sum_{j=1}^{9}(-1)^{j+1}\binom{9}{j}[t^{8+2j}]c_j .
+$$
 
-> 一个“没有解出最终答案”的研究档案：本机 Codex Desktop 中的 **GPT-6.2 Astra** 在约 31 小时内完成了 **132 轮**人机协作研究，把“三维简单立方 Ising 模型解析解”从一句口号推进成了可审计、可复现、带严格数值夹界和大量受控不可能性结果的问题地图。
+其中 24 来自四点谱带的六个末态，每个首振幅为 2。[有限管传递和立方格圈计数](TestTransfer187.log)给出两个不同的检验。横截面为 $4\times3$ 的无限长管满足该差分关系，左侧为 $-988$。无限立方格的独立圈计数给出 $-1232$，所以右侧九项的加权和应为 $-1256$。**下一步要从无限格直接计算这九项**，再到十阶检验新增的四点修正。
 
-**结论先行：没有找到全温解析解；也没有证明“不存在”（该命题必须先限定函数类）。** 但项目留下了几类可以独立检验的硬结果：临界点附近约 **0.2%** 宽度的严格数值夹界、低温端 $\vert w\vert<1/70$ 的解析支与 48 阶系数、若干可精确求和的无限族、以及多项“在指定表示类内不可能”的定理。
+[替代正谱的构造](Match187.md)说明，预先指定的有限阶展开和有限批局部检验仍可能与微分代数的零距离函数相容。该构造没有实现完整的无限格 Gibbs 态。[研究计划](docs/next-187.md)因此优先检验所有距离共同满足的局部条件与温度求导公式。
 
----
+## 从哪里读起
+
+| 主题 | 主要结果与阅读入口 |
+| --- | --- |
+| 有限格的精确分解 | [第 169 轮](Resume169.md)将三条边长均为偶数的周期盒化为边长减半的两个模型的乘积之和。共享符号的求和规模仍随体积指数增长。[第 172 轮](Resume172.md)和[第 173 轮](Resume173.md)研究截断主特征向量的代价。 |
+| 反向传递与温度换元 | [逆矩与谱尾](ThermoTail148.md) · [正权级数](ScalarCone148.md) · [有限格复核](ConeCheck148.md) · [三次温度换元](Resume185.md)。目前只控制了换元的前两阶相对修正。 |
+| 低温解析支 | 对 $w=e^{-2K}$，[第 130 轮](Resume130.md)给出最近邻相关在 $\lvert w\rvert<1/70$ 内的[收敛解析支](CubicBranch130.lean)。[系数表](BrickLT130.lean)列至 48 阶，[第 131 轮](Resume131.md)的 [Lean 证明](UnionJet131.lean)逐项接到真实模型至 29 阶。 |
+| 单个耦合点的定量界 | 在 $K=0.221654626$ 处，[第 27 轮下界](Tube27.md)和[上界](Screw27.md)给出 $0.77749749466378 < p(K) < 0.77904369571431$。这是选定的测试点，临界耦合的精确值仍未知。 |
+| 历史候选解 | [候选解中的证明缺口](SolutionHistory84.md) · [文献核查](LiteratureAudit59.md) · [补充核查](HistoricalAudit74.md) · [2026 年 12 月 10 日的文献记录](docs/2026-12-10.md) |
+
+<a id="verify"></a>
+
+## 如何复验
+
+在仓库根目录用 Python 3 运行以下两条命令。离线审计会检查源码哈希、依赖和既有日志，全程无需安装 Lean。
+
+~~~sh
+python verify_all.py --audit-only
+python verify_rounds.py
+~~~
+
+| 审计范围 | 可核对的记录 |
+| --- | --- |
+| [第 148 轮扩展包](verify_all.py) | [清单](CheckedAll148.json)和[日志](VerifiedAll148.log)覆盖 31 个模块。26 个未使用原生求值，5 个含 `Lean.ofReduceBool`。 |
+| [第 149–187 轮](verify_rounds.py) | 39 轮共 651 个目标，含依赖去重后为 663 个本地模块。[第 149–173 轮指南](docs/2026-12-12.md)列出两份涉及原生求值的文件。[第 174–187 轮指南](docs/2026-12-13.md)附[最近两轮重编记录](docs/replay-186-187.log)。 |
+
+要重新编译，请按 [Lean 工具链](lean-toolchain)和 [Mathlib 配置](lakefile.lean)使用 4.8.0。下面分别构建第 148 轮的[无原生求值子集](Ising148Pure.lean)，并在临时目录重编第 187 轮及其依赖。
+
+~~~sh
+lake exe cache get
+lake build Ising148Pure
+lake env python verify_rounds.py --replay 187
+~~~
+
+完整的[第 148 轮入口](Ising148All.lean)包含原生求值模块。执行 `python verify_all.py` 会重写该包的清单和日志。Lean 证明的范围以每条定理的假设和结论为准。谱表示、热力学极限和部分格点计数仍有书面推导，独立计算的作用是检验指定实例。
 
 <a id="round-index"></a>
 
-## 第 132–187 轮索引
+## 逐轮索引
 
-点击轮次可读当轮问题、结果与证明范围。每行列出一份代表性 Lean 源码及相应的验证记录。
+[第 1–132 轮综述](docs/SUMMARY.md) · [时间线](docs/TIMELINE.md) · [证据表](docs/EVIDENCE.md) · [早期复验](docs/REPRODUCE.md) · [早期统计口径](docs/PROVENANCE.md)
 
-| 轮次记录 | 研究内容 | Lean 源码 | 验证记录 |
-|---|---|---|---|
+展开下列各组可逐轮查阅研究记录、代表性 Lean 源码与验证日志。第 132 轮同时列在早期综述和下表中。
+
+<details>
+<summary>第 132–148 轮　低温图族、极点与距离母函数</summary>
+
+| 轮次记录 | 研究内容 | Lean 源码 | 验证日志 |
+| --- | --- | --- | --- |
 | [第 132 轮](Resume132.md) | 低温分叉与闭环 | [BranchBulk132](BranchBulk132.lean) | [Verify132.log](Verify132.log) |
 | [第 133 轮](Resume133.md) | 开放截面的端口矩阵与线性记忆 | [PortHankel133](PortHankel133.lean) | [Verify133.log](Verify133.log) |
 | [第 134 轮](Resume134.md) | 轴置换、截面求和与面间返回 | [AxisFold134](AxisFold134.lean) | [Verify134.log](Verify134.log) |
@@ -53,6 +101,14 @@ Zenodo 合规投稿版（人类责任作者署名 + COPE/DataCite 规范 AI 贡�
 | [第 146 轮](Resume146.md) | 完整晶格的四点修正与两线缩放 | [PairFlight146](PairFlight146.lean) | [Verified146.log](Verified146.log) |
 | [第 147 轮](Resume147.md) | 固定格边关联的距离递推与传递谱 | [SpectralShape147](SpectralShape147.lean) | [Verified147.log](Verified147.log) |
 | [第 148 轮](Resume148.md) | 反向传递、谱逆矩与距离变量的微分排除 | [NoEquation148](NoEquation148.lean) | [Verified148.log](Verified148.log) |
+
+</details>
+
+<details>
+<summary>第 149–160 轮　固定截面、主特征向量与角传递</summary>
+
+| 轮次记录 | 研究内容 | Lean 源码 | 验证日志 |
+| --- | --- | --- | --- |
 | [第 149 轮](Resume149.md) | 固定截面无限长柱的连通相关正和 | [OrbitPhysical149](OrbitPhysical149.lean) | [Verified149.log](Verified149.log) |
 | [第 150 轮](Resume150.md) | 逐点首次回返与主特征值误差界 | [ReturnSpectral150](ReturnSpectral150.lean) | [Verified150.log](Verified150.log) |
 | [第 151 轮](Resume151.md) | 前缀命中概率的指数尾界 | [Tail151](Tail151.lean) | [Verified151.log](Verified151.log) |
@@ -65,6 +121,14 @@ Zenodo 合规投稿版（人类责任作者署名 + COPE/DataCite 规范 AI 贡�
 | [第 158 轮](Resume158.md) | 双行截面主态所在的守恒块及其维数 | [Corner158Sector](Corner158Sector.lean) | [Verified158.log](Verified158.log) |
 | [第 159 轮](Resume159.md) | 双行角矩阵的非负递推 | [Corner159Positive](Corner159Positive.lean) | [Verified159.log](Verified159.log) |
 | [第 160 轮](Resume160.md) | 自由边界长方体的格雷码编码与逐位消元 | [Corner160Box](Corner160Box.lean) | [Verified160.log](Verified160.log) |
+
+</details>
+
+<details>
+<summary>第 161–173 轮　圈空间、周期格缩半与模式截断</summary>
+
+| 轮次记录 | 研究内容 | Lean 源码 | 验证日志 |
+| --- | --- | --- | --- |
 | [第 161 轮](Resume161.md) | 消去点场与圈空间递推 | [Fold161Cycles](Fold161Cycles.lean) | [Verified161.log](Verified161.log) |
 | [第 162 轮](Resume162.md) | 非负系数下的正贡献判据 | [Fold162Dual](Fold162Dual.lean) | [Verified162.log](Verified162.log) |
 | [第 163 轮](Resume163.md) | 非零温参下同层正贡献分支数的一致性 | [Fold163Tree](Fold163Tree.lean) | [Verified163.log](Verified163.log) |
@@ -78,6 +142,14 @@ Zenodo 合规投稿版（人类责任作者署名 + COPE/DataCite 规范 AI 贡�
 | [第 171 轮](Resume171.md) | 完整层传递的混合模式与受限截面 | [Modes171Layer](Modes171Layer.lean) | [Verified171.log](Verified171.log) |
 | [第 172 轮](Resume172.md) | 删去偶模式后瑞利商严格下降 | [Perron172Delete](Perron172Delete.lean) | [Verified172.log](Verified172.log) |
 | [第 173 轮](Resume173.md) | 正主特征向量的偶模式系数下界 | [Ratio173Main](Ratio173Main.lean) | [Verified173.log](Verified173.log) |
+
+</details>
+
+<details>
+<summary>第 174–187 轮　温度换元、逆矩与零距离恢复</summary>
+
+| 轮次记录 | 研究内容 | Lean 源码 | 验证日志 |
+| --- | --- | --- | --- |
 | [第 174 轮](Resume174.md) | 距离按余数分组后的微分代数独立性与前提 | [Stride174Main](Stride174Main.lean) | [Verified174.log](Verified174.log) |
 | [第 175 轮](Resume175.md) | 周期盒缩半时奇偶横键的符号与计数 | [Marked175Count](Marked175Count.lean) | [Verified175.log](Verified175.log) |
 | [第 176 轮](Resume176.md) | 用整条等距子列恢复相关函数与最近邻能量 | [Recover176Exact](Recover176Exact.lean) | [Verified176.log](Verified176.log) |
@@ -93,163 +165,23 @@ Zenodo 合规投稿版（人类责任作者署名 + COPE/DataCite 规范 AI 贡�
 | [第 186 轮](Resume186.md) | 固定超越距离权重时的温度微分超越论证 | [Shell186Order](Shell186Order.lean) | [Verified186.log](Verified186.log) |
 | [第 187 轮](Resume187.md) | 奇偶逆矩首项、替代正谱与零距离恢复 | [Shell187Recover](Shell187Recover.lean) | [Verified187.log](Verified187.log) |
 
-第 149–187 轮共 651 个 Lean 目标，含依赖去重后为 663 个本地模块。运行 `python verify_rounds.py` 可离线核对 39 轮记录。分批复验、原生求值与证明范围见[第 149–173 轮指南](docs/2026-12-12.md)和[第 174–187 轮指南](docs/2026-12-13.md)。
+</details>
 
-第 148 轮有 23 个 Lean 模块和 1 个旧轮依赖。[源码与编译清单](Checked148.json)记录输入哈希。运行 `python Audit148.py` 核对源码及记录，重新编译见[复验说明](Resume148.md#复验与接续)。
+<details>
+<summary>早期材料与补充验证记录</summary>
 
-[第 133–138 轮归档复核清单](ArchiveVerify133-138.json)列出 63 个目标模块及 52 个旧轮依赖的源码 SHA-256 和重新编译结果，并附有[逐模块编译日志](ArchiveVerify133-138.log)。第 136 轮另有[首次编译记录](Verify136.log)、[补充模块记录](Verify136-supplemental.log)和[末批记录](Verify136-final-modules.log)。下文的时间和文件统计沿用首次发布时的第 1–132 轮口径。
+- 第 1–132 轮可回溯[项目早期记录](RESEARCH-STATE.md)、[形式化缺口](ProofGapIndex39.md)、[低温系数](CubicFirst130.lean)、[多项式排除](GermPoly130.lean)与[第 132 轮重编日志](Verify132.log)。
+- 第 133–138 轮有[复核清单](ArchiveVerify133-138.json)和[逐模块日志](ArchiveVerify133-138.log)。第 136 轮另存[首次](Verify136.log)、[补充](Verify136-supplemental.log)和[末批](Verify136-final-modules.log)记录。
+- 第 148 轮有[原始推导](Isotropic148.md)、[早期清单](Checked148.json)、[早期审计](Audit148.py)和[复验说明](Resume148.md#复验与接续)。后续扩展覆盖[弱收敛](SampleWeak148.lean)、[路径见证](WitnessPoly148.lean)、[柱极限](CylinderLimit148.lean)、[格点传递](GridTransfer148.lean)及[微分变换](DiffTransform148.lean)。
 
----
+</details>
 
-## 30 秒读懂
+## 论文、引用与许可
 
-| 问题 | 回答 |
-|---|---|
-| 三维 Ising 解析解找到了吗？ | **没有。** 全温闭式、临界指数、严格 $K_c$ 都没有解决。 |
-| 证明“不存在解析解”了吗？ | **没有。** 不限定函数类时这句话不是良定义命题；项目只证了若干类特定障碍。 |
-| 那这 132 轮做了什么？ | 建立了 Lean 4.8 形式化底座；得到严格数值夹界、低温解析支、精确子族求和、文献否证和可复现的验证流水线。 |
-| 最硬的定量结果是什么？ | 在 $K^*=0.221654626$ 处，$0.77749749466378 < p(K^*) < 0.77904369571431$；夹宽 $1.5462\times10^{-3}$，约为中心值的 **0.199%**。 |
-| 最硬的解析结果是什么？ | 低温变量 $w=e^{-2K}$ 下，$\vert w\vert<1/70$ 时最近邻相关有收敛解析支；系数算到 48 阶，且有严格尾界。 |
-| 这些结果能直接升级为“解析解”吗？ | 不能。低温支离临界点约一个数量级；数值夹界只针对一个十进温度点。 |
+| 英文稿件 | 文件 |
+| --- | --- |
+| 固定温度下的距离母函数、逆传递谱尾与正向传递，含作者及 AI 协作说明 | [预印本 PDF](paper/ising3d_distance_gf_zenodo.pdf) · [LaTeX](paper/ising3d_distance_gf_zenodo.tex) |
+| 同一研究的另一排版版本 | [PDF](paper/ising3d_distance_gf_paper.pdf) · [LaTeX](paper/ising3d_distance_gf_paper.tex) |
+| 第 148 轮论证与源码对照 | [Markdown](paper/round148_paper_en.md) · [PDF](paper/round148_paper_en.pdf) · [LaTeX](paper/round148_paper_en.tex) |
 
----
-
-## 这个仓库是什么 / 不是什么
-
-**是：**
-
-- 一份完整的研究过程档案：746 个 Lean 文件、325 个 Python 脚本、312 份轮次记录与证明说明；
-- 一份系统总结：`docs/SUMMARY.md` 按“贡献—证据—边界”组织，而不是按 132 轮流水账；
-- 一份证据索引：`docs/EVIDENCE.md` 把每个关键主张映射到具体文件、定理名和验证等级；
-- 一套可复核的工程：`Verify132.log`、`Replay131.py`、364 个本地 checkpoint（未上传）和 SHA-256 回读记录。
-
-**不是：**
-
-- 不是“AI 解决了三维 Ising 模型”的新闻稿；
-- 不是同行评审论文；
-- 不是端到端 Lean 形式化的物理学定理（大量物理极限、GKS/DSS 输入、文献引用仍是纸面论证）；
-- 不是对“所有解析解不存在”的证明。
-
----
-
-## 核心数字
-
-| 项目 | 数值 |
-|---|---|
-| 执行时间 | 2026-11-26 20:44 → 2026-11-28 04:05（香港时间），约 **31 小时 21 分** |
-| 研究轮次 | **132** 轮（编号 1–132） |
-| 人类指令 / 任务回合 / 助手回复 | **87** / **138** / **429** |
-| 上下文压缩 | **19** 次 |
-| Token 总量 | 约 **6.233×10⁸**（含缓存输入；输出约 2.05×10⁶） |
-| 原始项目文件 | **1,473**（不含 `checkpoints/`、`__pycache__/`） |
-| Lean | **746** 个文件、**61,899** 行、约 **4,437** 条 `theorem`/`example` 声明 |
-| Python | **325** 个文件、**19,051** 行 |
-| 原始 Markdown | **312** 个文件、**10,340** 行（另有本仓库新增的 `README.md` + 5 份 `docs/`） |
-| 本地归档 | **364** 个 ZIP、约 **794 MB**（未上传，见 `.gitignore`） |
-| 最近一次全量重编 | 第 132 轮：**65** 个目标、**223/223** 个本地模块通过；第 131 轮：**83** 个目标、**199/199** 个模块通过 |
-| 低温解析半径 | $\vert w\vert<1/70$，即 $K>\tfrac12\ln 70\approx2.12425$（约 $T<0.104\,T_c$） |
-| 低温系数 | $1-C(w)=\sum a_j w^j$ 算到 **48 阶**；$a_{48}=-70354044348$ |
-
----
-
-## 目录导航
-
-| 文档 | 内容 |
-|---|---|
-| **[docs/SUMMARY.md](docs/SUMMARY.md)** | **主文档**：系统总结 GPT 的贡献、方法、硬结果、边界与评估 |
-| [docs/EVIDENCE.md](docs/EVIDENCE.md) | 关键主张 → 文件/定理/验证等级 → 注意事项 |
-| [docs/TIMELINE.md](docs/TIMELINE.md) | 132 轮的主题分期、数值夹界演进和关键转向 |
-| [docs/REPRODUCE.md](docs/REPRODUCE.md) | 工具链、目录、复现命令、已知问题 |
-| [docs/PROVENANCE.md](docs/PROVENANCE.md) | 会话元数据、模型标识、token 用量、文件统计 |
-| [RESEARCH-STATE.md](RESEARCH-STATE.md) | 第 1–44 轮的原始长期状态记录（项目自带的“记忆文件”） |
-| [SolutionHistory84.md](SolutionHistory84.md) | 历史候选解与可复核断点（第 84 轮） |
-| [LiteratureAudit59.md](LiteratureAudit59.md) | 截至 2026-11-27 的文献审计（第 59 轮） |
-| [ProofGapIndex39.md](ProofGapIndex39.md) | 81 个文件、383 行的“形式化缺口索引” |
-| [Verify132.log](Verify132.log) | 第 132 轮 223 个模块的逐文件 SHA-256 与公理审计 |
-
----
-
-## 三条最值得先看的结果
-
-### 1. 严格数值夹界（第 27 轮）
-
-在蒙特卡洛临界点 $K^*=0.221654626$（仅作为十进测试点，**不是**严格 $K_c$）：
-
-$$
-0.77749749466378 \;<\; p(K^*) \;<\; 0.77904369571431,
-\qquad p(K)=\lim_{\Lambda\uparrow\mathbb Z^3}\frac{\log Z_\Lambda}{\vert\Lambda\vert}.
-$$
-
-- 下界：有限因果过去 + 逐柱接键 + GKS 比较；24 柱管，区间算术向外取整；
-- 上界：螺旋商格 / 周期管上的 Perron 根；二重覆盖给 $p\le\log\rho(T)$；
-- 夹宽 $0.0015462$，约为 $p$ 的 **0.199%**；
-- Lean 验证代数与传播不等式；GKS、热力学极限和浮点执行分别属于纸面/程序证据。
-
-来源：[Tube27.md](Tube27.md)、[Screw27.md](Screw27.md)。
-
-### 2. 低温解析支（第 130–131 轮）
-
-令 $w=e^{-2K}$，$C(w)$ 为无限自由态中一条指定最近邻键的两点相关。项目证明：
-
-- $C(w)=1-\sum_{j\ge1}a_jw^j$ 在 $\vert w\vert<1/70$ 内绝对收敛且解析；
-- 系数算到 48 阶，$a_{48}=-70354044348$，并与 Bhanot–Creutz–Lacki 1992 的表独立核对；
-- 48 阶截断的严格尾界 $\le \frac{2}{25}(70\vert w\vert)^{50}$；
-- 对所有 $0<w\le1$，有全温点态下界
-$$
-1-C(w)\;\ge\;\frac{4w^6}{1+2w^6+w^{10}};
-$$
-- 不存在非零多项式 $P(w,C)$ 使 $P(w,C(w))\equiv0$，只要 $\deg_w P\le5$（对 $C$ 的次数不限）；也不存在总次数 $\le8$ 的非零关系。**这不是超越性证明**，更高次关系仍未排除。
-
-来源：[Resume130.md](Resume130.md)、[Resume131.md](Resume131.md)、[CubicFirst130.lean](CubicFirst130.lean)、[GermPoly130.lean](GermPoly130.lean)。
-
-### 3. 文献审计：几个“候选解”究竟断在哪
-
-项目不是只做正向推导，还系统核对了历史上的候选解。代表性结论（均有原文/评论链接与本地 Lean 证书）：
-
-- **Lou–Wu 2000**：分扇区投影的主根归属未证；式 (115)/(118) 的三阶系数 $-8$ 与 $-12$ 已互相矛盾；式 (119)–(120) 的 $\Phi(x)$ 更像按已知系数反推的修正。不能视为完成的主根解。
-- **Degang Zhang 2021**：式 (16)→(17) 把带中间自旋串的算符与无串算符等同；各向同性第四阶系数候选给 $-3$，精确值为 $+3$（三个方向的单位方格）。`Historical59.lean` 与 `History84.lean` 给出有限维算符反例和级数判据。
-- **Zhi-Dong Zhang 2007**：原文以猜想提出额外维旋转与方向权重；Perk 指出 Jordan–Wigner 对应的具体代数问题；高温解析性要求同一物理量的系数必须匹配。
-- **Maddox 1952 / Das 1970**：历史记录与级数检验判否；未取得可逐行核对的全文，因此只能作“输出层面”的诊断。
-- **正确的精确表示但未完成**：Regge–Zecchina 的 Pfaffian 和（$4^g$ 项，亏格随体积增长）、Loebl 的行列式/Pfaffian 期望、Grassmann 图展开、扭曲四面体方程、畴壁超额面积分层。它们的缺口是“求和/重求和/全局谱”，不是“写不出有限公式”。
-
-来源：[SolutionHistory84.md](SolutionHistory84.md)、[LiteratureAudit59.md](LiteratureAudit59.md)、[HistoricalAudit74.md](HistoricalAudit74.md)。
-
----
-
-## 验证与复现
-
-- Lean 工具链：`leanprover/lean4:v4.8.0` + `mathlib v4.8.0`（见 [lean-toolchain](lean-toolchain)、[lakefile.lean](lakefile.lean)）。
-- 第 132 轮独立重编：65 个本轮目标、**223/223** 个本地模块通过，逐文件 SHA-256 和公理依赖见 [Verify132.log](Verify132.log)。
-- 复现入口：[docs/REPRODUCE.md](docs/REPRODUCE.md)。注意 `Replay131.py` 里的 Lean/mathlib 路径是本机绝对路径，换机后需要改。
-- `native_decide` 的定理会引入 `Lean.ofReduceBool`；公理审计在日志中单列，不能与纯内核证明混为一谈。
-
----
-
-## 边界声明（请先读）
-
-1. **没有解析解。** 没有全温闭式，没有严格 $K_c$，没有临界指数。
-2. **没有“不存在”定理。** 只有对特定表示类/特定递推阶数/特定消元顺序的障碍。
-3. **数值夹界只对一个十进温度点。** 不是对 $K$ 一致的夹界，也不是 $K_c$ 的证明。
-4. **Lean 覆盖的是代数/组合/有限证书。** 物理极限、GKS/DSS、文献输入多为纸面论证；每个文件都标了范围。
-5. **48 阶不是历史纪录。** 项目只声明“独立算到并核对”，不声明文献首创。
-6. **优先权未系统检索。** 这是一个研究档案，不是论文；引用具体结果前请先核对原始文件与文献。
-
----
-
-## 引用
-
-如果这个仓库对你有帮助，请引用仓库 URL 和 commit：
-
-```text
-Zhang Jinxi (ntczyz) and Codex/GPT-6.2 Astra.
-3D Ising Model Exact-Solution Attack: A 132-Round Research Archive.
-GitHub: https://github.com/ntczyz/3d-ising-gpt
-```
-
-仓库暂未附开源许可证；如需复用代码或数据，请先联系仓库所有者。
-
----
-
-## 一句话
-
-> 它没有交出“那个公式”。它交出的是：**哪些路走不通、为什么走不通、剩下的路需要证明什么，以及一套能检查这些说法的机器。**
+引用预印本及配套形式化成果请参见 [CITATION.cff](CITATION.cff)。引用某轮计算时请注明轮次和提交哈希。仓库代码采用 [MIT 许可证](LICENSE)。上表第一份预印本注明采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
