@@ -1,0 +1,31 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Speed178Map.lean exit=0
+'Speed178.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Speed178.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Speed178.no_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Corner180Local.lean exit=0
+'Corner180.insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner180.peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner180.start_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner180.start_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Shell182Wedge.lean exit=0
+'Shell182.propagate' depends on axioms: [propext, Quot.sound]
+'Shell182.endcap' depends on axioms: [propext, Quot.sound]
+'Shell182.diagonal' depends on axioms: [propext, Quot.sound]
+'Shell182.vacuum' depends on axioms: [propext, Quot.sound]
+'Shell182.shift' depends on axioms: [propext, Quot.sound]
+
+Shell182Normalize.lean exit=0
+'Shell182.remove' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Shell182.normalize' depends on axioms: [propext, Quot.sound]
+'Shell182.gain' depends on axioms: [propext, Quot.sound]
+'Shell182.two_extra' depends on axioms: [propext, Quot.sound]
+
+Shell182Close.lean exit=0
+'Shell182.close_layer' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Shell182.advance' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Shell182.third' depends on axioms: [propext]
+'Shell182.audit_numbers' does not depend on any axioms

@@ -1,0 +1,43 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "Return181Chord.lean",
+    "Return181Split.lean"
+  ],
+  "sources": {
+    "Speed178Map.lean": {
+      "source": "42fe449616c731deaa69725b8824bc46a86c68a8e8930ac0ac7725a7fee880a9",
+      "inputs": {},
+      "deps": {},
+      "object": "ad41bc11fe332a5b2c833021400a0cd218fc8449677325687ec26adaae78de16",
+      "log": "'Speed178.lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Speed178.window' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Speed178.no_block' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Corner180Local.lean": {
+      "source": "d0e60a28ae400fbd24eb8e1bac2eed994849b3e46d026fa200aaaf78bc73e06d",
+      "inputs": {},
+      "deps": {
+        "Speed178Map.lean": "ad41bc11fe332a5b2c833021400a0cd218fc8449677325687ec26adaae78de16"
+      },
+      "object": "7a6e0dc2550c604650da402d4be302cae1b6c91f9fd5e44df938fc15acfc52a2",
+      "log": "'Corner180.insert' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Corner180.peak' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Corner180.start_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Corner180.start_error' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Return181Chord.lean": {
+      "source": "e2acbb0033b217b272476084612439eab7d0f7581ca68bb70491ef1868b9e3dc",
+      "inputs": {},
+      "deps": {
+        "Corner180Local.lean": "7a6e0dc2550c604650da402d4be302cae1b6c91f9fd5e44df938fc15acfc52a2"
+      },
+      "object": "012cf2bd2e4c67779c0c99ae030e41503475132cf652cca5203b02a8afa976e7",
+      "log": "'Return181.isolate' depends on axioms: [propext, Quot.sound]\n'Return181.mixed' depends on axioms: [propext, Quot.sound]\n'Return181.theta_log' depends on axioms: [propext, Quot.sound]\n'Return181.feedback' depends on axioms: [propext, Quot.sound]\n'Return181.insert_once' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Return181Split.lean": {
+      "source": "fadb7dfb3b39fb74a0b58c9c6d030d37a3c906f2cb6394cfb35867faf2517ffd",
+      "inputs": {},
+      "deps": {
+        "Return181Chord.lean": "012cf2bd2e4c67779c0c99ae030e41503475132cf652cca5203b02a8afa976e7"
+      },
+      "object": "2be14aecfba9d48cd80e2589214e5f62d90fea6a8d3280e2bac1afb9d6c3829c",
+      "log": "'Return181.outward' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Return181.inward' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Return181.strip' does not depend on any axioms\n"
+    }
+  }
+}

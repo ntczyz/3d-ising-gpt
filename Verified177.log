@@ -1,0 +1,45 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Scale177Base.lean exit=0
+'Scale177.rho_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scale177.hot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scale177.cold' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Scale177Cold.lean exit=0
+'Scale177.tail_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scale177.defect_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scale177.cold_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Scale177No.lean exit=0
+'Scale177.small_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scale177.mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+InverseLimit148.lean exit=0
+'InverseLimit148.even_bounds' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.eventual_lower' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.eventual_upper' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.shifted_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseLimit148.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseLimit148.uniform_error' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.approx_limit' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.inv_nonneg' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.inv_monotone' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.inv_logconvex' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.inv_cauchy' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.inverse_limit' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.limit_properties' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Scale177Moment.lean exit=0
+'Scale177.power_agree' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Scale177.bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Scale177Unique.lean exit=0
+'Scale177.uniqueness' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Scale177.all_moments' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Scale177Rate.lean exit=0
+'Scale177.compare_rates' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Scale177.jensen' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Scale177Exclude.lean exit=0
+'Scale177.no_temperature' depends on axioms: [propext, Quot.sound, Classical.choice]

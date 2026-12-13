@@ -1,0 +1,328 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "Mixed179Bundle.lean",
+    "Mixed179Complex.lean",
+    "Mixed179Gap.lean",
+    "Mixed179Join.lean",
+    "Mixed179Order.lean",
+    "Mixed179Recover.lean",
+    "Mixed179Section.lean",
+    "Mixed179Signed.lean"
+  ],
+  "sources": {
+    "MovingPole148.lean": {
+      "source": "f8fe254132118038d5cff2738a626991749d122d06de18180b4b3afdbfffa1d7",
+      "inputs": {},
+      "deps": {},
+      "object": "20fd31e79c56caedb037adb1e501fe99890584e88a7cf985e93f560eba01e837",
+      "log": "'MovingPole148.expand' depends on axioms: [propext, Quot.sound]\n'MovingPole148.gradient' depends on axioms: [propext, Quot.sound, Classical.choice]\n'MovingPole148.initial_product' depends on axioms: [propext, Quot.sound, Classical.choice]\n'MovingPole148.first_pole_equation' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Growth148.lean": {
+      "source": "6d796f35196bdd7fa0d7404b107941979f2d01fb11f59846b920d87e46834695",
+      "inputs": {},
+      "deps": {
+        "MovingPole148.lean": "20fd31e79c56caedb037adb1e501fe99890584e88a7cf985e93f560eba01e837"
+      },
+      "object": "05c577668676686dc8afa91f71d7ac1123a761f931f778ee320aeaa8b4961e28",
+      "log": "'Growth148.product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Growth148.too_fast' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Growth148.remainder' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Growth148.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Growth148.polynomial_lower' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Growth148.euler_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Minimal148.lean": {
+      "source": "e2486fb9ef8216c0be470fb0d190af34bf2bf84b070cd9d163a88de943ad0ff9",
+      "inputs": {},
+      "deps": {
+        "Growth148.lean": "05c577668676686dc8afa91f71d7ac1123a761f931f778ee320aeaa8b4961e28"
+      },
+      "object": "f409fa4e507ebc2e8b87f43bf5280f519a6a16227fb861b7010dd3a6c37a8797",
+      "log": "'Minimal148.decreases' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Minimal148.chain' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Minimal148.reduce' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Minimal148.euler_free' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Minimal148.injective_eval' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Speed178Envelope.lean": {
+      "source": "6543de8fcb8f3ef3f64c1b571d538dddd02fa6e7160c64cc508660baec8da7a8",
+      "inputs": {},
+      "deps": {
+        "Minimal148.lean": "f409fa4e507ebc2e8b87f43bf5280f519a6a16227fb861b7010dd3a6c37a8797"
+      },
+      "object": "9447ef820cbf0915d97ac911ca1aa900c2ccfe0010b3a5a1a4407656c37aefc3",
+      "log": "'Speed178.euler_narrow' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Speed178Freeze.lean": {
+      "source": "f5c57c5128f2e857f9c523a2e04045766120d4a358e97b03fb1e5c73c33d5d6d",
+      "inputs": {},
+      "deps": {
+        "Speed178Envelope.lean": "9447ef820cbf0915d97ac911ca1aa900c2ccfe0010b3a5a1a4407656c37aefc3"
+      },
+      "object": "396c9fedb5842b7e5553e03dd9a0d5c9d4cc0f248ae9b8844fce7117210bd313",
+      "log": "'Speed178.free_slow' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Speed178.pair_free' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Speed178Cubic.lean": {
+      "source": "019608bb1a1a051b86bb46c235c725809c733a67bc0e17f43a6368e10963b515",
+      "inputs": {},
+      "deps": {
+        "Speed178Freeze.lean": "396c9fedb5842b7e5553e03dd9a0d5c9d4cc0f248ae9b8844fce7117210bd313"
+      },
+      "object": "d419362c1b637c38798ce49fbe8a4ac25254a67f4b51cd470ee88b5ecaab81a0",
+      "log": "'Speed178.shifted_pow' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Speed178.slower_jet' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Speed178.joint' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Stride174Envelope.lean": {
+      "source": "bb09cee860b3332178cbb9373c0235902b2332d6524450741a63229530d150af",
+      "inputs": {},
+      "deps": {
+        "Minimal148.lean": "f409fa4e507ebc2e8b87f43bf5280f519a6a16227fb861b7010dd3a6c37a8797"
+      },
+      "object": "caec92039bf6bd2c4cf667b817f419e5d0ed935e7a6ba7242b213ad456ae8810",
+      "log": "'Stride174.env_moment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Stride174.section_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Stride174.move_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Stride174Separate.lean": {
+      "source": "716d39c3c0ad38b305d4e62150a0dbe35a863bc53b5bf993707ca4b464a69810",
+      "inputs": {},
+      "deps": {
+        "Stride174Envelope.lean": "caec92039bf6bd2c4cf667b817f419e5d0ed935e7a6ba7242b213ad456ae8810"
+      },
+      "object": "eb1f466490c8f42a40932eec961b2068309fbfc5e6000376b55e8a88ef686f51",
+      "log": "'Stride174.leading_row' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Stride174.peel' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Stride174Free.lean": {
+      "source": "08cbea448458866f00175deff5272632f1ad11dbb13b6bf197177f22cedccec6",
+      "inputs": {},
+      "deps": {
+        "Stride174Separate.lean": "eb1f466490c8f42a40932eec961b2068309fbfc5e6000376b55e8a88ef686f51"
+      },
+      "object": "52377bf5ddbc9b77714bf24daa83b6116f91c5bc64d47a97060f1af26172dd66",
+      "log": "'Stride174.no_slow' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Stride174.joint_free' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Diagonal148.lean": {
+      "source": "5dae0fab7cb1201756d2b3410eee8ecc34550c7681a250f06dae9848c8560aec",
+      "inputs": {},
+      "deps": {},
+      "object": "16db611fff6d48a1f2a7b41685c37964a504b9bf1b8acf21f38d2196e15be914",
+      "log": "'Diagonal148.vertical_power' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Diagonal148.vertical_flips' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Diagonal148.horizontal_flip' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Diagonal148.persistent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Diagonal148.checker_sign' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Diagonal148.crossing_sign' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Diagonal148.degree_three' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Diagonal148.two_round_witness' does not depend on any axioms\n'Diagonal148.rib_injective' depends on axioms: [Classical.choice, propext, Quot.sound]\n'Diagonal148.rib_outside' depends on axioms: [Classical.choice, propext, Quot.sound]\n'Diagonal148.rib_steps' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Diagonal148.site_step' depends on axioms: [propext]\n'Diagonal148.gain_cubic' depends on axioms: [propext]\n"
+    },
+    "ThermoTail148.lean": {
+      "source": "5bc532997ff9768493e4da60e78ead2fbfd78667cfe95fdf9e80ec49deb2bf7b",
+      "inputs": {},
+      "deps": {
+        "Growth148.lean": "05c577668676686dc8afa91f71d7ac1123a761f931f778ee320aeaa8b4961e28"
+      },
+      "object": "e38b174e6544304d7b4fe5cc2dc09ed2b725475ba45e98dadafd0a18d01d14cf",
+      "log": "'ThermoTail148.inner_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ThermoTail148.outer_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ThermoTail148.missing_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ThermoTail148.lower_assembly' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ThermoTail148.upper_assembly' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ThermoTail148.exact_rate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ThermoTail148.tilt_delta' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ThermoTail148.tail_constant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ThermoTail148.tilted_moment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ThermoTail148.tilted_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ThermoTail148.excludes' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Witness148.lean": {
+      "source": "9b743677eb509bdf7c8e9a54b3505f9d1a67b6527aec5998dbb481fe4d41c81b",
+      "inputs": {},
+      "deps": {
+        "Diagonal148.lean": "16db611fff6d48a1f2a7b41685c37964a504b9bf1b8acf21f38d2196e15be914",
+        "ThermoTail148.lean": "e38b174e6544304d7b4fe5cc2dc09ed2b725475ba45e98dadafd0a18d01d14cf"
+      },
+      "object": "2cbb07a7556e5a4d41675d4b5315e8e501d257f4538bb99cd81971e90e54454b",
+      "log": "'Witness148.event_choice' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Witness148.factors' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Witness148.counts' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Witness148.step_sites' depends on axioms: [propext]\n'Witness148.resting_ge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Witness148.signed_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Witness148.one_path' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Witness148.sum_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Witness148.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Witness148.lower_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Witness148.excludes' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "InverseLimit148.lean": {
+      "source": "4ed1034e63ff4c7abbf0c2e1362c7fc536055386121bed8d77440cf19b89041b",
+      "inputs": {},
+      "deps": {},
+      "object": "837da4778613088b6cb73403cc44ac02cae4dbb1296b01b33f0b4cca23d0b2bc",
+      "log": "'InverseLimit148.even_bounds' depends on axioms: [propext, Quot.sound, Classical.choice]\n'InverseLimit148.eventual_lower' depends on axioms: [propext, Quot.sound, Classical.choice]\n'InverseLimit148.eventual_upper' depends on axioms: [propext, Quot.sound, Classical.choice]\n'InverseLimit148.shifted_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]\n'InverseLimit148.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]\n'InverseLimit148.uniform_error' depends on axioms: [propext, Quot.sound, Classical.choice]\n'InverseLimit148.approx_limit' depends on axioms: [propext, Quot.sound, Classical.choice]\n'InverseLimit148.inv_nonneg' depends on axioms: [propext, Quot.sound, Classical.choice]\n'InverseLimit148.inv_monotone' depends on axioms: [propext, Quot.sound, Classical.choice]\n'InverseLimit148.inv_logconvex' depends on axioms: [propext, Quot.sound, Classical.choice]\n'InverseLimit148.inv_cauchy' depends on axioms: [propext, Quot.sound, Classical.choice]\n'InverseLimit148.inverse_limit' depends on axioms: [propext, Quot.sound, Classical.choice]\n'InverseLimit148.limit_properties' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "BoundaryJet148.lean": {
+      "source": "774a6bc7a72ae6c9bbf75b09ba75864a9764b40d40b186a34f418c30b07ad275",
+      "inputs": {},
+      "deps": {
+        "MovingPole148.lean": "20fd31e79c56caedb037adb1e501fe99890584e88a7cf985e93f560eba01e837"
+      },
+      "object": "10db7f6f5ef044db3056f366d0b33c786e1bbae27473ce4d354f2619249ffb3c",
+      "log": "'BoundaryJet148.times' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BoundaryJet148.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BoundaryJet148.formal_relation' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "KernelJet148.lean": {
+      "source": "3b8fdedf95b833923dd5343b898dfe344a4754b5c5ba46dbc6b3698749017509",
+      "inputs": {},
+      "deps": {
+        "BoundaryJet148.lean": "10db7f6f5ef044db3056f366d0b33c786e1bbae27473ce4d354f2619249ffb3c"
+      },
+      "object": "4afb6c76ea32333c9cb85dc239196cd355cec64525a7a44e96c5d830b2b7e839",
+      "log": "'KernelJet148.at_start' depends on axioms: [propext, Classical.choice, Quot.sound]\n'KernelJet148.remainder' depends on axioms: [propext, Classical.choice, Quot.sound]\n'KernelJet148.kernel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'KernelJet148.mult_choose' depends on axioms: [propext, Classical.choice, Quot.sound]\n'KernelJet148.euler_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]\n'KernelJet148.kernel_step' depends on axioms: [propext, Classical.choice, Quot.sound]\n'KernelJet148.kernel_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Isotropic148.lean": {
+      "source": "1122e36f0379a962e1a633fbf02394dd82d1083c2508e77321a8528629d5875e",
+      "inputs": {},
+      "deps": {
+        "Minimal148.lean": "f409fa4e507ebc2e8b87f43bf5280f519a6a16227fb861b7010dd3a6c37a8797",
+        "Witness148.lean": "2cbb07a7556e5a4d41675d4b5315e8e501d257f4538bb99cd81971e90e54454b",
+        "InverseLimit148.lean": "837da4778613088b6cb73403cc44ac02cae4dbb1296b01b33f0b4cca23d0b2bc",
+        "KernelJet148.lean": "4afb6c76ea32333c9cb85dc239196cd355cec64525a7a44e96c5d830b2b7e839"
+      },
+      "object": "b51d5ec5c6d94c6676062eb50381a9431fe984a3602de89df1f293c6572777e3",
+      "log": "'Isotropic148.sample_step' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Isotropic148.sample_bound' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Isotropic148.rest_limit' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Isotropic148.sample_jet' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Isotropic148.no_relation' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "NoEquation148.lean": {
+      "source": "3b086d3b0182d0d729540fece2750c36bc795e83356b3aa437d2cdc47347c62b",
+      "inputs": {},
+      "deps": {
+        "Isotropic148.lean": "b51d5ec5c6d94c6676062eb50381a9431fe984a3602de89df1f293c6572777e3"
+      },
+      "object": "6783c36ae292400d189393f303365dbbc1d72676bd1df9ab5e46d12f6be13c47",
+      "log": "'NoEquation148.standard' depends on axioms: [propext, Quot.sound, Classical.choice]\n'NoEquation148.positive_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'NoEquation148.separation' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Stride174Spectrum.lean": {
+      "source": "82e2f8069f253b12af4ff2b6260b97cf54626aa4cf249b7a54091de19373caed",
+      "inputs": {},
+      "deps": {
+        "Stride174Free.lean": "52377bf5ddbc9b77714bf24daa83b6116f91c5bc64d47a97060f1af26172dd66",
+        "NoEquation148.lean": "6783c36ae292400d189393f303365dbbc1d72676bd1df9ab5e46d12f6be13c47"
+      },
+      "object": "baeb9766d71ec8b556963cbaffd37e3895c466e3aa442c4cc8579b3507b38143",
+      "log": "'Stride174.forward_thin' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Stride174.reverse_thin' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Stride174.stride_jet' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Stride174Weak.lean": {
+      "source": "76236618c95cb98369dd0b31eeefb20ab87b466dd54ef14aca5b795691b66f79",
+      "inputs": {},
+      "deps": {
+        "NoEquation148.lean": "6783c36ae292400d189393f303365dbbc1d72676bd1df9ab5e46d12f6be13c47"
+      },
+      "object": "4e8f8af2727d022183b2d67405058f881a7f66fd91aaa9192e454374c74df317",
+      "log": "'Stride174Weak.obs_converges' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Stride174Main.lean": {
+      "source": "4f024fc52d804b223d3bbc672c3d313a4c68040ac44fe7579d29349c1ecab564",
+      "inputs": {},
+      "deps": {
+        "Stride174Spectrum.lean": "baeb9766d71ec8b556963cbaffd37e3895c466e3aa442c4cc8579b3507b38143",
+        "Stride174Weak.lean": "4e8f8af2727d022183b2d67405058f881a7f66fd91aaa9192e454374c74df317"
+      },
+      "object": "7def07f6439f246cde17e659003a1906e4f8c1e1ee0b900aabe0690fe2bd3aac",
+      "log": "'Stride174.joint_samples' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Stride174Poly.lean": {
+      "source": "07dea7662ee2920623937ef5fc61fb713516f8b01f17ffed8bcb054f7590a8b5",
+      "inputs": {},
+      "deps": {
+        "Stride174Main.lean": "7def07f6439f246cde17e659003a1906e4f8c1e1ee0b900aabe0690fe2bd3aac"
+      },
+      "object": "71e5c3dbf10624ecf0396849e5536b324602b62bfe92cb19b1124d0a9482bf47",
+      "log": "'Stride174Poly.exists_real_eval_ne_zero' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Stride174Poly.separation_mvpoly' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Stride174Complex.lean": {
+      "source": "7524154d006527baccff6bafdd087231699d52d89c756acdeec99738567171eb",
+      "inputs": {},
+      "deps": {
+        "Stride174Poly.lean": "71e5c3dbf10624ecf0396849e5536b324602b62bfe92cb19b1124d0a9482bf47"
+      },
+      "object": "72a9d41b7c2855e507a158b852255dd1400d1734c7af01c0c8350bebf3b74531",
+      "log": "'Stride174Complex.complex_nonzero_split' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Stride174Complex.pullbackPoly_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Stride174Complex.joint_complex_samples' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Speed178Samples.lean": {
+      "source": "023bcd46665afdc9cb7a3101d80f2c78cbfefd078533705bce226d8e9aa49e57",
+      "inputs": {},
+      "deps": {
+        "Speed178Cubic.lean": "d419362c1b637c38798ce49fbe8a4ac25254a67f4b51cd470ee88b5ecaab81a0",
+        "Stride174Complex.lean": "72a9d41b7c2855e507a158b852255dd1400d1734c7af01c0c8350bebf3b74531"
+      },
+      "object": "7d208d127b6a79e0303828919cbe6ec5f209f8a6ac89d15654ec5912ab2386d7",
+      "log": "'Speed178.real_samples' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Speed178.complex_samples' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Speed178Map.lean": {
+      "source": "42fe449616c731deaa69725b8824bc46a86c68a8e8930ac0ac7725a7fee880a9",
+      "inputs": {},
+      "deps": {},
+      "object": "ad41bc11fe332a5b2c833021400a0cd218fc8449677325687ec26adaae78de16",
+      "log": "'Speed178.lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Speed178.window' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Speed178.no_block' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Speed178Terminal.lean": {
+      "source": "b67f30769e8f860b9ecf546165308572b471e3aa74143d15523dba00104ec7ed",
+      "inputs": {},
+      "deps": {
+        "Speed178Map.lean": "ad41bc11fe332a5b2c833021400a0cd218fc8449677325687ec26adaae78de16"
+      },
+      "object": "83ee527b5d9a040df124615010f9667c25a5510e318c4b422bfb15924acf0a1b",
+      "log": "'Speed178.flip_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Speed178.no_cold' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Speed178.short_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Speed178Graph.lean": {
+      "source": "774b2d8aa7628ae941feca226c76bc52a35f938097ba89566f0b52b421c5434a",
+      "inputs": {},
+      "deps": {
+        "Speed178Terminal.lean": "83ee527b5d9a040df124615010f9667c25a5510e318c4b422bfb15924acf0a1b"
+      },
+      "object": "7a489fa12658cd98687f5a75d0fa85d8b888e1f05d2a834edb3c5f502ae2ee50",
+      "log": "'Speed178.twice' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Speed178.path_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Speed178.count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Speed178.finite_graph' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Speed178Link.lean": {
+      "source": "18219aecd0bfacafd0c485e89f3c0cc7a84f0f0d5a3e17f3445855b3831ff81e",
+      "inputs": {},
+      "deps": {
+        "Speed178Samples.lean": "7d208d127b6a79e0303828919cbe6ec5f209f8a6ac89d15654ec5912ab2386d7",
+        "Speed178Graph.lean": "7a489fa12658cd98687f5a75d0fa85d8b888e1f05d2a834edb3c5f502ae2ee50"
+      },
+      "object": "972974db96191eb0ecfa48bb0b6ffc46df3e47c573e63533a6376ab5a7c988a8",
+      "log": "'Speed178.mirror' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Speed178.compare' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Speed178.exact_scale' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Speed178.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Speed178.excludes_short' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Speed178.excludes_finite' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Mixed179Gap.lean": {
+      "source": "bc8209b664e1eaf09ee95ab1fcb66ad011d6acd64e214fd3fc396c532f9da6fa",
+      "inputs": {},
+      "deps": {
+        "Speed178Link.lean": "972974db96191eb0ecfa48bb0b6ffc46df3e47c573e63533a6376ab5a7c988a8"
+      },
+      "object": "7cf9ab314e6f587fa7372997b1b775210d9eaac7d3996343153c44db515bb327",
+      "log": "'Mixed179.gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Mixed179Section.lean": {
+      "source": "98b4723ce1bdb26d80a8ff5804a144f8c0eaa974ce3b45809496b28f2f93e63e",
+      "inputs": {},
+      "deps": {
+        "Mixed179Gap.lean": "7cf9ab314e6f587fa7372997b1b775210d9eaac7d3996343153c44db515bb327"
+      },
+      "object": "ceeca340e95c8044de8e9d5b4fabe5e8e98b14e751bf432f14eedf5aeae08c42",
+      "log": "'Stride174.mixed_free' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Mixed179Bundle.lean": {
+      "source": "185906cd896ceccbdc1e0f37f71c93a751a0445fa661220f7b2c28b797f503e7",
+      "inputs": {},
+      "deps": {
+        "Mixed179Section.lean": "ceeca340e95c8044de8e9d5b4fabe5e8e98b14e751bf432f14eedf5aeae08c42"
+      },
+      "object": "ee15f0a9ea77e5bbc7d84bc84c3c8a82ad0f714cee1755c266d908c30122c805",
+      "log": "'Mixed179.fast_even' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mixed179.band_slow' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mixed179.section_slow' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mixed179.empty' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Mixed179Join.lean": {
+      "source": "1ea24a4a5cc4cf30c0a430221ceab39748bd757357dd4d23311776719a317f0d",
+      "inputs": {},
+      "deps": {
+        "Mixed179Bundle.lean": "ee15f0a9ea77e5bbc7d84bc84c3c8a82ad0f714cee1755c266d908c30122c805"
+      },
+      "object": "2bd6b108652f866b09278aa3691fee4d954921eacf5be35a97b6746a95f7917b",
+      "log": "'Mixed179.over_slower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mixed179.prepend' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mixed179.many_terminals' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Mixed179Complex.lean": {
+      "source": "40928657067d59625c29bc640dd85be6bb86f7ed0d403f39cd9cfebf97dbaae5",
+      "inputs": {},
+      "deps": {
+        "Mixed179Join.lean": "2bd6b108652f866b09278aa3691fee4d954921eacf5be35a97b6746a95f7917b"
+      },
+      "object": "2d707bc198e807e4515928ca90a012e8692acfed123e3ef3862153e5369084df",
+      "log": "'Mixed179.real_samples' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Mixed179.complex_samples' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Mixed179Order.lean": {
+      "source": "b61e1072b290ccbb3a25173208a34b2a04bc000937f043cae86f208d006def6f",
+      "inputs": {},
+      "deps": {
+        "Mixed179Gap.lean": "7cf9ab314e6f587fa7372997b1b775210d9eaac7d3996343153c44db515bb327"
+      },
+      "object": "255aa9b412f4351c3cf4b3662eb5ee036d00120f969e614fca74656d86f59482",
+      "log": "'Mixed179.strict_W' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mixed179.unique_match' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mixed179.jet_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Mixed179Recover.lean": {
+      "source": "009363507dd9062502b1d8d5afc44cad47310cd2482658e000c5fcf847ee288b",
+      "inputs": {},
+      "deps": {
+        "Mixed179Gap.lean": "7cf9ab314e6f587fa7372997b1b775210d9eaac7d3996343153c44db515bb327"
+      },
+      "object": "a4d637d624de4b662422d5afd65df09dc28806a340b786ade4d6fdbd5e02f6ba",
+      "log": "'Mixed179.log_gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mixed179.inverse_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mixed179.iterate' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Mixed179Signed.lean": {
+      "source": "96e5e864f8c5da8374e15b1614a3862360eb8a95cc707c942141bc66f0441bf8",
+      "inputs": {},
+      "deps": {},
+      "object": "41d41477c3a0f12ba94ca0ece9cf6f5dd77c9487823ed897b7c152e31a27bffa",
+      "log": "'Mixed179.Signed.chain' depends on axioms: [propext]\n'Mixed179.Signed.correct' depends on axioms: [propext, Quot.sound]\n'Mixed179.Signed.interference' depends on axioms: [propext, Quot.sound]\n"
+    }
+  }
+}

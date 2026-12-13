@@ -1,0 +1,83 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "Scale177Base.lean",
+    "Scale177Cold.lean",
+    "Scale177Exclude.lean",
+    "Scale177Moment.lean",
+    "Scale177No.lean",
+    "Scale177Rate.lean",
+    "Scale177Unique.lean"
+  ],
+  "sources": {
+    "Scale177Base.lean": {
+      "source": "3e0d2904791c3957667c2a2bba60704f5015e70397dd5b08b8c74e2fcd312993",
+      "inputs": {},
+      "deps": {},
+      "object": "1bbfb578aa09477877d0709f5550cfe8fdb54cb2bc2eb8246b9899f4276b112d",
+      "log": "'Scale177.rho_low' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Scale177.hot' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Scale177.cold' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Scale177Cold.lean": {
+      "source": "cbad4fcc4363d98148ac3ef6a50e31f9332d1995fb9d734e9ddf419a37f6048a",
+      "inputs": {},
+      "deps": {
+        "Scale177Base.lean": "1bbfb578aa09477877d0709f5550cfe8fdb54cb2bc2eb8246b9899f4276b112d"
+      },
+      "object": "5a4f520777fc90ef0497d8df42c7a1f8be3c85e19ac5800359d06be2de3cc6e5",
+      "log": "'Scale177.tail_small' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Scale177.defect_variance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Scale177.cold_upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Scale177No.lean": {
+      "source": "92dc086192044267e823ea63950b008ef76736d85ca5afee881d7da60d9a50d4",
+      "inputs": {},
+      "deps": {
+        "Scale177Cold.lean": "5a4f520777fc90ef0497d8df42c7a1f8be3c85e19ac5800359d06be2de3cc6e5"
+      },
+      "object": "5185ff45623dcddbbbde1d723da457e817ea7f15ff43b5c04e85b1ee13ff9836",
+      "log": "'Scale177.small_upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Scale177.mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "InverseLimit148.lean": {
+      "source": "4ed1034e63ff4c7abbf0c2e1362c7fc536055386121bed8d77440cf19b89041b",
+      "inputs": {},
+      "deps": {},
+      "object": "837da4778613088b6cb73403cc44ac02cae4dbb1296b01b33f0b4cca23d0b2bc",
+      "log": "'InverseLimit148.even_bounds' depends on axioms: [propext, Quot.sound, Classical.choice]\n'InverseLimit148.eventual_lower' depends on axioms: [propext, Quot.sound, Classical.choice]\n'InverseLimit148.eventual_upper' depends on axioms: [propext, Quot.sound, Classical.choice]\n'InverseLimit148.shifted_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]\n'InverseLimit148.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]\n'InverseLimit148.uniform_error' depends on axioms: [propext, Quot.sound, Classical.choice]\n'InverseLimit148.approx_limit' depends on axioms: [propext, Quot.sound, Classical.choice]\n'InverseLimit148.inv_nonneg' depends on axioms: [propext, Quot.sound, Classical.choice]\n'InverseLimit148.inv_monotone' depends on axioms: [propext, Quot.sound, Classical.choice]\n'InverseLimit148.inv_logconvex' depends on axioms: [propext, Quot.sound, Classical.choice]\n'InverseLimit148.inv_cauchy' depends on axioms: [propext, Quot.sound, Classical.choice]\n'InverseLimit148.inverse_limit' depends on axioms: [propext, Quot.sound, Classical.choice]\n'InverseLimit148.limit_properties' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Scale177Moment.lean": {
+      "source": "663f2f80f42f478fe9363e9f1a89ff826a636110a057adb2a0cfdbe233ece39e",
+      "inputs": {},
+      "deps": {
+        "InverseLimit148.lean": "837da4778613088b6cb73403cc44ac02cae4dbb1296b01b33f0b4cca23d0b2bc"
+      },
+      "object": "4f1fabcc85df16ec3c9f9d7f074fbda9c721fbb27a8df5457890debb8781e6e4",
+      "log": "'Scale177.power_agree' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Scale177.bound' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Scale177Unique.lean": {
+      "source": "94e1611cf793bf55c6b6b6d1d9ca95f05d3cd15cd3060408f7c08f668b7726ad",
+      "inputs": {},
+      "deps": {
+        "Scale177Moment.lean": "4f1fabcc85df16ec3c9f9d7f074fbda9c721fbb27a8df5457890debb8781e6e4"
+      },
+      "object": "713a429157b4e35486424ae2bba203a3dd4407a1ce6e661ccb5e984125870b9b",
+      "log": "'Scale177.uniqueness' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Scale177.all_moments' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Scale177Rate.lean": {
+      "source": "52458264ba55a8304a0d2112d74d05676dbf0e4f92ed4cd55fe2837876d31afa",
+      "inputs": {},
+      "deps": {
+        "Scale177No.lean": "5185ff45623dcddbbbde1d723da457e817ea7f15ff43b5c04e85b1ee13ff9836",
+        "Scale177Unique.lean": "713a429157b4e35486424ae2bba203a3dd4407a1ce6e661ccb5e984125870b9b"
+      },
+      "object": "5807705402bc79650cfcfa3d0c5a76fbb3c299b5559232847fd4e40a8852c4a9",
+      "log": "'Scale177.compare_rates' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Scale177.jensen' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Scale177Exclude.lean": {
+      "source": "2901ab1884ace2454016edab247dd073f7a59239430f9e4ad2c561e24c3ce84b",
+      "inputs": {},
+      "deps": {
+        "Scale177Rate.lean": "5807705402bc79650cfcfa3d0c5a76fbb3c299b5559232847fd4e40a8852c4a9"
+      },
+      "object": "756f0d0a7ba928be709e5003c07d895ce7aafcf1f61dad0a99a36226e433d1a0",
+      "log": "'Scale177.no_temperature' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    }
+  }
+}

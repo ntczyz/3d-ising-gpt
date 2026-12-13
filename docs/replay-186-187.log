@@ -1,0 +1,27 @@
+186 OK  targets=10  sources=14  warnings=0  native=[]
+187 OK  targets=8  sources=11  warnings=0  native=[]
+Audit OK: 2 rounds, 18 targets, 22 distinct local Lean sources including dependencies.
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Lean OK  MovingPole148.lean
+Lean OK  Speed178Map.lean
+Lean OK  Tropical149.lean
+Lean OK  Growth148.lean
+Lean OK  Shell186Descent.lean
+Lean OK  Shell186Gap.lean
+Lean OK  Shell186Probe.lean
+Lean OK  Shell186Refined.lean
+Lean OK  Shell187Bands.lean
+Lean OK  Shell187Gram.lean
+Lean OK  Shell187Recover.lean
+Lean OK  Shell187Taylor.lean
+Lean OK  Shell186Change.lean
+Lean OK  Shell186Valued.lean
+Lean OK  Shell187Freeze.lean
+Lean OK  Shell187Local.lean
+Lean OK  Shell186Minimal.lean
+Lean OK  Shell186Mixed.lean
+Lean OK  Shell187Checks.lean
+Lean OK  Shell187Trace.lean
+Lean OK  Shell186Indicial.lean
+Lean OK  Shell186Order.lean
+Rebuilt 22 modules. Archived logs unchanged.

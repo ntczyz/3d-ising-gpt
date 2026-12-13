@@ -1,0 +1,19 @@
+m=2: unique=16 doubled=0 B_even=169
+m=3: unique=566 doubled=1 B_even=543120
+m=4: unique=2856 doubled=72 B_even=96887635968
+m=5: unique=20080 doubled=200 B_even=65056372143685632
+m=6: unique=139584 doubled=512 B_even=718669257034539047321600
+j=0 P=0 B=1
+j=1 P=2 B=1
+j=2 P=4 B=1
+j=3 P=6 B=1
+j=4 P=8 B=169
+j=5 P=14 B=144
+j=6 P=20 B=543120
+j=7 P=34 B=536576
+j=8 P=50 B=96887635968
+j=9 P=80 B=4294967296
+j=10 P=110 B=65056372143685632
+j=11 P=158 B=1125899906842624
+j=12 P=206 B=718669257034539047321600
+support lines, shared endpoints and parity checked through j=80

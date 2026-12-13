@@ -1,0 +1,24 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Speed178Map.lean exit=0
+'Speed178.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Speed178.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Speed178.no_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Corner180Local.lean exit=0
+'Corner180.insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner180.peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner180.start_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner180.start_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Return181Chord.lean exit=0
+'Return181.isolate' depends on axioms: [propext, Quot.sound]
+'Return181.mixed' depends on axioms: [propext, Quot.sound]
+'Return181.theta_log' depends on axioms: [propext, Quot.sound]
+'Return181.feedback' depends on axioms: [propext, Quot.sound]
+'Return181.insert_once' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Return181Split.lean exit=0
+'Return181.outward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Return181.inward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Return181.strip' does not depend on any axioms

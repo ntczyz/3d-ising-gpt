@@ -1,0 +1,41 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Recover176Bounds.lean exit=0
+'Recover176.wt_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recover176.lo_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recover176.hi_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recover176.ratio_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Recover176Interval.lean exit=0
+'Recover176.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+InverseLimit148.lean exit=0
+'InverseLimit148.even_bounds' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.eventual_lower' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.eventual_upper' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.shifted_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseLimit148.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseLimit148.uniform_error' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.approx_limit' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.inv_nonneg' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.inv_monotone' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.inv_logconvex' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.inv_cauchy' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.inverse_limit' depends on axioms: [propext, Quot.sound, Classical.choice]
+'InverseLimit148.limit_properties' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Recover176Difference.lean exit=0
+'Recover176.dif_eq' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Recover176.sum_eq' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Recover176.finite_sandwich' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Recover176Tail.lean exit=0
+'Recover176.limit_sandwich' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Recover176.limit_tail' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Recover176Exact.lean exit=0
+'Recover176.certificate' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Recover176.recover' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Recover176.all_rates' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Recover176.local_energy' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Recover176.positive_distances' depends on axioms: [propext, Classical.choice, Quot.sound]

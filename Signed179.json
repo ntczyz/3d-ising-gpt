@@ -1,0 +1,108 @@
+{
+  "input": "IsotropicPlane136.py: scalar reference coefficients, not an independent lattice calculation",
+  "reduced_pressure_in_t_squared": [
+    "0",
+    "0",
+    "3",
+    "22",
+    "375/2",
+    "1980",
+    "24044",
+    "319170",
+    "18059031/4",
+    "201010408/3",
+    "5162283633/5",
+    "16397040750",
+    "266958797382",
+    "4437596650548",
+    "525549581866326/7",
+    "6448284363491202/5"
+  ],
+  "exponent": 8,
+  "through_degree": 38,
+  "equation": "W(h) = W(t)^8; W=t*(1-t^2)^2*exp(-2Phi)",
+  "equation_residual_through_D": 0,
+  "parallel_residual_through_D": 0,
+  "rows": [
+    {
+      "degree": 8,
+      "h": 1,
+      "signed_paths": 1
+    },
+    {
+      "degree": 10,
+      "h": -16,
+      "signed_paths": -16
+    },
+    {
+      "degree": 12,
+      "h": 72,
+      "signed_paths": 72
+    },
+    {
+      "degree": 14,
+      "h": -144,
+      "signed_paths": -144
+    },
+    {
+      "degree": 16,
+      "h": -156,
+      "signed_paths": -156
+    },
+    {
+      "degree": 18,
+      "h": -4944,
+      "signed_paths": -4944
+    },
+    {
+      "degree": 20,
+      "h": -64632,
+      "signed_paths": -64632
+    },
+    {
+      "degree": 22,
+      "h": -962256,
+      "signed_paths": -962256
+    },
+    {
+      "degree": 24,
+      "h": -14938516,
+      "signed_paths": -14938516
+    },
+    {
+      "degree": 26,
+      "h": -238164816,
+      "signed_paths": -238164832
+    },
+    {
+      "degree": 28,
+      "h": -3884229528,
+      "signed_paths": -3884229200
+    },
+    {
+      "degree": 30,
+      "h": -64603656656,
+      "signed_paths": -64603660464
+    },
+    {
+      "degree": 32,
+      "h": -1092877079084,
+      "signed_paths": -1092877051016
+    },
+    {
+      "degree": 34,
+      "h": -18762352981648,
+      "signed_paths": -18762353122144
+    },
+    {
+      "degree": 36,
+      "h": -326298414341400,
+      "signed_paths": -326298413833320
+    },
+    {
+      "degree": 38,
+      "h": -5739811332556816,
+      "signed_paths": -5739811334102368
+    }
+  ]
+}

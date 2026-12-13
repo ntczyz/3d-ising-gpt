@@ -1,0 +1,6 @@
+new direction 1/2 zero responses 5 new response 1/125000
+new direction grow zero responses 6 new response -1/781250
+new direction lower zero responses 7 new response 15625
+new direction I/3 zero responses 9 new response -2/177978515625 - I/59326171875
+new direction -1/2 zero responses 10 new response -13/3515625000000
+2x2 free transverse, length 6 periodic, tanh K=1/5, b2+u^2 49149869188984454263720844924793/70073377579208785889670120625

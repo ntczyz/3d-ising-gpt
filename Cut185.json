@@ -1,0 +1,101 @@
+[
+  {
+    "m": 2,
+    "gain": [
+      3,
+      3,
+      0
+    ],
+    "drift_numerator": 888,
+    "drift_denominator": 6,
+    "after_88": 360
+  },
+  {
+    "m": 3,
+    "gain": [
+      19,
+      67,
+      1
+    ],
+    "drift_numerator": 8801,
+    "drift_denominator": 57,
+    "after_88": 3785
+  },
+  {
+    "m": 4,
+    "gain": [
+      125,
+      1134,
+      5347
+    ],
+    "drift_numerator": 71987,
+    "drift_denominator": 500,
+    "after_88": 27987
+  },
+  {
+    "m": 5,
+    "gain": [
+      857,
+      13732,
+      134875
+    ],
+    "drift_numerator": 572699,
+    "drift_denominator": 4285,
+    "after_88": 195619
+  },
+  {
+    "m": 6,
+    "gain": [
+      6097,
+      143082,
+      2098344
+    ],
+    "drift_numerator": 4621368,
+    "drift_denominator": 36582,
+    "after_88": 1402152
+  },
+  {
+    "m": 7,
+    "gain": [
+      44751,
+      1387589,
+      26739175
+    ],
+    "drift_numerator": 38175719,
+    "drift_denominator": 313257,
+    "after_88": 10609103
+  },
+  {
+    "m": 8,
+    "gain": [
+      336957,
+      12978337,
+      307158545
+    ],
+    "drift_numerator": 321589193,
+    "drift_denominator": 2695656,
+    "after_88": 84371465
+  },
+  {
+    "m": 9,
+    "gain": [
+      2590177,
+      119113463,
+      3322158645
+    ],
+    "drift_numerator": 2744733317,
+    "drift_denominator": 23311593,
+    "after_88": 693313133
+  },
+  {
+    "m": 10,
+    "gain": [
+      20248145,
+      1082125525,
+      34609510053
+    ],
+    "drift_numerator": 23614747053,
+    "drift_denominator": 202481450,
+    "after_88": 5796379453
+  }
+]

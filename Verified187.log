@@ -1,0 +1,95 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Tropical149.lean exit=0
+'Tropical149.pair_step' depends on axioms: [Classical.choice, propext, Quot.sound]
+'Tropical149.pair_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tropical149.cover_shell' depends on axioms: [Classical.choice, propext, Quot.sound]
+'Tropical149.terminal_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tropical149.inward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tropical149.prefix_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Tropical149.volume_poly' depends on axioms: [propext, Quot.sound]
+'Tropical149.exact_budget' depends on axioms: [propext, Quot.sound]
+'Tropical149.end_range' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Tropical149.end_top' depends on axioms: [propext, Quot.sound]
+'Tropical149.all_heights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tropical149.multiplicity' depends on axioms: [propext, Quot.sound]
+'Tropical149.arm_closed' depends on axioms: [propext, Quot.sound]
+'Tropical149.boundary' depends on axioms: [propext, Quot.sound]
+'Tropical149.local_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tropical149.bulk_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Shell187Bands.lean exit=0
+'Jet187.increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jet187.agrees' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Jet187.supports' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Jet187.even_tie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jet187.odd_tie' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Jet187.seventh' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Jet187.band_weights' depends on axioms: [propext]
+'Jet187.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Speed178Map.lean exit=0
+'Speed178.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Speed178.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Speed178.no_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Shell187Gram.lean exit=0
+'Jet187.row' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Jet187.quadratic' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Jet187.invertible_gram' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Jet187.moments' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Jet187.match_finite' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Jet187.positive_density' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Shell187Local.lean exit=0
+'Jet187.double_face' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Jet187.row_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jet187.feedback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jet187.first_four' depends on axioms: [propext]
+'Jet187.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jet187.at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jet187.z_simplify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jet187.repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Shell187Recover.lean exit=0
+'Jet187.degree_count' depends on axioms: [propext, Quot.sound]
+'Jet187.loss_count' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Jet187.success' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Jet187.even_mult' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Jet187.high_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jet187.recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jet187.finite_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jet187.square_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Shell187Checks.lean exit=0
+'Jet187.tube' depends on axioms: [propext, Quot.sound]
+'Jet187.bulk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jet187.eighth_input' does not depend on any axioms
+'Jet187.mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Shell187Freeze.lean exit=0
+'Jet187.annihilate_one' depends on axioms: [propext, Quot.sound]
+'Jet187.annihilate_two' depends on axioms: [propext, Quot.sound]
+'Jet187.pick_one' depends on axioms: [propext, Quot.sound]
+'Jet187.mixed_pick' depends on axioms: [propext, Quot.sound]
+'Jet187.response' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Jet187.geometric_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jet187.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jet187.stationary' does not depend on any axioms
+'Jet187.shift_y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jet187.split_reserve' depends on axioms: [propext]
+
+MovingPole148.lean exit=0
+'MovingPole148.expand' depends on axioms: [propext, Quot.sound]
+'MovingPole148.gradient' depends on axioms: [propext, Quot.sound, Classical.choice]
+'MovingPole148.initial_product' depends on axioms: [propext, Quot.sound, Classical.choice]
+'MovingPole148.first_pole_equation' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Shell187Taylor.lean exit=0
+'Jet187.change_parameter' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Jet187.unit_power' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Jet187.preserve_strip' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Shell187Trace.lean exit=0
+'Jet187.trace_form' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Jet187.product_insert' depends on axioms: [propext, Quot.sound, Classical.choice]

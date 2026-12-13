@@ -1,0 +1,632 @@
+{
+  "max_m": 10,
+  "good": "Each coordinate of each endpoint at layer j-1 has |value| >= 2",
+  "f_ordered_octant": [
+    0,
+    3,
+    6,
+    30,
+    180,
+    1188,
+    8322,
+    60714,
+    456174,
+    3504630,
+    27398106,
+    217209474
+  ],
+  "rows": [
+    {
+      "m": 2,
+      "N": 3,
+      "S": 0,
+      "T": 3,
+      "J": 0,
+      "A": 3,
+      "cuts": [
+        {
+          "j": 1,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 2,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "T_good": 0,
+          "twice_T_expected": 0
+        }
+      ]
+    },
+    {
+      "m": 3,
+      "N": 19,
+      "S": 26,
+      "T": 56,
+      "J": 15,
+      "A": 67,
+      "cuts": [
+        {
+          "j": 1,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 2,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 3,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "T_good": 0,
+          "twice_T_expected": 0
+        }
+      ]
+    },
+    {
+      "m": 4,
+      "N": 125,
+      "S": 825,
+      "T": 477,
+      "J": 168,
+      "A": 1134,
+      "cuts": [
+        {
+          "j": 1,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 2,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 3,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 4,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "T_good": 0,
+          "twice_T_expected": 0
+        }
+      ]
+    },
+    {
+      "m": 5,
+      "N": 857,
+      "S": 11721,
+      "T": 3502,
+      "J": 1491,
+      "A": 13732,
+      "cuts": [
+        {
+          "j": 1,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 2,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 3,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 4,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 5,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "T_good": 0,
+          "twice_T_expected": 0
+        }
+      ]
+    },
+    {
+      "m": 6,
+      "N": 6097,
+      "S": 130420,
+      "T": 25074,
+      "J": 12412,
+      "A": 143082,
+      "cuts": [
+        {
+          "j": 1,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 2,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 3,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 4,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 5,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 6,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "T_good": 0,
+          "twice_T_expected": 0
+        }
+      ]
+    },
+    {
+      "m": 7,
+      "N": 44751,
+      "S": 1306740,
+      "T": 182272,
+      "J": 101423,
+      "A": 1387589,
+      "cuts": [
+        {
+          "j": 1,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 2,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 3,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 4,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 5,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 6,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 7,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "T_good": 0,
+          "twice_T_expected": 0
+        }
+      ]
+    },
+    {
+      "m": 8,
+      "N": 336957,
+      "S": 12443108,
+      "T": 1361529,
+      "J": 826300,
+      "A": 12978337,
+      "cuts": [
+        {
+          "j": 1,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 2,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 3,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 4,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 5,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 6,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 7,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 8,
+          "P_m": 136272,
+          "P_next": 681360,
+          "P_diag": 136272,
+          "T_good": 68136,
+          "twice_T_expected": 136272
+        }
+      ]
+    },
+    {
+      "m": 9,
+      "N": 2590177,
+      "S": 115411566,
+      "T": 10452042,
+      "J": 6750145,
+      "A": 119113463,
+      "cuts": [
+        {
+          "j": 1,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 2,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 3,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 4,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 5,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 6,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 7,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 8,
+          "P_m": 681360,
+          "P_next": 4088160,
+          "P_diag": 136272,
+          "S_good": 681360,
+          "S_expected": 681360,
+          "J_good": 272544,
+          "three_J_expected": 817632
+        },
+        {
+          "j": 9,
+          "P_m": 2283692,
+          "P_next": 14080696,
+          "P_diag": 2283692,
+          "T_good": 2472964,
+          "twice_T_expected": 4945928
+        }
+      ]
+    },
+    {
+      "m": 10,
+      "N": 20248145,
+      "S": 1055424139,
+      "T": 82101558,
+      "J": 55400172,
+      "A": 1082125525,
+      "cuts": [
+        {
+          "j": 1,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 2,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 3,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 4,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 5,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 6,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 7,
+          "P_m": 0,
+          "P_next": 0,
+          "P_diag": 0,
+          "S_good": 0,
+          "S_expected": 0,
+          "J_good": 0,
+          "three_J_expected": 0
+        },
+        {
+          "j": 8,
+          "P_m": 4088160,
+          "P_next": 26981856,
+          "P_diag": 136272,
+          "S_good": 6541056,
+          "S_expected": 6541056,
+          "J_good": 1362720,
+          "three_J_expected": 4088160
+        },
+        {
+          "j": 9,
+          "P_m": 14080696,
+          "P_next": 94729224,
+          "P_diag": 2283692,
+          "S_good": 24325744,
+          "S_expected": 24325744,
+          "J_good": 4567384,
+          "three_J_expected": 13702152
+        },
+        {
+          "j": 10,
+          "P_m": 25798148,
+          "P_next": 177289860,
+          "P_diag": 25798148,
+          "T_good": 37048634,
+          "twice_T_expected": 74097268
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "Corner180Certificate.lean",
+    "Corner180Fixed.lean",
+    "Corner180Local.lean",
+    "Corner180Mask.lean",
+    "Corner180Return.lean",
+    "Corner180Slope.lean"
+  ],
+  "sources": {
+    "Speed178Map.lean": {
+      "source": "42fe449616c731deaa69725b8824bc46a86c68a8e8930ac0ac7725a7fee880a9",
+      "inputs": {},
+      "deps": {},
+      "object": "ad41bc11fe332a5b2c833021400a0cd218fc8449677325687ec26adaae78de16",
+      "log": "'Speed178.lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Speed178.window' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Speed178.no_block' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Corner180Local.lean": {
+      "source": "d0e60a28ae400fbd24eb8e1bac2eed994849b3e46d026fa200aaaf78bc73e06d",
+      "inputs": {},
+      "deps": {
+        "Speed178Map.lean": "ad41bc11fe332a5b2c833021400a0cd218fc8449677325687ec26adaae78de16"
+      },
+      "object": "7a6e0dc2550c604650da402d4be302cae1b6c91f9fd5e44df938fc15acfc52a2",
+      "log": "'Corner180.insert' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Corner180.peak' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Corner180.start_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Corner180.start_error' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Corner180Fixed.lean": {
+      "source": "60c0d3f676fc097f8103a7c0f419d275d1c072aead2d7748798be9835a7b8cdf",
+      "inputs": {},
+      "deps": {
+        "Corner180Local.lean": "7a6e0dc2550c604650da402d4be302cae1b6c91f9fd5e44df938fc15acfc52a2"
+      },
+      "object": "77306db95e8f85cd9a06b63f78cdeb028b4927d2827267d4106d4fc8c6543399",
+      "log": "'Corner180.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Corner180.error' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Corner180Slope.lean": {
+      "source": "42fb79e9ef6d3329063ebe13d511b3b6acbad616c8473892dfef92519d726ed2",
+      "inputs": {},
+      "deps": {
+        "Corner180Fixed.lean": "77306db95e8f85cd9a06b63f78cdeb028b4927d2827267d4106d4fc8c6543399"
+      },
+      "object": "d2c380ac61bf722c9840bd257b316836d2a2f29b5319ec0708a9d97b1c078b3c",
+      "log": "'Corner180.exp_gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Corner180.pressure_control' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Corner180Certificate.lean": {
+      "source": "1659715ea89bd30af8c493892294b0653e4312e2d75c3f0672412792652f91e5",
+      "inputs": {},
+      "deps": {
+        "Corner180Slope.lean": "d2c380ac61bf722c9840bd257b316836d2a2f29b5319ec0708a9d97b1c078b3c"
+      },
+      "object": "30e93a004096184f3f23ffdc281f690e843dbe6bcffa42b83ffdbefe3a437383",
+      "log": "'Corner180.tile' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Corner180.logW' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Corner180.solves' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Corner180.certified' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Corner180Mask.lean": {
+      "source": "233e8bd4abe6c3127d867dedeef0af77c6430ba10e7266a2eb62a7b5a3a3167b",
+      "inputs": {},
+      "deps": {
+        "Corner180Local.lean": "7a6e0dc2550c604650da402d4be302cae1b6c91f9fd5e44df938fc15acfc52a2"
+      },
+      "object": "10b633a918d21f62d598968334544f68a6202d57687b569365e7173bce798985",
+      "log": "'Corner180.same_mask' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Corner180.valid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Corner180.counts' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Corner180.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Corner180Return.lean": {
+      "source": "2e92e5229b42aa6591c580099ea4d0c93a5eb141237c390e1f30e9154c1ecfd2",
+      "inputs": {},
+      "deps": {
+        "Corner180Mask.lean": "10b633a918d21f62d598968334544f68a6202d57687b569365e7173bce798985"
+      },
+      "object": "688fe37fa09761aa8fa59c854906d5f45560aff4c928c8ddf4e028a680e36b39",
+      "log": "'Corner180.paths' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Corner180.renewal' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Corner180.inverse_rule' depends on axioms: [propext]\n"
+    }
+  }
+}

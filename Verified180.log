@@ -1,0 +1,37 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Speed178Map.lean exit=0
+'Speed178.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Speed178.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Speed178.no_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Corner180Local.lean exit=0
+'Corner180.insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner180.peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner180.start_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner180.start_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Corner180Fixed.lean exit=0
+'Corner180.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner180.error' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Corner180Slope.lean exit=0
+'Corner180.exp_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner180.pressure_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Corner180Certificate.lean exit=0
+'Corner180.tile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner180.logW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner180.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner180.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Corner180Mask.lean exit=0
+'Corner180.same_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner180.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner180.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner180.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Corner180Return.lean exit=0
+'Corner180.paths' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Corner180.renewal' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Corner180.inverse_rule' depends on axioms: [propext]

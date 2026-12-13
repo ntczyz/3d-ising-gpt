@@ -1,8 +1,12 @@
 # 三维 Ising 模型解析解攻坚（GPT-6.2 × Lean 4.8）
 
+**2026-12-13 新增第 174–187 轮**　[第 186 轮](Temperature186.md)给出固定超越数 $0<z<1$ 时，横键协方差母函数 $G(K,z)$ 关于温度参数 $K$ 微分超越的高温论证。[第 187 轮](Resume187.md)检验了为什么这一步不能直接推到 $z=0$，并给出[用正距离数据逐阶恢复零距离的公式](Recover187.md)。这些结果有分段 Lean 核验，仍有书面证明待审。三维 Ising 模型的完整解析解与体压强的微分超越性均未解决。
+
+[本次结果与复验](docs/2026-12-13.md) · [接下来的研究方向](docs/next-187.md) · [第 132–187 轮索引](#round-index) · [批量复验](verify_rounds.py) · [最新验证记录](Verified187.log)
+
 **2026-12-12 新增第 149–173 轮**　[第 169 轮](Resume169.md)将有限周期格的配分函数精确化为两个半边长模型的乘积之和，仍需对指数多个共享符号代表求和。[第 172 轮](Resume172.md)证明删去任一指定偶模式会使试探向量的瑞利商严格下降，[第 173 轮](Resume173.md)给出保留温参 $K$ 的系数下界。无限三维模型的通用闭式仍未获得。
 
-[研究路线与证明范围](docs/2026-12-12.md) · [第 132–173 轮索引](#round-index) · [批量复验](verify_rounds.py) · [最新验证记录](Verified173.log)
+[研究路线与证明范围](docs/2026-12-12.md) · [第 173 轮验证记录](Verified173.log)
 
 **2026-12-12 更新**　[第 148 轮](Resume148.md) 研究固定 $K>0$ 时两根对齐横键的能量协方差。通过反向传递和棋盘配置，给出[距离母函数对 $z$ 微分超越的证明草稿](Isotropic148.md)。[Lean 主定理](NoEquation148.lean) 已在文中列出的有限谱与路径等假设下通过验证。晶格到这些假设仍有书面步骤。这一结论不决定体压强对温度的微分性质，完整三维解析解仍待求得。
 
@@ -26,7 +30,7 @@ Zenodo 合规投稿版（人类责任作者署名 + COPE/DataCite 规范 AI 贡�
 
 <a id="round-index"></a>
 
-## 第 132–173 轮索引
+## 第 132–187 轮索引
 
 点击轮次可读当轮问题、结果与证明范围。每行列出一份代表性 Lean 源码及相应的验证记录。
 
@@ -74,8 +78,22 @@ Zenodo 合规投稿版（人类责任作者署名 + COPE/DataCite 规范 AI 贡�
 | [第 171 轮](Resume171.md) | 完整层传递的混合模式与受限截面 | [Modes171Layer](Modes171Layer.lean) | [Verified171.log](Verified171.log) |
 | [第 172 轮](Resume172.md) | 删去偶模式后瑞利商严格下降 | [Perron172Delete](Perron172Delete.lean) | [Verified172.log](Verified172.log) |
 | [第 173 轮](Resume173.md) | 正主特征向量的偶模式系数下界 | [Ratio173Main](Ratio173Main.lean) | [Verified173.log](Verified173.log) |
+| [第 174 轮](Resume174.md) | 距离按余数分组后的微分代数独立性与前提 | [Stride174Main](Stride174Main.lean) | [Verified174.log](Verified174.log) |
+| [第 175 轮](Resume175.md) | 周期盒缩半时奇偶横键的符号与计数 | [Marked175Count](Marked175Count.lean) | [Verified175.log](Verified175.log) |
+| [第 176 轮](Resume176.md) | 用整条等距子列恢复相关函数与最近邻能量 | [Recover176Exact](Recover176Exact.lean) | [Verified176.log](Verified176.log) |
+| [第 177 轮](Resume177.md) | 单一均匀温度与常数倍缩放的条件性排除 | [Scale177Exclude](Scale177Exclude.lean) | [Verified177.log](Verified177.log) |
+| [第 178 轮](Resume178.md) | 距离微分关系对粗格温度的必要条件 | [Speed178Map](Speed178Map.lean) | [Verified178.log](Verified178.log) |
+| [第 179 轮](Resume179.md) | 多个高温粗格的限制与有符号链构造 | [Mixed179Signed](Mixed179Signed.lean) | [Verified179.log](Verified179.log) |
+| [第 180 轮](Resume180.md) | 由格边确定温度变换与首个遗漏图族 | [Corner180Return](Corner180Return.lean) | [Verified180.log](Verified180.log) |
+| [第 181 轮](Resume181.md) | 绕行与共弦双圈的负反馈 | [Return181Chord](Return181Chord.lean) | [Verified181.log](Verified181.log) |
+| [第 182 轮](Resume182.md) | 逐层消项与第二次绕行的系数校正 | [Shell182Close](Shell182Close.lean) | [Verified182.log](Verified182.log) |
+| [第 183 轮](Resume183.md) | 层号母函数的线性微分方程障碍 | [Shell183Exclude](Shell183Exclude.lean) | [Verified183.log](Verified183.log) |
+| [第 184 轮](Resume184.md) | 一次退步的抵消与二次温度换元 | [Shell184Cancel](Shell184Cancel.lean) | [Verified184.log](Verified184.log) |
+| [第 185 轮](Resume185.md) | 多四条格边时的三次温度换元 | [Shell185Change](Shell185Change.lean) | [Verified185.log](Verified185.log) |
+| [第 186 轮](Resume186.md) | 固定超越距离权重时的温度微分超越论证 | [Shell186Order](Shell186Order.lean) | [Verified186.log](Verified186.log) |
+| [第 187 轮](Resume187.md) | 奇偶逆矩首项、替代正谱与零距离恢复 | [Shell187Recover](Shell187Recover.lean) | [Verified187.log](Verified187.log) |
 
-第 149–173 轮合计 560 个 Lean 目标，含依赖去重后为 566 个本地模块。运行 `python verify_rounds.py` 可离线核对 25 轮记录。重新编译方法、原生求值涉及的两份文件及各轮证明范围见[复验指南](docs/2026-12-12.md)。
+第 149–187 轮共 651 个 Lean 目标，含依赖去重后为 663 个本地模块。运行 `python verify_rounds.py` 可离线核对 39 轮记录。分批复验、原生求值与证明范围见[第 149–173 轮指南](docs/2026-12-12.md)和[第 174–187 轮指南](docs/2026-12-13.md)。
 
 第 148 轮有 23 个 Lean 模块和 1 个旧轮依赖。[源码与编译清单](Checked148.json)记录输入哈希。运行 `python Audit148.py` 核对源码及记录，重新编译见[复验说明](Resume148.md#复验与接续)。
 

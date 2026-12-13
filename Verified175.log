@@ -1,0 +1,120 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Gate165Sign.lean exit=0
+'Gate165.sign_turn' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.transport' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Cross.lean exit=0
+'Gate165.offsite' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.double' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Ends.lean exit=0
+'Gate165.left_end' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.right_end' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.ends' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Stable.lean exit=0
+'Gate165.mixed' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.preserve' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.ground' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Wick.lean exit=0
+'Gate165.wick' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Plain.lean exit=0
+'Gate165.free_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.bond_balanced' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Cube.lean exit=0
+'Gate165.cut_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate165.extended' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate165.physical_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate165.two_sectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Gate165Walsh.lean exit=0
+'Gate165.walsh_bond' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.inverse' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Physical.lean exit=0
+'Gate165.physical_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate165.cube_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate165.response' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Gate165Network.lean exit=0
+'Gate165.project' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gate165.network' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Grid.lean exit=0
+'Grid165.adjacent' depends on axioms: [Quot.sound]
+'Grid165.origins' depends on axioms: [Quot.sound, propext, Classical.choice]
+
+Coarse169Grid.lean exit=0
+'Coarse169.changeA' depends on axioms: [Quot.sound]
+'Coarse169.changeB' depends on axioms: [Quot.sound]
+'Coarse169.starts' depends on axioms: [Quot.sound, propext, Classical.choice]
+'Coarse169.four_card' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Coarse169.prod_starts' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Coarse169Orbit.lean exit=0
+'Coarse169.multiplicity' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Coarse169.orbit_sum' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Coarse169.regroup' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Cover.lean exit=0
+'Grid165.local_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid165.coverage' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gate165Torus.lean exit=0
+'Grid165.partition' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Grid165.axis_independent' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Grid165.real_grid' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Coarse169Split.lean exit=0
+'Coarse169.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coarse169.gather' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coarse169.split_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coarse169.split_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coarse169.halve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coarse169.homogeneous' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Coarse169Torus.lean exit=0
+'Coarse169.only_two' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Coarse169.size_two' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Coarse169.half_torus' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Coarse169Count.lean exit=0
+'Coarse169.count' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Coarse169.count_box' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Coarse169Link.lean exit=0
+'Coarse169.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coarse169.large_bij' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coarse169.commute_step' depends on axioms: [Quot.sound, Classical.choice, propext]
+
+Coarse169Recur.lean exit=0
+'Coarse169.refine_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coarse169.recursion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coarse169.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Marked175Edge.lean exit=0
+'Marked175.pair_height' depends on axioms: [Quot.sound, Classical.choice, propext]
+'Marked175.marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked175.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked175.gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Marked175Law.lean exit=0
+'Marked175.prob_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked175.prob_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked175.raw_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked175.condition' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Marked175Contrast.lean exit=0
+'Marked175.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked175.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked175.via_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked175.contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Marked175Count.lean exit=0
+'Marked175.all_profiles' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Marked175.flip_par' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Marked175.equal_sectors' depends on axioms: [propext, Quot.sound, Classical.choice]

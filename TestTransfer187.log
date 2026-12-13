@@ -1,0 +1,7 @@
+exact free 4x3 tube, infinite length; series through 26
+u odd coefficients 1..7 [1, 4, 38, 342]
+normalized eighth-order row [-988, -1285, 8359, 109551, 675803, 2932628, 10112298, 29532900, 76006096, 177052739]
+ninth finite difference with sign of constant term 24
+bulk simple polygons per site {4: Fraction(3, 1), 6: Fraction(22, 1), 8: Fraction(207, 1)}
+bulk u odd coefficients 1..7 [Fraction(1, 1), Fraction(4, 1), Fraction(40, 1), Fraction(456, 1)]
+bulk [t^8] c0 -1232 implied weighted sum of c1..c9 -1256

@@ -1,4 +1,4 @@
-"""Audit archived Lean rounds 149–173, optionally rebuilding them in a temporary directory."""
+"""Audit archived Lean rounds 149–187, optionally rebuilding them in a temporary directory."""
 import argparse
 import importlib
 import json
@@ -8,7 +8,7 @@ import subprocess
 import tempfile
 
 ROOT = Path(__file__).resolve().parent
-ROUNDS = range(149, 174)
+ROUNDS = range(149, 188)
 NATIVE = {"Tropical149Next.lean", "Mirror150Gap.lean"}
 
 
@@ -66,11 +66,11 @@ def compile_sources(sources):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("rounds", type=int, nargs="*", metavar="ROUND",
-                        help="one or more rounds in 149–173, default all")
+                        help="one or more rounds in 149–187, default all")
     parser.add_argument("--replay", action="store_true", help="also recompile via Lean 4.8.0")
     args = parser.parse_args()
     if any(n not in ROUNDS for n in args.rounds):
-        parser.error("expected a round between 149 and 173")
+        parser.error("expected a round between 149 and 187")
     modules = audit(sorted(set(args.rounds)) or ROUNDS)
     if args.replay:
         compile_sources(modules)

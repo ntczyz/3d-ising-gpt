@@ -1,0 +1,138 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "Shell186Change.lean",
+    "Shell186Descent.lean",
+    "Shell186Gap.lean",
+    "Shell186Indicial.lean",
+    "Shell186Minimal.lean",
+    "Shell186Mixed.lean",
+    "Shell186Order.lean",
+    "Shell186Probe.lean",
+    "Shell186Refined.lean",
+    "Shell186Valued.lean"
+  ],
+  "sources": {
+    "Speed178Map.lean": {
+      "source": "42fe449616c731deaa69725b8824bc46a86c68a8e8930ac0ac7725a7fee880a9",
+      "inputs": {},
+      "deps": {},
+      "object": "ad41bc11fe332a5b2c833021400a0cd218fc8449677325687ec26adaae78de16",
+      "log": "'Speed178.lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Speed178.window' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Speed178.no_block' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Shell186Refined.lean": {
+      "source": "12d1d231ef698855ecd6f526a72f59afb110da7bb0c9107b8e2a43ecd4989a67",
+      "inputs": {},
+      "deps": {
+        "Speed178Map.lean": "ad41bc11fe332a5b2c833021400a0cd218fc8449677325687ec26adaae78de16"
+      },
+      "object": "6a242b550e5e2876b23fbac2fa4de31a38edc78655c7848e758e9e701b36889b",
+      "log": "'Temp186.pair_even' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Temp186.pair_odd' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Temp186.mask' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Temp186.common' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Temp186.split' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Temp186.shift' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Temp186.scale' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Temp186.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Temp186.low' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Temp186.supporting' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Temp186.matches_poles' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Tropical149.lean": {
+      "source": "0263a4f648b297d79d4debed1aaba51b81a7eba1a78bd2005db4a559965ceb74",
+      "inputs": {},
+      "deps": {},
+      "object": "0bb115fb8b31f914cc8af5548f04d54301e28191d0fef494ca1dfd41b2559422",
+      "log": "'Tropical149.pair_step' depends on axioms: [Classical.choice, propext, Quot.sound]\n'Tropical149.pair_unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tropical149.cover_shell' depends on axioms: [Classical.choice, propext, Quot.sound]\n'Tropical149.terminal_parity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tropical149.inward' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tropical149.prefix_bound' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Tropical149.volume_poly' depends on axioms: [propext, Quot.sound]\n'Tropical149.exact_budget' depends on axioms: [propext, Quot.sound]\n'Tropical149.end_range' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Tropical149.end_top' depends on axioms: [propext, Quot.sound]\n'Tropical149.all_heights' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tropical149.multiplicity' depends on axioms: [propext, Quot.sound]\n'Tropical149.arm_closed' depends on axioms: [propext, Quot.sound]\n'Tropical149.boundary' depends on axioms: [propext, Quot.sound]\n'Tropical149.local_weights' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tropical149.bulk_gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Shell186Change.lean": {
+      "source": "28127f24add94ddc836c7cf45a427d83ffec065583e00a459e91177f056c335b",
+      "inputs": {},
+      "deps": {
+        "Shell186Refined.lean": "6a242b550e5e2876b23fbac2fa4de31a38edc78655c7848e758e9e701b36889b",
+        "Tropical149.lean": "0bb115fb8b31f914cc8af5548f04d54301e28191d0fef494ca1dfd41b2559422"
+      },
+      "object": "3ad1d4ecd79dbc3f5a3afbf5dc64a50516d7132189cdb91ac586b4156566cd8e",
+      "log": "'Temp186.pressure_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Temp186.energy_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Temp186.variance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Temp186.weight_jets' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Temp186.invert_jet' depends on axioms: [propext]\n'Temp186.normal_impossible' depends on axioms: [propext, Quot.sound]\n'Temp186.shell_mismatch' depends on axioms: [propext, Quot.sound]\n'Temp186.branch_gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Temp186.centered' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Temp186.low_order' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Shell186Descent.lean": {
+      "source": "29f3c3b4fd51272d0527d6614dd95a248c277e4fd29ab9f1590d634f97816692",
+      "inputs": {},
+      "deps": {
+        "Speed178Map.lean": "ad41bc11fe332a5b2c833021400a0cd218fc8449677325687ec26adaae78de16"
+      },
+      "object": "5fa68b35f6e4fda387d478c056330c589ddbf7e8a4dbd989d94ca91e51154f8b",
+      "log": "'Temp186.eliminate' depends on axioms: [propext, Quot.sound]\n'Temp186.descent' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Shell186Gap.lean": {
+      "source": "b1b4d1c0202d85447dfcefe6634984a63aecaec43de4719c79477f209db7f992",
+      "inputs": {},
+      "deps": {
+        "Speed178Map.lean": "ad41bc11fe332a5b2c833021400a0cd218fc8449677325687ec26adaae78de16"
+      },
+      "object": "f32c036b6c2875c728c3e2159d5003641e0b4c5b09504d0eb1edddf4c94fc02f",
+      "log": "'Shell186.cone16' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Shell186.loss' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Shell186.gap16' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Shell186.left_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "MovingPole148.lean": {
+      "source": "f8fe254132118038d5cff2738a626991749d122d06de18180b4b3afdbfffa1d7",
+      "inputs": {},
+      "deps": {},
+      "object": "20fd31e79c56caedb037adb1e501fe99890584e88a7cf985e93f560eba01e837",
+      "log": "'MovingPole148.expand' depends on axioms: [propext, Quot.sound]\n'MovingPole148.gradient' depends on axioms: [propext, Quot.sound, Classical.choice]\n'MovingPole148.initial_product' depends on axioms: [propext, Quot.sound, Classical.choice]\n'MovingPole148.first_pole_equation' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Growth148.lean": {
+      "source": "6d796f35196bdd7fa0d7404b107941979f2d01fb11f59846b920d87e46834695",
+      "inputs": {},
+      "deps": {
+        "MovingPole148.lean": "20fd31e79c56caedb037adb1e501fe99890584e88a7cf985e93f560eba01e837"
+      },
+      "object": "05c577668676686dc8afa91f71d7ac1123a761f931f778ee320aeaa8b4961e28",
+      "log": "'Growth148.product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Growth148.too_fast' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Growth148.remainder' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Growth148.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Growth148.polynomial_lower' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Growth148.euler_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Shell186Valued.lean": {
+      "source": "ea890e742fbf3b5dc2f055b1da9476b4c7b5d0460026d69b7e0ebd77d459114d",
+      "inputs": {},
+      "deps": {
+        "Growth148.lean": "05c577668676686dc8afa91f71d7ac1123a761f931f778ee320aeaa8b4961e28"
+      },
+      "object": "86d34de377166041810ff855f6d09983ccb3babd19b8933b269e1df1e6e0e78e",
+      "log": "'Temp186.cut_coeff' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Temp186.remainder' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Temp186.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Shell186Minimal.lean": {
+      "source": "4edece31ffee8aa888dd2115bffdd0ddae33bba022f3bdd2bc5a75eba625555c",
+      "inputs": {},
+      "deps": {
+        "Shell186Valued.lean": "86d34de377166041810ff855f6d09983ccb3babd19b8933b269e1df1e6e0e78e"
+      },
+      "object": "45cf2dd58c82074c1f7e67c1e0aa2808b505c05aeef7966e36f82b4e012f70cf",
+      "log": "'Temp186.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Shell186Indicial.lean": {
+      "source": "162a427ccaa01e27827dedbbc6a6dbf7b6d42e200bf658efd0d1ce0bed42cd67",
+      "inputs": {},
+      "deps": {
+        "Shell186Minimal.lean": "45cf2dd58c82074c1f7e67c1e0aa2808b505c05aeef7966e36f82b4e012f70cf"
+      },
+      "object": "b96f7b66fe372b71f83a9b79d28c2b8ef0bcadbbcb930a80b2edf756fde24541",
+      "log": "'Temp186.survives' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Temp186.free_temperature' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Shell186Mixed.lean": {
+      "source": "ead7d16e1bdc18b22c56f460f5fcc7249c52bc892c9d2f5c5989416b6d36c96e",
+      "inputs": {},
+      "deps": {
+        "Shell186Valued.lean": "86d34de377166041810ff855f6d09983ccb3babd19b8933b269e1df1e6e0e78e"
+      },
+      "object": "70e718db50fa3d664e228e9b6f600e2f702fcae53ca35551730aa7e8e1e5e223",
+      "log": "'Temp186.large_index' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Temp186.parity' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Shell186Order.lean": {
+      "source": "ba85066b3421213f45365e4294574061640a29bb3d0006f2a0ca526f6daca1a6",
+      "inputs": {},
+      "deps": {
+        "Shell186Indicial.lean": "b96f7b66fe372b71f83a9b79d28c2b8ef0bcadbbcb930a80b2edf756fde24541"
+      },
+      "object": "e92a18c8afea36a1a7d8304f6a13eb9373bde26ef092865b91b6ab914bcd4d70",
+      "log": "'Temp186.toMoment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Temp186.tree_growth' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Temp186.diverges' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Temp186.temperature_exclusion' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Shell186Probe.lean": {
+      "source": "ccb5f68ccf5f8bfe0a9d6552bfc98b4668770fb44e210190e6a9adf0779f093a",
+      "inputs": {},
+      "deps": {
+        "Speed178Map.lean": "ad41bc11fe332a5b2c833021400a0cd218fc8449677325687ec26adaae78de16"
+      },
+      "object": "3af117d8ab09dd68cfacf6944d75988b88a0b4ced6d24fe833723ec09711fd14",
+      "log": "'Temp186.rowlaw' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Temp186.rowpos' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Temp186.line_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Temp186.raw_bond' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Temp186.rooted' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Temp186.recover' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Temp186.tilted' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Temp186.one_flip' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Temp186.end_flip' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+SymPy 1.13.1
+two-site infinite cylinder: inverse orders 0..4, local insertion and b1-c1 OK
+pole orders 8..1200, parity splitting and positive tail support lines OK
+inverse series through degree 5 and shell mismatch through degree 20 OK

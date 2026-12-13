@@ -1,0 +1,110 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Speed178Map.lean exit=0
+'Speed178.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Speed178.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Speed178.no_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Corner180Local.lean exit=0
+'Corner180.insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner180.peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner180.start_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner180.start_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Shell183Gap.lean exit=0
+'Shell183.renewal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell183.gaps' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Shell183.gap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell183.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell183.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Shell183ODE.lean exit=0
+'Shell183.decrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell183.exp_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell183.expD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell183.expZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell183.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell183.dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Shell183Exclude.lean exit=0
+'Shell183.jet_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell183.noODE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell183.from_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Shell183Return.lean exit=0
+'Shell183.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell183.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell183.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell183.probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Shell183Count.lean exit=0
+'Shell183.cup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell183.horizontal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell183.vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell183.central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell183.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell183.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell183.beyond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell183.summand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell183.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell183.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell183.collision_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Shell183Bridge.lean exit=0
+'Shell183.log_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell183.tail_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell183.exp_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell183.exclude_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Shell184Estimate.lean exit=0
+'Shell184.survival' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Shell184.collision' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Shell184.damping' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell184.spectral' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Return181Chord.lean exit=0
+'Return181.isolate' depends on axioms: [propext, Quot.sound]
+'Return181.mixed' depends on axioms: [propext, Quot.sound]
+'Return181.theta_log' depends on axioms: [propext, Quot.sound]
+'Return181.feedback' depends on axioms: [propext, Quot.sound]
+'Return181.insert_once' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Return181Split.lean exit=0
+'Return181.outward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Return181.inward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Return181.strip' does not depend on any axioms
+
+Shell184Cancel.lean exit=0
+'Shell184.residual' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Shell184.sumIf' depends on axioms: [propext, Quot.sound]
+'Shell184.backtracks' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Shell184Bulk.lean exit=0
+'Shell184.cell' depends on axioms: [propext]
+'Shell184.balance' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Shell184Geometry.lean exit=0
+'Shell184.skip' depends on axioms: [propext]
+'Shell184.local_rule' depends on axioms: [propext]
+'Shell184.dimensions' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Shell184.cubic' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Shell184Assemble.lean exit=0
+'Shell184.combine' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Shell184.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell184.bounded_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell184.inherit_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Shell184Diagonal.lean exit=0
+'Shell184.sparse' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Shell184.diagonal_index' depends on axioms: [Classical.choice, propext, Quot.sound]
+'Shell184.positive_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell184.linear_power' depends on axioms: [propext]
+'Shell184.absorb' depends on axioms: [propext, Quot.sound]
+'Shell184.unique_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Shell184Boundary.lean exit=0
+'Shell184.tail_geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell184.walls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell184.convolution' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Shell184.all_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]

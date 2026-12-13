@@ -1,0 +1,63 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "Recover176Bounds.lean",
+    "Recover176Difference.lean",
+    "Recover176Exact.lean",
+    "Recover176Interval.lean",
+    "Recover176Tail.lean"
+  ],
+  "sources": {
+    "Recover176Bounds.lean": {
+      "source": "4b6e382209e56a436a971d2bfbb272aa74a57f6f62c3ced4e66c4f443f1c3f68",
+      "inputs": {},
+      "deps": {},
+      "object": "9d45fb17e49585b8cf5f18c2a0d156d2cecb28795c63f9d41de9c6ee4d75b0fe",
+      "log": "'Recover176.wt_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Recover176.lo_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Recover176.hi_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Recover176.ratio_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Recover176Interval.lean": {
+      "source": "2906f7c8c87be6cb796d0815a64cfd3c5503083dd2d9bb011915eff482d815a3",
+      "inputs": {},
+      "deps": {
+        "Recover176Bounds.lean": "9d45fb17e49585b8cf5f18c2a0d156d2cecb28795c63f9d41de9c6ee4d75b0fe"
+      },
+      "object": "d28ab22cdde9cf4b12dd661930019ea7ce7a589b938baf909d15985247f29ca0",
+      "log": "'Recover176.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "InverseLimit148.lean": {
+      "source": "4ed1034e63ff4c7abbf0c2e1362c7fc536055386121bed8d77440cf19b89041b",
+      "inputs": {},
+      "deps": {},
+      "object": "837da4778613088b6cb73403cc44ac02cae4dbb1296b01b33f0b4cca23d0b2bc",
+      "log": "'InverseLimit148.even_bounds' depends on axioms: [propext, Quot.sound, Classical.choice]\n'InverseLimit148.eventual_lower' depends on axioms: [propext, Quot.sound, Classical.choice]\n'InverseLimit148.eventual_upper' depends on axioms: [propext, Quot.sound, Classical.choice]\n'InverseLimit148.shifted_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]\n'InverseLimit148.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]\n'InverseLimit148.uniform_error' depends on axioms: [propext, Quot.sound, Classical.choice]\n'InverseLimit148.approx_limit' depends on axioms: [propext, Quot.sound, Classical.choice]\n'InverseLimit148.inv_nonneg' depends on axioms: [propext, Quot.sound, Classical.choice]\n'InverseLimit148.inv_monotone' depends on axioms: [propext, Quot.sound, Classical.choice]\n'InverseLimit148.inv_logconvex' depends on axioms: [propext, Quot.sound, Classical.choice]\n'InverseLimit148.inv_cauchy' depends on axioms: [propext, Quot.sound, Classical.choice]\n'InverseLimit148.inverse_limit' depends on axioms: [propext, Quot.sound, Classical.choice]\n'InverseLimit148.limit_properties' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Recover176Difference.lean": {
+      "source": "6d6bf5416f76198829c0decc9d88dddb0350829111b087d29d35d6f18ce1806a",
+      "inputs": {},
+      "deps": {
+        "Recover176Interval.lean": "d28ab22cdde9cf4b12dd661930019ea7ce7a589b938baf909d15985247f29ca0",
+        "InverseLimit148.lean": "837da4778613088b6cb73403cc44ac02cae4dbb1296b01b33f0b4cca23d0b2bc"
+      },
+      "object": "793615291890b71216271ac2fd2bd243ed253367c6f04e3106e68df9ebd3d331",
+      "log": "'Recover176.dif_eq' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Recover176.sum_eq' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Recover176.finite_sandwich' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Recover176Tail.lean": {
+      "source": "55c532435c6c5bf4b0282df295c531bde122baab45ea32cd9cd0e38843a9c945",
+      "inputs": {},
+      "deps": {
+        "Recover176Difference.lean": "793615291890b71216271ac2fd2bd243ed253367c6f04e3106e68df9ebd3d331"
+      },
+      "object": "5fd901dd4e9142e47b328259a46933ecad1d6a41d0863759e64a9d248db8bef7",
+      "log": "'Recover176.limit_sandwich' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Recover176.limit_tail' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Recover176Exact.lean": {
+      "source": "946abcc78c11da4ecca04d20c5fcc911fbf7d6ccfd1feef677fa92dd2c81c962",
+      "inputs": {},
+      "deps": {
+        "Recover176Tail.lean": "5fd901dd4e9142e47b328259a46933ecad1d6a41d0863759e64a9d248db8bef7"
+      },
+      "object": "cc29b393f16a502e0ac84f90e48202ff23384b9a8f0250b8a95984fdc2c69257",
+      "log": "'Recover176.certificate' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Recover176.recover' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Recover176.all_rates' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Recover176.local_energy' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Recover176.positive_distances' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  }
+}
