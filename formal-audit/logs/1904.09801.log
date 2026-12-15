@@ -1,0 +1,6 @@
+=== Lean 4.8.0 Audit Log: 1904.09801 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2108
+
+'TierC_1904_09801.ising_2d_exact_cft_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_1904_09801.ising_2d_exponents_and_scaling_laws' depends on axioms: [propext, Classical.choice, Quot.sound]

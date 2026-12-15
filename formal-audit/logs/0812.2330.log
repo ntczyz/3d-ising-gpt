@@ -1,0 +1,8 @@
+=== Lean 4.8.0 Audit Log: 0812.2330 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 9585
+
+'Audit_0812_2330.cubic_low_T_broken_bonds' depends on axioms: [propext]
+'Audit_0812_2330.adjacent_pairs_per_site' depends on axioms: [propext]
+'Audit_0812_2330.series_coeff_mismatch_refutes_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_0812_2330.weight_factor_nonuniqueness' depends on axioms: [propext, Classical.choice, Quot.sound]

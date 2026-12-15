@@ -1,0 +1,13 @@
+=== Lean 4.8.0 Audit Log: 2606.18635 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 4785
+
+formal-audit/lean\2606.18635\Audit.lean:103:7: warning: unused variable `hden`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'Audit_2606_18635.algebraic_riccati_eq' depends on axioms: [propext]
+'Audit_2606_18635.scalar_phi4_riccati' depends on axioms: [propext]
+'Audit_2606_18635.eq22_iff_eq23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_2606_18635.eq24_weak_coupling_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_2606_18635.eq25_unitarity_confinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_2606_18635.eq25_strong_coupling_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_2606_18635.ansatz_is_bijection_underdetermined' depends on axioms: [propext, Classical.choice, Quot.sound]

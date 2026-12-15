@@ -1,0 +1,5 @@
+=== Lean 4.8.0 Audit Log: cond-mat_0211035 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 1917
+
+'Rigorous_cond_mat_0211035.broad_histogram_equation' depends on axioms: [propext, Quot.sound, Classical.choice]

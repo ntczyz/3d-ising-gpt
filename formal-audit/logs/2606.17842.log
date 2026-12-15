@@ -1,0 +1,7 @@
+=== Lean 4.8.0 Audit Log: 2606.17842 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2212
+
+'Rigorous_2606_17842.antiTrans_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2606_17842.antitrans_zero_net_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2606_17842.bixbyite_strong_frustration' depends on axioms: [propext, Classical.choice, Quot.sound]

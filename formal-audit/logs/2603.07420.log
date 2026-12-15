@@ -1,0 +1,7 @@
+=== Lean 4.8.0 Audit Log: 2603.07420 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 1935
+
+'TierC_2603_07420.icosahedral_dodecahedral_euler_duality' depends on axioms: [propext]
+'TierC_2603_07420.state_operator_stress_tensor_calibration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_2603_07420.twenty_qubit_hilbert_dim' depends on axioms: [propext]

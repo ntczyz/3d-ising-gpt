@@ -1,0 +1,7 @@
+=== Lean 4.8.0 Audit Log: hep-th_0104214 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2285
+
+'Audit_hep_th_0104214.high_T_bond_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_hep_th_0104214.spin_power_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_hep_th_0104214.decoupled_partition_factorization' depends on axioms: [propext, Quot.sound, Classical.choice]

@@ -1,0 +1,7 @@
+=== Lean 4.8.0 Audit Log: 1610.00784 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 4424
+
+'Rigorous_1610_00784.canting_energy_chiral_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_1610_00784.subcritical_collinear_ground_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_1610_00784.supercritical_twofold_ising_degeneracy' depends on axioms: [propext, Classical.choice, Quot.sound]

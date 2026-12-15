@@ -1,0 +1,9 @@
+=== Lean 4.8.0 Audit Log: 2202.11303 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 3306
+
+formal-audit/lean\2202.11303\Audit.lean:55:7: warning: unused variable `hne`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'Audit_2202_11303.imag_weight_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_2202_11303.imag_weight_normSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_2202_11303.imag_weight_not_real' depends on axioms: [propext, Classical.choice, Quot.sound]

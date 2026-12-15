@@ -1,0 +1,7 @@
+=== Lean 4.8.0 Audit Log: 1510.07341 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 4115
+
+'Audit_1510_07341.constrained_boson_projector_algebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_1510_07341.constrained_boson_variance_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_1510_07341.magnetization_iff_half_filling' depends on axioms: [propext, Classical.choice, Quot.sound]

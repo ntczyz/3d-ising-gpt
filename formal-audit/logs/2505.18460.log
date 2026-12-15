@@ -1,0 +1,10 @@
+=== Lean 4.8.0 Audit Log: 2505.18460 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2383
+
+formal-audit/lean\2505.18460\Audit.lean:49:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+formal-audit/lean\2505.18460\Audit.lean:57:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Audit_2505_18460.clause3_iff_zero_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_2505_18460.clause4_iff_zero_energy' depends on axioms: [propext, Classical.choice, Quot.sound]

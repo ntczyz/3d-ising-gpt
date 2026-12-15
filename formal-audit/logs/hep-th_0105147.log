@@ -1,0 +1,8 @@
+=== Lean 4.8.0 Audit Log: hep-th_0105147 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2234
+
+'Rigorous_hep_th_0105147.luttinger_tisza_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_hep_th_0105147.luttinger_tisza_ground_state_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

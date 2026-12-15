@@ -1,0 +1,7 @@
+=== Lean 4.8.0 Audit Log: 2609.35960 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 1922
+
+'TierC_2609_35960.so3_multiplet_dim_sum' depends on axioms: [propext, Quot.sound]
+'TierC_2609_35960.so3Casimir_strictMono' depends on axioms: [propext]
+'TierC_2609_35960.so3_highest_weight_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]

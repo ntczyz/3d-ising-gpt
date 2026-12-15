@@ -1,0 +1,7 @@
+=== Lean 4.8.0 Audit Log: 2606.19030 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2887
+
+'TierC_2606_19030.large_deviation_tail_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_2606_19030.tail_exponent_2d_and_complete_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_2606_19030.tail_exponent_3d_rigorous_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

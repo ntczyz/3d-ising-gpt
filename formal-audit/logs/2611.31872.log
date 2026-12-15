@@ -1,0 +1,11 @@
+=== Lean 4.8.0 Audit Log: 2611.31872 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 4282
+
+'Rigorous_2611_31872.eq1_5_decimal_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2611_31872.improves_classical_bounds_and_contains_mc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rigorous_2611_31872.tanhFromExp2K_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2611_31872.rigorous_tanh_Kc_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2611_31872.excludes_tierA_claimed_critical_points' depends on axioms: [propext, Classical.choice, Quot.sound]

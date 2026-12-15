@@ -1,0 +1,7 @@
+=== Lean 4.8.0 Audit Log: 2205.15640 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 1885
+
+'Audit_2205_15640.transfer_matrix_dim' depends on axioms: [propext, Quot.sound]
+'Audit_2205_15640.orbitClass_invariant' does not depend on any axioms
+'Audit_2205_15640.orbit_sizes' depends on axioms: [propext, Quot.sound]

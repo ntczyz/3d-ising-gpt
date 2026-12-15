@@ -1,0 +1,7 @@
+=== Lean 4.8.0 Audit Log: 1805.01366 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2338
+
+'Audit_1805_01366.wei_eq5_trace_zero_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_1805_01366.wei_eq8_prod_sum_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_1805_01366.config_space_card_eq_two_pow' depends on axioms: [propext, Quot.sound, Classical.choice]

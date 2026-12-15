@@ -1,0 +1,6 @@
+=== Lean 4.8.0 Audit Log: 2611.06795 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 1977
+
+'Rigorous_2611_06795.vertex_charge_enumeration' depends on axioms: [propext, Quot.sound]
+'Rigorous_2611_06795.hidden_charge_time_reversal_symmetry' depends on axioms: [propext]

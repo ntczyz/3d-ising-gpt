@@ -1,10 +1,12 @@
 # The three-dimensional Ising model and the search for an exact solution
 
-[简体中文](README.md) · **English**　|　[Preprint](paper/ising3d_distance_gf_zenodo.pdf) · [Failed approaches](docs/FAILURES.en.md) · [Reasoning token guide](docs/TOKEN-USE.en.md) · [Verification](#verify) · [Round index](#round-index) · [Research plan](docs/next-187.md)
+[简体中文](README.md) · **English**　|　[Preprint](paper/ising3d_distance_gf_zenodo.pdf) · [Literature formal audit](formal-audit/FORMALIZATION_SUMMARY.md) · [Failed approaches](docs/FAILURES.en.md) · [Reasoning token guide](docs/TOKEN-USE.en.md) · [Verification](#verify) · [Round index](#round-index) · [Research plan](docs/next-187.md)
 
 **Updated 13 December 2026 through round 187.** This project studies the zero-field ferromagnetic Ising model on the simple cubic lattice with uniform nearest-neighbor coupling. We seek an exact solution at all temperatures and investigate which classes of functions can represent it. An all-temperature closed form remains open. The exclusions obtained so far apply to specific classes of representations.
 
 **[Failed approaches and corrections, rounds 1–187](docs/FAILURES.en.md)**　Which conjectures have counterexamples, and which still lack a proof? The review covers the small-section quartic, a ranking reversal caused by shared spins, a missing denominator term in round 182 and the recurring line 11 diagnostic in Lean runs.
+
+**[Lean 4 formal audit of the 924-paper 3D Ising literature corpus (`formal-audit/`)](formal-audit/FORMALIZATION_SUMMARY.md)**　A standalone Lean 4.8.0 audit covering 924 arXiv papers (18 Tier A claimed exact solutions, 47 Tier B rigorous results, and 859 Tier C numerical/CFT papers), with **90 self-contained Lean 4 modules** (18/18 Tier A + 47/47 Tier B + 24 core Tier C CFT/Bootstrap/fuzzy-sphere/Monte Carlo papers + `TierC_Benchmarks`), verified **90/90 passing with zero `sorryAx` and standard axioms only**. See [audit summary](formal-audit/FORMALIZATION_SUMMARY.md), [924-paper status CSV](formal-audit/corpus_audit_status.csv), and [batch verifier](formal-audit/lean/check_all.ps1).
 
 ## Why zero distance matters
 
@@ -42,6 +44,7 @@ The correction 24 comes from six final states in the four-spin spectral band, ea
 | Topic | Results and reading |
 | --- | --- |
 | Exact finite-lattice decomposition | [Round 169](Resume169.md) expresses the partition function of a periodic box with even side lengths as a sum of products of two models with halved side lengths. The number of shared sign assignments still grows exponentially with volume. [Rounds 172](Resume172.md) and [173](Resume173.md) study the cost of truncating the leading eigenvector. |
+| Literature formal audit (924 papers) | [`formal-audit/`](formal-audit/FORMALIZATION_SUMMARY.md) verifies 90 standalone Lean 4.8.0 modules (18/18 Tier A claimed solutions, 47/47 Tier B rigorous results, 24 Tier C CFT/numerical papers, plus `TierC_Benchmarks`) with zero `sorryAx`, indexed in [corpus_audit_status.csv](formal-audit/corpus_audit_status.csv). |
 | Inverse transfer and temperature changes | [Inverse moments and spectral tails](ThermoTail148.md) · [Positive-weight series](ScalarCone148.md) · [Finite-lattice checks](ConeCheck148.md) · [Cubic change of variable](Resume185.md). The latter controls the first two relative corrections. |
 | Low-temperature branch | With $w=e^{-2K}$, [round 130](Resume130.md) gives a [convergent analytic branch](CubicBranch130.lean) for the nearest-neighbor correlation on $\lvert w\rvert<1/70$. The [table](BrickLT130.lean) runs through order 48. In [round 131](Resume131.md), a [Lean proof](UnionJet131.lean) connects the explicit coefficients to the lattice model through order 29. |
 | Bounds at a single coupling | At $K=0.221654626$, the round 27 [lower](Tube27.md) and [upper](Screw27.md) bounds give $0.77749749466378 < p(K) < 0.77904369571431$. This is a test point. The exact critical coupling remains unknown. |

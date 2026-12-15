@@ -1,0 +1,9 @@
+=== Lean 4.8.0 Audit Log: 2202.03136 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 4608
+
+'Audit_2202_03136.perk_2x2_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_2202_03136.perk_eq2_m2_refutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_2202_03136.perk_eq6_iff_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_2202_03136.perk_eq6_sigma_x_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_2202_03136.perk_eq1_per_site_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

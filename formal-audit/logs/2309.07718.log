@@ -1,0 +1,10 @@
+=== Lean 4.8.0 Audit Log: 2309.07718 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 6438
+
+formal-audit/lean\2309.07718\Audit.lean:142:7: warning: unused variable `hsq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'Rigorous_2309_07718.cube_2x2x2_case1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2309_07718.cube_2x2x2_case2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2309_07718.ten_site_polygons_opposite_weights' depends on axioms: [propext, Quot.sound]
+'Rigorous_2309_07718.no_bilinear_grassmann_3d_ising_complex' depends on axioms: [propext, Classical.choice, Quot.sound]

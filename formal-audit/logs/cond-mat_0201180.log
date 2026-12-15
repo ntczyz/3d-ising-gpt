@@ -1,0 +1,11 @@
+=== Lean 4.8.0 Audit Log: cond-mat_0201180 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2737
+
+'TierC_cond_mat_0201180.cprv_strictly_inside_reehorst_certified_island' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TierC_cond_mat_0201180.cprv_all_six_scaling_laws_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_cond_mat_0201180.six_exponents_from_two_cft_dimensions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

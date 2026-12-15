@@ -1,0 +1,7 @@
+=== Lean 4.8.0 Audit Log: 1502.04124 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2644
+
+'TierC_1502_04124.n2_susy_ising_exact_dimensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_1502_04124.n2_superpotential_unitarity_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_1502_04124.n2_cubic_vs_quartic' depends on axioms: [propext, Classical.choice, Quot.sound]

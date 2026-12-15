@@ -1,0 +1,7 @@
+=== Lean 4.8.0 Audit Log: 1305.2956 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 8593
+
+'Audit_1305_2956.quaternion_algebra_relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_1305_2956.quaternion_noncommutative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_1305_2956.inherited_solution_falsified' depends on axioms: [propext, Classical.choice, Quot.sound]

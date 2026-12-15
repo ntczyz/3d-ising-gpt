@@ -1,0 +1,6 @@
+=== Lean 4.8.0 Audit Log: 2302.10139 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2522
+
+'Audit_2302_10139.reply_observable_discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_2302_10139.dressed_bond_flips_middle_spin' depends on axioms: [propext, Classical.choice, Quot.sound]

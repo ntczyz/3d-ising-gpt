@@ -1,0 +1,6 @@
+=== Lean 4.8.0 Audit Log: 2309.15480 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2156
+
+'Rigorous_2309_15480.jarzynski_equality_quench' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rigorous_2309_15480.jarzynski_equality_two_step' depends on axioms: [propext, Quot.sound, Classical.choice]

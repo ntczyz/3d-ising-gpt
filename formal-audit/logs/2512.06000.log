@@ -1,0 +1,7 @@
+=== Lean 4.8.0 Audit Log: 2512.06000 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 15443
+
+'Audit_2512_06000.jw_canonical_anticommutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_2512_06000.square_plaquette_jw_nonlocality' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Audit_2512_06000.inherited_eta_falsified' depends on axioms: [propext, Classical.choice, Quot.sound]

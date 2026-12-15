@@ -1,0 +1,7 @@
+=== Lean 4.8.0 Audit Log: 2611.08582 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 3761
+
+'TierC_2611_08582.displacement_operator_irrelevant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_2611_08582.three_unit_vectors_120_deg_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_2611_08582.four_unit_vectors_tetrahedral_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

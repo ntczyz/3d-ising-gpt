@@ -1,0 +1,6 @@
+=== Lean 4.8.0 Audit Log: 2607.00106 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 3136
+
+'TierC_2607_00106.interpolating_partition_ratio_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_2607_00106.matos_casimir_signs' depends on axioms: [propext, Classical.choice, Quot.sound]

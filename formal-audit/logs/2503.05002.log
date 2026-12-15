@@ -1,0 +1,7 @@
+=== Lean 4.8.0 Audit Log: 2503.05002 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2612
+
+'Rigorous_2503_05002.sr2femoo6_antiparallel_ground_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2503_05002.compensation_point_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2503_05002.spin_5_2_crystal_field_levels' depends on axioms: [propext, Classical.choice, Quot.sound]

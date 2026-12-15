@@ -1,0 +1,11 @@
+=== Lean 4.8.0 Audit Log: hep-ph_0105143 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2461
+
+'Rigorous_hep_ph_0105143.peierls_energy_proportional_to_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rigorous_hep_ph_0105143.peierls_contour_series_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_hep_ph_0105143.peierls_3d_spontaneous_magnetization_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

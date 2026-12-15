@@ -1,0 +1,8 @@
+=== Lean 4.8.0 Audit Log: 2303.10242 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2474
+
+'Rigorous_2303_10242.glauber_detailed_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2303_10242.kac_drift_at_mean_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2303_10242.kac_drift_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2303_10242.lattice_size_odd_pos' depends on axioms: [propext, Classical.choice, Quot.sound]

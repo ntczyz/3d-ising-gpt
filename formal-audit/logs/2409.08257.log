@@ -1,0 +1,7 @@
+=== Lean 4.8.0 Audit Log: 2409.08257 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2212
+
+'TierC_2409_08257.conformal_P_raises_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_2409_08257.conformal_K_lowers_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_2409_08257.conformal_descendant_level_n' depends on axioms: [propext, Classical.choice, Quot.sound]

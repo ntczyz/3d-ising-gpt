@@ -1,0 +1,9 @@
+=== Lean 4.8.0 Audit Log: 2612.02396 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2545
+
+'Rigorous_2612_02396.singularLocus_card_le_degree' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rigorous_2612_02396.infinite_poles_obstruct_holonomicity' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rigorous_2612_02396.no_nonzero_poly_vanishes_on_infinite_seq' depends on axioms: [propext,
+ Quot.sound,
+ Classical.choice]

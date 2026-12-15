@@ -1,0 +1,7 @@
+=== Lean 4.8.0 Audit Log: 2401.17362 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2373
+
+'Rigorous_2401_17362.fuzzy_sphere_F_theorem_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2401_17362.fuzzy_sphere_overlaps_eps_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2401_17362.f_theorem_rg_transitivity' depends on axioms: [propext, Classical.choice, Quot.sound]

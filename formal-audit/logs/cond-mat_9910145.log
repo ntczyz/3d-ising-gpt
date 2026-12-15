@@ -1,0 +1,11 @@
+=== Lean 4.8.0 Audit Log: cond-mat_9910145 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2176
+
+'Rigorous_cond_mat_9910145.canonical_magnetization_sector_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rigorous_cond_mat_9910145.single_spin_flip_magnetization_step' depends on axioms: [Classical.choice,
+ propext,
+ Quot.sound]
+'Rigorous_cond_mat_9910145.effective_field_stationarity' depends on axioms: [propext, Classical.choice, Quot.sound]

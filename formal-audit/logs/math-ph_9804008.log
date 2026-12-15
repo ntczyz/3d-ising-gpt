@@ -1,0 +1,13 @@
+=== Lean 4.8.0 Audit Log: math-ph_9804008 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2223
+
+formal-audit/lean\math-ph_9804008\Audit.lean:39:13: warning: unused variable `x`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+formal-audit/lean\math-ph_9804008\Audit.lean:39:15: warning: unused variable `y`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'Rigorous_math_ph_9804008.interface_100_energy_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_math_ph_9804008.interface_111_zero_energy_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_math_ph_9804008.falicov_kimball_lifts_111_degeneracy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,9 @@
+=== Lean 4.8.0 Audit Log: cond-mat_9503157 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2190
+
+'Rigorous_cond_mat_9503157.beta_over_nu_eq_d_over_delta_plus_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rigorous_cond_mat_9503157.fss_exponent_2d_and_mf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_cond_mat_9503157.fss_pdf_jacobian_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+=== Lean 4.8.0 Audit Log: hep-lat_9205029 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2163
+
+'Rigorous_hep_lat_9205029.closed_3d_triangulation_relations' depends on axioms: [Classical.choice, propext, Quot.sound]
+'Rigorous_hep_lat_9205029.avg_coordination_from_tet_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_hep_lat_9205029.diverging_coordination_kills_disordered_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

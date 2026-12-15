@@ -1,0 +1,8 @@
+=== Lean 4.8.0 Audit Log: 2407.12603 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 3706
+
+'Rigorous_2407_12603.gaussian_clt_iff_binder_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2407_12603.rateFunc_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2407_12603.rateFunc_unimodal_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2407_12603.rateFunc_bimodal_min' depends on axioms: [propext, Classical.choice, Quot.sound]

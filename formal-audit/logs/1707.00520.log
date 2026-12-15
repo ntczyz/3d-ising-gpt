@@ -1,0 +1,10 @@
+=== Lean 4.8.0 Audit Log: 1707.00520 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 3093
+
+'Rigorous_1707_00520.zeroFieldH_flip_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_1707_00520.zero_field_magnetization_vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_1707_00520.two_point_flip_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_1707_00520.symmDiff_switch_involutive' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rigorous_1707_00520.double_current_sum_preserved' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rigorous_1707_00520.switching_involution_pair' depends on axioms: [propext, Quot.sound, Classical.choice]

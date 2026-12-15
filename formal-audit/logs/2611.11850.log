@@ -1,0 +1,8 @@
+=== Lean 4.8.0 Audit Log: 2611.11850 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2134
+
+'TierC_2611_11850.empty_is_hyperCycle' depends on axioms: [propext, Quot.sound]
+'TierC_2611_11850.card_symmDiff_add_two_inter' depends on axioms: [propext, Quot.sound, Classical.choice]
+'TierC_2611_11850.symmDiff_is_hyperCycle' depends on axioms: [propext, Quot.sound, Classical.choice]
+'TierC_2611_11850.cubic_3d_cycle_space_dim' depends on axioms: [propext, Classical.choice, Quot.sound]

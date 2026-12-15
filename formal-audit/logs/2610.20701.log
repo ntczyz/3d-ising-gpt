@@ -1,0 +1,15 @@
+=== Lean 4.8.0 Audit Log: 2610.20701 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 5274
+
+formal-audit/lean\2610.20701\Audit.lean:106:7: warning: unused variable `hch`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+formal-audit/lean\2610.20701\Audit.lean:108:7: warning: unused variable `hxk`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+formal-audit/lean\2610.20701\Audit.lean:109:7: warning: unused variable `h1xk`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'Rigorous_2610_20701.reehorst_eta_nu_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2610_20701.nu_interval_decimals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2610_20701.reehorst_beta_gamma_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2610_20701.crossing_mirror_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2610_20701.bernstein_positivity_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]

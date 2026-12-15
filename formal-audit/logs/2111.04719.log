@@ -1,0 +1,7 @@
+=== Lean 4.8.0 Audit Log: 2111.04719 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2840
+
+'TierC_2111_04719.modelA_z_gt_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_2111_04719.five_loop_z_hierarchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_2111_04719.halperin_hohenberg_c0_pos' depends on axioms: [propext, Classical.choice, Quot.sound]

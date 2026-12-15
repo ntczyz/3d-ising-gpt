@@ -1,0 +1,7 @@
+=== Lean 4.8.0 Audit Log: 2501.18711 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2363
+
+'TierC_2501_18711.upper_critical_dim_phi2m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_2501_18711.tricritical_d3_upper_critical_and_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_2501_18711.tricritical_2d_exact_kac_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]

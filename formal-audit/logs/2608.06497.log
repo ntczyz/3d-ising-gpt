@@ -1,0 +1,7 @@
+=== Lean 4.8.0 Audit Log: 2608.06497 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2261
+
+'TierC_2608_06497.conformal_bootstrap_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_2608_06497.product_functional_cone_positivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_2608_06497.unitarity_3d_values' depends on axioms: [propext, Classical.choice, Quot.sound]

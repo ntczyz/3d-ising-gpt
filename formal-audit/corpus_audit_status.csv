@@ -1,0 +1,925 @@
+﻿arxiv,folder_id,tier,method,status,lean_file,log_file,title
+2611.35693v2,2611.35693,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Coarse graining without observables: the three-dimensional Ising model in the derivative expansion
+2607.00106v2,2607.00106,丙,rule,已形式化(Lean4零sorry),lean/2607.00106/Audit.lean,logs/2607.00106.log,Monte Carlo reconstruction of symmetry-twisted partition function ratios: the critical 3D Ising model
+2612.09754v1,2612.09754,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Locally noncentrosymmetric superconductivity from staggered chirality
+2612.00176v2,2612.00176,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Forward Scattering from Screening Masses in the 3D Ising Model
+2612.02605v1,2612.02605,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Probing the universality class of the three-dimensional Ising-Higgs multicritical point via a cluster kernel sampling algorithm
+2603.07420v3,2603.07420,丙,rule,已形式化(Lean4零sorry),lean/2603.07420/Audit.lean,logs/2603.07420.log,Icosahedral discretizations of the state-operator correspondence of $d=3$ conformal field theories
+2612.02396v1,2612.02396,乙,curated,已形式化(Lean4零sorry),lean/2612.02396/Audit.lean,logs/2612.02396.log,Differential Transcendence and Non-Holonomicity of the Three-Dimensional Ising Model
+2610.33179v2,2610.33179,丙,rule,已形式化(Lean4零sorry),lean/2610.33179/Audit.lean,logs/2610.33179.log,The Free Scalar as a Thermal Envelope for Three-Dimensional CFTs
+2611.15845v2,2611.15845,乙,rule,已形式化(Lean4零sorry),lean/2611.15845/Audit.lean,logs/2611.15845.log,Potts Order Preempts Emergence of 2-Form U(1) Spin Liquidity in Three-Dimensional Spin Vorticity Models
+2611.37518v1,2611.37518,乙,curated,已形式化(Lean4零sorry),lean/2611.37518/Audit.lean,logs/2611.37518.log,Cyclotomic Resonances and Generic Non-D-finiteness of the Three-Dimensional Ising Model
+2611.35889v1,2611.35889,乙,curated,已形式化(Lean4零sorry),lean/2611.35889/Audit.lean,logs/2611.35889.log,"Universal rotational invariance of two-point functions in cubic lattice models: Ising, Potts and $O(N)$"
+2607.07776v2,2607.07776,丙,rule,已形式化(Lean4零sorry),lean/2607.07776/Audit.lean,logs/2607.07776.log,Seven- and eight-loop critical exponents of the three-dimensional Ising model
+2611.31872v1,2611.31872,乙,curated,已形式化(Lean4零sorry),lean/2611.31872/Audit.lean,logs/2611.31872.log,Upper and lower bounds for the critical point of the three-dimensional Ising model
+2511.07439v4,2511.07439,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"Mathematical basis, phase transitions and singularities of (3+1)-dimensional phi4 scalar field model"
+2609.09074v2,2609.09074,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Effects of Interaction Range on Fluid Multicriticality: A Computational Study of an Interconverting Lattice Model
+2604.24760v2,2604.24760,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Contracting Tensor Networks with Generalized Belief Propagation
+2606.26243v2,2606.26243,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"Bobkingite, a new coupled sawtooth chain platform"
+2611.23169v1,2611.23169,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,An Effective Theory for Hot Lines
+2611.17433v2,2611.17433,乙,curated,已形式化(Lean4零sorry),lean/2611.17433/Audit.lean,logs/2611.17433.log,Fast mixing and thermal phases from strong decay of correlations
+2601.19192v4,2601.19192,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Evidence of the de Almeida-Thouless transition in three-dimensional spin glasses
+2611.19233v1,2611.19233,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The $\mathbb{Z}_2$ twist line defect of the 3D Ising CFT on the fuzzy sphere from multi-target density matrix renormalization group
+2611.16943v1,2611.16943,乙,curated,已形式化(Lean4零sorry),lean/2611.16943/Audit.lean,logs/2611.16943.log,GFF for 3D Ising interfaces in three moves of Tetris
+2602.19045v4,2602.19045,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,peapods: A Rust-Accelerated Monte Carlo Package for Ising and XY Spin Systems
+2611.12071v1,2611.12071,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Matrix-vector models for the 3D Ising CFT
+2611.11850v1,2611.11850,丙,rule,已形式化(Lean4零sorry),lean/2611.11850/Audit.lean,logs/2611.11850.log,Computing Classical Partition Functions via Cycle-Space Sampling
+2611.08582v1,2611.08582,丙,rule,已形式化(Lean4零sorry),lean/2611.08582/Audit.lean,logs/2611.08582.log,Analytic Bounds on Conformal Defect Spectra
+2611.06795v1,2611.06795,乙,rule,已形式化(Lean4零sorry),lean/2611.06795/Audit.lean,logs/2611.06795.log,Hidden entropic order of emergent charges in a classical Ampère spin liquid
+2611.03842v1,2611.03842,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Possibility of Potts Spin-Ice in Rare Earth Twisted-Kagome Layers: an Example of DyAgGe
+2611.03837v1,2611.03837,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Lattice spin systems coupled to a compact U(1) gauge field with negative gauge coupling favoring frustration
+2611.00210v1,2611.00210,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The pinning-field line defect at finite temperature
+2310.09258v2,2310.09258,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Chiral Majorana hinge modes on a curved surface with magnetic impurities
+2605.21254v2,2605.21254,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Random Matrix Spectra from Boltzmann-Weighted Lattice Ensembles
+2610.32291v1,2610.32291,乙,rule,已形式化(Lean4零sorry),lean/2610.32291/Audit.lean,logs/2610.32291.log,Existence and Absence of Spin-Glass Phases on Migdal--Kadanoff Hierarchical Lattices: A Complete Classification
+2610.25884v1,2610.25884,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Phase transitions of the antiferromagnetic $J_1$-$J_2$-$J_3$ Ising model on the cubic lattice
+2601.13542v2,2601.13542,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Refined Gradient-Based Temperature Optimization for the Replica-Exchange Monte-Carlo Method
+2610.21326v1,2610.21326,乙,curated,已形式化(Lean4零sorry),lean/2610.21326/Audit.lean,logs/2610.21326.log,Critical Ising Model on the Periodic Cubic Lattice $(\mathbb{Z}/L\mathbb{Z})^{3}$
+2610.20701v1,2610.20701,乙,curated,已形式化(Lean4零sorry),lean/2610.20701/Audit.lean,logs/2610.20701.log,"Region bounds, error margins and certified positivity in the numerical conformal bootstrap; Or the first mathematically rigorous bounds on the 3d Ising CFT critical exponents"
+2610.17797v1,2610.17797,甲,curated,已形式化(Lean4零sorry),lean/2610.17797/Audit.lean,logs/2610.17797.log,Proof of the exact correlation-length exponent $ν= \frac{\sqrt[3]{2}}{2}$ and algebraic relations for $β$ and $γ$ in the 3D Ising model
+2610.12663v1,2610.12663,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Spectral optimization of spherical lattices and applications to classical and quantum interacting spin systems
+2610.08687v1,2610.08687,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Phase-field insight into the nature of topological polarization structures in uniaxial ferroelectrics
+2610.05057v1,2610.05057,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Onset of a quantum Fisher-Selke sequence in the transverse-field ANNNI model and its bilayer
+2610.02394v1,2610.02394,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,All-mode approach for general tensor renormalization group method
+2604.21973v2,2604.21973,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Field-driven phases in a three-dimensional twisted Kitaev model for CoNb$_2$O$_6$: Interplay of frustration and spin-orbit coupling
+2609.35960v1,2609.35960,丙,rule,已形式化(Lean4零sorry),lean/2609.35960/Audit.lean,logs/2609.35960.log,"Advancing Fuzzy-Sphere CFTs: $\mathrm{SO}(3)$-Rotation-Resolving Exact Diagonalization, 3D Ising Heavy Primaries, and Quasi-Hole-Space Projection"
+2603.16509v2,2603.16509,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Monte Carlo sampling from a projected entangled-pair state in simulations of quantum annealing in the three dimensional random Ising model
+2609.30101v1,2609.30101,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Leg-Tied Tensor Network States: Entanglement Beyond Virtual Bonds
+2609.28627v1,2609.28627,丙,rule,已形式化(Lean4零sorry),lean/2609.28627/Audit.lean,logs/2609.28627.log,Thermal Polyakov bootstrap
+2609.27306v1,2609.27306,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Discrete Diffusion Models via Evolving Variational Autoregressive Networks
+2609.15446v2,2609.15446,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Multigap superconductivity in Ising superconductors: The case of (LaSe)1.14(NbSe2)m misfit layer compounds
+2609.24383v1,2609.24383,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Revealing tilt-driven structural heterogeneity in hybrid improper ferroelectrics by spatially-resolved crystallography
+2609.22645v1,2609.22645,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Extreme-Scale Ising Machines with Cluster Mean-Field Theory
+2609.20667v1,2609.20667,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Exploring multi-parameter optimization in FRG
+2609.17982v1,2609.17982,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Macroscopic Response Diagnoses the Noise Sensitivity of Terminal Outcomes
+2609.12193v1,2609.12193,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Different critical exponents on two sides of the magnetic transition in two dimensions
+2609.11675v1,2609.11675,乙,rule,已形式化(Lean4零sorry),lean/2609.11675/Audit.lean,logs/2609.11675.log,Certified reduced-basis emulation of conformal field theories on the fuzzy sphere
+2609.02351v2,2609.02351,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"Nonequilibrium corrections to conserved Ising criticality in scalar active matter: Ward identities, spectrum, and long crossovers"
+2503.06386v6,2503.06386,丙,rule,已形式化(Lean4零sorry),lean/2503.06386/Audit.lean,logs/2503.06386.log,Dynamical scaling study for the estimation of dynamical exponent $z$ of three-dimensional XY spin glass model
+2609.01719v1,2609.01719,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Numerical simulation of D-Wave's quantum advantage experiment with time-dependent variational Monte Carlo
+2606.17842v2,2606.17842,乙,rule,已形式化(Lean4零sorry),lean/2606.17842/Audit.lean,logs/2606.17842.log,The bixbyite framework as a platform for frustrated noncollinear magnetism: resolving the magnetic ground state of $β$-Fe$_2$O$_3$
+2608.23083v1,2608.23083,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Three-dimensional Ising superconductors designed via inversion-symmetry breaking in intercalated NbSe$_2$ and NbTe$_2$
+2608.18961v1,2608.18961,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Subsystem Symmetries and Fracton Models in Quantum Error Correction
+2601.07926v3,2601.07926,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Low energy excitations in a long prism geometry: testing the lower critical dimension of the Ising spin glass
+2608.06497v1,2608.06497,丙,rule,已形式化(Lean4零sorry),lean/2608.06497/Audit.lean,logs/2608.06497.log,Bootstrapping 3D Conformal Field Theories with Product Analytic Functionals
+2606.18635v4,2606.18635,甲,curated,已形式化(Lean4零sorry),lean/2606.18635/Audit.lean,logs/2606.18635.log,Symplectic Isomorphism Between Strong-Coupling Criticality and Finite-Strain Bifurcation
+2607.24919v1,2607.24919,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Analytic thermal bootstrap in momentum space: From thermal OPE to QNMs
+2609.20210v1,2609.20210,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Learning the Emergent Bulk Geometry of the Three Dimensional Ising Model
+2607.23167v1,2607.23167,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Kramers-Wannier Duality at the Heart of Traffic
+2607.22978v1,2607.22978,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Response Morphologies of a Canonical Fluctuation Diagnostic Across Ehrenfest Phase Transitions
+2607.19308v1,2607.19308,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,A unified tight-binding description of the electronic structure and Ising protection of superconductivity in misfit layered compounds
+2607.15184v1,2607.15184,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Backpropagating Pauli Propagation
+2607.11729v1,2607.11729,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Exchange topology and criticality in ferrite and chromium spinels: a unified Monte Carlo analysis
+2501.18711v3,2501.18711,丙,rule,已形式化(Lean4零sorry),lean/2501.18711/Audit.lean,logs/2501.18711.log,The tricritical Ising CFT and conformal bootstrap
+2602.15418v2,2602.15418,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Effects of quenched disorder in three-dimensional lattice ${\mathbb Z}_2$ gauge Higgs models
+2603.10627v3,2603.10627,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Efficient Conformal Block Evaluation with GoBlocks
+2606.19030v1,2606.19030,丙,rule,已形式化(Lean4零sorry),lean/2606.19030/Audit.lean,logs/2606.19030.log,Large-deviation tails of critical order-parameter distributions
+2606.16854v1,2606.16854,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,3D Ising criticality with Platonic lattice superconducting qubits
+2606.12968v1,2606.12968,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Quantum-Driven Neuromorphic Computing for Million-Qubit-Scale Workloads
+2512.16935v4,2512.16935,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Exact solution of the two-dimensional (2D) Ising model at an external magnetic field
+2606.02501v1,2606.02501,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Electrical observation via spin Seebeck effect of fractionalized excitations in a magnetic insulator
+2601.10749v6,2601.10749,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Exact solution of a two-dimensional (2D) Ising model with the next nearest interactions
+2508.20854v3,2508.20854,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Accurate boundary bootstrap for the three-dimensional O($N$) normal universality class
+2603.02962v2,2603.02962,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Ising models on the hydrogen peroxide and other lattices
+2605.13564v1,2605.13564,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"Phase Ordering in a few O(n) Symmetric Models: Slow Growth, Mpemba Effect and Experimental Relevance"
+2605.12962v1,2605.12962,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Frustrated Magnetism of the $S = 1$ Trillium-Lattice Oxide Li$_2$NiGe$_3$O$_8$
+2509.05195v2,2509.05195,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Constraint effective action and critical correlation functions at fixed magnetization
+2506.16240v4,2506.16240,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Microcanonical simulated annealing: Massively parallel Monte Carlo simulations with sporadic random-number generation
+2605.00537v1,2605.00537,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"Magnetic Behavior of Ferro-, Antiferro-, and Ferrimagnetic Systems in the Griffiths Phase: A Theoretical Study"
+2509.15483v2,2509.15483,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Dispersion Relations in Two- and Three-Dimensional Quantum Systems
+2510.19544v2,2510.19544,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Demonstrating Real Advantage of Machine-Learning-Enhanced Monte Carlo for Combinatorial Optimization
+2602.14928v4,2602.14928,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,From Classical to Quantum: Extending Prometheus for Unsupervised Discovery of Phase Transitions in Three Dimensions and Quantum Systems
+2601.02555v2,2601.02555,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Influence of controlled disorder on the dipolar spin ice state of Ho-based pyrochlores
+2604.05772v1,2604.05772,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Percolation in the three-dimensional Ising model
+2505.22544v2,2505.22544,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,3D XY Universality and Nonlinear magnetic susceptibility in a kagome ice compound
+2604.03228v1,2604.03228,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Belief Propagation and Tensor Network Expansions for Many-Body Quantum Systems: Rigorous Results and Fundamental Limits
+2601.02681v2,2601.02681,丙,rule,已形式化(Lean4零sorry),lean/2601.02681/Audit.lean,logs/2601.02681.log,Tensor renormalization group approach to critical phenomena via symmetry-twisted partition functions
+2603.10824v1,2603.10824,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Magnetic criticality and magnetocaloric response in MnBi$_2$Te$_4$ and MnBi$_4$Te$_7$
+2412.10412v4,2412.10412,甲,curated,已形式化(Lean4零sorry),lean/2412.10412/Audit.lean,logs/2412.10412.log,Exact solution of the three-dimensional (3D) Z2 lattice gauge theory
+2603.04732v1,2603.04732,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Disorder effects in Ising metamagnetic phase transition
+2511.22261v3,2511.22261,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,A new web of dualities from Majorana Fermions
+2602.05212v1,2602.05212,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Mean-field behavior of the finite size Ising model near its critical point
+2601.18648v1,2601.18648,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Multi-target density matrix renormalization group for 3D CFTs on the fuzzy sphere
+2508.20422v2,2508.20422,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Lee-Yang-zero ratio method in three-dimensional Ising model
+2601.15225v1,2601.15225,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The phenomenon of resonance in the continuous phase transition of finite-size systems: A passage from Classical World to Quantum World through the resonance?
+2408.06074v2,2408.06074,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Symmetry topological field theory and non-abelian Kramers-Wannier dualities of generalised Ising models
+2509.06406v2,2509.06406,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Euler band topology in superfluids and superconductors
+2601.07829v1,2601.07829,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Interface roughening in the 3-D Ising model with tensor networks
+2601.10741v1,2601.10741,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Eigen Microstate Condensation and Critical Phenomena in the Lennard-Jones Fluid
+2601.06010v1,2601.06010,乙,curated,已形式化(Lean4零sorry),lean/2601.06010/Audit.lean,logs/2601.06010.log,Slow mixing and emergent one-form symmetries in three-dimensional $\mathbb{Z}_2$ gauge theory
+2601.02497v1,2601.02497,乙,rule,已形式化(Lean4零sorry),lean/2601.02497/Audit.lean,logs/2601.02497.log,Thermalization in the mixed-field Ising model: An occupation number perspective
+2512.25054v1,2512.25054,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Emergence of 3D Superconformal Ising Criticality on the Fuzzy Sphere
+2512.14487v2,2512.14487,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,50 years of Yukhnovskii's critical point theory: its place in the constant flow of theoretical physics
+2512.18051v1,2512.18051,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Degenerate monolayer Ising superconductors via chiral-achiral molecule intercalation
+2503.21147v2,2503.21147,乙,curated,已形式化(Lean4零sorry),lean/2503.21147/Audit.lean,logs/2503.21147.log,Percolation of both signs in a triangular-type 3D Ising model above $T_c$
+2512.06000v2,2512.06000,甲,curated,已形式化(Lean4零sorry),lean/2512.06000/Audit.lean,logs/2512.06000.log,Exact solution of three-dimensional (3D) spinless fermions
+2501.18615v3,2501.18615,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical Probability Distributions of the order parameter at two loops I: Ising universality class
+2507.20005v2,2507.20005,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Numerical extraction of crosscap coefficients in microscopic models for (2+1)D conformal field theory
+2510.09111v3,2510.09111,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Universality of critical behaviors in the three-dimensional (3D) Ising magnets
+2507.21286v2,2507.21286,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Out-of-equilibrium spinodal-like scaling behaviors across the magnetic first-order transitions of 2D and 3D Ising systems
+2511.08407v1,2511.08407,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Exploring the performance of superposition of product states: from 1D to 3D quantum spin systems
+2511.05748v1,2511.05748,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Cluster percolation in the three-dimensional $\pm J$ random-bond Ising model
+2511.02007v1,2511.02007,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Translation invariant defects as an extension of topological symmetries
+2511.01661v1,2511.01661,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Quantum critical behavior of diluted quasi-one-dimensional Ising chains
+2404.05671v2,2404.05671,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Hybrid Geometry-Adaptive MCMC for Bayesian Inference in Higher-Order Ising Models
+2510.23419v1,2510.23419,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Probabilistic Computing Optimization of Complex Spin-Glass Topologies
+2506.19339v2,2506.19339,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Efficient optimization of variational tensor-network approach to three-dimensional statistical systems
+2503.08610v2,2503.08610,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Hierarchical autoregressive neural networks in three-dimensional statistical system
+2412.04122v3,2412.04122,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Bound of Casimir Effect by Holography
+2505.11652v2,2505.11652,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Magnetic Interactions and Cluster Formation: Boosting Surface Thermopower in Topological Insulators
+2412.20579v2,2412.20579,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Crossover of Critical Behavior in Dynamic Phase Transitions of Multilayer Ising Model Systems
+2509.11842v1,2509.11842,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,More solutions to the decoration transformation
+2502.14965v2,2502.14965,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Boundary operator product expansion coefficients of the three-dimensional Ising universality class
+2504.14878v2,2504.14878,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Relaxation dynamics and the free energy near the phase boundary of the 3D kinetic Ising model
+2306.13581v3,2306.13581,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The star-square relation and the generalized star-triangle relation from 3d supersymmetric dualities I
+2409.15123v2,2409.15123,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The geometric phase transition of the three-dimensional $\mathbb{Z}_2$ lattice gauge model
+2410.14275v2,2410.14275,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Equilibrium and out-of-equilibrium critical dynamics of the three-dimensional Heisenberg model with random cubic anisotropy
+2501.01107v3,2501.01107,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Computational complexity of three-dimensional Ising spin glass: Lessons from D-Wave annealer
+2411.15299v2,2411.15299,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Regularizing 3D conformal field theories via anyons on the fuzzy sphere
+2507.13877v1,2507.13877,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Exact ground state on the 3D analogue of the Shastry-Sutherland model
+2502.17033v2,2502.17033,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Random Transverse Field Effects on Magnetic Noise in Spin Systems
+2311.02742v6,2311.02742,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Analytic and numerical bootstrap for the long-range Ising model
+2506.22539v1,2506.22539,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Conformal scalar field theory from Ising tricriticality on the fuzzy sphere
+2506.17053v2,2506.17053,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Phase Transition of the Ising Model on a 3-Dimensional Fractal Lattice
+2507.01914v1,2507.01914,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Relationship between spin-glass three-dimensional (3D) Ising model and traveling salesman problems
+2506.02067v1,2506.02067,乙,rule,已形式化(Lean4零sorry),lean/2506.02067/Audit.lean,logs/2506.02067.log,Computational complexity of spin-glass three-dimensional (3D) Ising model
+2505.18460v1,2505.18460,乙,rule,已形式化(Lean4零sorry),lean/2505.18460/Audit.lean,logs/2505.18460.log,Mapping between Spin-Glass Three-Dimensional (3D) Ising Model and Boolean Satisfiability Problem
+2412.13758v2,2412.13758,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Three-dimensional real space renormalization group with well-controlled approximations
+2501.17139v2,2501.17139,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,New Methods for Critical Analysis: Revealing the Simultaneous Existence of Universality Classes in Nontrivial Magnetic Systems
+2505.04766v1,2505.04766,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Phase Retrieval via Gain-Based Photonic XY-Hamiltonian Optimization
+2505.01653v1,2505.01653,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Topological Quantum Statistical Mechanics and Topological Quantum Field Theories
+2504.15778v1,2504.15778,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,A Stochastic Lattice Model for Convective Self-aggregation Incorporating Longwave Radiative Effect
+2504.08695v1,2504.08695,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Ising machine by dimensional collapse of nonlinear polarization oscillators
+2412.18366v2,2412.18366,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Nested Holography
+2411.01389v6,2411.01389,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Duality of Navier-Stokes to a one-dimensional system
+2504.00832v1,2504.00832,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Universal critical behavior of generaliezd susceptibilities of net-baryon number at small quark mass
+2411.15994v2,2411.15994,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical fluid dynamics in two and three dimensions
+2407.12603v2,2407.12603,乙,curated,已形式化(Lean4零sorry),lean/2407.12603/Audit.lean,logs/2407.12603.log,Generalization of the Central Limit Theorem to Critical Systems: Revisiting Perturbation Theory
+2501.09575v2,2501.09575,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical relaxational dynamics at the continuous transitions of three-dimensional spin models with ${\mathbb Z}_2$ gauge symmetry
+2503.05002v1,2503.05002,乙,rule,已形式化(Lean4零sorry),lean/2503.05002/Audit.lean,logs/2503.05002.log,Magnetic Phase Transitions and Mixed Spin in Double Perovskite $Sr_{2}FeMoO_{6}$
+2502.20050v1,2502.20050,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,A Novel P-bit-based Probabilistic Computing Approach for Solving the 3-D Protein Folding Problem
+2407.14226v2,2407.14226,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Initial tensor construction and dependence of the tensor renormalization group on initial tensors
+2502.03211v1,2502.03211,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Search for a Lee-Yang edge singularity in high-statistics Wuppertal-Budapest data
+2501.18904v1,2501.18904,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Finite-size scaling of Lee-Yang zeros and its application to the 3-state Potts model and heavy-quark QCD
+2412.18909v2,2412.18909,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Relaxation behavior near the first-order phase transition line
+2501.01997v1,2501.01997,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Exact solution of two-dimensional (2D) Ising model with a transverse field: a low-dimensional quantum spin system
+2412.03014v1,2412.03014,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Generalized susceptibilities of net-baryon number based on the 3-dimensional Ising universality class
+2410.01710v2,2410.01710,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical and tricritical behavior of the $d=3$ Blume-Capel model: Results from small-scale Monte Carlo simulations
+2310.01731v4,2310.01731,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The impact of social noise on the majority rule model across various network topologies
+2410.15785v1,2410.15785,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Three-dimensional Ising models -- Critical Parameters using $ε$-convergence method
+2410.01797v1,2410.01797,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Statistical mechanics of the flexural Ising model in $D$ dimensions
+2409.19639v1,2409.19639,乙,rule,已形式化(Lean4零sorry),lean/2409.19639/Audit.lean,logs/2409.19639.log,Zeros of planar Ising models via flat SU(2) connections
+2407.12480v2,2407.12480,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Improvement of analysis for relaxation of fluctuations by the use of Gaussian process regression and extrapolation method
+2409.08257v1,2409.08257,丙,rule,已形式化(Lean4零sorry),lean/2409.08257/Audit.lean,logs/2409.08257.log,Note on explicit construction of conformal generators on the fuzzy sphere
+2409.04729v1,2409.04729,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,A Unified Framework for Cluster Methods with Tensor Networks
+2405.06736v2,2405.06736,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,RKKY interaction in Rashba altermagnets
+1912.02694v4,1912.02694,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Three Dimensional Gravity and Schramm-Loewner Evolution
+2402.18531v3,2402.18531,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Phase transitions beyond criticality: extending Ising universal scaling functions to describe entire phases
+2407.17845v1,2407.17845,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,3D-Ising-type Magnetic Interactions Stabilized by the Extremely Large Uniaxial Magnetocrystalline Anisotropy in Layered Ferromagnetic Cr$_2$Te$_3$
+2406.06416v2,2406.06416,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Discovering classical spin liquids by topological search of high symmetry nets
+2312.06952v2,2312.06952,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"On the QCD critical point, Lee-Yang edge singularities and Pade resummations"
+2406.18782v1,2406.18782,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Numerical simulations for the Ising model on three dimensional lattices with coordination number equal 5: static and dynamic critical phenomena
+2405.12445v3,2405.12445,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Monte Carlo Simulations of the Blinking-Checkers Model for Polyamorphic Fluids
+2406.10683v1,2406.10683,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Exact solution of generalized triple Ising chains with multi-spin interactions
+2404.01987v2,2404.01987,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Duality transformations and the entanglement entropy of gauge theories
+2405.01253v2,2405.01253,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,2d Ising Critical Couplings from Quantum Gravity
+2403.16608v2,2403.16608,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Vector Ising Spin Annealer for Minimizing Ising Hamiltonians
+2405.15233v1,2405.15233,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,In-Depth Investigation of Phase Transition Phenomena in Network Models Derived from Lattice Models
+2405.04013v1,2405.04013,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Nonperturbative thermodynamic extrinsic curvature of the anyon gas
+2306.15821v2,2306.15821,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Kibble-Zurek mechanism of Ising domains
+2403.14485v1,2403.14485,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Decorating the gauge/YBE correspondence
+2403.03162v2,2403.03162,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Statistical modeling of equilibrium phase transition in confined fluids
+2305.10376v3,2305.10376,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Universal fragility of spin-glass ground-states under single bond changes
+2403.06123v1,2403.06123,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Periodically driven three-dimensional Kitaev model
+2209.09409v3,2209.09409,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Trajectory-Resolved Weiss Fields for Quantum Spin Dynamics
+2402.06374v1,2402.06374,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Deconfinement transitions in three-dimensional compact lattice Abelian Higgs models with multiple-charge scalar fields
+2402.01347v1,2402.01347,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Quantum Griffiths singularity in three-dimensional MoTiN superconducting films
+2401.17362v1,2401.17362,乙,rule,已形式化(Lean4零sorry),lean/2401.17362/Audit.lean,logs/2401.17362.log,Entropic $F$-function of 3D Ising conformal field theory via the fuzzy sphere regularization
+2401.10563v1,2401.10563,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"Comment on ""Machine Learning the Operator Content of the Critical Self-Dual Ising-Higgs Gauge Model'', arXiv:2311.17994v1"
+2309.06752v2,2309.06752,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Multiscaling in the 3D critical site-diluted Ising ferromagnet
+2308.07699v2,2308.07699,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Tuning the confinement potential between spinons in the Ising chain CoNb2O6 using longitudinal fields and quantitative determination of the microscopic Hamiltonian
+2208.11136v2,2208.11136,乙,rule,已形式化(Lean4零sorry),lean/2208.11136/Audit.lean,logs/2208.11136.log,Nishimori's cat: stable long-range entanglement from finite-depth unitaries and weak measurements
+2311.01100v1,2311.01100,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The Operator Product Expansion for Radial Lattice Quantization of 3D $φ^4$ Theory
+2310.08480v1,2310.08480,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Heterogeneous nucleation in the random field Ising model
+2310.06817v1,2310.06817,乙,curated,已形式化(Lean4零sorry),lean/2310.06817/Audit.lean,logs/2310.06817.log,Characterizing Gibbs states for area-tilted Brownian lines
+2310.14781v1,2310.14781,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Programmable Photonic Simulator for Spin Glass Models
+2309.15480v1,2309.15480,乙,rule,已形式化(Lean4零sorry),lean/2309.15480/Audit.lean,logs/2309.15480.log,Entanglement entropy from non-equilibrium lattice simulations
+2307.01837v2,2307.01837,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical dynamical behavior of the Ising model
+2309.07718v1,2309.07718,乙,curated,已形式化(Lean4零sorry),lean/2309.07718/Audit.lean,logs/2309.07718.log,On the non-integrability of three dimensional Ising model
+2303.10245v2,2303.10245,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Martingale-driven integrals and singular SPDEs
+2303.10242v2,2303.10242,乙,curated,已形式化(Lean4零sorry),lean/2303.10242/Audit.lean,logs/2303.10242.log,The dynamical Ising-Kac model in 3D converges to $Φ^4_3$
+2306.15187v1,2306.15187,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Fixed point behavior mapping of cumulants between the three-dimensional Ising model and QCD
+2306.06966v1,2306.06966,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Ising string beyond Nambu-Goto
+2304.03311v2,2304.03311,乙,rule,已形式化(Lean4零sorry),lean/2304.03311/Audit.lean,logs/2304.03311.log,Entanglement entropy from non-equilibrium Monte Carlo simulations
+2305.12161v1,2305.12161,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Superdiffusion-like behavior in zero-temperature coarsening of the $d=3$ Ising model
+2305.01105v1,2305.01105,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Creating a three dimensional intrinsic electric dipole on rotated CrI$_3$ bilayers
+2101.05139v2,2101.05139,乙,curated,已形式化(Lean4零sorry),lean/2101.05139/Audit.lean,logs/2101.05139.log,Delocalisation and absolute-value-FKG in the solid-on-solid model
+2210.09896v2,2210.09896,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Efficient calculation of three-dimensional tensor networks
+2303.10578v1,2303.10578,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Quasi One-Dimensional Ising-like Antiferromagnetism in the Rare-earth Perovskite Oxide TbScO$_3$
+2302.10139v3,2302.10139,甲,curated,已形式化(Lean4零sorry),lean/2302.10139/Audit.lean,logs/2302.10139.log,"Reply to comment on ""Exact Solution for Three-Dimensional Ising Model"" added by Reply to the Reply by Jacques H.H. Perk"
+2303.01988v1,2303.01988,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Temperature scaling analysis of the 3D disordered Ising model with power-law correlated defects
+2202.03136v6,2202.03136,甲,curated,已形式化(Lean4零sorry),lean/2202.03136/Audit.lean,logs/2202.03136.log,"Comment on ""Exact Solution for Three-Dimensional Ising Model"" by Degang Zhang followed by Response to the Reply by Degang Zhang"
+2210.11455v3,2210.11455,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,On Bailey pairs for $\mathcal N=2$ supersymmetric gauge theories on $S_b^3/\mathbb{Z}_r$
+2112.13987v4,2112.13987,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Machine learning phase transitions of the three-dimensional Ising universality class
+2201.00828v3,2201.00828,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Uncovering footprints of dipolar-octupolar quantum spin ice from neutron scattering signatures
+2206.03769v2,2206.03769,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical probability distributions of the order parameter from the functional renormalization group
+2301.02794v1,2301.02794,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"Single crystal growths and magnetic properties of hexagonal polar semimetals RAuGe (R = Y, Gd-Tm, and Lu)"
+2102.05565v3,2102.05565,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Energy Landscape and Metastability of Stochastic Ising and Potts Models on Three-dimensional Lattices Without External Fields
+2212.06752v1,2212.06752,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Thermodynamic signatures of chain segmentation in dilute quasi-one dimensional Ising systems
+2112.01701v2,2112.01701,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Magnetic field-induced deformation of the spin-density wave microphases in Ca$_3$Co$_2$O$_6$
+2210.04855v1,2210.04855,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,3D Quantum Gravity from Holomorphic Blocks
+2201.09856v3,2201.09856,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Persistent Homology of $\mathbb{Z}_2$ Gauge Theories
+2207.01307v1,2207.01307,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Impact of 3D curvature on the polarization orientation in non-Ising domain walls
+2206.03363v1,2206.03363,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Random-bond antiferromagnetic Ising model in a field
+2206.01708v1,2206.01708,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical magnetic fluctuations in the layered ruthenates Ca$_2$RuO$_4$ and Ca$_3$Ru$_2$O$_7$
+2205.15640v1,2205.15640,甲,rule,已形式化(Lean4零sorry),lean/2205.15640/Audit.lean,logs/2205.15640.log,Exact solution Ising-like $2 \times 2 \times \infty$ models with multispin interactions
+2009.14198v3,2009.14198,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"Lens partition function, pentagon identity and star-triangle relation"
+2103.10770v2,2103.10770,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Shaken Dynamics on the 3-D Cubic Lattice
+2205.03061v2,2205.03061,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,A universal training scheme and the resulting universality for machine learning phases
+2201.09435v3,2201.09435,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Three-dimensional Sandglass Magnet with Non-Kramers ions
+2204.12353v1,2204.12353,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Casimir contribution to the interfacial Hamiltonian for 3D wetting
+2204.11487v1,2204.11487,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Linear magnetoelastic coupling and magnetic phase diagrams of the buckled-kagomé antiferromagnet Cu$_3$Bi(SeO$_3$)$_2$O$_2$Cl
+2204.02907v1,2204.02907,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Scalar gauge-Higgs models with discrete Abelian symmetry groups
+2110.13174v3,2110.13174,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Operator product expansion coefficients from the nonperturbative functional renormalization group
+2112.00392v3,2112.00392,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Finite-Size Scaling at fixed Renormalization-Group invariant
+2203.12778v1,2203.12778,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical behavior in the Mn$_{5}$Ge$_{3}$ ferromagnet
+2107.11382v4,2107.11382,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Investigations into the characteristics and influences of nonequilibrium evolution
+2107.12758v2,2107.12758,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Fixed point behavior of cumulants in the three-dimensional Ising universality class
+2203.01541v1,2203.01541,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Quantum simulation of Ising spins on Platonic graphs
+2202.11303v1,2202.11303,甲,curated,已形式化(Lean4零sorry),lean/2202.11303/Audit.lean,logs/2202.11303.log,Topological correlations in three dimensional classical Ising models: an exact solution with a continuous phase transition
+2202.03366v1,2202.03366,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Linked Cluster Expansions via Hypergraph Decompositions
+2111.14793v2,2111.14793,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Bailey pairs for the q-hypergeometric integral pentagon identity
+2107.07302v2,2107.07302,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Extreme in-plane upper critical magnetic fields of heavily doped quasi-two-dimensional transition metal dichalcogenides
+2111.04719v2,2111.04719,丙,rule,已形式化(Lean4零sorry),lean/2111.04719/Audit.lean,logs/2111.04719.log,The dynamic critical exponent $z$ for 2d and 3d Ising models from five-loop $ε$ expansion
+2112.06258v1,2112.06258,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"Asymmetric Phase Diagrams, Algebraically Ordered BKT Phase, and Peninsular Potts Flow Structure in Long-Range Spin Glasses"
+2112.01824v1,2112.01824,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Multicritical point of the three-dimensional Z_2 gauge Higgs model
+2111.13467v1,2111.13467,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,An Euclidean representation of Majorana spins
+2111.09326v1,2111.09326,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Exotic Thermal Transitions with Spontaneous Symmetry Breaking
+2110.12109v1,2110.12109,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical Three-Dimensional Ising Model on Spheriods from the Conformal Bootstrap
+2110.11233v1,2110.11233,甲,curated,已形式化(Lean4零sorry),lean/2110.11233/Audit.lean,logs/2110.11233.log,Exact Solution for Three-Dimensional Ising Model
+2109.13583v1,2109.13583,乙,curated,已形式化(Lean4零sorry),lean/2109.13583/Audit.lean,logs/2109.13583.log,Metastability of Ising and Potts models without external fields in large volumes at low temperatures
+2109.06207v1,2109.06207,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Beyond the Freshman's Dream: Classical fractal spin liquids from matrix cellular automata in three-dimensional lattice models
+2101.06953v2,2101.06953,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Phase transition of four-dimensional lattice $φ^4$ theory with tensor renormalization group
+2107.10464v1,2107.10464,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Phase transitions in 3D Ising model with cluster weight by Monte Carlo method
+2105.09781v2,2105.09781,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Restoring isotropy in a three-dimensional lattice model: The Ising universality class
+2107.03981v1,2107.03981,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Phase transition dynamics in the three-dimensional field-free $\pm J$ Ising model
+2005.13592v3,2005.13592,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Three-dimensional isometric tensor networks
+2102.11561v2,2102.11561,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Multiparameter universality and conformal field theory for anisotropic confined systems: test by Monte Carlo simulations
+2106.08604v1,2106.08604,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Droplet condensation in the lattice gas with density functional theory
+2104.07573v2,2104.07573,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Competitive metastable behaviours of surface and bulk in Ising ferromagnet
+2006.05644v3,2006.05644,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Across Dimensions: Two- and Three-Dimensional Phase Transitions from the Iterative Renormalization-Group Theory of Chains
+2105.14460v1,2105.14460,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Analytical solutions for Ising models on high dimensional lattices
+2105.13103v1,2105.13103,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical Behaviour of Magnetic Polymers in Two and Three Dimensions
+2105.09412v1,2105.09412,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The effects of external noise on threshold induced correlations in ferromagnetic systems
+2011.10782v2,2011.10782,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical behavior of weakly disordered Ising model: Six-loop $\sqrt \varepsilon$ expansion study
+2105.00841v1,2105.00841,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Theory and Simulation of the Ising Model
+2103.09029v1,2103.09029,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Complete mapping of magnetic anisotropy for prototype Ising van der Waals FePS$_3$
+2103.02822v1,2103.02822,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"Phases fluctuations, self-similarity breaking and anomalous scalings in driven nonequilibrium critical phenomena"
+2012.10364v2,2012.10364,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Exact matrix model for generalized Ising model
+2011.01653v2,2011.01653,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Quantum annealing of Cayley-tree Ising spins at small scales
+2102.09068v1,2102.09068,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical point determination from probability distribution functions in the three dimensional Ising model
+2102.09037v1,2102.09037,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Surface Densities Prewet a Near-Critical Membrane
+2009.12917v2,2009.12917,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Changing the universality class of the three-dimensional Edwards-Anderson spin-glass model by selective bond dilution
+1907.07879v5,1907.07879,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Compensation in the spin-1/2 site diluted Ising ferrimagnet: A Monte Carlo study
+2005.05805v2,2005.05805,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Evidence of many thermodynamic states of the three-dimensional Ising spin glass
+2012.06787v1,2012.06787,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,n-vicinity method for Ising Model with long-range interaction
+2011.08506v1,2011.08506,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Coupled spin-1/2 antiferromagnetic chain Cs$_2$LiRuCl$_6$ with partially disordered crystal lattice
+2011.05567v1,2011.05567,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Monte Carlo renormalization group calculation for the d=3 Ising Model using a modified transformation
+2008.00006v2,2008.00006,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Programmable Quantum Annealing Architectures with Ising Quantum Wires
+2010.15342v1,2010.15342,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,2D correlations in the van der Waals ferromagnet CrBr$_{3}$ using high frequency electron spin resonance spectroscopy
+2004.10555v2,2004.10555,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Random-field Ising model criticality in a glass-forming liquid
+1905.06183v3,1905.06183,丙,rule,已形式化(Lean4零sorry),lean/1905.06183/Audit.lean,logs/1905.06183.log,An empirical partition function for the simple cubic Ising Model with a zero external magnetic field
+1903.12137v4,1903.12137,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The Tangent Space to the Manifold of Critical Classical Hamiltonians Representable by Tensor Networks
+1810.09579v2,1810.09579,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Monte Carlo Renormalization Group for Systems with Quenched Disorder
+2009.05310v1,2009.05310,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"Quantum-Ising Hamiltonian programming in trio, quartet, and sextet qubit systems"
+2006.12956v2,2006.12956,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Experimental Observation of Quantum Many-Body Excitations of $E_8$ Symmetry in the Ising Chain Ferromagnet CoNb$_2$O$_6$
+2008.11861v2,2008.11861,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Short-time Monte Carlo simulation of the majority-vote model on cubic lattices
+2007.06805v2,2007.06805,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Three-dimensional Ising Ferrimagnetism of Cr-Fe-Cr trimers in FeCr2Te4
+1906.03176v2,1906.03176,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"Particles, string and interface in the three-dimensional Ising model"
+1903.06993v2,1903.06993,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Learning to find order in disorder
+2007.08593v1,2007.08593,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical behavior of the classical spin-1 Ising model: a combined low-temperature series expansion and Metropolis Monte Carlo analysis
+2005.04448v2,2005.04448,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Monte Carlo study of a generalized icosahedral model on the simple cubic lattice
+1911.00522v3,1911.00522,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Bootstrapping Mixed Correlators in Three-Dimensional Cubic Theories II
+1501.07712v2,1501.07712,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Scalable quantum computation architecture using always-on Ising interactions via quantum feedforward
+2004.02521v2,2004.02521,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Conformal invariance in the nonperturbative renormalization group: a rationale for choosing the regulator
+2004.08041v1,2004.08041,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Self-similarity breaking: Anomalous nonequilibrium finite-size scaling and finite-time scaling
+1910.11903v2,1910.11903,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Geometry-induced non-equilibrium phase transition in sandpiles
+2003.00183v1,2003.00183,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,High-resolution Monte Carlo study of the order-parameter distribution of the three-dimensional Ising model
+1908.01702v2,1908.01702,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The dynamic critical exponent $z$ of the three-dimensional Ising universality class: Monte Carlo simulations of the improved Blume-Capel model
+1909.12107v2,1909.12107,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical properties of the Ising model in hyperbolic space
+1901.11193v2,1901.11193,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Probing QCD critical fluctuations from intermittency analysis in relativistic heavy-ion collisions
+1610.00784v4,1610.00784,乙,rule,已形式化(Lean4零sorry),lean/1610.00784/Audit.lean,logs/1610.00784.log,Spiral order from orientationally correlated random bonds in classical XY models
+1912.02414v1,1912.02414,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Renormalization group on a triad network
+1912.01484v1,1912.01484,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Two-dimensional Super-roughening in Three-dimensional Ising Model
+1909.13114v2,1909.13114,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Anisotropic Avalanches and Critical Depinning of Three-Dimensional Magnetic Domain Walls
+1907.09153v3,1907.09153,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Ground-state atlas of a three-dimensional semimetal in the quantum limit
+1703.03656v2,1703.03656,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Domain Boundary Detection in Hi-C Maps: A Probabilistic Graphical Model Approach
+1908.07652v1,1908.07652,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Novel universality class for the ferromagnetic transition in the low carrier concentration systems UTeS and USeS exhibiting large negative magnetoresistance
+1809.07985v3,1809.07985,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Thermodynamic properties of ferroics described by the transverse Ising model and their applications for CoNb$_2$O$_6$
+1908.01880v1,1908.01880,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Three-dimensional universality class of Ising model with power-law-correlated critical disorder
+1907.02988v1,1907.02988,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Lattice methods for students at a formal TASI
+1811.09202v2,1811.09202,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Ensemble dependence of Critical Casimir Forces in Films with Dirichlet Boundary Conditions
+1801.07681v3,1801.07681,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Feeding the multitude: A polynomial-time algorithm to improve sampling
+1905.04220v1,1905.04220,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Percolation of Fortuin-Kasteleyn clusters for the random-bond Ising model
+1905.02517v1,1905.02517,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Diffusion of interface and heat conduction in the three-dimensional Ising model
+1904.09801v1,1904.09801,丙,rule,已形式化(Lean4零sorry),lean/1904.09801/Audit.lean,logs/1904.09801.log,Bootstrapping mixed correlators in the 2D Ising model
+1804.09895v3,1804.09895,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Lane formation and critical coarsening in a model of bacterial competition
+1806.04687v2,1806.04687,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Cage-Net Fracton Models
+1903.08061v2,1903.08061,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Few-shot machine learning in the three-dimensional Ising model
+1812.07686v2,1812.07686,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Cluster State Generation with Spin-Orbit Coupled Fermionic Atoms in Optical Lattices
+1812.08682v2,1812.08682,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical fluctuations in the spin-orbit Mott insulator Sr$_3$Ir$_2$O$_7$
+1901.10643v1,1901.10643,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Finite size scaling for a first order transition where a continuous symmetry is broken: The spin-flop transition in the 3D XXZ Heisenberg antiferromagnet
+1812.03936v1,1812.03936,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Self-correction in Wegner's 3D Ising lattice gauge theory
+1812.02938v1,1812.02938,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Dual $Z_2$ Lattice Gauge Theory of the 3D Ising Model with both Nearest- and Next-Nearest-Neighbor Couplings
+1811.00395v2,1811.00395,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Ordered magnetism in the intrinsically decorated $j\rm{_{eff}}$ = $\frac{1}{2}$ $α$-CoV$_{3}$O$_{8}$
+1811.04228v1,1811.04228,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Non-Coplanar Model States in Quantum Magnetism Applications of the High-Order Coupled Cluster Method
+1408.6861v2,1408.6861,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical and multicritical behavior in the Ising-Heisenberg universality class
+1805.01366v3,1805.01366,甲,curated,已形式化(Lean4零sorry),lean/1805.01366/Audit.lean,logs/1805.01366.log,An exact solution to the partition function of the finite-size Ising Model
+1809.10278v1,1809.10278,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Comparison of diluted antiferromagnetic Ising models on frustrated lattices in a magnetic field
+1607.02361v3,1607.02361,乙,rule,已形式化(Lean4零sorry),lean/1607.02361/Audit.lean,logs/1607.02361.log,"A Factor-Graph Approach to Algebraic Topology, With Applications to Kramers--Wannier Duality"
+1807.03008v1,1807.03008,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,From Ising resonant fluctuations to static uniaxial order in antiferromagnetic and weakly superconducting CeCo(In$_{1-x}$Hg$_{x}$)$_{5}$ ($x$=0.01)
+1801.10424v2,1801.10424,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Generalised Langevin Equation Formulation for Anomalous Diffusion in the Ising Model at the Critical Temperature
+1806.05224v1,1806.05224,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Modeling the Ferroelectric Phase Transition in Perovskite Relaxors and New Corresponding Solving Method
+1806.04977v1,1806.04977,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical behavior of Dirac fermions from perturbative renormalization
+1805.10598v1,1805.10598,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Residual entropies for three-dimensional frustrated spin systems with tensor networks
+1801.07125v2,1801.07125,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Non-Linear Spin Susceptibility in Topological Insulators
+1711.04083v2,1711.04083,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"From Near to Eternity: Spin-glass planting, tiling puzzles, and constraint satisfaction problems"
+1803.08485v1,1803.08485,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Connecting Complex Electronic Pattern Formation to Critical Exponents
+1803.00145v1,1803.00145,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical behavior of magnetization in URhAl:Quasi-two-dimensional Ising system with long-range interactions
+1706.07950v2,1706.07950,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,On the origin of Phase Transitions in the absence of Symmetry-Breaking
+1802.07157v2,1802.07157,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"Comment on ""A structural test for the conformal invariance of the critical 3d Ising model"" by S. Meneses, S. Rychkov, J. M. Viana Parente Lopes and P. Yvernay. arXiv:1802.02319"
+1802.02446v1,1802.02446,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Coupling between Spin and Charge Order Driven by Magnetic Field in Triangular Ising System LuFe2O4+δ
+1801.10315v2,1801.10315,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Cluster nonequilibrium relaxation in Ising models observed with the Binder ratio
+1801.09881v1,1801.09881,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Do the contact angle and line tension of surface-attached droplets depend on the radius of curvature?
+1801.08977v1,1801.08977,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Sandpile on uncorrelated site-diluted percolation lattice; From three to two dimensions
+1711.03557v2,1711.03557,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Dynamic scaling of topological ordering in classical systems
+1611.00658v3,1611.00658,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"Low-temperature interfaces: Prewetting, layering, faceting and Ferrari-Spohn diffusions"
+1704.06395v2,1704.06395,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Finite-size behaviour of generalized susceptibilities in the whole phase plane of the Potts model
+1712.08741v2,1712.08741,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Dynamic phase transition of the Blume-Capel model in an oscillating magnetic field
+1712.03613v2,1712.03613,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Two-photon driven Kerr resonator for quantum annealing with three-dimensional circuit QED
+1711.10946v1,1711.10946,丙,rule,已形式化(Lean4零sorry),lean/1711.10946/Audit.lean,logs/1711.10946.log,Two- and three-point functions at criticality: Monte Carlo simulations of the improved three-dimensional Blume-Capel model
+1711.09816v1,1711.09816,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Large magntocaloric effect and 3D Ising critical behaviour in Gd$_2$Cu$_2$In
+1705.08876v4,1705.08876,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Realization of the Axial Next-Nearest-Neighbor Ising model in U$_3$Al$_2$Ge$_3$
+1710.08004v1,1710.08004,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Number of thermodynamic states in the three-dimensional Edwards-Anderson spin glass
+1707.05665v2,1707.05665,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The interface tension in the improved Blume-Capel model
+1707.02381v3,1707.02381,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,RKKY interaction in three-dimensional electron gases with linear spin-orbit coupling
+1709.00135v1,1709.00135,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Wing structure in the phase diagram of the Ising Ferromagnet URhGe close to its tricritical point investigated by angle-resolved magnetization measurements
+1708.07131v1,1708.07131,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Three-dimensional color code thresholds via statistical-mechanical mapping
+1708.03350v1,1708.03350,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Unsupervised machine learning account of magnetic transitions in the Hubbard model
+1707.00520v1,1707.00520,乙,curated,已形式化(Lean4零sorry),lean/1707.00520/Audit.lean,logs/1707.00520.log,Lectures on the Ising and Potts models on the hypercubic lattice
+1707.00458v1,1707.00458,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Action at a distance in classical uniaxial ferromagnetic arrays
+1705.10626v1,1705.10626,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Effective potential of the three-dimensional Ising model: the pseudo-$ε$ expansion study
+1610.01418v3,1610.01418,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,A statics-dynamics equivalence through the fluctuation-dissipation ratio provides a window into the spin-glass phase from nonequilibrium measurements
+1702.02329v2,1702.02329,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Absence of long range order in the frustrated magnet SrDy$_2$O$_4$ due to trapped defects from a dimensionality crossover
+1704.03233v1,1704.03233,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,An Ising Model for Metal-Organic Frameworks
+1609.04990v2,1609.04990,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"The large-$m$ limit, and spin liquid correlations in kagome-like spin models"
+1703.02435v2,1703.02435,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Unsupervised learning of phase transitions: from principal component analysis to variational autoencoders
+1703.02430v1,1703.02430,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The surprising convergence of the Monte Carlo renormalization group for the d=3 Ising Model
+1702.02675v1,1702.02675,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Monte Carlo simulation of quantum Potts model
+1607.04270v2,1607.04270,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical behavior in the presence of an order-parameter pinning field
+1612.07211v1,1612.07211,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Three-dimensional critical phase diagram of the Ising antiferromagnet CeRh$_2$Si$_2$ under intense magnetic field and pressure
+1612.05841v1,1612.05841,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Time-dependent Monte Carlo simulations of the critical and Lifshitz points of the ANNNI model
+1605.09341v3,1605.09341,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Universal off-equilibrium scaling of critical cumulants in the QCD phase diagram
+1608.05301v2,1608.05301,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Classical spin liquids in stacked triangular lattice Ising antiferromagnets
+1611.02898v1,1611.02898,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Short-Time Dynamics of the Three-Dimensional Fully Frustrated Ising Model
+1609.09348v1,1609.09348,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Kinetics of Ferromagnetic Ordering in 3D Ising Model: Do we understand the case of zero temperature quench?
+1609.01729v1,1609.01729,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Absence of nematic ordering transition in a diamond lattice: Application to $FeSc_2S_4$
+1609.00484v1,1609.00484,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Spin liquid and quantum phase transition without symmetry breaking in a frustrated three-dimensional Ising model
+1607.07677v1,1607.07677,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Neutron spin-echo study of the critical dynamics of spin-5/2 antiferromagnets in two and three dimensions
+1606.05595v1,1606.05595,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Structure and dynamics of binary liquid mixtures near their continuous demixing transitions
+1603.00543v2,1603.00543,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Bond chaos in spin glasses revealed through thermal boundary conditions
+1606.03458v1,1606.03458,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Self-induced glassiness and pattern formation in spin systems subject to long-range interactions
+1604.06858v2,1604.06858,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Behavior and finite-size effects of the sixth order cumulant in the three-dimensional Ising universality class
+1605.05952v1,1605.05952,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The magnetic susceptibility on the transverse antiferromagnetic Ising model: Analysis of the reentrant behaviour
+1605.01423v1,1605.01423,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Emergent Order in the Kagome Ising Magnet Dy3Mg2Sb3O14
+1602.02096v3,1602.02096,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Thermal Ising transitions in the vicinity of two-dimensional quantum critical points
+1601.06851v2,1601.06851,丙,rule,已形式化(Lean4零sorry),lean/1601.06851/Audit.lean,logs/1601.06851.log,Bootstrapping critical Ising model on three-dimensional real projective space
+1604.02209v1,1604.02209,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Three-dimensional non-equilibrium Potts systems with magnetic friction
+1403.4185v2,1403.4185,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Magnetic phase transition in coherently coupled Bose gases in optical lattices
+1510.07327v3,1510.07327,甲,curated,已形式化(Lean4零sorry),lean/1510.07327/Audit.lean,logs/1510.07327.log,Exact general solution to the three-dimensional Ising model and a self-consistency equation for the nearest-neighbors' correlations
+1509.05201v2,1509.05201,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Spin-ice behavior of three-dimensional inverse opal-like magnetic structures: micromagnetic simulations
+1504.03532v3,1504.03532,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Matter fields in triangle-hinge models
+1507.06375v4,1507.06375,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Ising Model on Twisted Lattice and Holographic RG flow
+1510.03020v2,1510.03020,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Ruderman-Kittel-Kasuya-Yosida interaction in Weyl semimetals
+1501.01776v4,1501.01776,乙,curated,已形式化(Lean4零sorry),lean/1501.01776/Audit.lean,logs/1501.01776.log,Scale invariance implies conformal invariance for the three-dimensional Ising model
+1510.07341v2,1510.07341,甲,curated,已形式化(Lean4零sorry),lean/1510.07341/Audit.lean,logs/1510.07341.log,Microscopic theory of phase transitions in a critical region
+1508.05647v2,1508.05647,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Population annealing: Theory and application in spin glasses
+1512.02491v1,1512.02491,丙,rule,已形式化(Lean4零sorry),lean/1512.02491/Audit.lean,logs/1512.02491.log,A variance reduced estimator of the connected two-point function in the presence of a broken Z_2 symmetry
+1509.04741v2,1509.04741,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,RKKY interaction of magnetic impurities in Dirac and Weyl semimetals
+1510.09151v1,1510.09151,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Momenta fields and the derivative expansion
+1509.07814v2,1509.07814,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Off-equilibrium finite-size method for critical behavior analyses
+1505.06222v2,1505.06222,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Chaos in spin glasses revealed through thermal boundary conditions
+1506.03472v2,1506.03472,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Emergent Coulombic criticality and Kibble-Zurek scaling in a topological magnet
+1508.06470v1,1508.06470,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Phase transition for quenched coupled replicas in a plaquette spin model of glasses
+1502.04124v2,1502.04124,丙,rule,已形式化(Lean4零sorry),lean/1502.04124/Audit.lean,logs/1502.04124.log,Bootstrapping the Three-Dimensional Supersymmetric Ising Model
+1412.2104v2,1412.2104,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"Comparing Monte Carlo methods for finding ground states of Ising spin glasses: population annealing, simulated annealing and parallel tempering"
+1507.01252v1,1507.01252,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Importance of pore length and geometry in the adsorption/desorption process: a molecular simulation study
+1408.3640v3,1408.3640,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"Unified theory of spiral magnetism in the harmonic-honeycomb iridates α, β, γ Li2IrO3"
+1303.1767v2,1303.1767,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Wang-Landau sampling: a criterion for halting the simulations
+1504.07588v1,1504.07588,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Monte-Carlo study of anisotropic scaling generated by disorder
+1503.02011v2,1503.02011,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Conformal symmetry of the critical 3D Ising model inside a sphere
+1501.06760v2,1501.06760,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Non-equilibrium evolution of window overlaps in spin glasses
+1503.04384v1,1503.04384,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Adsorption desorption processes on mesoscopic pores conected to microscopic pores of complex geometry using the Ising model
+1501.04065v2,1501.04065,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Numerical determination of OPE coefficients in the 3D Ising model from off-critical correlators
+1407.1341v3,1407.1341,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Disorder from order among anisotropic next-nearest-neighbor Ising spin chains in SrHo$_2$O$_4$
+1502.07214v1,1502.07214,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Parallel multicanonical study of the three-dimensional Blume-Capel model
+1502.02575v1,1502.02575,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical Casimir forces in the presence of random surface fields
+1502.02532v1,1502.02532,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,An Ising-Anderson model of localisation in high-temperature QCD
+1501.06701v2,1501.06701,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Unconventional Strong Spin-Fluctuation Effects around the Critical Pressure of the Itinerant Ising-Type Ferromagnet URhAl
+1501.03211v1,1501.03211,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Measuring free energy in parallel tempering Monte Carlo
+1501.02338v1,1501.02338,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Random-field Ising model: Insight from zero-temperature simulations
+1501.00845v1,1501.00845,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Spin models in three dimensions: Adaptive lattice spacing
+1411.6745v1,1411.6745,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Universal dynamic scaling in three-dimensional Ising spin glasses
+1408.0438v2,1408.0438,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Evidence against a mean field description of short-range spin glasses revealed through thermal boundary conditions
+1411.0127v1,1411.0127,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Highly optimized simulations on single- and multi-GPU systems of 3D Ising spin glass
+1410.8397v2,1410.8397,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical aspects of three-dimensional anisotropic spin-glass models
+1410.5515v3,1410.5515,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Generation of non-local evolution loops and exchange operations for quantum control in three dimensional anisotropic Ising model
+1410.5148v2,1410.5148,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Algebraic and group structure for bipartite three dimensional anisotropic Ising model on a non-local basis
+1410.7161v1,1410.7161,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Thermodynamic Casimir Effect in Films: the Exchange Cluster Algorithm
+1408.4584v2,1408.4584,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical exponents from large mass expansion
+1401.2374v2,1401.2374,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Pronounced minimum of the thermodynamic Casimir forces of O(${\bf n}$) symmetric film systems: Analytic theory
+1407.7252v1,1407.7252,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Multicanonical analysis of the plaquette-only gonihedric Ising model and its dual
+1407.6612v1,1407.6612,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Kibble-Zurek Mechanism and Finite-Time Scaling
+1402.7355v2,1402.7355,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Excitations in the quantum paramagnetic phase of the quasi-one-dimensional Ising magnet CoNb$_2$O$_6$ in a transverse field: Geometric frustration and quantum renormalization effects
+1406.1382v1,1406.1382,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The antiferromagnetic Ising model on the swedenborgite lattice
+1401.7870v3,1401.7870,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Determination of the origin and magnitude of logarithmic finite-size effects on interfacial tension: Role of interfacial fluctuations and domain breathing
+1402.6535v2,1402.6535,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Corner contribution to percolation cluster numbers in three dimensions
+1312.6416v3,1312.6416,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"A Geometric Monte Carlo Algorithm for the Antiferromagnetic Ising model with ""Topological"" Term at $θ=π$"
+1404.6027v1,1404.6027,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Optimal linear Kawasaki model
+1403.6283v1,1403.6283,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical temperature of site-diluted spin-1/2 systems with long-range ferromagnetic interactions
+1403.6197v1,1403.6197,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Unconventional critical scaling of magnetization in uranium ferromagnetic superconductors UGe$_2$ and URhGe
+1307.4998v3,1307.4998,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Dynamical transition in the D = 3 Edwards-Anderson spin glass in an external magnetic field
+1403.2724v1,1403.2724,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Emergent quantum phases in a frustrated J1-J2 Heisenberg model on hyperhoneycomb lattice
+1402.1460v1,1402.1460,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Surface phase diagram of the three-dimensional kinetic Ising model in an oscillating magnetic field
+1309.3068v2,1309.3068,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Finite-Temperature Phase Transition to a Quantum Spin Liquid in a Three-Dimensional Kitaev Model on a Hyperhoneycomb Lattice
+1401.4074v1,1401.4074,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Generalized belief propagation for the magnetization of the simple cubic Ising model
+1312.6847v1,1312.6847,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,$2D$ and $3D$ Antiferromagnetic Ising Model with topological term at $θ=π$
+1302.5279v2,1302.5279,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Rates for irreversible Gibbsian Ising models
+1311.5582v1,1311.5582,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Parallel Tempering Simulation of the three-dimensional Edwards-Anderson Model with Compact Asynchronous Multispin Coding on GPU
+1311.0462v1,1311.0462,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Ferrimagnetos de Ising con Dilución
+1302.2727v5,1302.2727,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Effective-field theory study of the dynamical Ising-type thin films
+1310.5997v1,1310.5997,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical behavior of 3D Z(N) lattice gauge theories at zero temperature
+1307.4428v2,1307.4428,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Selective nucleation in porous media
+1310.2910v1,1310.2910,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical parameters of the three-dimensional Ising spin glass
+1305.5331v2,1305.5331,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Dipolar needles in the microcanonical ensemble: evidence of spontaneous magnetization and ergodicity breaking
+1307.6970v1,1307.6970,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Implementation of standard quantum error correction codes for solid-state qubits
+1208.5469v2,1208.5469,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Qualitative aspects of the phase diagram of J1-J2 model on the cubic lattice
+1307.2942v1,1307.2942,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Polynomial Expansion Monte Carlo Study of Frustrated Itinerant Electron Systems: Application to a Spin-ice type Kondo Lattice Model on a Pyrochlore Lattice
+1307.2011v1,1307.2011,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Order parameter of a three-dimensional Ising-like system in the simplest and higher non-Gaussian approximations
+1209.0731v4,1209.0731,甲,curated,已形式化(Lean4零sorry),lean/1209.0731/Audit.lean,logs/1209.0731.log,Erroneous solution of three-dimensional (3D) simple orthorhombic Ising lattices
+1212.3804v2,1212.3804,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Monte Carlo simulations of the three-dimensional XY spin glass focusing on the chiral and the spin order
+1305.2956v1,1305.2956,甲,curated,已形式化(Lean4零sorry),lean/1305.2956/Audit.lean,logs/1305.2956.log,Mathematical structure of three - dimensional (3D) Ising model
+1304.6964v1,1304.6964,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical behavior and magnetic relaxation dynamics of Nd0.4Sr0.6MnO3 nanoparticles
+1304.5112v1,1304.5112,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Simplifying Generalized Belief Propagation on Redundant Region Graphs
+1303.2157v1,1303.2157,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Dynamic phase transition in the three-dimensional kinetic Ising model in an oscillating field
+1210.3961v2,1210.3961,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Thermodynamic Casimir Forces between a Sphere and a Plate: Monte Carlo Simulation of a Spin Model
+1211.7297v2,1211.7297,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Spin glasses in a field: Three and four dimensions as seen from one space dimension
+1209.3247v4,1209.3247,甲,curated,已形式化(Lean4零sorry),lean/1209.3247/Audit.lean,logs/1209.3247.log,Response to arXiv:1209.0731 'Erroneous solution of three-dimensional (3D) simple orthorhombic Ising lattices' by Perk
+1301.1816v1,1301.1816,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Monte Carlo investigation of the tricritical point stability in a three-dimensional Ising metamagnet
+1210.6290v2,1210.6290,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Correlations between the dynamics of parallel tempering and the free-energy landscape in spin glasses
+1212.6139v1,1212.6139,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical behaviour of a 3D Ising-like system in the ρ^6 model approximation: Role of the correction for the potential averaging
+1110.5527v2,1110.5527,丙,rule,已形式化(Lean4零sorry),lean/1110.5527/Audit.lean,logs/1110.5527.log,Conformal invariance in the three dimensional (3D) Ising model and quaternionic geometric phase in quaternionic Hilbert space
+1208.6121v2,1208.6121,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Stretched exponentials and tensionless glass in the plaquette Ising model
+1206.0783v2,1206.0783,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Evidence of non-mean-field-like low-temperature behavior in the Edwards-Anderson spin-glass model
+1208.6521v2,1208.6521,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical phenomena of the Majority voter model in a three dimensional cubic lattice
+1102.3466v2,1102.3466,乙,rule,已形式化(Lean4零sorry),lean/1102.3466/Audit.lean,logs/1102.3466.log,Approximate Lifshitz law for the zero-temperature stochastic Ising model in any dimension
+1208.0883v1,1208.0883,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical Behavior of the Three-Dimensional Ising model with Anisotropic Bond Randomness at the Ferromagnetic-Paramagnetic Transition Line
+1207.7014v1,1207.7014,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The correspondence between long-range and short-range spin glasses
+1207.3970v1,1207.3970,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Sheared Ising models in three dimensions
+1207.3041v1,1207.3041,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Domain growth and aging scaling in coarsening disordered systems
+1207.3030v1,1207.3030,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Ground States of the Ising Model on the Shastry-Sutherland Lattice and the Origin of the Fractional Magnetization Plateaus in Rare-Earth Tetraborides
+1207.1164v1,1207.1164,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Universality and Critical Behavior at the Critical-End-Point on Itinerant-Metamagnet UCoAl
+1206.6534v1,1206.6534,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The Ising antiferromagnet on an anisotropic simple cubic lattice in the presence of a magnetic field
+1201.1565v2,1201.1565,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Folding transitions in three-dimensional space with defects
+1202.6206v2,1202.6206,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Thermodynamic Casimir effect: Universality and Corrections to Scaling
+1108.2425v2,1108.2425,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,A Monte Carlo study of surface critical phenomena: The special point
+1202.5369v2,1202.5369,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Phase diagram and universality of the Lennard-Jones gas-liquid system
+1203.3484v1,1203.3484,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Intracluster Moves for Constrained Discrete-Space MCMC
+1202.2104v1,1202.2104,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Magnetic properties and critical behavior of disordered Fe_{1-x}Ru_x alloys: a Monte Carlo approach
+1201.6241v1,1201.6241,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Ising Model and Z_2 Electrodynamics
+1110.0899v2,1110.0899,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,GPU-based single-cluster algorithm for the simulation of the Ising model
+1111.5456v1,1111.5456,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The condensation and ordering of models of empty liquids
+1107.1186v3,1107.1186,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Universal Amplitude Ratios in the Ising Model in Three Dimensions
+1010.0951v3,1010.0951,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Centre symmetric 3d effective actions for thermal SU(N) Yang-Mills from strong coupling series
+1111.1987v1,1111.1987,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The Gravity Dual of the Ising Model
+1108.1336v2,1108.1336,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Finite-size scaling analysis of the distributions of pseudo-critical temperatures in spin glasses
+1109.6729v1,1109.6729,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,On the universal critical behavior in 3-flavor QCD
+1109.0502v1,1109.0502,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Fermi-Einstein condensation in dense QCD-like theories
+1005.0777v2,1005.0777,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Tricolored Lattice Gauge Theory with Randomness: Fault-Tolerance in Topological Color Codes
+1107.3005v1,1107.3005,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Ferromagnetic-glassy transitions in three-dimensional Ising spin glasses
+1106.1346v2,1106.1346,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"Ultrasoft primitive model of polyionic solutions: structure, aggregation, and dynamics"
+1106.5140v1,1106.5140,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical Casimir forces for Ising films with variable boundary fields
+1012.5955v2,1012.5955,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical free energy and Casimir forces in rectangular geometries
+1105.1020v2,1105.1020,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Progress in numerical simulations of systems with a $θ-$vacuum like term: The two and three-dimensional Ising model within an imaginary magnetic field
+1012.4399v2,1012.4399,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Aspect-ratio dependence of thermodynamic Casimir forces
+1012.4986v2,1012.4986,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The thermodynamic Casimir force: A Monte Carlo study of the crossover between the ordinary and the normal surface universality class
+1104.2517v1,1104.2517,乙,rule,已形式化(Lean4零sorry),lean/1104.2517/Audit.lean,logs/1104.2517.log,Quantum algorithms for classical lattice models
+1012.4557v2,1012.4557,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Real-space renormalization group for the transverse-field Ising model in two and three dimensions
+1103.5694v1,1103.5694,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Spin-glass behavior in Ni-doped La1:85Sr0:15CuO4
+1004.4983v3,1004.4983,丙,rule,已形式化(Lean4零sorry),lean/1004.4983/Audit.lean,logs/1004.4983.log,Universal amplitude ratios in the 3D Ising Universality Class
+1103.4491v1,1103.4491,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical scaling to infinite temperature
+1103.0469v1,1103.0469,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Studies of critical phenomena and phase transitions in large lattices with Monte-Carlo based non-perturbative approaches
+1102.1405v1,1102.1405,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,A Monte Carlo Approach for Studying Microphases Applied to the Axial Next-Nearest-Neighbor Ising and the Ising-Coulomb Models
+1101.2180v1,1101.2180,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Polarization transitions in Quantum Dot Quantum Well Arrays
+1012.5004v1,1012.5004,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The free energy in a magnetic field and the universal scaling equation of state for the three-dimensional Ising model
+1012.0823v2,1012.0823,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Off-equilibrium relaxational dynamics with improved Ising Hamiltonian
+1010.1345v2,1010.1345,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Symmetry Breaking on the Three-Dimensional Hyperkagome Lattice of Na_4Ir_3O_8
+1011.4823v1,1011.4823,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Scaling and self-averaging in the three-dimensional random-field Ising model
+1010.0560v2,1010.0560,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Dynamic crossover in the persistence probability of manifolds at criticality
+1011.3337v1,1011.3337,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Fat-tailed and compact random-field Ising models on cubic lattices
+1010.4134v1,1010.4134,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Electrically controllable surface magnetism on the surface of topological insulator
+1010.0736v2,1010.0736,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Accelerated Stochastic Sampling of Discrete Statistical Systems
+1005.4749v2,1005.4749,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Thermodynamic Casimir effect for films in the 3D Ising universality class: Symmetry breaking boundary conditions
+1005.0562v4,1005.0562,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Nonequilibrium Magnetisation Reversal by Periodic Impulsive Field in Ising Meanfield Dynamics
+1006.0690v2,1006.0690,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Topological Defects and Gapless Modes in Insulators and Superconductors
+1001.3023v3,1001.3023,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Mean Field Theory of the Three-Dimensional Dipole Superspin Glasses
+1008.3219v1,1008.3219,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Limited influence of diluted ferromagnetic dimers on Curie temperature in complex magnetic systems
+1008.2434v1,1008.2434,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The application of the global isomorphism to the study of liquid-vapor equilibrium in two and three dimensional Lenard-Jones fluids
+1003.2569v2,1003.2569,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Nature of the spin-glass phase at experimental length scales
+1005.5218v1,1005.5218,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Short-time dynamics and critical behavior of three-dimensional site-diluted Ising model
+0911.3846v2,0911.3846,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Monte Carlo Study of the Axial Next-Nearest-Neighbor Ising Model
+1004.0112v1,1004.0112,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Crossover of Critical Casimir forces between different surface universality classes
+1003.3510v1,1003.3510,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Two models of spin glasses -- Ising versus Heisenberg
+1002.3209v1,1002.3209,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Isothermal remanent magnetization and the spin dimensionality of spin glasses
+1002.2817v1,1002.2817,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Nonequilibrium dynamic-correlation-length scaling method
+0912.1865v1,0912.1865,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical entropies for magnetic ordering in bosonic mixtures on a lattice
+0911.2379v2,0911.2379,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Supersolid phase of Three-dimensional spin and hardcore-boson models
+0911.5264v1,0911.5264,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Domain growth within the backbone of the three-dimensional $\pm J$ Edwards-Anderson spin glass
+0911.4837v1,0911.4837,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Griffiths-like phase in the three-dimensional $\pm J$ Edwards-Anderson spin-glass model
+0911.4011v1,0911.4011,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Nonequilibrium Stationary States and Phase Transitions in Directed Ising Models
+0911.2105v2,0911.2105,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Layering in the Ising model
+0911.2748v1,0911.2748,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The influence of long-range correlated defects on critical ultrasound propagation in solids
+cond-mat/0611568v2,cond-mat_0611568,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,On the universality class of the 3d Ising model with long-range-correlated disorder
+0904.3699v3,0904.3699,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Monte Carlo studies of the chiral and spin orderings of the three-dimensional Heisenberg spin glass
+0911.0078v1,0911.0078,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Compensation temperature of 3d mixed ferro-ferrimagnetic ternary alloy
+0910.2898v1,0910.2898,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Observation of a magnetic-field-induced Griffiths phase in three-dimensional Ising random magnet Ni$_{p}$Mg$_{1-p}$(OH)$_{2}$ from absorption of AC magnetic susceptibility
+0910.2377v1,0910.2377,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"Monte Carlo Study of Mixed-Spin S=(1/2,1) Ising Ferrimagnets"
+0909.4593v1,0909.4593,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Phase diagram of the disordered Bose-Hubbard model
+0908.1873v2,0908.1873,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Role of thermal vibrations in phase transitions
+0907.4923v1,0907.4923,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Low-energy excitations in the three-dimensional random-field Ising model
+0903.3919v2,0903.3919,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Slow dynamics in a driven two-lane particle system
+0903.2430v2,0903.2430,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The nature of the magnetic and structural phase transitions in BaFe$_{2}$As$_{2}$
+0904.3723v2,0904.3723,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical behavior of the Coulomb-glass model in the zero-disorder limit: Ising universality in a system with long-range interactions
+0905.1588v1,0905.1588,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Non-Markovian dynamics of clusters during nucleation
+0903.5026v1,0903.5026,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The Bimodal Ising Spin Glass in dimension three : Corrections to scaling
+0806.1054v2,0806.1054,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The ground state energy of the Edwards-Anderson spin glass model with a parallel tempering Monte Carlo algorithm
+0901.0637v2,0901.0637,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Wang-Landau simulation for the quasi-one-dimensional Ising model
+0902.2961v2,0902.2961,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical Casimir force in slab geometry with finite aspect ratio: analytic calculation above and below $T_c$
+0810.4400v2,0810.4400,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Phase transitions of the mixed spin-1/2 and spin-S Ising model on a three-dimensional decorated lattice with a layered structure
+0707.0480v3,0707.0480,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Entropic Effects in the Very Low Temperature Regime of Diluted Ising Spin Glasses with Discrete Couplings
+0812.3801v1,0812.3801,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,3:1 magnetization plateau and suppression of ferroelectric polarization in an Ising chain multiferroic
+0812.2837v1,0812.2837,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Rejoinder to the Response arXiv:0812.2330 to 'Comment on a recent conjectured solution of the three-dimensional Ising model'
+0812.2330v1,0812.2330,甲,curated,已形式化(Lean4零sorry),lean/0812.2330/Audit.lean,logs/0812.2330.log,"Response to arXiv:0811.3876 ""Comment on a recent conjectured solution of the three dimensional Ising model"" by Wu et al"
+0812.1955v1,0812.1955,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Method of Calculating the Free Energy of Three-Dimensional Ising-Like System in an External Field with the Use of the $ρ^6$ Model
+0812.0750v1,0812.0750,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Universal scaling functions of critical Casimir forces obtained by Monte Carlo simulations
+0811.4719v1,0811.4719,乙,rule,已形式化(Lean4零sorry),lean/0811.4719/Audit.lean,logs/0811.4719.log,Work distributions in the T=0 Random Field Ising Model
+0811.3876v1,0811.3876,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Comment on a recent conjectured solution of the three-dimensional Ising model arXiv:0705.1045
+0809.1412v2,0809.1412,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Fisher zeros in the Kallen-Lehmann approach to 3D Ising model
+0809.3329v1,0809.3329,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The critical behavior of three-dimensional Ising spin glass models
+0809.1784v1,0809.1784,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Effect of structural defects on anomalous ultrasound propagation in solids during second-order phase transitions
+0803.0664v2,0803.0664,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Scaling and super-universality in the coarsening dynamics of the 3d random field Ising model
+0801.4096v2,0801.4096,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Diversity of critical behavior within a universality class
+0712.2009v2,0712.2009,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Behavior of Ising Spin Glasses in a Magnetic Field
+0804.1586v1,0804.1586,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Bound-state energy of the d=3 Ising model in the broken-symmetry phase: Suppressed finite-size corrections
+0803.2177v1,0803.2177,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Geometric Properties of the Three-Dimensional Ising and XY Models
+0711.3673v2,0711.3673,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Static and dynamic structure factors in three-dimensional randomly diluted Ising models
+0712.4063v2,0712.4063,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Distribution of Lee-Yang zeros and Griffiths singularities in the $\pm J$ model of spin glasses
+0705.1517v3,0705.1517,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Weak first order transition in the three-dimensional site-diluted Ising antiferromagnet in a magnetic field
+0802.0089v1,0802.0089,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Thermal critical behavior and universality aspects of the three-dimensional random-field Ising model
+0802.0072v1,0802.0072,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Study of the low-temperature behavior of a disordered antiferromagnet with random fields by the parallel-tempering method
+0710.1980v2,0710.1980,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The critical behavior of 3D Ising glass models: universality and scaling corrections
+cond-mat/0509566v2,cond-mat_0509566,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,A new comprehensive study of the 3D random-field Ising model via sampling the density of states in dominant energy subspaces
+0712.0587v1,0712.0587,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,First excitations in two- and three-dimensional random-field Ising systems
+cond-mat/0607566v3,cond-mat_0607566,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Magnetic quantum phase transition in an anisotropic Kondo lattice
+0711.3156v1,0711.3156,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Three-Dimensional Ising-Like System in an External Field: Microscopic Calculation of the Free Energy in the Higher Non-Gaussian Approximation
+cond-mat/0702157v2,cond-mat_0702157,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Quantum phase transitions and dimensional reduction in antiferromagnets with inter-layer frustration
+0711.0831v1,0711.0831,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Dynamical Transitions of a Driven Ising Interface
+cond-mat/0512346v3,cond-mat_0512346,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The Critical Finite Size Scaling Relation of the Order-Parameter Probability Distribution for the Three-Dimensional Ising Model on the Creutz Cellular Automaton
+0709.4179v1,0709.4179,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Relaxational dynamics in 3D randomly diluted Ising models
+cond-mat/0702398v2,cond-mat_0702398,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Wang-Landau study of the critical behaviour of the bimodal 3D-Random Field Ising Model
+cond-mat/0703787v2,cond-mat_0703787,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Dynamic critical behavior of the worm algorithm for the Ising model
+0709.0997v1,0709.0997,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Short-time critical dynamics of the three-dimensional systems with long-range correlated disorder
+0709.0894v1,0709.0894,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"Comment on ""Ultrametricity in the Edwards-Anderson Model"""
+0707.1160v1,0707.1160,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,A Renormalization Group For Treating 2D Coupled Arrays of Continuum 1D Systems
+cond-mat/0612665v2,cond-mat_0612665,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Extended Scaling for Ferromagnets
+0706.0628v1,0706.0628,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,On the nature of the phase transition in the three-dimensional random field Ising model
+0705.1045v1,0705.1045,甲,curated,已形式化(Lean4零sorry),lean/0705.1045/Audit.lean,logs/0705.1045.log,Conjectures on exact solution of three - dimensional (3D) simple orthorhombic Ising lattices
+0704.0896v1,0704.0896,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Model C critical dynamics of random anisotropy magnets
+0704.0427v1,0704.0427,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The 3D +-J Ising model at the ferromagnetic transition line
+cond-mat/0702273v1,cond-mat_0702273,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Multicritical behavior of two-dimensional anisotropic antiferromagnets in a magnetic field
+cond-mat/0611707v2,cond-mat_0611707,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Universality class of 3D site-diluted and bond-diluted Ising systems
+hep-th/0701075v1,hep-th_0701075,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"GL(2,R) dualities in generalised Z(2) gauge theories and Ising models"
+cond-mat/0606180v2,cond-mat_0606180,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Temperature and Disorder Chaos in Three-Dimensional Ising Spin Glasses
+cond-mat/0612016v1,cond-mat_0612016,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Antiferromagnetic Ising Model on Inverse Perovskite Lattice
+cond-mat/0607025v2,cond-mat_0607025,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Slow dynamics at the smeared phase transition of randomly layered magnets
+hep-th/0609105v1,hep-th_0609105,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Free Energy and Equation of State of Ising-like Magnet Near the Critical Point
+cond-mat/0603266v2,cond-mat_0603266,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Study of the phase transition in the 3d Ising spin glass from out of equilibrium numerical simulations
+hep-th/0608116v1,hep-th_0608116,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,On the Topological Origin of Entanglement in Ising Spin Glasses
+cond-mat/0607086v1,cond-mat_0607086,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Phase diagram and structure of colloid-polymer mixtures confined between walls
+cond-mat/0607008v1,cond-mat_0607008,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Eliminated corrections to scaling around a renormalization-group fixed point: Transfer-matrix simulation of an extended d=3 Ising model
+cond-mat/0602212v2,cond-mat_0602212,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Universality in three-dimensional Ising spin glasses: A Monte Carlo study
+math-ph/0606046v1,math-ph_0606046,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Some Recent Results on Pair Correlation Functions and Susceptibilities in Exactly Solvable Models
+math-ph/0606027v1,math-ph_0606027,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Recent Developments on Ising and Chiral Potts Model
+cond-mat/0605470v1,cond-mat_0605470,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Quasi-stationary criticality of the Order-Parameter of the d=3 Random-Field Ising Antiferromagnet Fe(0.85)Zn(0.15)F2: A Synchrotron X-ray Scattering Study
+cond-mat/0605160v2,cond-mat_0605160,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Diluted 3d-Random Field Ising Model at zero temperature with metastable dynamics
+cond-mat/0603713v1,cond-mat_0603713,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Non-perturbative phenomena in the three-dimensional random field Ising model
+cond-mat/0603587v1,cond-mat_0603587,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Static and Dynamic Critical Behavior of a Symmetrical Binary Fluid: A Computer Simulation
+cond-mat/0603578v1,cond-mat_0603578,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical behavior in colloid-polymer mixtures: theory and simulation
+cond-mat/0603521v1,cond-mat_0603521,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Local and cluster critical dynamics of the 3d random-site Ising model
+cond-mat/0602348v1,cond-mat_0602348,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical behavior of a colloid-polymer mixture confined between walls
+cond-mat/0602314v1,cond-mat_0602314,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Numerical study of the random field Ising model at zero and positive temperature
+hep-lat/0601023v1,hep-lat_0601023,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,High precision Monte Carlo simulations of interfaces in the three-dimensional Ising model: a comparison with the Nambu-Goto effective string model
+hep-lat/0512037v1,hep-lat_0512037,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The behavior of the sextic coupling for the the three-dimensional $φ^4 $ theory
+cond-mat/0512316v1,cond-mat_0512316,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical sound attenuation in a diluted Ising system
+cond-mat/0510727v1,cond-mat_0510727,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Surface criticality in random field magnets
+cond-mat/0510052v1,cond-mat_0510052,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Monte Carlo Simulation of a Random-Field Ising Antiferromagnet
+cond-mat/0509751v1,cond-mat_0509751,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Effect of weak disorder on the ground state of uniaxial dipolar spin systems in the upper critical dimension
+cond-mat/0509503v1,cond-mat_0509503,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Corner wetting in a far-from-equilibrium magnetic growth model
+cond-mat/0509303v1,cond-mat_0509303,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical behavior of the 3D-Ising model on a poissonian random lattice
+cond-mat/0509005v1,cond-mat_0509005,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Order by disorder and gauge-like degeneracy in quantum pyrochlore antiferromagnet
+cond-mat/0507389v1,cond-mat_0507389,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Eu$_{0.5}$Sr$_{1.5}$MnO$_4$: a three-dimensional XY spin glass
+cond-mat/0507241v1,cond-mat_0507241,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical slowing down in random anisotropy magnets
+cond-mat/0505194v1,cond-mat_0505194,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Data collapse in the critical region using finite-size scaling with subleading corrections
+cond-mat/0504498v1,cond-mat_0504498,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Influence of Striction Effects on the Multicritical Behavior of Homogeneous Systems
+cond-mat/0412479v3,cond-mat_0412479,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,On the scaling and ageing behaviour of the alternating susceptibility in spin glasses and local scale-invariance
+cond-mat/0504219v1,cond-mat_0504219,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical Dynamics of Three-Dimensional Spin Systems with Long-Range Interactions
+cond-mat/0504018v1,cond-mat_0504018,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Microcanonical analysis of small systems
+hep-ph/0407129v3,hep-ph_0407129,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,On the Efficiency of Topological Defect Formation in the Systems of Various Size and (Quasi-) Dimensionality
+cond-mat/0501483v2,cond-mat_0501483,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Corrections to local scale invariance in the non-equilibrium dynamics of critical systems: numerical evidences
+cond-mat/0503072v1,cond-mat_0503072,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Multicritical behaviour of the compressible systems
+cond-mat/0410676v2,cond-mat_0410676,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Aging dynamics across a dynamic Almeida-Thouless line in three dimensional short-range Issuing spin glass Cu$_{0.5}$Co$_{0.5}$Cl$_{2}$-FeCl$_{3}$ graphite bi-intercalation compound
+cond-mat/0503012v1,cond-mat_0503012,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Temperature Cycles in the Heisenberg Spin Glass
+cond-mat/0412674v2,cond-mat_0412674,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"""Glassy Dynamics"" in Ising Spin Glasses -- Experiment and Simulation"
+cond-mat/0502131v1,cond-mat_0502131,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"Interplay of magnetic ordering and CEF anisotropy in the hexagonal compounds RPtIn, R = Y, Gd - Lu"
+cond-mat/0410432v2,cond-mat_0410432,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Nonequilibrium critical dynamics in inhomogeneous systems
+cond-mat/0501372v1,cond-mat_0501372,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Exact location of the multicritical point for finite-dimensional spin glasses: A conjecture
+cond-mat/0404251v2,cond-mat_0404251,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Effects of anisotropy on a quantum Heisenberg spin glass in a three-dimensional hierarchical lattice
+cond-mat/0408267v3,cond-mat_0408267,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Quantum phase transition in an atomic Bose gas near a Feshbach resonance
+cond-mat/0412198v1,cond-mat_0412198,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Covariance for Conic and Wedge Complete Filling
+cond-mat/0412192v1,cond-mat_0412192,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Estimation of the magnetic critical exponent by Tensor Product Variational Approach
+cond-mat/0411255v2,cond-mat_0411255,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"Random Ising model in three dimensions: theory, experiment and simulation - a difficult coexistence"
+cond-mat/0405673v3,cond-mat_0405673,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Profile and width of rough interfaces
+cond-mat/0411725v2,cond-mat_0411725,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Phase diagrams of a Spin-1 Ising Superlattice
+cond-mat/0411330v1,cond-mat_0411330,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Hysteresis and avalanches in the T=0 random-field Ising model with 2-spin-flip dynamics
+cond-mat/0407031v2,cond-mat_0407031,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Absence of an Almeida-Thouless line in Three-Dimensional Spin Glasses
+cond-mat/0410629v1,cond-mat_0410629,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Universality in the partially anisotropic three-dimensional Ising lattice
+hep-th/0409300v1,hep-th_0409300,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Optimization of field-dependent nonperturbative renormalization group flows
+cond-mat/0409684v1,cond-mat_0409684,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical behavior of the three-dimensional compressible Ising antiferroma gnet at constant volume: a Monte Carlo study
+cond-mat/0409356v2,cond-mat_0409356,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Monte Carlo simulations of the critical properties of the restricted primitive model
+cond-mat/0210356v3,cond-mat_0210356,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Phase diagram of the 3D Axial-Next-Nearest-Neighbor Ising model
+cond-mat/0409188v1,cond-mat_0409188,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,A microscopic approach to critical phenomena at interfaces: an application to complete wetting in the Ising model
+cond-mat/0405139v3,cond-mat_0405139,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Monte Carlo study of the ordering of the weakly anisotropic Heisenberg spin glass in magnetic fields
+cond-mat/0408331v1,cond-mat_0408331,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Dynamics of Nucleation in the Ising Model
+cond-mat/0408082v1,cond-mat_0408082,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Soft annealing: A new approach to difficult computational problems
+cond-mat/0407284v1,cond-mat_0407284,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Multi-criticality of the three-dimensional Ising model with plaquette interactions: An extension of Novotny's transfer-matrix formalism
+cond-mat/0407259v1,cond-mat_0407259,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Magnetically Stabilized Nematic Order I: Three-Dimensional Bipartite Optical Lattices
+cond-mat/0404203v3,cond-mat_0404203,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Aging phenomena in critical semi-infinite systems
+cond-mat/0311394v2,cond-mat_0311394,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Smeared phase transition in a three-dimensional Ising model with planar defects: Monte-Carlo simulations
+cond-mat/0404556v1,cond-mat_0404556,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Tensor Product State Formulation for the Spin 1/2 Antiferromagnetic XXZ Model on the Checkerboard Lattice
+hep-lat/0305019v3,hep-lat_0305019,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical behaviour and scaling functions of the three-dimensional O(6) model
+cond-mat/0402596v1,cond-mat_0402596,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Bond dilution in the 3D Ising model: a Monte Carlo study
+hep-lat/0402019v1,hep-lat_0402019,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Dynamic critical behavior of the Swendsen--Wang Algorithm for the three-dimensional Ising model
+cond-mat/0402238v1,cond-mat_0402238,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The critical Casimir force and its fluctuations in lattice spin models: exact and Monte Carlo results
+cond-mat/0211520v2,cond-mat_0211520,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Two-dimensional charge order in layered 2-1-4 perovskite oxides
+quant-ph/0401071v1,quant-ph_0401071,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Quantum Computing in Arrays Coupled by 'Always On' Interactions
+cond-mat/0307699v3,cond-mat_0307699,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Crossover behavior in three-dimensional dilute spin systems
+cond-mat/0312583v1,cond-mat_0312583,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Out-of-equilibrium critical dynamics at surfaces: Cluster dissolution and non-algebraic correlations
+cond-mat/0312327v1,cond-mat_0312327,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Aging Dynamics of the Heisenberg Spin Glass
+cond-mat/0311355v1,cond-mat_0311355,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Quench dynamics across quantum critical points
+cond-mat/0311274v1,cond-mat_0311274,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Reconstruction of the Free Energy in the Metastable Region using the Path Ensemble
+cond-mat/0310488v3,cond-mat_0310488,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Ordered Phases and Phase Transitions in The Stacked Triangular Ising Antiferromagnet CsCoCl$_{3}$ and CsCoBr$_{3}$
+cond-mat/0310348v1,cond-mat_0310348,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Replica symmetry breaking transition of the weakly anisotropic Heisenberg spin glass in magnetic fields
+cond-mat/0303376v4,cond-mat_0303376,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Stable Optimization of a Tensor Product Variational State
+cond-mat/0309602v1,cond-mat_0309602,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Spin Glasses: Model systems for non-equilibrium dynamics
+hep-th/0302227v2,hep-th_0302227,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Nonperturbative renormalization group approach to the Ising model: a derivative expansion at order $\partial^4$
+cond-mat/0309001v1,cond-mat_0309001,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Short-range type critical behavior in spite of long-range interactions: the phase transition of a Coulomb system on a lattice
+cond-mat/0305314v2,cond-mat_0305314,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Weak universality of spin-glass transitions in three-dimensional $\pm J$ models
+cond-mat/0308316v1,cond-mat_0308316,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"Information Geometry, One, Two, Three (and Four)"
+cond-mat/0306272v2,cond-mat_0306272,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The three-dimensional randomly dilute Ising model: Monte Carlo results
+cond-mat/0305434v2,cond-mat_0305434,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical equation of state of randomly dilute Ising systems
+cond-mat/0307291v1,cond-mat_0307291,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Mangetic properties of Ising thin-films with cubic lattices
+cond-mat/0307094v1,cond-mat_0307094,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Influence the effect of long-range interaction on critical behavior of the three-dimentional systems
+cond-mat/0306197v1,cond-mat_0306197,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Crossover between special and ordinary transitions in random semi-infinite Ising-like systems
+cond-mat/0305529v1,cond-mat_0305529,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Anisotropic Release of the Residual Zero-point Entropy in the Spin Ice Compound Dy2Ti2O7: Kagome-ice Behavior
+cond-mat/0209350v2,cond-mat_0209350,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Off-equilibrium fluctuation-dissipation relations in the 3d Ising Spin Glass in a magnetic field
+cond-mat/0212551v2,cond-mat_0212551,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Low Energy Excitations in Spin Glasses from Exact Ground States
+cond-mat/0209492v2,cond-mat_0209492,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Numerical equation of state and other scaling functions from an improved three-dimensional Ising model
+hep-ph/0301085v3,hep-ph_0301085,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Universality in fermionic field theories at finite temperature
+cond-mat/0301291v1,cond-mat_0301291,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Splitting the voter criticality
+hep-lat/0301016v1,hep-lat_0301016,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical behaviour and Scaling functions for the three-dimensional O(6) spin model with external field
+cond-mat/0212602v2,cond-mat_0212602,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Full reduction of large finite random Ising systems by RSRG
+cond-mat/0212363v1,cond-mat_0212363,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,On Ising and dimer models in two and three dimensions
+hep-th/0212161v1,hep-th_0212161,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Field-theory results for three-dimensional transitions with complex symmetries
+cond-mat/0211446v1,cond-mat_0211446,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Ising model on 3D random lattices: A Monte Carlo study
+cond-mat/0211035v1,cond-mat_0211035,乙,rule,已形式化(Lean4零sorry),lean/cond-mat_0211035/Audit.lean,logs/cond-mat_0211035.log,Novel Monte Carlo algorithms and their applications
+cond-mat/0210587v1,cond-mat_0210587,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Corrections to Scaling are Large for Droplets in Two-Dimensional Spin Glasses
+cond-mat/0108307v3,cond-mat_0108307,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Direct sampling of complex landscapes at low temperatures: the three-dimensional +/-J Ising spin glass
+quant-ph/0207088v2,quant-ph_0207088,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Confinement-Higgs transition in a disordered gauge theory and the accuracy threshold for quantum memory
+cond-mat/0209248v1,cond-mat_0209248,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"Finding Low-Temperature States with Parallel Tempering, Simulated Annealing and Simple Monte Carlo"
+cond-mat/0209140v1,cond-mat_0209140,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Edge wetting of an Ising three-dimensional system
+cond-mat/0206376v2,cond-mat_0206376,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Percolation in three-dimensional random field Ising magnets
+cond-mat/0112389v2,cond-mat_0112389,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Domain growth by isothermal aging in 3d Ising and Heisenberg spin glasses
+cond-mat/0207665v1,cond-mat_0207665,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Ordered phase and phase transitions in the three-dimensional generalized six-state clock model
+cond-mat/0204305v2,cond-mat_0204305,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Monte Carlo Simulations of Vector Spin Glasses at Low Temperatures
+cond-mat/0110090v2,cond-mat_0110090,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Microcanonical determination of the order parameter critical exponent
+cond-mat/0207415v1,cond-mat_0207415,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Scale Invariance in disordered systems: the example of the Random Field Ising Model
+cond-mat/0207405v1,cond-mat_0207405,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Extreme Long-time Dynamic Monte Carlo Simulations
+cond-mat/0207300v1,cond-mat_0207300,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Why temperature chaos in spin glasses is hard to observe
+cond-mat/0008115v2,cond-mat_0008115,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Evidence for the double degeneracy of the ground-state in the 3D $\pm J$ spin glass
+cond-mat/0206509v1,cond-mat_0206509,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Nonlinear susceptibilities of a weakly-disordered uniaxial ferromagnet in the critical region
+cond-mat/0206437v1,cond-mat_0206437,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Comments on Sweeny and Gliozzi dynamics for simulations of Potts models in the Fortuin-Kasteleyn representation
+cond-mat/0206079v1,cond-mat_0206079,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Ising model in small-world networks
+cond-mat/0205377v1,cond-mat_0205377,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Overlap Distribution of the Three-Dimensional Ising Model
+cond-mat/0108320v3,cond-mat_0108320,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Monte Carlo simulations of the four-dimensional XY spin glass at low temperatures
+cond-mat/0111590v3,cond-mat_0111590,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Three-dimensional gonihedric spin system
+cond-mat/0204403v1,cond-mat_0204403,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Slow dynamics in the 3--D gonihedric model
+cond-mat/0109176v3,cond-mat_0109176,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Randomly dilute Ising model: A nonperturbative approach
+cond-mat/0203609v1,cond-mat_0203609,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical temperature of a fully anisotropic three-dimensional Ising model
+cond-mat/0203454v1,cond-mat_0203454,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Probability-Changing Cluster Algorithm: Study of Three-Dimensional Ising Model and Percolation Problem
+cond-mat/0203190v1,cond-mat_0203190,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Crossover critical behavior in the three-dimensional Ising model
+cond-mat/0202393v1,cond-mat_0202393,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical structure factor in Ising systems
+cond-mat/0202177v1,cond-mat_0202177,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Crossover effects in the bond-diluted Ising model in three dimensions
+cond-mat/0201180v1,cond-mat_0201180,丙,rule,已形式化(Lean4零sorry),lean/cond-mat_0201180/Audit.lean,logs/cond-mat_0201180.log,25th-order high-temperature expansion results for three-dimensional Ising-like systems on the simple cubic lattice
+hep-lat/0112001v2,hep-lat_0112001,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Antisymmetric and other subleading corrections to scaling in the local potential approximation
+hep-lat/0111059v1,hep-lat_0111059,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Common features of deconfining and chiral critical points in QCD and the three state Potts model in an external field
+cond-mat/0111111v1,cond-mat_0111111,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Spin and density overlaps in the frustrated Ising lattice gas
+hep-th/0104214v3,hep-th_0104214,甲,curated,已形式化(Lean4零sorry),lean/hep-th_0104214/Audit.lean,logs/hep-th_0104214.log,An Exact Solution to a Three Dimensional Ising Model and Dimensional Reductions
+hep-lat/0110160v1,hep-lat_0110160,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Bound states in the 3d Ising model and implications for QCD at finite temperature and density
+cond-mat/0110219v1,cond-mat_0110219,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Monte Carlo Studies of the Ordering of the Three-Dimensional Isotropic Heisenberg Spin Glass in Magnetic Fields
+cond-mat/0108418v1,cond-mat_0108418,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"Phase transitions at surfaces, edges, and corners"
+cond-mat/0106271v2,cond-mat_0106271,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Monte Carlo test of critical exponents and amplitudes in 3D Ising and phi^4 lattice models
+cond-mat/0105310v2,cond-mat_0105310,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Specific-Heat Exponent of Random-Field Systems via Ground-State Calculations
+cond-mat/0108034v1,cond-mat_0108034,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,About the Functional Form of the Parisi Overlap Distribution for the Three-Dimensional Edwards-Anderson Ising Spin Glass
+cond-mat/0108002v1,cond-mat_0108002,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Improved Phenomenological Renormalization Schemes
+hep-lat/0107020v1,hep-lat_0107020,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The Chiral Critical Point in 3-Flavour QCD
+cond-mat/0107139v1,cond-mat_0107139,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Disorder Driven Critical Behavior of Periodic Elastic Media in a Crystal Potential
+cond-mat/0106551v1,cond-mat_0106551,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Nature of the ordering of the three-dimensional XY spin glass
+cond-mat/0106468v1,cond-mat_0106468,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical exponents of a three dimensional weakly diluted quenched Ising model
+cond-mat/0106211v1,cond-mat_0106211,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Tensionless structure of glassy phase
+cond-mat/0105602v1,cond-mat_0105602,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Crystallization of a supercooled liquid and of a glass - Ising model approach
+cond-mat/0104364v2,cond-mat_0104364,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,A Monte Carlo study of the three-dimensional Coulomb frustrated Ising ferromagnet
+hep-th/0105147v4,hep-th_0105147,乙,rule,已形式化(Lean4零sorry),lean/hep-th_0105147/Audit.lean,logs/hep-th_0105147.log,"O(n) Spin Systems- Some General Properties: A Generalized Mermin-Wagner-Coleman Theorem, Ground States, Peierls Bounds, and Dynamics"
+hep-ph/0105143v2,hep-ph_0105143,乙,rule,已形式化(Lean4零sorry),lean/hep-ph_0105143/Audit.lean,logs/hep-ph_0105143.log,"O(n) Spin Systems- Some General Properties: A Generalized Mermin-Wagner-Coleman Theorem, Ground States, Peierls Bounds, and Dynamics"
+cond-mat/0105184v1,cond-mat_0105184,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Surface critical behavior of random systems at the special transition
+cond-mat/0011116v2,cond-mat_0011116,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Crossing the coexistence line at constant magnetization
+cond-mat/0104246v1,cond-mat_0104246,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Dipolar induced anisotropy in the random-field Ising model
+cond-mat/0103556v1,cond-mat_0103556,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Do hard spheres have natural boundaries?
+hep-th/0103130v1,hep-th_0103130,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Bound states and glueballs in three-dimensional Ising systems
+hep-th/0001181v3,hep-th_0001181,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Bound states in the three dimensional phi^4 model
+nucl-th/0103030v1,nucl-th_0103030,乙,rule,已形式化(Lean4零sorry),lean/nucl-th_0103030/Audit.lean,logs/nucl-th_0103030.log,The three-dimensional Ising model: A paradigm of liquid-vapor coexistence in nuclear multifragmentation
+cond-mat/0103136v1,cond-mat_0103136,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Monte Carlo Simulations of Short-time Critical Dynamics with a Conserved Quantity
+cond-mat/0102317v1,cond-mat_0102317,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The $\pm J $ spin glass in Migdal-Kadanoff approximation
+cond-mat/0101156v4,cond-mat_0101156,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Monte Carlo test of critical exponents in 3D Heisenberg and Ising models
+cond-mat/0101360v2,cond-mat_0101360,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Vertical Density Matrix Algorithm: A Higher-Dimensional Numerical Renormalization Scheme based on the Tensor Product State Ansatz
+cond-mat/0101198v1,cond-mat_0101198,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,A Monte Carlo Test of the Fisher-Nakanishi-Scaling Theory for the Capillary Condensation Critical Point
+hep-th/0012120v1,hep-th_0012120,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,High-precision estimates of critical quantities by means of improved Hamiltonians
+cond-mat/0012068v1,cond-mat_0012068,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Temporal Correlations and Persistence in the Kinetic Ising Model: the Role of Temperature
+cond-mat/0011048v1,cond-mat_0011048,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,A thermodynamically self-consistent theory for the Blume-Capel model
+hep-lat/0010041v1,hep-lat_0010041,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical exponents and equation of state of three-dimensional spin models
+cond-mat/0009338v1,cond-mat_0009338,乙,rule,已形式化(Lean4零sorry),lean/cond-mat_0009338/Audit.lean,logs/cond-mat_0009338.log,Dynamics of the frustrated Ising lattice gas
+cond-mat/0006211v3,cond-mat_0006211,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical Behavior of the Three-Dimensional Ising Spin Glass
+cond-mat/0009032v1,cond-mat_0009032,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Universal amplitude ratios in finite-size scaling: three-dimensional Ising model
+cond-mat/0008292v1,cond-mat_0008292,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Universal amplitude-exponent relation for the Ising model on sphere-like lattices
+hep-lat/0007019v1,hep-lat_0007019,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"The three-dimensional, three-state Potts Model in an External Field"
+cond-mat/0007063v1,cond-mat_0007063,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Finite-Size Scaling in the transverse Ising Model on a Square Lattice
+cond-mat/9912071v3,cond-mat_9912071,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Five-loop renormalization-group expansions for the three-dimensional n-vector cubic model and critical exponents for impure Ising systems
+cond-mat/0006267v1,cond-mat_0006267,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,New algorithm and results for the three-dimensional random field Ising Model
+cond-mat/9909121v2,cond-mat_9909121,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Effective and Asymptotic Critical Exponents of Weakly Diluted Quenched Ising Model: 3d Approach Versus $ε^{1/2}$-Expansion
+cond-mat/9910294v2,cond-mat_9910294,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Cluster variation - Pade` approximants method for the simple cubic Ising model
+cond-mat/0004466v1,cond-mat_0004466,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Slow dynamics of Ising models with energy barriers
+cond-mat/0004199v1,cond-mat_0004199,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Partition function zeros and leading order scaling correction of the 3D Ising model from multicanonical simulations
+cond-mat/0004183v1,cond-mat_0004183,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Morphology transitions in three-dimensional domain growth with Gaussian random fields
+cond-mat/9909087v4,cond-mat_9909087,乙,rule,已形式化(Lean4零sorry),lean/cond-mat_9909087/Audit.lean,logs/cond-mat_9909087.log,Stability of a cubic fixed point in three dimensions. Critical exponents for generic N
+cond-mat/0001395v2,cond-mat_0001395,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Numerical Study on Aging Dynamics in Ising Spin-Glass Models: Temperature-Change Protocols
+cond-mat/0002268v1,cond-mat_0002268,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"Revisiting ""swings"" in the crossover features of Ising thin films near Tc(D)"
+cond-mat/0002089v1,cond-mat_0002089,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Random Fixed Point of Three-Dimensional Random-Bond Ising Models
+cond-mat/9910318v2,cond-mat_9910318,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,A Spin-1/2 Model for CsCuCl_3 in an External Magnetic Field
+cond-mat/9908078v2,cond-mat_9908078,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Numerical Study on Aging Dynamics in the 3D Ising Spin-Glass Model. II. Quasi-Equilibrium Regime of Spin Auto-Correlation Function
+cond-mat/0001127v1,cond-mat_0001127,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Chiral-glass transition and replica symmetry breaking of a three-dimensional Heisenberg spin glass
+cond-mat/0001126v1,cond-mat_0001126,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Dynamical aspects of a three-dimensional Heisenberg spin glass
+cond-mat/0001083v1,cond-mat_0001083,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Self-Consistent Tensor Product Variational Approximation for 3D Classical Models
+cond-mat/9609221v2,cond-mat_9609221,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,A metal-insulator transition as a quantum glass problem
+cond-mat/9906323v2,cond-mat_9906323,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Triviality of the Ground State Structure in Ising Spin Glasses
+cond-mat/9912005v1,cond-mat_9912005,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The Cluster Processor: New Results
+cond-mat/9903095v2,cond-mat_9903095,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Universality in the off-equilibrium critical dynamics of the $3d$ diluted Ising model
+cond-mat/9910370v1,cond-mat_9910370,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Cooling-rate effects in a model of (ideal?) glass
+cond-mat/9910145v1,cond-mat_9910145,乙,rule,已形式化(Lean4零sorry),lean/cond-mat_9910145/Audit.lean,logs/cond-mat_9910145.log,Three-dimensional Ising model in the fixed-magnetization ensemble: a Monte Carlo study
+cond-mat/9812098v3,cond-mat_9812098,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Glassy transition and metastability in four-spin Ising model
+hep-lat/9907002v2,hep-lat_9907002,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Dynamic relaxation of SU(2) lattice gauge theory in (3+1) dimensions
+cond-mat/9909266v1,cond-mat_9909266,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Onsager reaction-field theory for magnetic models on diamond and hcp lattices
+cond-mat/9909262v1,cond-mat_9909262,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Shape Effects of Finite-Size Scaling Functions for Anisotropic Three-Dimensional Ising Models
+cond-mat/9909228v1,cond-mat_9909228,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Numerical Study on Aging Dynamics in the 3D Ising Spin-Glass Model --- Quasi-Equilibrium Behaviour of Spin Auto-Correlation Functions
+math-ph/9804008v2,math-ph_9804008,乙,curated,已形式化(Lean4零sorry),lean/math-ph_9804008/Audit.lean,logs/math-ph_9804008.log,Rigidity of interfaces in the Falicov-Kimball model
+cond-mat/9909097v1,cond-mat_9909097,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Kramers-Wannier Approximation for 3D Ising Model
+cond-mat/9810252v2,cond-mat_9810252,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Shape of crossover between mean-field and asymptotic critical behavior in a three-dimensional Ising lattice
+cond-mat/9907468v2,cond-mat_9907468,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Calculation Method for the Three-Dimensional Ising Ferromagnet Thermodynamics within the Frames of $ρ^6$ Model
+hep-lat/9907018v1,hep-lat_9907018,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Non-perturbative states in the three-dimensional phi^4 theory
+cond-mat/9907324v1,cond-mat_9907324,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Nonmonotonic External Field Dependence of the Magnetization in a Finite Ising Model: Theory and MC Simulation
+hep-th/9907031v1,hep-th_9907031,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The spectrum of a transfer matrix for loops
+cond-mat/9906412v1,cond-mat_9906412,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Metallic surface of a Mott insulator - Mott insulating surface of a metal
+cond-mat/9906270v1,cond-mat_9906270,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,How to evaluate ground-state landscapes of disordered systems thermodynamical correctly
+cond-mat/9906195v1,cond-mat_9906195,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Effect of Dilution on First Order Transitions: The Three Dimensional Three States Potts Model
+cond-mat/9906003v1,cond-mat_9906003,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Two-dimensional behavior of the sublattice magnetization in three-dimensional Ising antiferromagnets
+cond-mat/9905138v1,cond-mat_9905138,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical renormalized coupling constants in the symmetric phase of the Ising models
+cond-mat/9904320v1,cond-mat_9904320,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Self-averaging of random and thermally disordered diluted Ising systems
+cond-mat/9904143v1,cond-mat_9904143,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Numerical Study on Aging Dynamics in the 3D Ising Spin-Glass Model. I. Energy Relaxation and Domain Coarsening
+cond-mat/9904091v1,cond-mat_9904091,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Numerical tests of conjectures of conformal field theory for three-dimensional systems
+cond-mat/9903288v1,cond-mat_9903288,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical finite-size scaling with constraints: Fisher renormalization revisited
+hep-lat/9903011v1,hep-lat_9903011,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Non-perturbative states in the 3D phi^4 theory
+cond-mat/9811332v2,cond-mat_9811332,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical properties of the three-dimensional equivalent-neighbor model and crossover scaling in finite systems
+cond-mat/9902268v1,cond-mat_9902268,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"Reply to ""Comment on Evidence for the droplet picture of spin glasses"""
+cond-mat/9807229v2,cond-mat_9807229,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Differences between regular and random order of updates in damage spreading simulations
+cond-mat/9811423v1,cond-mat_9811423,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Energy barriers of spin glasses from multi-overlap simulations
+hep-lat/9811028v1,hep-lat_9811028,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The Deconfinement Phase Transition in One-Flavour QCD
+cond-mat/9811050v1,cond-mat_9811050,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The correction-to-scaling exponent in dilute systems
+cond-mat/9804264v3,cond-mat_9804264,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Crossover scaling from classical to nonclassical critical behavior
+cond-mat/9810160v1,cond-mat_9810160,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Relaxation of the field-cooled magnetization of an Ising spin glass
+cond-mat/9810037v1,cond-mat_9810037,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Ground-state landscape of 2d +-J Ising spin glasses
+cond-mat/9807131v2,cond-mat_9807131,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Universality in Three Dimensional Random-Field Ground States
+cond-mat/9809237v1,cond-mat_9809237,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Magnetization Switching in Small Ferromagnetic Particles: Nucleation and Coherent Rotation
+cond-mat/9801154v2,cond-mat_9801154,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Magnetization switching in a Heisenberg model for small ferromagnetic particles
+cond-mat/9802211v2,cond-mat_9802211,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,On the Phase Structure of the 3D Edwards Anderson Spin Glass
+cond-mat/9808197v1,cond-mat_9808197,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Ground-state behavior of the 3d +/-J random-bond Ising model
+cond-mat/9808140v1,cond-mat_9808140,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Evidence for the droplet/scaling picture of spin glasses
+cond-mat/9808131v1,cond-mat_9808131,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Short-time Critical Dynamics of the 3-Dimensional Ising Model
+cond-mat/9807415v1,cond-mat_9807415,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Nature of crossover from classical to Ising-like critical behavior
+cond-mat/9806127v1,cond-mat_9806127,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Parallel Invaded Cluster Algorithm for the Ising Model
+hep-lat/9805013v1,hep-lat_9805013,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The universality class of the electroweak theory
+cond-mat/9805118v1,cond-mat_9805118,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Equilibrium and off-equilibrium simulations of chiral-glass order in three-dimensional Heisenberg spin glasses
+cond-mat/9804134v2,cond-mat_9804134,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,A Density Matrix Algorithm for 3D Classical Models
+cond-mat/9801039v2,cond-mat_9801039,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Absence of hysteresis in the heat capacity of the three-dimensional random-field Ising model
+cond-mat/9804025v1,cond-mat_9804025,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Magnetic hysteresis in Ising-like dipole-dipole model
+cond-mat/9802206v1,cond-mat_9802206,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Finite-Size Effects on Critical Diffusion and Relaxation Towards Metastable Equilibrium
+cond-mat/9801320v1,cond-mat_9801320,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical phenomena at edges and corners
+cond-mat/9801254v2,cond-mat_9801254,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical behaviour of three-dimensional Ising ferromagnets at imperfect surfaces: Bounds on the surface critical exponent $β_1$
+cond-mat/9801098v1,cond-mat_9801098,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Effective potential in three-dimensional O(N) models
+cond-mat/9712278v1,cond-mat_9712278,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical behaviour of the three-dimensional gonihedric Ising Model
+hep-lat/9709089v1,hep-lat_9709089,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Universal Amplitude Ratios in the 3D Ising Model
+cond-mat/9708142v1,cond-mat_9708142,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Modified Scaling Relation for the Random-Field Ising Model
+cond-mat/9708095v1,cond-mat_9708095,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Phase Equilibria of Lattice Polymers from Histogram Reweighting Monte Carlo Simulations
+cond-mat/9703222v2,cond-mat_9703222,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Extrapolation-CAM Theory for Critical Exponents
+cond-mat/9706254v1,cond-mat_9706254,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical Exponents of the pure and random-field Ising models
+hep-th/9612117v3,hep-th_9612117,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Three dimensional massive scalar field theory and the derivative expansion of the renormalization group
+hep-lat/9512015v3,hep-lat_9512015,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,More On The SU(2) Deconfinement Transition In The Mixed Action
+cond-mat/9703134v1,cond-mat_9703134,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Monte Carlo simulation of a two-field effective Hamiltonian of complete wetting
+hep-lat/9701007v2,hep-lat_9701007,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Universal Amplitude Ratios in the 3D Ising Model
+cond-mat/9609213v3,cond-mat_9609213,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Numerical Study of Competing Spin-Glass and Ferromagnetic Order
+cond-mat/9612178v1,cond-mat_9612178,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Random Matrix Theory and Classical Statistical Mechanics: Spin Models
+cond-mat/9612022v1,cond-mat_9612022,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Exact Ground State Properties of Disordered Ising-Systems
+cond-mat/9609140v1,cond-mat_9609140,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Near-Surface Long-Range Order at the Ordinary Transition: Scaling Analysis and Monte Carlo Results
+cond-mat/9609138v1,cond-mat_9609138,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical Behavior of the Supersolid transition in Bose-Hubbard Models
+cond-mat/9609120v1,cond-mat_9609120,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Magnetization Profile in the d=2 Semi-Infinite Ising Model and Crossover between Ordinary and Normal Transition
+cond-mat/9606091v3,cond-mat_9606091,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Calculation of Universal Amplitude Ratios in three-loop order
+hep-lat/9608072v1,hep-lat_9608072,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Monte Carlo computation of the effective potential for the three dimensional Ising system
+cond-mat/9608028v1,cond-mat_9608028,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Ordering temperatures and critical exponents in Ising spin glasses
+cond-mat/9603083v1,cond-mat_9603083,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Simulation of 3d Ising spin glass model using three replicas: study of Binder cumulants
+cond-mat/9603011v1,cond-mat_9603011,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Near-Surface Long-Range Order at the Ordinary Transition
+cond-mat/9602089v1,cond-mat_9602089,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"Transfer-Matrix Monte Carlo Estimates of Critical Points in the Simple Cubic Ising, Planar and Heisenberg Models"
+cond-mat/9602039v1,cond-mat_9602039,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Complete wetting in the three-dimensional transverse Ising model
+cond-mat/9602006v1,cond-mat_9602006,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Universality in the Three-Dimensional Hard-Sphere Lattice Gas
+hep-th/9601165v1,hep-th_9601165,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,"Finite-Temperature Renormalization Group Predictions: The Critical Temperature Exponents, and Amplitude Ratios"
+cond-mat/9512035v1,cond-mat_9512035,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Exchange Monte Carlo Method and Application to Spin Glass Simulations
+hep-lat/9512002v1,hep-lat_9512002,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Ising Spins on a Gravitating Sphere
+cond-mat/9510077v1,cond-mat_9510077,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Dynamical Relaxation and Universal Short-Time Behavior in Finite Systems: The Renormalization Group Approach
+cond-mat/9510009v1,cond-mat_9510009,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Phase Transition in the Three-Dimensional $\pm J$ Ising Spin Glass
+gr-qc/9509016v1,gr-qc_9509016,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Renormalization Group Calculation of the Galaxy-Galaxy Correlation Function
+cond-mat/9507094v2,cond-mat_9507094,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Invaded cluster algorithm for equilibrium critical points
+cond-mat/9507046v1,cond-mat_9507046,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Off-Equilibrium Dynamics in Finite-Dimensional Spin Glass Models
+astro-ph/9506127v1,astro-ph_9506127,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Ising Model formulation of Large Scale Dynamics: Universality in the Universe
+hep-th/9504054v1,hep-th_9504054,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Two and Three-Dimensional Spin Systems with Gonihedric Action
+cond-mat/9503157v1,cond-mat_9503157,乙,rule,已形式化(Lean4零sorry),lean/cond-mat_9503157/Audit.lean,logs/cond-mat_9503157.log,Are critical finite-size scaling functions calculable from knowledge of an appropriate critical exponent?
+cond-mat/9503038v1,cond-mat_9503038,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Exact Five-Loop Renormalization Group Functions of $φ^4$-Theory with O(N)-Symmetric and Cubic Interactions. Critical Exponents up to $\ep^5$
+cond-mat/9502016v2,cond-mat_9502016,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,CVM ANALYSIS OF CROSSOVER IN THE SEMI-INFINITE ISING MODEL
+mtrl-th/9412002v1,mtrl-th_9412002,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Commensurate and modulated magnetic phases in orthorhombic A1C60
+hep-th/9411226v1,hep-th_9411226,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical Temperature and Amplitude Ratios from a Finite-Temperature Renormalization Group
+cond-mat/9411109v1,cond-mat_9411109,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Accurate Estimates of 3D Ising Critical Exponents Using the Coherent-Anomaly Method
+cond-mat/9411002v1,cond-mat_9411002,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The high-temperature specific heat exponent of the 3-d Ising model
+hep-lat/9410022v1,hep-lat_9410022,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Quantum Behaviour of the Flux Tube: A comparison between QFT predictions and lattice gauge theory simulations
+hep-th/9410137v1,hep-th_9410137,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Topological Modes in Dual Lattice Models
+cond-mat/9409058v1,cond-mat_9409058,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Monte Carlo Simulation of Universal Short-Time Behavior in Critical Relaxation
+hep-th/9406123v1,hep-th_9406123,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Smooth Paths on Three Dimensional Lattice
+cond-mat/9406013v1,cond-mat_9406013,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Glassy transition in the three-dimensional random field Ising model
+cond-mat/9405042v1,cond-mat_9405042,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Non-equilibrium dynamics in the random bond Ising chain: A reminiscence of aging in spin glasses
+hep-lat/9403006v1,hep-lat_9403006,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Self-avoiding random surfaces with fluctuating topology
+cond-mat/9402109v1,cond-mat_9402109,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Thermocycling experiments with the three-dimensional Ising spin glass model
+hep-lat/9402017v1,hep-lat_9402017,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Field Theoretic Calculation of the Universal Amplitude Ratio of Correlation Lengths in 3D-Ising Systems
+hep-lat/9312049v1,hep-lat_9312049,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Analytical calculation of critical temperatures in some spin systems
+cond-mat/9312036v1,cond-mat_9312036,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Ising Spin Glass in a Transverse Magnetic Field
+hep-lat/9312025v1,hep-lat_9312025,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Locating analytically critical temperature in some statistical systems
+hep-th/9310198v1,hep-th_9310198,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Environmentally Friendly Renormalization
+hep-th/9308094v1,hep-th_9308094,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Geometrical String and Spin Systems
+hep-lat/9305005v1,hep-lat_9305005,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,High-Temperature Series Analyses of the Classical Heisenberg and XY Model
+hep-lat/9304007v1,hep-lat_9304007,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical Exponents of the Three Dimensional Random Field Ising Model
+cond-mat/9303048v1,cond-mat_9303048,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Nonequilibrium Dynamics and Aging in the Three--Dimensional Ising Spin Glass Model
+hep-lat/9303013v1,hep-lat_9303013,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Nonequilibrium Dynamics and Aging in the Three--Dimensional Ising Spin Glass Model
+cond-mat/9303045v1,cond-mat_9303045,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Critical Exponents of the Three Dimensional Random Field Ising Model
+cond-mat/9302009v1,cond-mat_9302009,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Non-equilibrium relaxation and interface energy of the Ising model
+hep-th/9212073v1,hep-th_9212073,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The 3d Ising Model represented as Random Surfaces
+hep-th/9212050v1,hep-th_9212050,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Star-Triangle Relation for a Three Dimensional Model
+hep-th/9212032v1,hep-th_9212032,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,3D-Ising Model as a String Theory in Three Dimentional Euclidean Space
+hep-lat/9207001v1,hep-lat_9207001,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,The Effective String of 3D Z_2 Gauge Theory as a c=1 compactified CFT
+hep-lat/9206020v1,hep-lat_9206020,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Low temperature expansion for the 3-d Ising Model
+hep-lat/9205028v2,hep-lat_9205028,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Numerical Investigation of the Interface Tension in the three-dimensional Ising Model
+hep-lat/9205029v1,hep-lat_9205029,乙,rule,已形式化(Lean4零sorry),lean/hep-lat_9205029/Audit.lean,logs/hep-lat_9205029.log,Three Dimensional Quantum Gravity Coupled to Ising Matter
+hep-lat/9205021v1,hep-lat_9205021,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,3d quantum gravity coupled to matter
+hep-lat/9205009v1,hep-lat_9205009,丙,rule,丙类登记(参照TierC_Benchmarks),lean/TierC_Benchmarks/Audit.lean,logs/TierC_Benchmarks.log,Ising Model Coupled to Three-Dimensional Quantum Gravity

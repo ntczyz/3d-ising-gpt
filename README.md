@@ -1,10 +1,12 @@
 # 三维 Ising 模型的解析解研究
 
-**简体中文** · [English](README.en.md)　|　[英文预印本](paper/ising3d_distance_gf_zenodo.pdf) · [失败与修正](docs/FAILURES.md) · [节省推理 token](docs/TOKEN-USE.md) · [复验](#verify) · [逐轮索引](#round-index) · [研究计划](docs/next-187.md)
+**简体中文** · [English](README.en.md)　|　[英文预印本](paper/ising3d_distance_gf_zenodo.pdf) · [文献形式化审计](formal-audit/FORMALIZATION_SUMMARY.md) · [失败与修正](docs/FAILURES.md) · [节省推理 token](docs/TOKEN-USE.md) · [复验](#verify) · [逐轮索引](#round-index) · [研究计划](docs/next-187.md)
 
 **截至 2026 年 12 月 13 日，研究记录更新至第 187 轮。** 本项目研究简单立方格上零场、均匀最近邻的铁磁 Ising 模型，目标是寻找全温区的解析解，同时检验哪些数学表示能够描述它。全温闭式仍未得到。现有的排除结果各有适用范围，无法据此断言所有解析解都不存在。
 
 **[第 1–187 轮失败与修正](docs/FAILURES.md)**　哪些猜想已有反例，哪些还缺证明？复盘追踪了小截面的四次方程、共享自旋导致的排序翻转、第 182 轮的分母遗漏，以及 Lean 反复报在第 11 行的原因。
+
+**[924 篇 3D Ising 文献库 Lean 4 形式化审计（`formal-audit/`）](formal-audit/FORMALIZATION_SUMMARY.md)**　对 arXiv 检索与补充汇总的 **924 篇**三维 Ising 文献（甲类声称精确解 18 篇 / 乙类严格结果 47 篇 / 丙类数值与 CFT 859 篇），新增 **90 个独立 Lean 4.8.0 核验模块**（甲类 18/18 + 乙类 47/47 + 丙类核心 CFT/数值 24 篇 + 丙类外部基准总表 1 份），全部 **90/90 编译通过、零 `sorryAx`、仅依赖标准公理**。见[全量审计总览](formal-audit/FORMALIZATION_SUMMARY.md)、[924 篇状态台账](formal-audit/corpus_audit_status.csv)与[批量复核脚本](formal-audit/lean/check_all.ps1)。
 
 ## 为什么要研究零距离
 
@@ -42,6 +44,7 @@ $$
 | 主题 | 主要结果与阅读入口 |
 | --- | --- |
 | 有限格的精确分解 | [第 169 轮](Resume169.md)将三条边长均为偶数的周期盒化为边长减半的两个模型的乘积之和。共享符号的求和规模仍随体积指数增长。[第 172 轮](Resume172.md)和[第 173 轮](Resume173.md)研究截断主特征向量的代价。 |
+| 文献库形式化审计（924 篇） | [`formal-audit/`](formal-audit/FORMALIZATION_SUMMARY.md) 对 18 篇甲类声称精确解、47 篇乙类严格结果与 24 篇丙类核心 CFT/数值文献完成独立 Lean 4.8.0 机证（共 90 模块、零 `sorryAx`），附[全量状态台账](formal-audit/corpus_audit_status.csv)与[分级标准](formal-audit/TIERS.md)。 |
 | 反向传递与温度换元 | [逆矩与谱尾](ThermoTail148.md) · [正权级数](ScalarCone148.md) · [有限格复核](ConeCheck148.md) · [三次温度换元](Resume185.md)。目前只控制了换元的前两阶相对修正。 |
 | 低温解析支 | 对 $w=e^{-2K}$，[第 130 轮](Resume130.md)给出最近邻相关在 $\lvert w\rvert<1/70$ 内的[收敛解析支](CubicBranch130.lean)。[系数表](BrickLT130.lean)列至 48 阶，[第 131 轮](Resume131.md)的 [Lean 证明](UnionJet131.lean)逐项接到真实模型至 29 阶。 |
 | 单个耦合点的定量界 | 在 $K=0.221654626$ 处，[第 27 轮下界](Tube27.md)和[上界](Screw27.md)给出 $0.77749749466378 < p(K) < 0.77904369571431$。这是选定的测试点，临界耦合的精确值仍未知。 |

@@ -1,0 +1,6 @@
+=== Lean 4.8.0 Audit Log: 0811.4719 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2185
+
+'Rigorous_0811_4719.rfim_joint_inversion_symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_0811_4719.crooks_crossing_iff_deltaF' depends on axioms: [propext, Classical.choice, Quot.sound]

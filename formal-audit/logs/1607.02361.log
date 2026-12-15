@@ -1,0 +1,8 @@
+=== Lean 4.8.0 Audit Log: 1607.02361 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2900
+
+'Rigorous_1607_02361.edge_prod_eq_vertex_prod' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rigorous_1607_02361.z2_spin_character_sum' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rigorous_1607_02361.ising_high_T_expansion_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_1607_02361.cube_each_edge_in_two_faces' depends on axioms: [propext]

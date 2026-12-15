@@ -1,0 +1,9 @@
+=== Lean 4.8.0 Audit Log: 2610.21326 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 3579
+
+'Rigorous_2610_21326.torus3D_card' depends on axioms: [propext, Quot.sound]
+'Rigorous_2610_21326.cubicTorusH_flip_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2610_21326.fourth_moment_ge_sq_second_moment' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rigorous_2610_21326.binder_cumulant_le_two_thirds' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rigorous_2610_21326.scaling_relations_3d_universal' depends on axioms: [propext, Classical.choice, Quot.sound]

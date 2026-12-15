@@ -1,0 +1,10 @@
+=== Lean 4.8.0 Audit Log: 1905.06183 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 4889
+
+formal-audit/lean\1905.06183\Audit.lean:63:11: warning: unused variable `hnonneg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'TierC_1905_06183.wei_epf_criticality_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_1905_06183.c_Wei_is_exact_root_and_gt_115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_1905_06183.half_r_add_inv_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_1905_06183.wei_epf_excluded_by_qiu_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+=== Lean 4.8.0 Audit Log: 2609.28627 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2236
+
+'TierC_2609_28627.bosonic_kms_midpoint_symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_2609_28627.fermionic_kms_two_beta_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_2609_28627.doubleTwist_strict_growth' depends on axioms: [propext, Classical.choice, Quot.sound]

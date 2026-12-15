@@ -1,0 +1,9 @@
+=== Lean 4.8.0 Audit Log: 0705.1045 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 5565
+
+'Audit_0705_1045.phi_solves_zhidong_critical_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_0705_1045.zhidong_exponents_satisfy_scaling_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_0705_1045.falsify_golden_ratio_by_qiu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_0705_1045.falsify_xc_by_qiu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_0705_1045.falsify_eta_by_reehorst' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+=== Lean 4.8.0 Audit Log: 2610.32291 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 6700
+
+'Rigorous_2610_32291.poly_3d_ineq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2610_32291.mk_3d_ratio_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2610_32291.mk_3d_spin_glass_criterion_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2610_32291.mk_2d_criterion_b2_gt_one' depends on axioms: [propext, Classical.choice, Quot.sound]

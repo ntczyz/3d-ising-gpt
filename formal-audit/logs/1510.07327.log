@@ -1,0 +1,10 @@
+=== Lean 4.8.0 Audit Log: 1510.07327 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2819
+
+'Audit_1510_07327.hp_constrained_iff_ising' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_1510_07327.hp_left_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_1510_07327.hp_right_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_1510_07327.bond_in_occupation_vars' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_1510_07327.z2_symmetric_nn_correlation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_1510_07327.unclosed_self_consistency_underdetermined' depends on axioms: [propext, Classical.choice, Quot.sound]

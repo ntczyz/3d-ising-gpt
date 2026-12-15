@@ -1,0 +1,10 @@
+=== Lean 4.8.0 Audit Log: 2208.11136 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2874
+
+formal-audit/lean\2208.11136\Audit.lean:40:54: warning: unused variable `hp1`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'Rigorous_2208_11136.nishimori_line_tanh_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2208_11136.nishimori_ferromagnetic_regime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2208_11136.nishimori_single_bond_ferro_eq_ea' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2208_11136.off_nishimori_ferro_ne_ea' depends on axioms: [propext, Classical.choice, Quot.sound]

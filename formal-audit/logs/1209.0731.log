@@ -1,0 +1,13 @@
+=== Lean 4.8.0 Audit Log: 1209.0731 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 3946
+
+formal-audit/lean\1209.0731\Audit.lean:106:7: warning: unused variable `hstrict`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+formal-audit/lean\1209.0731\Audit.lean:107:9: warning: unused variable `hdiff`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+formal-audit/lean\1209.0731\Audit.lean:108:9: warning: unused variable `hpos`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'Audit_1209_0731.plaquettes_2d_and_3d' depends on axioms: [propext]
+'Audit_1209_0731.perk_geometric_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_1209_0731.high_T_t4_coeff_unique' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+=== Lean 4.8.0 Audit Log: 1102.3466 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2109
+
+'Rigorous_1102_3466.zeroTUpdate_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_1102_3466.absorbing_monochromatic_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_1102_3466.lifshitz_quadratic_timescale' depends on axioms: [propext, Classical.choice, Quot.sound]

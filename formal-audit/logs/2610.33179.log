@@ -1,0 +1,8 @@
+=== Lean 4.8.0 Audit Log: 2610.33179 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2171
+
+'TierC_2610_33179.cft_3d_traceless_eos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_2610_33179.thermal_envelope_preserved_under_tensor_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,7 @@
+=== Lean 4.8.0 Audit Log: 2601.02497 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2181
+
+'Rigorous_2601_02497.spin1_occupation_sum' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rigorous_2601_02497.spin1_magnetization_eq_occ_diff' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rigorous_2601_02497.bloch_precession_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]

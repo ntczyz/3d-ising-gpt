@@ -1,0 +1,8 @@
+=== Lean 4.8.0 Audit Log: 2109.13583 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2329
+
+'Rigorous_2109_13583.monochromatic_is_ground_state' depends on axioms: [propext, Quot.sound]
+'Rigorous_2109_13583.monochromatic_states_injective' depends on axioms: [propext]
+'Rigorous_2109_13583.potts_q2_eq_ising_disagreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2109_13583.eyring_kramers_symmetric_ground_states' depends on axioms: [propext, Classical.choice, Quot.sound]

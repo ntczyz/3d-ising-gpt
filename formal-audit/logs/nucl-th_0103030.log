@@ -1,0 +1,7 @@
+=== Lean 4.8.0 Audit Log: nucl-th_0103030 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2372
+
+'Rigorous_nucl_th_0103030.geomSigma_2d_3d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_nucl_th_0103030.fisher_droplet_exponent_identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_nucl_th_0103030.arrhenius_scaling_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]

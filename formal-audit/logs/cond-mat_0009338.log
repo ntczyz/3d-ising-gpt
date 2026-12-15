@@ -1,0 +1,7 @@
+=== Lean 4.8.0 Audit Log: cond-mat_0009338 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 3123
+
+'Rigorous_cond_mat_0009338.filg_bond_energy_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_cond_mat_0009338.frustrated_plaquette_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_cond_mat_0009338.fdt_aging_effective_temp_higher' depends on axioms: [propext, Classical.choice, Quot.sound]

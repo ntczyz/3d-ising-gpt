@@ -1,0 +1,7 @@
+=== Lean 4.8.0 Audit Log: 2503.06386 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2276
+
+'TierC_2503_06386.critical_slowing_down_doubling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_2503_06386.diffusive_xi_scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_2503_06386.spin_chirality_decoupling_window' depends on axioms: [propext, Classical.choice, Quot.sound]

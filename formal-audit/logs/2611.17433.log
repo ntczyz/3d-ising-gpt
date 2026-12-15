@@ -1,0 +1,10 @@
+=== Lean 4.8.0 Audit Log: 2611.17433 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2992
+
+formal-audit/lean\2611.17433\Audit.lean:82:5: warning: unused variable `hdb`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'Rigorous_2611_17433.glauberP_stochastic_and_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2611_17433.product_state_glauber_gap_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2611_17433.spectral_gap_variance_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2611_17433.detailed_balance_dirichlet_symm' depends on axioms: [propext, Quot.sound, Classical.choice]

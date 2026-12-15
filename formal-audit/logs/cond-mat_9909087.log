@@ -1,0 +1,9 @@
+=== Lean 4.8.0 Audit Log: cond-mat_9909087 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 3451
+
+'Rigorous_cond_mat_9909087.cubic_potential_n1_collapses_to_ising' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rigorous_cond_mat_9909087.n2_45deg_rotation_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_cond_mat_9909087.varnashev_nc_below_heisenberg' depends on axioms: [propext, Classical.choice, Quot.sound]

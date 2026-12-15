@@ -1,0 +1,12 @@
+=== Lean 4.8.0 Audit Log: 2610.17797 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 8222
+
+'Audit_2610_17797.eq2_and_eq4_implies_4nu3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_2610_17797.eq1_eq2_do_not_imply_eq4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_2610_17797.eq3_exact_discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_2610_17797.eq3_strictly_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_2610_17797.eq6_step2_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_2610_17797.eq15_hyperscaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_2610_17797.cube_root_2_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_2610_17797.eq15_eta_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

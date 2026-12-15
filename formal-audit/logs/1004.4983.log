@@ -1,0 +1,8 @@
+=== Lean 4.8.0 Audit Log: 1004.4983 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2682
+
+'TierC_1004_4983.specific_heat_ratio_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_1004_4983.susceptibility_ratio_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_1004_4983.stauffer_ferer_wortis_RC_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_1004_4983.hasenbusch_amplitude_ratio_benchmarks' depends on axioms: [propext, Classical.choice, Quot.sound]

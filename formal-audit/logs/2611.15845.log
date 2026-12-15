@@ -1,0 +1,7 @@
+=== Lean 4.8.0 Audit Log: 2611.15845 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 1872
+
+'Rigorous_2611_15845.zero_curl_plaquette_count' depends on axioms: [propext, Quot.sound]
+'Rigorous_2611_15845.zero_curl_symmetries' does not depend on any axioms
+'Rigorous_2611_15845.pottsColor_flip_invariant_and_balanced' depends on axioms: [propext, Quot.sound]

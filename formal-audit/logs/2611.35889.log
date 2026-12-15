@@ -1,0 +1,9 @@
+=== Lean 4.8.0 Audit Log: 2611.35889 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 3381
+
+'Rigorous_2611_35889.rp_cauchy_schwarz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2611_35889.cubic_mirrors_involutive_and_isometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2611_35889.o3_invariant_implies_cubic_mirror_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,9 @@
+=== Lean 4.8.0 Audit Log: 1209.3247 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 8244
+
+formal-audit/lean\1209.3247\Audit.lean:65:9: warning: unused variable `h2`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'Audit_1209_3247.free_energy_pole_is_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_1209_3247.free_energy_eq_implies_reduced_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_1209_3247.pole_does_not_save_wrong_high_T_series' depends on axioms: [propext, Classical.choice, Quot.sound]

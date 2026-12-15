@@ -1,0 +1,12 @@
+=== Lean 4.8.0 Audit Log: 1501.01776 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2257
+
+formal-audit/lean\1501.01776\Audit.lean:52:46: warning: unused variable `hc0`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+formal-audit/lean\1501.01776\Audit.lean:52:60: warning: unused variable `hc1`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'Rigorous_1501_01776.lebowitz_single_site_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_1501_01776.lebowitz_independent_pair_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_1501_01776.lebowitz_ferromagnetic_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_1501_01776.scale_implies_conformal_chain' does not depend on any axioms

@@ -1,0 +1,7 @@
+=== Lean 4.8.0 Audit Log: 2503.21147 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2249
+
+'Rigorous_2503_21147.triangular_prism_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2503_21147.isingFieldH_flip_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2503_21147.symmetric_coexistence_from_duality' depends on axioms: [propext, Classical.choice, Quot.sound]

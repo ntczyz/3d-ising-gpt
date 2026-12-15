@@ -1,0 +1,7 @@
+=== Lean 4.8.0 Audit Log: TierC_Benchmarks (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2387
+
+'TierC_Benchmarks.kos2016_inside_reehorst_certified_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_Benchmarks.fxl2018_inside_qiu_rigorous_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_Benchmarks.kos2016_separates_tierA_etas' depends on axioms: [propext, Classical.choice, Quot.sound]

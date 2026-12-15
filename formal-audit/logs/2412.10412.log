@@ -1,0 +1,10 @@
+=== Lean 4.8.0 Audit Log: 2412.10412 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 7258
+
+'Audit_2412_10412.wegner_sinh_iff_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_2412_10412.wegnerDual_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_2412_10412.wegnerDual_strictAnti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_2412_10412.rigorous_z2_lgt_critical_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_2412_10412.wegnerDual_phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_2412_10412.falsify_z2_lgt_critical_point' depends on axioms: [propext, Classical.choice, Quot.sound]

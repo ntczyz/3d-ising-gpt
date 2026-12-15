@@ -1,0 +1,8 @@
+=== Lean 4.8.0 Audit Log: 1110.5527 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2591
+
+'TierC_1110_5527.conformal_group_dimension_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_1110_5527.conformal_group_dim_d3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_1110_5527.zhang_cft_dimensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_1110_5527.zhang_march_3d_cft_falsified_by_reehorst' depends on axioms: [propext, Classical.choice, Quot.sound]

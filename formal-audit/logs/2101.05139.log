@@ -1,0 +1,11 @@
+=== Lean 4.8.0 Audit Log: 2101.05139 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 4889
+
+formal-audit/lean\2101.05139\Audit.lean:95:9: warning: unused variable `hdiff`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+formal-audit/lean\2101.05139\Audit.lean:100:9: warning: unused variable `hdiff`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'Rigorous_2101_05139.sos_edge_submodular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2101_05139.discrete_gaussian_edge_submodular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2101_05139.abs_value_sos_and_dg_submodular' depends on axioms: [propext, Classical.choice, Quot.sound]

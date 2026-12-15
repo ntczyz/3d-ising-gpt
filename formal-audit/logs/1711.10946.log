@@ -1,0 +1,7 @@
+=== Lean 4.8.0 Audit Log: 1711.10946 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2261
+
+'TierC_1711_10946.ope_ratio_normalization_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_1711_10946.equilateral_triangle_distance_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_1711_10946.hasenbusch_ope_bootstrap_consistency' depends on axioms: [propext, Classical.choice, Quot.sound]

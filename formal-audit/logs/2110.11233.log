@@ -1,0 +1,8 @@
+=== Lean 4.8.0 Audit Log: 2110.11233 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 9665
+
+'Audit_2110_11233.sinh_product_iff_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_2110_11233.eq32_falsified_by_qiu_upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_2110_11233.eq32_root_gt_1839' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit_2110_11233.lattice_rotation_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]

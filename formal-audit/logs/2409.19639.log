@@ -1,0 +1,7 @@
+=== Lean 4.8.0 Audit Log: 2409.19639 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 3485
+
+'Rigorous_2409_19639.su2Mat_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2409_19639.su2Mat_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2409_19639.kac_ward_null_vec_implies_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

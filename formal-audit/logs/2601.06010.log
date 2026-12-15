@@ -1,0 +1,10 @@
+=== Lean 4.8.0 Audit Log: 2601.06010 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2803
+
+formal-audit/lean\2601.06010\Audit.lean:69:9: warning: unused variable `h2`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'Rigorous_2601_06010.plaquette_local_gauge_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2601_06010.one_form_membrane_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2601_06010.topological_ground_state_degeneracy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2601_06010.conductance_mixing_time_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

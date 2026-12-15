@@ -1,0 +1,8 @@
+=== Lean 4.8.0 Audit Log: 2310.06817 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 4730
+
+'Rigorous_2310_06817.topLineProfile_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2310_06817.topLineProfile_pos_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2310_06817.area_tilt_strict_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigorous_2310_06817.extremal_param_has_negative_branch' depends on axioms: [propext, Classical.choice, Quot.sound]

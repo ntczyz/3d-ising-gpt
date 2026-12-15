@@ -1,0 +1,7 @@
+=== Lean 4.8.0 Audit Log: 1601.06851 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 3425
+
+'TierC_1601_06851.s3_antipode_free_involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_1601_06851.rp3_crosscap_cross_ratio_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_1601_06851.z2_odd_one_point_vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]

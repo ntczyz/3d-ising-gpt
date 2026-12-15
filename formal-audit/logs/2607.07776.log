@@ -1,0 +1,7 @@
+=== Lean 4.8.0 Audit Log: 2607.07776 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 3140
+
+'TierC_2607_07776.conformalMap_in_unit_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_2607_07776.homographic_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TierC_2607_07776.eight_loop_eta_benchmark_audit' depends on axioms: [propext, Classical.choice, Quot.sound]

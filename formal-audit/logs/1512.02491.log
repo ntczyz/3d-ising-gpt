@@ -1,0 +1,8 @@
+=== Lean 4.8.0 Audit Log: 1512.02491 (Audit.lean) ===
+ExitCode: 0
+ElapsedMs: 2764
+
+'TierC_1512_02491.block_centered_sum_zero' depends on axioms: [propext, Quot.sound, Classical.choice]
+'TierC_1512_02491.block_variance_pythagoras' depends on axioms: [propext, Quot.sound, Classical.choice]
+'TierC_1512_02491.cluster_estimator_unbiased' depends on axioms: [propext, Quot.sound, Classical.choice]
+'TierC_1512_02491.rao_blackwell_variance_reduction' depends on axioms: [propext, Quot.sound, Classical.choice]
