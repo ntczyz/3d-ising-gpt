@@ -1,0 +1,636 @@
+{
+  "audit_after_plan": false,
+  "coverage": {
+    "archive_unique": 4084,
+    "current_files": 3513,
+    "current_unique": 3366,
+    "entries": 836666,
+    "historical_only": 731,
+    "new_zips": 4,
+    "total_unique": 4097,
+    "zips": 782
+  },
+  "hits": [
+    {
+      "lines": {
+        "wg": 52,
+        "三次": 52,
+        "代数独立": 54,
+        "归一化": 33,
+        "模8": 24,
+        "模八": 24,
+        "能量": 2,
+        "轴向": 19
+      },
+      "matched": [
+        "归一化&模八",
+        "轴向&模8",
+        "wg&三次",
+        "能量&代数独立"
+      ],
+      "source": "research/topics.tsv"
+    },
+    {
+      "lines": {
+        "wg": 7,
+        "三次": 17,
+        "代数独立": 19,
+        "归一化": 7,
+        "有限扩张": 9,
+        "能量": 1
+      },
+      "matched": [
+        "归一化&有限扩张",
+        "wg&三次",
+        "能量&代数独立"
+      ],
+      "source": "proof207/Joint.md"
+    },
+    {
+      "lines": {
+        "ld": 13,
+        "二进": 13,
+        "导数": 7,
+        "饱和": 13,
+        "高位": 13
+      },
+      "matched": [
+        "二进&饱和",
+        "饱和&导数",
+        "ld&高位"
+      ],
+      "source": "research/CONTINUE-207.md"
+    },
+    {
+      "lines": {
+        "wg": 52,
+        "三次": 52,
+        "归一化": 33,
+        "模8": 24,
+        "模八": 24,
+        "轴向": 19
+      },
+      "matched": [
+        "归一化&模八",
+        "轴向&模8",
+        "wg&三次"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "wg": 7,
+        "三次": 17,
+        "代数独立": 19,
+        "归一化": 7,
+        "有限扩张": 9,
+        "能量": 1
+      },
+      "matched": [
+        "归一化&有限扩张",
+        "wg&三次",
+        "能量&代数独立"
+      ],
+      "source": "checkpoints/ising3d-20261216T053156Z-649f3e31.zip!proof207/Joint.md"
+    },
+    {
+      "lines": {
+        "ld": 13,
+        "二进": 13,
+        "导数": 7,
+        "饱和": 13,
+        "高位": 13
+      },
+      "matched": [
+        "二进&饱和",
+        "饱和&导数",
+        "ld&高位"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/CONTINUE-207.md"
+    },
+    {
+      "lines": {
+        "模16": 19,
+        "模8": 1,
+        "轴向": 1,
+        "降维": 1
+      },
+      "matched": [
+        "轴向&模8",
+        "降维&模16"
+      ],
+      "source": "Resume105.md"
+    },
+    {
+      "lines": {
+        "模16": 40,
+        "模8": 30,
+        "轴向": 17,
+        "降维": 42
+      },
+      "matched": [
+        "轴向&模8",
+        "降维&模16"
+      ],
+      "source": "Resume98.md"
+    },
+    {
+      "lines": {
+        "归一化": 33,
+        "模8": 24,
+        "模八": 24,
+        "轴向": 19
+      },
+      "matched": [
+        "归一化&模八",
+        "轴向&模8"
+      ],
+      "source": "research/versions/pre203-review/research/topics.tsv"
+    },
+    {
+      "lines": {
+        "归一化": 33,
+        "模8": 24,
+        "模八": 24,
+        "轴向": 19
+      },
+      "matched": [
+        "归一化&模八",
+        "轴向&模8"
+      ],
+      "source": "research/versions/pre204-screen/topics.tsv"
+    },
+    {
+      "lines": {
+        "归一化": 33,
+        "模8": 24,
+        "模八": 24,
+        "轴向": 19
+      },
+      "matched": [
+        "归一化&模八",
+        "轴向&模8"
+      ],
+      "source": "checkpoints/ising3d-20261216T022427Z-2b674d0c.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "归一化": 33,
+        "模8": 24,
+        "模八": 24,
+        "轴向": 19
+      },
+      "matched": [
+        "归一化&模八",
+        "轴向&模8"
+      ],
+      "source": "checkpoints/ising3d-20261216T022736Z-5372ace2.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "归一化": 33,
+        "模8": 24,
+        "模八": 24,
+        "轴向": 19
+      },
+      "matched": [
+        "归一化&模八",
+        "轴向&模8"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "归一化": 33,
+        "模8": 24,
+        "模八": 24,
+        "轴向": 19
+      },
+      "matched": [
+        "归一化&模八",
+        "轴向&模8"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "归一化": 33,
+        "模8": 24,
+        "模八": 24,
+        "轴向": 19
+      },
+      "matched": [
+        "归一化&模八",
+        "轴向&模8"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "h/4": 9,
+        "高温": 3
+      },
+      "matched": [
+        "h/4&高温"
+      ],
+      "source": "BinaryBand148.md"
+    },
+    {
+      "lines": {
+        "导数": 9,
+        "饱和": 26
+      },
+      "matched": [
+        "饱和&导数"
+      ],
+      "source": "FullTrain144.md"
+    },
+    {
+      "lines": {
+        "wg": 33,
+        "三次": 39
+      },
+      "matched": [
+        "wg&三次"
+      ],
+      "source": "Geom188.md"
+    },
+    {
+      "lines": {
+        "ld": 7,
+        "高位": 3
+      },
+      "matched": [
+        "ld&高位"
+      ],
+      "source": "Gray164.md"
+    },
+    {
+      "lines": {
+        "wg": 29,
+        "三次": 29
+      },
+      "matched": [
+        "wg&三次"
+      ],
+      "source": "Jet37.md"
+    },
+    {
+      "lines": {
+        "h/4": 21,
+        "高温": 243
+      },
+      "matched": [
+        "h/4&高温"
+      ],
+      "source": "LowerDimensional.lean"
+    },
+    {
+      "lines": {
+        "wg": 16,
+        "三次": 1
+      },
+      "matched": [
+        "wg&三次"
+      ],
+      "source": "ModeJet100.md"
+    },
+    {
+      "lines": {
+        "h/4": 11,
+        "高温": 5
+      },
+      "matched": [
+        "h/4&高温"
+      ],
+      "source": "MovingPole148.md"
+    },
+    {
+      "lines": {
+        "wg": 28,
+        "三次": 17
+      },
+      "matched": [
+        "wg&三次"
+      ],
+      "source": "NextShell190.md"
+    },
+    {
+      "lines": {
+        "二进": 14,
+        "饱和": 29
+      },
+      "matched": [
+        "二进&饱和"
+      ],
+      "source": "Ports35.md"
+    },
+    {
+      "lines": {
+        "导数": 22,
+        "饱和": 22
+      },
+      "matched": [
+        "饱和&导数"
+      ],
+      "source": "Resume138.md"
+    },
+    {
+      "lines": {
+        "ld": 7,
+        "高位": 22
+      },
+      "matched": [
+        "ld&高位"
+      ],
+      "source": "Resume161.md"
+    },
+    {
+      "lines": {
+        "mod2": 83,
+        "saturation": 71
+      },
+      "matched": [
+        "mod2&saturation"
+      ],
+      "source": "Saturated135.md"
+    },
+    {
+      "lines": {
+        "二进": 31,
+        "饱和": 15
+      },
+      "matched": [
+        "二进&饱和"
+      ],
+      "source": "Split136.md"
+    },
+    {
+      "lines": {
+        "ld": 3,
+        "高位": 5
+      },
+      "matched": [
+        "ld&高位"
+      ],
+      "source": "TestFold161.md"
+    },
+    {
+      "lines": {
+        "代数独立": 155,
+        "能量": 157
+      },
+      "matched": [
+        "能量&代数独立"
+      ],
+      "source": "checkpoints/github-failures-4ddaa4e/README.md"
+    },
+    {
+      "lines": {
+        "代数独立": 153,
+        "能量": 155
+      },
+      "matched": [
+        "能量&代数独立"
+      ],
+      "source": "checkpoints/github-readme-d9d92e7/README.md"
+    },
+    {
+      "lines": {
+        "代数独立": 155,
+        "能量": 157
+      },
+      "matched": [
+        "能量&代数独立"
+      ],
+      "source": "checkpoints/github-token-use-bc0a934/README.md"
+    },
+    {
+      "lines": {
+        "代数独立": 9,
+        "能量": 21
+      },
+      "matched": [
+        "能量&代数独立"
+      ],
+      "source": "docs/2026-12-10.md"
+    },
+    {
+      "lines": {
+        "wg": 28,
+        "三次": 41
+      },
+      "matched": [
+        "wg&三次"
+      ],
+      "source": "proof197/Log.md"
+    },
+    {
+      "lines": {
+        "导数": 1,
+        "饱和": 136
+      },
+      "matched": [
+        "饱和&导数"
+      ],
+      "source": "proof204/Rim.md"
+    },
+    {
+      "lines": {
+        "wg": 10,
+        "三次": 1
+      },
+      "matched": [
+        "wg&三次"
+      ],
+      "source": "proof206/Cubic.md"
+    },
+    {
+      "lines": {
+        "模16": 26,
+        "降维": 25
+      },
+      "matched": [
+        "降维&模16"
+      ],
+      "source": "research/ROUTES.md"
+    },
+    {
+      "lines": {
+        "wg": 19,
+        "三次": 19
+      },
+      "matched": [
+        "wg&三次"
+      ],
+      "source": "research/plans/207-joint.plan.json"
+    },
+    {
+      "lines": {
+        "归一化": 46,
+        "模八": 105
+      },
+      "matched": [
+        "归一化&模八"
+      ],
+      "source": "research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "归一化": 46,
+        "模八": 105
+      },
+      "matched": [
+        "归一化&模八"
+      ],
+      "source": "research/versions/pre203-review/research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "归一化": 46,
+        "模八": 105
+      },
+      "matched": [
+        "归一化&模八"
+      ],
+      "source": "research/versions/pre204-screen/rounds.tsv"
+    },
+    {
+      "lines": {
+        "h/4": 9,
+        "高温": 3
+      },
+      "matched": [
+        "h/4&高温"
+      ],
+      "source": "checkpoints/ising3d-20261212T092020Z-8b2411d8.zip!BinaryBand148.md"
+    },
+    {
+      "lines": {
+        "ld": 7,
+        "高位": 3
+      },
+      "matched": [
+        "ld&高位"
+      ],
+      "source": "checkpoints/ising3d-20261212T125133Z-cfe74445.zip!Gray164.md"
+    },
+    {
+      "lines": {
+        "wg": 28,
+        "三次": 41
+      },
+      "matched": [
+        "wg&三次"
+      ],
+      "source": "checkpoints/ising3d-20261216T030250Z-b60caa5b.zip!proof197/Log.md"
+    },
+    {
+      "lines": {
+        "归一化": 46,
+        "模八": 105
+      },
+      "matched": [
+        "归一化&模八"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "归一化": 46,
+        "模八": 105
+      },
+      "matched": [
+        "归一化&模八"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "归一化": 46,
+        "模八": 105
+      },
+      "matched": [
+        "归一化&模八"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "wg": 10,
+        "三次": 1
+      },
+      "matched": [
+        "wg&三次"
+      ],
+      "source": "checkpoints/ising3d-20261216T050943Z-7732b67d.zip!proof206/Cubic.md"
+    },
+    {
+      "lines": {
+        "归一化": 46,
+        "模八": 105
+      },
+      "matched": [
+        "归一化&模八"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "归一化": 7,
+        "有限扩张": 9
+      },
+      "matched": [
+        "归一化&有限扩张"
+      ],
+      "source": "checkpoints/ising3d-20261216T052413Z-9dd03447.zip!proof207/Joint.md"
+    },
+    {
+      "lines": {
+        "二进": 22,
+        "饱和": 16
+      },
+      "matched": [
+        "二进&饱和"
+      ],
+      "source": "checkpoints/round136-proof-sources-20261203T132303Z.zip!Split136.md"
+    },
+    {
+      "lines": {
+        "归一化": 54,
+        "模八": 113
+      },
+      "matched": [
+        "归一化&模八"
+      ],
+      "source": "checkpoints/round194-audited.zip!ising3d/research/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "二进": 25,
+        "饱和": 13
+      },
+      "matched": [
+        "二进&饱和"
+      ],
+      "source": "checkpoints/split136-with-c266-20261203T132649Z.zip!Split136.md"
+    }
+  ],
+  "id": "208-saturation",
+  "overlap": [],
+  "plan_state": "057b1901f5af798a3b3208ae659956ee63b56fb090e05f4ec567c91fd75e7ad2",
+  "spec": {
+    "formula": "S=Frac(red₂(Q[z,a_j(G)]∩Z_(2)[[z]])), R=F₂(z,ā_j), H=G′/G, H/4 mod2, y=z/(1+z), L₂; trdeg H,H′,H″<3 ⇒ [S:R]<∞?",
+    "inputs": "206线性代价三次网格，207整提升，194微分分母限，105轴距模八降维，二维最近邻精确能量",
+    "obstacle": "原模二导数空间三次封顶，首个饱和余数可能仍在原塔，不得把G当作饱和元素",
+    "question": "等耦合三维高温能量H的归一化导数代数先取二进整饱和再模二，若H满足二阶代数微分方程，饱和像相对旧导数塔是否只能有限扩张，真实格点第一高位是否已越出旧塔",
+    "target": "得到能量二阶方程的有限指数必要条件，检验能否排除压强三阶方程",
+    "terms": "二进&饱和|归一化&有限扩张|mod2&saturation|saturat&hasse|饱和&导数|Artin&能量|Artin&H/4|H/4&高温|L_d&高位|Hasse&finite index|归一化&模八|轴向&模8|降维&模16|Onsager&模二|Strauss&模四|finite extension&derivative&residue|对数导数&高位|W_G&三次|能量&代数独立|H,H′,H″",
+    "via": "用任意有限族二进整提升的固定权开销与206网格相乘压迫同一特征零导数预算，另将三维 H/4 的特征二类化到原Artin Schreier塔检验"
+  },
+  "topics": [
+    "MOD",
+    "CUBICDIM",
+    "JOINT"
+  ]
+}

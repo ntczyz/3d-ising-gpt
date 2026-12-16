@@ -1,0 +1,183 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "Blocks194.lean",
+    "Factorial194.lean",
+    "Grade194.lean",
+    "Green194.lean",
+    "Minors194.lean",
+    "Output194.lean",
+    "Reduce194.lean",
+    "Response194.lean",
+    "Split194.lean",
+    "Tower194.lean",
+    "Transfer194.lean",
+    "Wound194.lean"
+  ],
+  "sources": {
+    "Minors194.lean": {
+      "source": "756e262af7c9e41922de7221561b4882dd80f144214f80375a443888688600e1",
+      "inputs": {},
+      "deps": {},
+      "object": "59da2ee4d8079a6bfe63b1fc9731f4bab2600ea4369633f06d72ee125ee2f0c3",
+      "log": "'Minors194.combo' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Minors194.remove' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Minors194.restore' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Minors194.stable' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Minors194.eventual_full' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Blocks194.lean": {
+      "source": "d91ad87796784908f3fa1c9a81456e99e20532a61f49928809e069d53e24c5e5",
+      "inputs": {},
+      "deps": {
+        "Minors194.lean": "59da2ee4d8079a6bfe63b1fc9731f4bab2600ea4369633f06d72ee125ee2f0c3"
+      },
+      "object": "3f2f0936dc8b0e1db896342379acfa12e493601d97655ce82a52565dc253134d",
+      "log": "'Blocks194.block' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Blocks194.no_relation' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Blocks194.unscale' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Blocks194.exclude' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Factorial194.lean": {
+      "source": "7ccb36aaf5f26e2158a8186a2d3a986e0254b0ce80f1dce51b80270a8a9034d8",
+      "inputs": {},
+      "deps": {},
+      "object": "3f41cad399fc3abed9a46d3f794e1a45014b3251c9a46159419cf3fb3ac907b4",
+      "log": "'Factorial194.shift' depends on axioms: [propext]\n'Factorial194.two' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Factorial194.tail' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Factorial194.central' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Transfer194.lean": {
+      "source": "19d6439ddd67d20eb05bb3cecb66f7530a308acb94e478f2273d060029d90441",
+      "inputs": {},
+      "deps": {},
+      "object": "d42ed71b1e9966b95c7672552e17772b43ed06cdf24f1b96b5e7d71fdbd104e3",
+      "log": "'Transfer194.compress' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Transfer194.terminal' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Transfer194.power' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Transfer194.recurrent' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Transfer194.uniform' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Grade194.lean": {
+      "source": "e7c396db91b3624e86b2d6e1356dc5e3b6e3bdb9efef021b82e8d55abe2cbef6",
+      "inputs": {},
+      "deps": {
+        "Transfer194.lean": "d42ed71b1e9966b95c7672552e17772b43ed06cdf24f1b96b5e7d71fdbd104e3"
+      },
+      "object": "81d189865dab6a16559af5aac1596b4e374ee69cd0025210c6ce10a6e4d95955",
+      "log": "'Grade194.rows_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Grade194.left_rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Grade194.newest' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Grade194.keep' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Grade194.gen' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Grade194.powers' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Green194.lean": {
+      "source": "7ac05f6e8962a88439a39902c9c90308fb2847a9f81f875e82b1ecceb937a288",
+      "inputs": {},
+      "deps": {},
+      "object": "d3c249ea5b505b9e86de7f26a0c4e8624af7317b979c710722cd19f7d4a68493",
+      "log": "Try this: ring_nf\n'Green194.square' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Green194.product' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Green194.low' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Green194.kernel' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Reduce194.lean": {
+      "source": "85816f8f5a0bd4b735a5c1d2eae4575d8ee82fd40100a4b7fe608651194dc83e",
+      "inputs": {},
+      "deps": {
+        "Grade194.lean": "81d189865dab6a16559af5aac1596b4e374ee69cd0025210c6ce10a6e4d95955"
+      },
+      "object": "0dff84e369cec2194932e3830a007d6963cdbdd4db6c0c4c0fb499b0e8eca2c0",
+      "log": "'Reduce194.reduce_power' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Reduce194.reduce_all' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Reduce194.rational' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Tower194.lean": {
+      "source": "5b73cfd1ba5be7d0607377dabc76ea2792db811b924f26f8f1aa42672301359b",
+      "inputs": {},
+      "deps": {
+        "Reduce194.lean": "0dff84e369cec2194932e3830a007d6963cdbdd4db6c0c4c0fb499b0e8eca2c0"
+      },
+      "object": "9ea39ecdb76cdf98c9c93a5cf2f829f91cf0d88b101b95690bc9ce390518e196",
+      "log": "'Tower194.via' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tower194.extend' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tower194.free_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tower194.growth' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Output194.lean": {
+      "source": "e1a1d7144d42e0eedc3d12e8c57cd05227f912177a5b457b71067a10fbb6954e",
+      "inputs": {},
+      "deps": {
+        "Tower194.lean": "9ea39ecdb76cdf98c9c93a5cf2f829f91cf0d88b101b95690bc9ce390518e196"
+      },
+      "object": "5ee6d1e72feb982f2b10f4a86c8dfd6f077dda0dda5f4d39a89161183f7da067",
+      "log": "'Output194.rank_cap' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Output194.close' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Output194.count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Output194.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Response194.lean": {
+      "source": "6bc189babcb25b75cc9cd7a9eb2d8ecd8542f1cf77ddcb371005bf6ff6d6fd76",
+      "inputs": {},
+      "deps": {
+        "Green194.lean": "d3c249ea5b505b9e86de7f26a0c4e8624af7317b979c710722cd19f7d4a68493"
+      },
+      "object": "e729f08697bd2ff4f5042c327cea20cb6b2564bc3884c69230f74d2683db7cf7",
+      "log": "'Response194.law' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Response194.planes' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Response194.digits' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Frobenius193.lean": {
+      "source": "358ed28ef5869fa93306291e05de4b0a80255d2703e0963fe7b5b49a6751d52b",
+      "inputs": {},
+      "deps": {},
+      "object": "4ab4374f9f5091cd2d4a6593ca841792d7ea77fe3e2616792d412557c7f61c57",
+      "log": "'Frobenius193.vanish' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Frobenius193.diagonal' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Frobenius193.square' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Frobenius193.dyadic' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Frobenius193.steps' depends on axioms: [propext, Quot.sound]\n'Frobenius193.pair_zero' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Split194.lean": {
+      "source": "192c4697b9babcb116c55d061c5b34d2aa6795316fe07891fcff2eb9365e6e29",
+      "inputs": {},
+      "deps": {
+        "Frobenius193.lean": "4ab4374f9f5091cd2d4a6593ca841792d7ea77fe3e2616792d412557c7f61c57"
+      },
+      "object": "89569e5faa7ece6769766c9e2c320495bb942cb072825e8bfdac30a48c49b770",
+      "log": "'Split194.two' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Split194.twice' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Split194.descent' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Split194.exponent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Split194.bounded' depends on axioms: [Classical.choice, propext, Quot.sound]\n'Split194.time' depends on axioms: [Classical.choice, propext, Quot.sound]\n'Split194.coarse' depends on axioms: [Classical.choice, propext, Quot.sound]\n"
+    },
+    "Tannery105.lean": {
+      "source": "61e0833992d3efc2983d6dd6983ccb5c376d2d8127f3d71152744913e370f407",
+      "inputs": {},
+      "deps": {},
+      "object": "361551ab33915d0e7fb4df3e42ec78dceb957bce827e225ad04fbdc2a7578e27",
+      "log": ""
+    },
+    "Cauchy105.lean": {
+      "source": "edcf0bfb90dd4d73fd13b5912b39c6ecb8a5db191c35b3986c97508185445921",
+      "inputs": {},
+      "deps": {},
+      "object": "3a68a2dfd3ee9fd2dca2d3fbc28255d136c30719447facb357b108d73a998864",
+      "log": ""
+    },
+    "Return100.lean": {
+      "source": "c1b8fff379b9b87aaec4d77c8101a5c18d6a8d2bd5a50d94fbdc6aed28967088",
+      "inputs": {},
+      "deps": {},
+      "object": "38bccc0516db537d672d57fb7ac7bd775d632c16cffc8f214795b3e87eb24a72",
+      "log": ""
+    },
+    "CutBessel104.lean": {
+      "source": "2535962bf555395317f2d396b58014081ffcc9d8555f337cc59ff4c12523f94b",
+      "inputs": {},
+      "deps": {},
+      "object": "2ccbbe6dae8a239667213fdfe7ec0a2b1c467170502639cbd291b093a5401719",
+      "log": ""
+    },
+    "BesselSample104.lean": {
+      "source": "bd6eae954a99105bf4e9db1f92eca5166fe2b12a8a6428ac6c48b813f46eaedd",
+      "inputs": {},
+      "deps": {},
+      "object": "8e35c591894083bf4adebf5c8ff553cea97859eb44bcf1eabc8d8a77c5947c1e",
+      "log": ""
+    },
+    "RealGram104.lean": {
+      "source": "797a8b71e842ba822d583d470566b522f456848608333bcc5ed364b727973efc",
+      "inputs": {},
+      "deps": {
+        "CutBessel104.lean": "2ccbbe6dae8a239667213fdfe7ec0a2b1c467170502639cbd291b093a5401719",
+        "BesselSample104.lean": "8e35c591894083bf4adebf5c8ff553cea97859eb44bcf1eabc8d8a77c5947c1e"
+      },
+      "object": "3c0ca7b66a89979f506949291f5153e428fdaa1a7d0ed36a5de05594564650ea",
+      "log": ""
+    },
+    "CoreLimit105.lean": {
+      "source": "b97fcf1c2a82eb73c1799d0b7ddb86f7b52063610d4acf7a0c6bfcfc8d0cce3c",
+      "inputs": {},
+      "deps": {
+        "Tannery105.lean": "361551ab33915d0e7fb4df3e42ec78dceb957bce827e225ad04fbdc2a7578e27",
+        "Cauchy105.lean": "3a68a2dfd3ee9fd2dca2d3fbc28255d136c30719447facb357b108d73a998864",
+        "Return100.lean": "38bccc0516db537d672d57fb7ac7bd775d632c16cffc8f214795b3e87eb24a72",
+        "RealGram104.lean": "3c0ca7b66a89979f506949291f5153e428fdaa1a7d0ed36a5de05594564650ea"
+      },
+      "object": "7e217031cb26873328c4834dba95b502fa0383d40214a9980017d40c69d488ed",
+      "log": ""
+    },
+    "Wound194.lean": {
+      "source": "694040f5cc4b0f13e05201743f47cd9498f752545a63d0119173203184732947",
+      "inputs": {},
+      "deps": {
+        "CoreLimit105.lean": "7e217031cb26873328c4834dba95b502fa0383d40214a9980017d40c69d488ed"
+      },
+      "object": "fc1967a09e1ea66085f66e72526066b9635a0d64b973a250679ee34039de582c",
+      "log": "'Wound194.count' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Wound194.even' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Wound194.odd' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Wound194.loss' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Wound194.doubled_cut' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Return100.bessel_square' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Wound194.limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  }
+}

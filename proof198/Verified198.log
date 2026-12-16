@@ -1,0 +1,106 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+FourFunctions102.lean exit=0
+
+WordMass102.lean exit=0
+
+Bands34.lean exit=0
+
+Collective38.lean exit=0
+
+Collective39.lean exit=0
+
+Hidden42.lean exit=0
+
+Pole42.lean exit=0
+
+Kink44.lean exit=0
+
+Line44.lean exit=0
+
+Local46.lean exit=0
+
+Excess47.lean exit=0
+
+Reciprocal48.lean exit=0
+
+Poles49.lean exit=0
+
+Trees50.lean exit=0
+
+Bulk51.lean exit=0
+
+Channel52.lean exit=0
+
+Quintic53.lean exit=0
+
+Spatial55.lean exit=0
+
+Columns56.lean exit=0
+
+Sparse57.lean exit=0
+
+Incident102.lean exit=0
+
+GraphSources105.lean exit=0
+
+Double105.lean exit=0
+
+Ferro198.lean exit=0
+'Ferro198.zpos' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.mstep' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.interval' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.mask' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+GKS198.lean exit=0
+'Ferro198.identity' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.duplicate_sum' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.gks' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Cut198.lean exit=0
+'Ferro198.remove' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.delete' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.exact_cut' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.cut' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Tails192.lean exit=0
+'Tails192.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tails192.partial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tails192.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tails192.coarse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tails192.dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Bracket192.lean exit=0
+'Bracket192.secant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bracket192.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bracket192.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bracket192.sum_err' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bracket192.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bracket192.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bracket192.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Enclose198.lean exit=0
+'Enclose198.atLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Enclose198.enclose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Enclose198.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Path198.lean exit=0
+'Ferro198.path' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ferro198.price_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ferro198.price_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Gain198.lean exit=0
+'Ferro198.ferro_grows' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.can_grows' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.gain' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.grows' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.compare' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.uniform' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Thermal198.lean exit=0
+'Ferro198.factor' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.can_all' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.phys' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.measured' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.real_compare' depends on axioms: [propext, Quot.sound, Classical.choice]

@@ -1,0 +1,100 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Orbit208.lean exit=0
+'Saturate208.double_power' depends on axioms: [propext, Quot.sound]
+'Saturate208.binary_sum' depends on axioms: [propext, Quot.sound]
+'Saturate208.primary_energy' depends on axioms: [propext, Quot.sound]
+
+First208.lean exit=0
+'Saturate208.axial_bit' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Saturate208.orbit_rel' depends on axioms: [propext]
+'Saturate208.orbit_as' depends on axioms: [propext]
+'Saturate208.residue_AS' depends on axioms: [propext]
+'Saturate208.primary_tower' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Digits209.lean exit=0
+'Return209.exact_carry' depends on axioms: [propext, Quot.sound]
+'Return209.pair_as' depends on axioms: [propext]
+'Return209.pair_closed' depends on axioms: [propext]
+'Return209.read_digit' depends on axioms: [propext, Quot.sound]
+
+Trace209.lean exit=0
+'Return209.trace_pow' depends on axioms: [propext, Quot.sound]
+'Return209.trace_sum' depends on axioms: [propext, Quot.sound]
+'Return209.ladder' depends on axioms: [propext, Quot.sound]
+'Return209.ladder_sum' depends on axioms: [propext, Quot.sound]
+
+Assemble209.lean exit=0
+'Return209.convert_energy' depends on axioms: [propext, Quot.sound]
+'Return209.divide_trace' depends on axioms: [propext, Quot.sound]
+'Return209.rational_shift' depends on axioms: [propext, Quot.sound]
+'Return209.D_cube' depends on axioms: [propext, Quot.sound]
+'Return209.D_pairs' depends on axioms: [propext, Quot.sound]
+'Return209.assemble' depends on axioms: [propext, Quot.sound]
+
+TraceThree136.lean exit=0
+'TraceThree136.trace_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceThree136.zero_exponents' depends on axioms: [Classical.choice, propext, Quot.sound]
+'TraceThree136.weyl_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceThree136.moment_formula' depends on axioms: [propext, Quot.sound, Classical.choice]
+'TraceThree136.moment_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceThree136.moment_zero' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+TraceDigits136.lean exit=0
+'TraceDigits136.valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceDigits136.mod_eight' depends on axioms: [propext, Quot.sound, Classical.choice]
+'TraceDigits136.support_powerTerm' depends on axioms: [propext, Quot.sound, Classical.choice]
+'TraceDigits136.mod_four' depends on axioms: [propext, Quot.sound, Classical.choice]
+'TraceDigits136.not_eventually_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceDigits136.series_over_rationals' depends on axioms: [propext, Quot.sound, Classical.choice]
+'TraceDigits136.reduced_four' depends on axioms: [propext, Quot.sound, Classical.choice]
+'TraceDigits136.reduced_eight' depends on axioms: [propext, Quot.sound, Classical.choice]
+'TraceDigits136.no_regular_quotient' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Center208.lean exit=0
+'Saturate208.Center.two_bits' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Saturate208.Center.first_bit' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Saturate208.Center.other' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Binom209.lean exit=0
+'Return209.off_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Return209.dyadic_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Feedback209.lean exit=0
+'Return209.bare' depends on axioms: [propext, Quot.sound]
+'Return209.mixed' depends on axioms: [propext, Quot.sound]
+'Return209.root' depends on axioms: [propext, Quot.sound]
+'Return209.feedback' depends on axioms: [propext, Quot.sound]
+
+Half209.lean exit=0
+'Return209.boundary' depends on axioms: [propext]
+'Return209.adj' depends on axioms: [propext]
+'Return209.half_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Return209.paired_tail' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Triples209.lean exit=0
+'Return209.cover' depends on axioms: [propext, Quot.sound]
+'Return209.counts' does not depend on any axioms
+'Return209.sum_by_shape' depends on axioms: [propext, Quot.sound]
+'Return209.fold_triples' depends on axioms: [propext]
+'Return209.pair_wick' depends on axioms: [propext, Quot.sound]
+'Return209.crossed' depends on axioms: [propext, Quot.sound]
+
+Green209.lean exit=0
+'Return209.linear_num' depends on axioms: [propext, Quot.sound]
+'Return209.cubic_num' depends on axioms: [propext, Quot.sound]
+'Return209.isotropic_return' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Return209.divide_center' depends on axioms: [propext, Quot.sound]
+'Return209.branch_cost' depends on axioms: [propext]
+'Return209.nearest16' depends on axioms: [propext, Quot.sound]
+'Return209.reciprocal32' depends on axioms: [propext, Quot.sound]
+
+TowerMatch209.lean exit=0
+'Return209.second_as' depends on axioms: [propext, Quot.sound]
+'Return209.quartic' depends on axioms: [propext, Quot.sound]
+'Return209.theta_match' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Return209.no_drop' depends on axioms: [propext, Quot.sound]
+
+Readout209.lean exit=0
+'Return209.from_energy' depends on axioms: [propext, Quot.sound]
+'Return209.recover' depends on axioms: [propext]

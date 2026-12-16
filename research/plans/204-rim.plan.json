@@ -1,0 +1,17 @@
+{
+  "delta": "Li 等 B.3 的最高项可满足 PDE。将 Luo–Tian 二维式(33)接到三维系数，把第一条混合梯度行化成亏损生成函数的线性方程，验证其不可能性。复用148与186形式抽取。",
+  "id": "204-rim",
+  "kind": "extend",
+  "prior": {
+    "MovingPole148.lean": "f8fe254132118038d5cff2738a626991749d122d06de18180b4b3afdbfffa1d7",
+    "Shell186Minimal.lean": "4edece31ffee8aa888dd2115bffdd0ddae33bba022f3bdd2bc5a75eba625555c",
+    "Shell186Valued.lean": "ea890e742fbf3b5dc2f055b1da9476b4c7b5d0460026d69b7e0ebd77d459114d",
+    "Temperature186.md": "639025a7d49d959822a8790f72f007b82f62be2e20041085f8a5868d77816cb6",
+    "docs/2026-12-10.md": "6a781c39f5d4be8c13651113f5c41f78deff5911f82bcf4e80083a48186e7026",
+    "research/METHODS-203.md": "69bbcba6e9fdbf4978aaf9d8e11a4d973b2727ed5deac20a4b2aa9aba1f85052"
+  },
+  "question": "零场低温各向异性压强的所有混合导数能否由整段极端面积亏损判为代数独立",
+  "scope": "简单立方零场，横向两键相同，Q=e^(-4K_parallel) 与 V=e^(-4K_perp) 独立。只研究真实低温压强及接近 V=Q 的有效范围。",
+  "stop": "若梯度只看到首项、抽取移位越过稳定带、或所需线性方程可成立则停止。不把双变量结论套到对角线。",
+  "topics": []
+}

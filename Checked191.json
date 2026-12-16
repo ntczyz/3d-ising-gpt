@@ -1,0 +1,447 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "All191.lean",
+    "Block191.lean",
+    "Bond191.lean",
+    "Charge191.lean",
+    "Cut191.lean",
+    "Green191.lean",
+    "Grow191.lean",
+    "Pile191.lean",
+    "Range191.lean",
+    "Root191.lean",
+    "Stride191.lean",
+    "Strip191.lean",
+    "Suffix191.lean",
+    "Tail191.lean",
+    "Tilt191.lean",
+    "Width191.lean"
+  ],
+  "sources": {
+    "Return189.lean": {
+      "source": "5e65d906eff2889810750817c211c262f5f38e3046d7ba1c216bc967f50c79e9",
+      "inputs": {},
+      "deps": {},
+      "object": "4ad17e82a4cd135125eb6d085bf284d83198efd21ccb019fa6657400f81505b0",
+      "log": "'Return189.ret_ok' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Return189.finite_bound' depends on axioms: [propext]\n'Return189.gap_pos' depends on axioms: [propext]\n"
+    },
+    "Tilt191.lean": {
+      "source": "375788de12c1ffcd74a1bc0801448483e1c40c1761af475ed78374f837a85fd2",
+      "inputs": {},
+      "deps": {
+        "Return189.lean": "4ad17e82a4cd135125eb6d085bf284d83198efd21ccb019fa6657400f81505b0"
+      },
+      "object": "ce6f7634fdd58bcde316f357f61031b628c4ae334e8d8febad4d7764e54d9b5b",
+      "log": "'Tilt191.B_ok' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Tilt191.C_ok' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Tilt191.dif' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tilt191.gaps' depends on axioms: [propext]\n'Tilt191.n_lower' depends on axioms: [propext]\n'Tilt191.n_upper' depends on axioms: [propext]\n'Tilt191.f_upper' depends on axioms: [propext]\n"
+    },
+    "Green191.lean": {
+      "source": "2b6e76755d7aa842eba3598ea0e55c58cb466ec72b7a7056406f1eb5508b2ea0",
+      "inputs": {},
+      "deps": {
+        "Tilt191.lean": "ce6f7634fdd58bcde316f357f61031b628c4ae334e8d8febad4d7764e54d9b5b"
+      },
+      "object": "0a0efa845e1c7358772f1f8fddb79b2dd2aca12fa32567a9c817b1b199e24f68",
+      "log": "'Green191.link' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Green191.part_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Green191.part96' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Green191.cap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Green191.Nlo' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Green191.Nhi' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Green191.Fhi' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Tail191.lean": {
+      "source": "15307c4cb547eb9d626f1e57e1a60ebb3a332a63adbe7ca5ac40a91957dad956",
+      "inputs": {},
+      "deps": {
+        "Green191.lean": "0a0efa845e1c7358772f1f8fddb79b2dd2aca12fa32567a9c817b1b199e24f68"
+      },
+      "object": "a24b41e224583502a2368a6b15c449edd9cfafc955dd89dccfa02de6d61c1a37",
+      "log": "'Tail191.central' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tail191.W_step' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tail191.B_step' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Tail191.C_bound' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Tail191.N_step' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Tail191.F_bound' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Tail191.F_step' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "All191.lean": {
+      "source": "154b98b5e66938e0eead5c9f060ea8095df6e50da7e61f8fd0d5593f3e5ba4c7",
+      "inputs": {},
+      "deps": {
+        "Tail191.lean": "a24b41e224583502a2368a6b15c449edd9cfafc955dd89dccfa02de6d61c1a37"
+      },
+      "object": "38952d87e58e43c1758ba7ad5b1f2606c409c6f48a7ee2c3d0b158eb114b7bb2",
+      "log": "'All191.total' depends on axioms: [propext, Classical.choice, Quot.sound]\n'All191.N_bound' depends on axioms: [Quot.sound, propext, Classical.choice]\n'All191.F_bound_total' depends on axioms: [Quot.sound, propext, Classical.choice]\n"
+    },
+    "FourFunctions102.lean": {
+      "source": "d0cb7df46e81b3cc7fa1e02dbbb5384665dd21bf2e84bb3857e64c9aa8bb1fb6",
+      "inputs": {},
+      "deps": {},
+      "object": "976c47dc9904b2a3b6982706f415f093520f2c390a07d6e57c4fef31d1ddeb75",
+      "log": ""
+    },
+    "WordMass102.lean": {
+      "source": "ad8292b93c2534652fe9d9a4a4f4fb7928b3eb83a132cdf6477ff1b4f572df2c",
+      "inputs": {},
+      "deps": {
+        "FourFunctions102.lean": "976c47dc9904b2a3b6982706f415f093520f2c390a07d6e57c4fef31d1ddeb75"
+      },
+      "object": "6271523d75fd01eeb32ccacd9793dce704ff9e0024f8e6864c7e66b6b356a545",
+      "log": ""
+    },
+    "Bands34.lean": {
+      "source": "78ee44bfedc030d93351344c7f402e240e84bfccdc770d2604b19547ca30e621",
+      "inputs": {},
+      "deps": {},
+      "object": "a466cee1f9c325e36d1082b0f334b7a4fc38176663c36a362ac8eb86f2874509",
+      "log": ""
+    },
+    "Collective38.lean": {
+      "source": "6bb35308fbdde832fd95fc23bda88037a6a185b7446a914a60cc95c64d58d39e",
+      "inputs": {},
+      "deps": {
+        "Bands34.lean": "a466cee1f9c325e36d1082b0f334b7a4fc38176663c36a362ac8eb86f2874509"
+      },
+      "object": "e981cc1a0085574fa8f143fcb82111ecc0e3aaad5d13cacad97f2824fae67c4f",
+      "log": ""
+    },
+    "Collective39.lean": {
+      "source": "ee16bdd06a4f2b9516806690198dc61b6cd9eff95843a2090e7f7c7da558c9d6",
+      "inputs": {},
+      "deps": {
+        "Collective38.lean": "e981cc1a0085574fa8f143fcb82111ecc0e3aaad5d13cacad97f2824fae67c4f"
+      },
+      "object": "066815949ef87961733fcaf245c433f36d09cc6fec7b8527b14b7e4b5bce9a03",
+      "log": ""
+    },
+    "Hidden42.lean": {
+      "source": "7f3738894432ac7a20237e2675d67d56cb0a79366288c55d03b5e5f1b3f942d1",
+      "inputs": {},
+      "deps": {
+        "Collective39.lean": "066815949ef87961733fcaf245c433f36d09cc6fec7b8527b14b7e4b5bce9a03"
+      },
+      "object": "544752741419b6539822340d81e1808bbee937faf551d716925972b1fd510853",
+      "log": ""
+    },
+    "Pole42.lean": {
+      "source": "ce6c6f5d17fd9953247d1e6e1e86af6739ee8bfeb987768590ea0b26d2a2a5e0",
+      "inputs": {},
+      "deps": {
+        "Hidden42.lean": "544752741419b6539822340d81e1808bbee937faf551d716925972b1fd510853"
+      },
+      "object": "9a32040a78307c3c5036259ae2b451d1f98810e225c714c03485856009c34bd1",
+      "log": ""
+    },
+    "Kink44.lean": {
+      "source": "4105be5149928a7200cf0ef53f3e7ef154b8e05d590b28a59254e13ba928a310",
+      "inputs": {},
+      "deps": {
+        "Pole42.lean": "9a32040a78307c3c5036259ae2b451d1f98810e225c714c03485856009c34bd1"
+      },
+      "object": "fa6922aa36aa2a0d376dd03bf63bd53db2c06650ca20bbc769a5d8a1128890ec",
+      "log": ""
+    },
+    "Line44.lean": {
+      "source": "600c251af0b9dbbcf17b8e3469ba36621203dd020b9db37a581e59ba8eb10d90",
+      "inputs": {},
+      "deps": {
+        "Kink44.lean": "fa6922aa36aa2a0d376dd03bf63bd53db2c06650ca20bbc769a5d8a1128890ec"
+      },
+      "object": "ccf3c46c496506934dd75c82909d2b39377e812a0a791281be920cf52b30a120",
+      "log": ""
+    },
+    "Local46.lean": {
+      "source": "e279d8c4755378ae94bb4a0334e736f7e71b2a4a64ed14c8a36ce4746efad5c7",
+      "inputs": {},
+      "deps": {
+        "Line44.lean": "ccf3c46c496506934dd75c82909d2b39377e812a0a791281be920cf52b30a120"
+      },
+      "object": "2aefdab6a7730a61cf6d0cd1a84923ed07a7b3cc3cac1d300205cbe76ae11227",
+      "log": ""
+    },
+    "Excess47.lean": {
+      "source": "0cef58e27a19e86e9a3ff79837d49cca11f8fdf40d1798dc4d8af359863cb60f",
+      "inputs": {},
+      "deps": {
+        "Local46.lean": "2aefdab6a7730a61cf6d0cd1a84923ed07a7b3cc3cac1d300205cbe76ae11227"
+      },
+      "object": "40e30835b3364ef451bf16a8b2a91b363487e8b4d539f08a27bc3b395beb481b",
+      "log": ""
+    },
+    "Reciprocal48.lean": {
+      "source": "441e6a8865d49015e8ce725de970d80fa8977d409a3e957cb3d244180b875e88",
+      "inputs": {},
+      "deps": {
+        "Excess47.lean": "40e30835b3364ef451bf16a8b2a91b363487e8b4d539f08a27bc3b395beb481b"
+      },
+      "object": "b216a631c545a4d3893a2de5089a14681e0085253c8c499468e7428115e41b32",
+      "log": ""
+    },
+    "Poles49.lean": {
+      "source": "debcfa148698c3c2cf5201aeffda47c755abb68ad111e37056842409dff77f12",
+      "inputs": {},
+      "deps": {
+        "Reciprocal48.lean": "b216a631c545a4d3893a2de5089a14681e0085253c8c499468e7428115e41b32"
+      },
+      "object": "2ee0d0ec68d7630c15bf4deaeedd20ca9df256c1ddbfe263a7c63691cdaa15c9",
+      "log": ""
+    },
+    "Trees50.lean": {
+      "source": "96333b021c2402d97506fb829d33d1b2b88c845f7c0d45653fc4c7c0c18d4d73",
+      "inputs": {},
+      "deps": {
+        "Poles49.lean": "2ee0d0ec68d7630c15bf4deaeedd20ca9df256c1ddbfe263a7c63691cdaa15c9"
+      },
+      "object": "298fcd3600114eec02f7734211d62579a0f2c9a7af77e87704326b122e0149bf",
+      "log": ""
+    },
+    "Bulk51.lean": {
+      "source": "9a91786c7ddccc1cd954f53bb0e3f7c5bc9af2d49d590602ee1b8d51dcef66fa",
+      "inputs": {},
+      "deps": {
+        "Trees50.lean": "298fcd3600114eec02f7734211d62579a0f2c9a7af77e87704326b122e0149bf"
+      },
+      "object": "261c3d0ff3c59c12717ef01b76d3e93b2ff05986e12ea7e4fd267cd7eed0adc3",
+      "log": ""
+    },
+    "Channel52.lean": {
+      "source": "b949c8d5dfcb0e0b62f69e0b1846900690c46f256848766cd04b390f8f68b1c4",
+      "inputs": {},
+      "deps": {
+        "Bulk51.lean": "261c3d0ff3c59c12717ef01b76d3e93b2ff05986e12ea7e4fd267cd7eed0adc3"
+      },
+      "object": "1e553613c0344b971cc7ca9e1fffcc5d02b223262e8aa22d276bd56c45739174",
+      "log": ""
+    },
+    "Quintic53.lean": {
+      "source": "3c316d7f9f67014d5d1a025a9e407f9d2d39ef7c182e5e46d927384c64a5df13",
+      "inputs": {},
+      "deps": {
+        "Channel52.lean": "1e553613c0344b971cc7ca9e1fffcc5d02b223262e8aa22d276bd56c45739174"
+      },
+      "object": "dcba338853e09f7149d15beee44ba2b2fdadf31ed100e73892b01f361457342d",
+      "log": ""
+    },
+    "Spatial55.lean": {
+      "source": "638f3c5d11aa202bafe4f9bc432a7586be4bbcd469788e4accf38ff11b7d99b5",
+      "inputs": {},
+      "deps": {
+        "Quintic53.lean": "dcba338853e09f7149d15beee44ba2b2fdadf31ed100e73892b01f361457342d"
+      },
+      "object": "2888dad093b697130cd334321929c5da024c86ee490ea7ac160593dc2999bf61",
+      "log": ""
+    },
+    "Columns56.lean": {
+      "source": "c8fd71610e0970cfb9c5ace4c00f7ee31cf8e5b3ff91cd538242a10f6da30f30",
+      "inputs": {},
+      "deps": {
+        "Spatial55.lean": "2888dad093b697130cd334321929c5da024c86ee490ea7ac160593dc2999bf61"
+      },
+      "object": "7a47455205db98856fcfd0138da31be12dd9186ed16d417b9924f68652dbd842",
+      "log": ""
+    },
+    "Sparse57.lean": {
+      "source": "1b1dac0610b7f41cdf597dcc5ebae95f81ad23fe95c1224f866fd3917ac36795",
+      "inputs": {},
+      "deps": {
+        "Columns56.lean": "7a47455205db98856fcfd0138da31be12dd9186ed16d417b9924f68652dbd842"
+      },
+      "object": "7012e0a4bb7c2b06816096f8fcee44f4d2bd24f2afe7a3b136b51a6cb871f443",
+      "log": ""
+    },
+    "Incident102.lean": {
+      "source": "dd38b1fa8d8d827a351b6d65697c178efd03e6a240d4b4860caa2291e510c2d1",
+      "inputs": {},
+      "deps": {
+        "WordMass102.lean": "6271523d75fd01eeb32ccacd9793dce704ff9e0024f8e6864c7e66b6b356a545",
+        "Sparse57.lean": "7012e0a4bb7c2b06816096f8fcee44f4d2bd24f2afe7a3b136b51a6cb871f443"
+      },
+      "object": "60fe347dddaffeed449200c036a65b7742dbc8732767402c49b66e809e8d6c92",
+      "log": ""
+    },
+    "GraphSources105.lean": {
+      "source": "5d20fdbd1e7236b8a0bd3cdda8e7b7dae4569e103cbdc362f4eb2012a98a35b8",
+      "inputs": {},
+      "deps": {
+        "Incident102.lean": "60fe347dddaffeed449200c036a65b7742dbc8732767402c49b66e809e8d6c92"
+      },
+      "object": "eff3b1c55bd42557a440028c9b7a60b52bd52bb870f4c5c543434fefa8fbdb82",
+      "log": ""
+    },
+    "Double105.lean": {
+      "source": "1aa508b938b84e5d49f47514dae946b09614b7dfd97df64d2f1772659f91639d",
+      "inputs": {},
+      "deps": {
+        "GraphSources105.lean": "eff3b1c55bd42557a440028c9b7a60b52bd52bb870f4c5c543434fefa8fbdb82"
+      },
+      "object": "68161fb6b2654c452d1eff3257af89bc40fe8f6d8ba42f53aa943b08b8e8a406",
+      "log": ""
+    },
+    "SourceTrail105.lean": {
+      "source": "eb5fc0a63e5715c7b5023369379d39887d53a76920ed16b5b403329a614b09be",
+      "inputs": {},
+      "deps": {
+        "GraphSources105.lean": "eff3b1c55bd42557a440028c9b7a60b52bd52bb870f4c5c543434fefa8fbdb82"
+      },
+      "object": "977f467206bd39f0f92bfa3c4204f11c93247ed828fe0b1e02b3b9a2fd67ed0a",
+      "log": ""
+    },
+    "LebowitzPath136.lean": {
+      "source": "9b6389ea906bdb0c84ddf6da5fd8c071ab7fab921f6e63f78b10e292e338a005",
+      "inputs": {},
+      "deps": {
+        "SourceTrail105.lean": "977f467206bd39f0f92bfa3c4204f11c93247ed828fe0b1e02b3b9a2fd67ed0a"
+      },
+      "object": "6ad41dfc3e9819b1d18f606bb2071200658688e7affb105f0ab96fda1b84b48e",
+      "log": "'LebowitzPath136.partner' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "LebowitzPairs136.lean": {
+      "source": "44b343f91bd796602477374f66d56f1ecebc1ad0e44ca04e1a744cc010acb764",
+      "inputs": {},
+      "deps": {
+        "LebowitzPath136.lean": "6ad41dfc3e9819b1d18f606bb2071200658688e7affb105f0ab96fda1b84b48e"
+      },
+      "object": "7b0e413ead3aa0491ed646c9589a0feb15aa0aa92739c526adc84e9c2e069ede",
+      "log": "'LebowitzPairs136.gibbs_four' depends on axioms: [propext, Quot.sound, Classical.choice]\n'LebowitzPairs136.degree_split' depends on axioms: [propext, Quot.sound, Classical.choice]\n'LebowitzPairs136.chosen' depends on axioms: [propext, Quot.sound, Classical.choice]\n'LebowitzPairs136.involution' depends on axioms: [propext, Quot.sound, Classical.choice]\n'LebowitzPairs136.card_preserved' depends on axioms: [propext, Quot.sound, Classical.choice]\n'LebowitzPairs136.transfer' depends on axioms: [propext, Quot.sound, Classical.choice]\n'LebowitzPairs136.triangle' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Cross189.lean": {
+      "source": "35c6800515bf74809573f22a49a451c8a0b2df7da176b30dec7ef9a4f84cd4f8",
+      "inputs": {},
+      "deps": {
+        "Double105.lean": "68161fb6b2654c452d1eff3257af89bc40fe8f6d8ba42f53aa943b08b8e8a406",
+        "LebowitzPairs136.lean": "7b0e413ead3aa0491ed646c9589a0feb15aa0aa92739c526adc84e9c2e069ede"
+      },
+      "object": "691d39f308fe2597f20bc22f04e865b39b31b460fb4a2801f79c651bf46526d1",
+      "log": "'Cross189.sector' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Cross189.sharpen' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Cross189.physical' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Feedback189.lean": {
+      "source": "d7d14d993034838076e90ed1cea607b088769f27c1fbad60d574b7daee731141",
+      "inputs": {},
+      "deps": {},
+      "object": "4ca35b9b853fc704dd90b3a205e47fcfe9f5739cfc341394b17ed127d746a36b",
+      "log": "'Feedback189.cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Feedback189.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Feedback189.aggregate' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Kernel189.lean": {
+      "source": "c9c28cd24b473a58c3b4fd40027985055b3cdbee1f45d961861eb86e0038bec5",
+      "inputs": {},
+      "deps": {
+        "Cross189.lean": "691d39f308fe2597f20bc22f04e865b39b31b460fb4a2801f79c651bf46526d1",
+        "Feedback189.lean": "4ca35b9b853fc704dd90b3a205e47fcfe9f5739cfc341394b17ed127d746a36b"
+      },
+      "object": "93879ead4ab7f49c8df57b4ddbc39e4f3c2dbf43b0029ea8b39b97ab1da6bec7",
+      "log": "'Kernel189.all_three' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Kernel189.point' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Kernel189.sum_ref' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Kernel189.winding_bound' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Bond191.lean": {
+      "source": "77235213a2a9394687248af33d5680ca4113028cbc251ce23e26296f8855e1b6",
+      "inputs": {},
+      "deps": {
+        "Kernel189.lean": "93879ead4ab7f49c8df57b4ddbc39e4f3c2dbf43b0029ea8b39b97ab1da6bec7"
+      },
+      "object": "49f4bd0ae6a37d2441e721f5d05b5fb54c02e76dfd2ec64521588bc8ee64a361",
+      "log": "'Bond191.den_pos' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Bond191.insert_raw' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Bond191.insert_spin' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Bond191.cov' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Bond191.algebra' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bond191.insert_gain' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Block191.lean": {
+      "source": "f492e13992f604a26035be974a06ea2fc66e2563d4c92e5bf350ca4a89745eb2",
+      "inputs": {},
+      "deps": {
+        "Bond191.lean": "49f4bd0ae6a37d2441e721f5d05b5fb54c02e76dfd2ec64521588bc8ee64a361"
+      },
+      "object": "c43319022dd60bbab7501c874701974016cebe7e566e4bc737363a6b4f01749b",
+      "log": "'Block191.nonneg' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Block191.telescope' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Block191.tails' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Cut191.lean": {
+      "source": "ff697a277f51978215fec9d92b067781cbb3f93d7b0b7996796d17e1428e5a90",
+      "inputs": {},
+      "deps": {
+        "All191.lean": "38952d87e58e43c1758ba7ad5b1f2606c409c6f48a7ee2c3d0b158eb114b7bb2"
+      },
+      "object": "8ffc6da4aa05cf5100bfba5a76ae2308424fe243ffac7aa27c520882182f0df6",
+      "log": "'Cut191.five' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cut191.open_first' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cut191.root_missing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cut191.cross_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cut191.translated' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cut191.cycle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cut191.cost_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Charge191.lean": {
+      "source": "584442f7254518f834cf44fd7994d2de8df1af0cf75f7ded5dfa61d041a5b206",
+      "inputs": {},
+      "deps": {
+        "Cut191.lean": "8ffc6da4aa05cf5100bfba5a76ae2308424fe243ffac7aa27c520882182f0df6"
+      },
+      "object": "4c9262edb4792249aa2791e3442d6da971b1bf4444677d7fe96d13ed9d1644bb",
+      "log": "'Charge191.add_bound' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Charge191.mass_sub' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Charge191.conv_bound' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Charge191.convolution' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Charge191.mass_mul' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Stride191.lean": {
+      "source": "7e22367cdd7a57a32294ca83bc5ebea53d7785a81d70bdfd57ec0ff12bb01324",
+      "inputs": {},
+      "deps": {},
+      "object": "b242eeaf53c9be138ec6f78825ed3938c81b4212b75bf2f5f0a01e6860c4aac1",
+      "log": "'Stride191.certificate' does not depend on any axioms\n'Stride191.all' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Grow191.lean": {
+      "source": "96cd7adae4975017ba019b6ffc391b5f71bcc70b81d0fdb176fc79a9c8357682",
+      "inputs": {},
+      "deps": {
+        "Stride191.lean": "b242eeaf53c9be138ec6f78825ed3938c81b4212b75bf2f5f0a01e6860c4aac1"
+      },
+      "object": "126facb3e71e58b6de8c0382ec773a56a61bc500d84c1d0b940e6cb6248f2272",
+      "log": "'Grow191.potential' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Grow191.weighted' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Grow191.bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Grow191.geometric' depends on axioms: [Quot.sound, propext, Classical.choice]\n"
+    },
+    "Root191.lean": {
+      "source": "33b21d23cd7baf9d7dd6f5105c2ba3dabc867c88b223665f15bc7081d553eef2",
+      "inputs": {},
+      "deps": {
+        "Charge191.lean": "4c9262edb4792249aa2791e3442d6da971b1bf4444677d7fe96d13ed9d1644bb"
+      },
+      "object": "cd2fca5b0421f2dbdd87ac82327f4efa336baa314058a041c3b978692fab92ce",
+      "log": "'Root191.fixed' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Root191.one_step' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Root191.inverse' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Root191.pinned' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Root191.bond' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Pile191.lean": {
+      "source": "1621e74edffbf6b91669ca30817e256066cb234076994516976b8c8eedb7c6c4",
+      "inputs": {},
+      "deps": {
+        "Root191.lean": "cd2fca5b0421f2dbdd87ac82327f4efa336baa314058a041c3b978692fab92ce"
+      },
+      "object": "ce202d8d54d26785c2f25acb378f80cedc60004e4eba88f11a06e8b5654d9368",
+      "log": "'Pile191.pile' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pile191.restrict' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pile191.attach' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pile191.bundle' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pile191.powers' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Marks190.lean": {
+      "source": "3eb23c65363a5a98973a30dcef22b98d7de5e396b89b3ad2e60e1de9226d191d",
+      "inputs": {},
+      "deps": {},
+      "object": "9575317bf3a8d0d4267ae3af820fcbb22aa6a39a8bfcd6056db027c684dc76a6",
+      "log": "'Marks190.remove' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Marks190.reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Marks190.repeated' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Marks190.marks' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Marks190.orientation' depends on axioms: [Classical.choice, propext, Quot.sound]\n'Marks190.interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Marks190.weights' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Marks190.sample' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Joint190.lean": {
+      "source": "6c31e1a3cb341c5075b281f0b700e31c8588fbf6602d4209cf5e6aeb9ad44a78",
+      "inputs": {},
+      "deps": {
+        "Marks190.lean": "9575317bf3a8d0d4267ae3af820fcbb22aa6a39a8bfcd6056db027c684dc76a6"
+      },
+      "object": "70033eeb80c021cf729cde2bdd40d49a76fa537c2022f27e4280dc0c186b3e21",
+      "log": "'Joint190.positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Joint190.sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Joint190.geometric' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Joint190.converges' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Joint190.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Joint190.near' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Range191.lean": {
+      "source": "0654a4b6127771eb7d1f1f8a527d5b2289455db2ebcafb26f74d43ee83352ab2",
+      "inputs": {},
+      "deps": {
+        "Pile191.lean": "ce202d8d54d26785c2f25acb378f80cedc60004e4eba88f11a06e8b5654d9368",
+        "Joint190.lean": "70033eeb80c021cf729cde2bdd40d49a76fa537c2022f27e4280dc0c186b3e21"
+      },
+      "object": "1c0b34c63f7b0c9a8609b2588a1dee3a424ef21d48739fa49a6aac3c2c2c89c2",
+      "log": "'Range191.scales' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Range191.reweight' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Range191.bucket' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Range191.once' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Range191.finite_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Range191.converges' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Suffix191.lean": {
+      "source": "6998950c25eba803c56bebd825fc7cdd7e062994c56accee255a439236305ad8",
+      "inputs": {},
+      "deps": {
+        "Grow191.lean": "126facb3e71e58b6de8c0382ec773a56a61bc500d84c1d0b940e6cb6248f2272"
+      },
+      "object": "8a092d55905b0006a320676b507c4fdce4f1ba0367e0dc8521a877562b42e51b",
+      "log": "'Suffix191.shift' depends on axioms: [Classical.choice, propext, Quot.sound]\n'Suffix191.balanced' depends on axioms: [Classical.choice, propext, Quot.sound]\n'Suffix191.permitted' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Suffix191.code' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Suffix191.displacement' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Suffix191.no_closure' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Strip191.lean": {
+      "source": "e0de667bfa8b4f07b2ebd38bb4d24484e5ad186bc33fe87daf206a5c9c449bc3",
+      "inputs": {},
+      "deps": {
+        "Suffix191.lean": "8a092d55905b0006a320676b507c4fdce4f1ba0367e0dc8521a877562b42e51b"
+      },
+      "object": "24f66b6ec0f771f80f7766ecddf8b3224600a00c80af1fcb1fbade0da8fccb5b",
+      "log": "'Strip191.values' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Strip191.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Strip191.sides' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Strip191.first_five' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Strip191.tail' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Strip191.radial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Strip191.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Strip191.interior' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Width191.lean": {
+      "source": "e5f19071fb41c940b3cebf9f9771ae8d74a95c620807e7d681e02a9a217f882c",
+      "inputs": {},
+      "deps": {
+        "Strip191.lean": "24f66b6ec0f771f80f7766ecddf8b3224600a00c80af1fcb1fbade0da8fccb5b"
+      },
+      "object": "cfd0f1c5da8b437195ebc1cb5c040cfcfe405377db9ab4879c4cce378fb423c9",
+      "log": "'Width191.slack' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Width191.unweighted' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Width191.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Width191.tree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Width191.dress' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "Field192.json": {
+    "command": "python -B -X utf8 Field192.py",
+    "archive": "round192-coeff.zip",
+    "code": "e383eecec1867aeab1fbe9889da94c6f2a89a65324b86acb1d10528c1b2ca759",
+    "table": "73fef8b8a35b74b8778425820e16a1fbdb4b1ee1044736c8d3004beb2e85396a",
+    "archive_hash": "e10fa5d29c7e9520bea56d4e0655a8018a643b8435a4d2fb5a206e1d7871967d"
+  },
+  "FieldTest192.json": {
+    "command": "python -B -X utf8 CheckField192.py",
+    "archive": "round192-coeff.zip",
+    "code": "14bc711ee9337da5031efa4361ff6e15196114e0de45f86d47afdc08c526522a",
+    "table": "c9ed56585a6dd14847df1d5aefb143f65fa4f5a83926e9320e68e3693b31ff8e",
+    "archive_hash": "e10fa5d29c7e9520bea56d4e0655a8018a643b8435a4d2fb5a206e1d7871967d"
+  },
+  "Gas192.json": {
+    "command": "python -B -X utf8 Gas192.py",
+    "archive": "round192-coeff.zip",
+    "code": "6609954e5a9c5dccbf912f1c935439e1686a512da819496fc9b0ba1a37b7ab61",
+    "table": "ef7ca76693f21b71d32763bce914d42fd82e82a2e9b07c2eacc95aa9465bad8c",
+    "archive_hash": "e10fa5d29c7e9520bea56d4e0655a8018a643b8435a4d2fb5a206e1d7871967d"
+  },
+  "Eight192.json": {
+    "command": "python -B -X utf8 Eight192.py",
+    "archive": "round192-coeff.zip",
+    "code": "fb666b90e641fd00fdbc7ae5c60bee67fdc9d9395196c27d5c8e4153508abae2",
+    "table": "2bcfec5ac2bf56c832da17bceb1cd30bc32fd868747781502cddc7c5fff7d1c6",
+    "archive_hash": "e10fa5d29c7e9520bea56d4e0655a8018a643b8435a4d2fb5a206e1d7871967d"
+  },
+  "Cavity192.json": {
+    "command": "python -B -X utf8 Cavity192.py",
+    "archive": "round192-coeff.zip",
+    "code": "ba007d8378f3f84850f4ab41550bb6b3ee6461ca936c948623c4f579711f4fd7",
+    "table": "00b2a74fb885f3cbc4a06d173c13246f9fe47b85468dc4a8503384da5e83d262",
+    "archive_hash": "e10fa5d29c7e9520bea56d4e0655a8018a643b8435a4d2fb5a206e1d7871967d"
+  },
+  "Branch192.json": {
+    "command": "python -B -X utf8 Branch192.py",
+    "archive": "round192-coeff.zip",
+    "code": "1540b85c5e18a6113b118f3584c46b619f410d3be9efe8a422b2f15c602be194",
+    "table": "b93f337d25b4214752b784fd9f440efdf06fd753a4fce19f638f8ddf63c4d40e",
+    "archive_hash": "e10fa5d29c7e9520bea56d4e0655a8018a643b8435a4d2fb5a206e1d7871967d"
+  },
+  "AxisGas5-192.json": {
+    "command": "python -B -X utf8 OrbitGas192.py 5",
+    "archive": "round192-coeff.zip",
+    "code": "8c5fd7c7a5f3f9990caf8679d04bfdbc9063f30da6d9c38a11db46cb75fd1238",
+    "table": "8ad2c553690ac2fd909824205333781b2a60e9c6fe7318743a0d323527711b13",
+    "archive_hash": "e10fa5d29c7e9520bea56d4e0655a8018a643b8435a4d2fb5a206e1d7871967d"
+  },
+  "Legendre5-192.json": {
+    "command": "python -B -X utf8 Legendre192.py 5",
+    "archive": "round192-coeff.zip",
+    "code": "be862de9a44f4d644d26d6181802577ef2d3684f7fc4c3dedfcb8e3e5555d1ed",
+    "table": "8c567bda954be6843ef446578ef1f0e38a570429cceabe4aaa95c2e3f995af29",
+    "archive_hash": "e10fa5d29c7e9520bea56d4e0655a8018a643b8435a4d2fb5a206e1d7871967d"
+  },
+  "Back5-192.json": {
+    "command": "python -B -X utf8 Back192.py 5",
+    "archive": "round192-coeff.zip",
+    "code": "ee9eaaddb8c7561b642a7490f11c68908d8c70d00bdef091ff907525fbf5dea5",
+    "table": "eb7b0e600953c2954ebd5a3ede5dd4cd084ac48e842a56ed4d78f8f6aedaefed",
+    "archive_hash": "e10fa5d29c7e9520bea56d4e0655a8018a643b8435a4d2fb5a206e1d7871967d"
+  },
+  "AxisGas6-192.json": {
+    "command": "python -B -X utf8 OrbitGas192.py 6",
+    "archive": "round192-coeff.zip",
+    "code": "8c5fd7c7a5f3f9990caf8679d04bfdbc9063f30da6d9c38a11db46cb75fd1238",
+    "table": "9f8c45e67d57e2fdd730dd3e50ca028772b2d5634efb85b6d63f82eae4cc4d8c",
+    "archive_hash": "e10fa5d29c7e9520bea56d4e0655a8018a643b8435a4d2fb5a206e1d7871967d"
+  },
+  "Legendre6-192.json": {
+    "command": "python -B -X utf8 Legendre192.py 6",
+    "archive": "round192-coeff.zip",
+    "code": "be862de9a44f4d644d26d6181802577ef2d3684f7fc4c3dedfcb8e3e5555d1ed",
+    "table": "9e8c6b6a5487595956a54988298d6a6d25e1035631235d431840bff9518c8731",
+    "archive_hash": "e10fa5d29c7e9520bea56d4e0655a8018a643b8435a4d2fb5a206e1d7871967d"
+  },
+  "Back6-192.json": {
+    "command": "python -B -X utf8 Back192.py 6",
+    "archive": "round192-coeff.zip",
+    "code": "ee9eaaddb8c7561b642a7490f11c68908d8c70d00bdef091ff907525fbf5dea5",
+    "table": "e22ad6036a14e3aec099f8314da956baf9205cc4db853b58605971d711038b2b",
+    "archive_hash": "e10fa5d29c7e9520bea56d4e0655a8018a643b8435a4d2fb5a206e1d7871967d"
+  },
+  "Irreducible192.json": {
+    "command": "python -B -X utf8 Irreducible192.py",
+    "archive": "round192-cleaner.zip",
+    "code": "a3ae615cf5f8835782918e6499a19378d25916b65a9f10d77e602679b57d1695",
+    "table": "3cb4747ac98976ac8a8da1c0e652c4538f4097ad746a5db5fbf82b172e0730a9",
+    "archive_hash": "1bc816b28e5d2718e145ca55528efbfb448c59cc8f39488cda2fff241ea8fa85"
+  },
+  "Transfer192.json": {
+    "command": "python -B -X utf8 Transfer192.py",
+    "archive": "round192-first.zip",
+    "code": "985d61a5b4664acac517cd945fa42bcb432431b578490fe40646fed93e7f13b3",
+    "table": "c61a231c003d58b258f6fad21fbf646c34101befd258ce84236a04c20e19662e",
+    "archive_hash": "582859823482b3ab0aaf5e9fc3b25aa68b21efc5f9659d0beb546c8ac46f76d3"
+  }
+}

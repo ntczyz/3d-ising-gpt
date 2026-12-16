@@ -1,0 +1,51 @@
+194 OK  targets=12  sources=20  warnings=0  native=[]
+194 (proof194) OK  targets=5  sources=6  warnings=0  native=[]
+210 (proof210) OK  targets=7  sources=7  warnings=0  native=[]
+211 (proof211) OK  targets=4  sources=4  warnings=0  native=[]
+212 (proof212) OK  targets=6  sources=10  warnings=0  native=[]
+Audit OK: 4 rounds, 5 manifests, 34 targets, 43 distinct local Lean sources including dependencies.
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+Lean OK  BesselSample104.lean
+Lean OK  Capacity210.lean
+Lean OK  Cauchy105.lean
+Lean OK  Central212.lean
+Lean OK  Constraints210.lean
+Lean OK  Contact210.lean
+Lean OK  CutBessel104.lean
+Lean OK  Cycles212.lean
+Lean OK  Euler211.lean
+Lean OK  Factorial194.lean
+Lean OK  Frobenius193.lean
+Lean OK  Frobenius210.lean
+Lean OK  Green194.lean
+Lean OK  Minors194.lean
+Lean OK  PairMonodromy136.lean
+Lean OK  Parity212.lean
+Lean OK  Resolvent210.lean
+Lean OK  Return100.lean
+Lean OK  Symmetry212.lean
+Lean OK  Tannery105.lean
+Lean OK  Transfer194.lean
+Lean OK  Blocks194.lean
+Lean OK  Cartier210.lean
+Lean OK  Grade194.lean
+Lean OK  History210.lean
+Lean OK  Quotient194.lean
+Lean OK  RealGram104.lean
+Lean OK  Response194.lean
+Lean OK  Split194.lean
+Lean OK  Square212.lean
+Lean OK  Tower211.lean
+Lean OK  Bridge212.lean
+Lean OK  CoreLimit105.lean
+Lean OK  Descend194.lean
+Lean OK  Lead211.lean
+Lean OK  Reduce194.lean
+Lean OK  Floor194.lean
+Lean OK  Inverse211.lean
+Lean OK  Tower194.lean
+Lean OK  Wound194.lean
+Lean OK  Chart194.lean
+Lean OK  Output194.lean
+Lean OK  Apply194.lean
+Rebuilt 43 modules. Archived logs unchanged.

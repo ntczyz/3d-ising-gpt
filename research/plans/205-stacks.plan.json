@@ -1,0 +1,32 @@
+{
+  "delta": "将三维连通对数项按多个平面连通片计数，控制固定Q时的整段尾巴。以跨绝对值的偶行非消失来排除固定代数Q的横向方程。",
+  "id": "205-stacks",
+  "kind": "extend",
+  "prior": {
+    "Grade44.md": "ce1e0d6b9c563fe7ade3f9894c88f8a4cd7780589efd90e5c18256f709a17537",
+    "MovingPole148.lean": "f8fe254132118038d5cff2738a626991749d122d06de18180b4b3afdbfffa1d7",
+    "Prefix190.md": "5ac0fb0029f5e55944496e4c27b822b7311359d4fee87df72fce40da85f323d4",
+    "Reciprocal135.md": "d202281030ceb11743debe2913c1ab2aee9d6db44cdb6af0ea50ae60e702dd82",
+    "Shell186Descent.lean": "29f3c3b4fd51272d0527d6614dd95a248c277e4fd29ab9f1590d634f97816692",
+    "Shell186Minimal.lean": "4edece31ffee8aa888dd2115bffdd0ddae33bba022f3bdd2bc5a75eba625555c",
+    "Temperature186.md": "639025a7d49d959822a8790f72f007b82f62be2e20041085f8a5868d77816cb6",
+    "proof204/Box204.lean": "2c9cba0b5544af469ff2277541995536cb523305126c4b27e559e3618f164376",
+    "proof204/Rim.md": "26ba2c6cb9a68005e8f776c20cdbdeee4b73cafcd9ea5716cc40558e5f8b0306"
+  },
+  "question": "三维零场固定纵向代数权重，横向低温压强能否用最大平面块以外的总预算控制多层余项并排除微分方程",
+  "route": {
+    "baseline": "第204轮只看亏损k<r且保留独立Q。Luo与Tian的平面单团式(51)与非零外场层间结果都不控制三维零场的全体多层余项。",
+    "checked_topics": [
+      "RIM",
+      "TEMP"
+    ],
+    "screen": "research/routes/205-stacks.scan.json",
+    "sha256": "a310586dd814c99cf38162679aa32ac96c7408be83c4a9eb8018e1a08e9deb5a"
+  },
+  "scope": "零场正边界三维简单立方，Q固定非零非单位根，V为横向低温变量。先做形式级数，解析芽只在确有收敛的范围内。",
+  "stop": "若计数需付出超出每增加一片的面积损失、主幅度可能为零，或旧文覆盖三维零场即停。不外推到Q=V。",
+  "topics": [
+    "LOW",
+    "ZEROLOCAL"
+  ]
+}

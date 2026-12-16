@@ -1,0 +1,1898 @@
+{
+  "audit_after_plan": false,
+  "coverage": {
+    "archive_unique": 4061,
+    "current_files": 3496,
+    "current_unique": 3349,
+    "entries": 823291,
+    "historical_only": 725,
+    "new_zips": 2,
+    "total_unique": 4074,
+    "zips": 778
+  },
+  "hits": [
+    {
+      "lines": {
+        "e4": 80,
+        "wg": 118,
+        "两个": 90,
+        "分母": 60,
+        "单位": 35,
+        "对数": 118
+      },
+      "matched": [
+        "分母&两个&对数",
+        "wg&单位",
+        "e4&分母&对数"
+      ],
+      "source": "Temperature186.md"
+    },
+    {
+      "lines": {
+        "e4": 49,
+        "wg": 44,
+        "两个": 38,
+        "分母": 38,
+        "单位": 53,
+        "对数": 38
+      },
+      "matched": [
+        "分母&两个&对数",
+        "wg&单位",
+        "e4&分母&对数"
+      ],
+      "source": "proof196/Sech.md"
+    },
+    {
+      "lines": {
+        "e4": 15,
+        "wg": 52,
+        "两个": 16,
+        "分母": 33,
+        "单位": 21,
+        "对数": 3
+      },
+      "matched": [
+        "分母&两个&对数",
+        "wg&单位",
+        "e4&分母&对数"
+      ],
+      "source": "research/topics.tsv"
+    },
+    {
+      "lines": {
+        "e4": 9,
+        "两个": 34,
+        "分母": 36,
+        "对数": 38
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "Cavity192.md"
+    },
+    {
+      "lines": {
+        "e4": 20,
+        "两个": 3,
+        "分母": 37,
+        "对数": 55
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "Continue191.md"
+    },
+    {
+      "lines": {
+        "e4": 40,
+        "两个": 13,
+        "分母": 29,
+        "对数": 23
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "Cut43.md"
+    },
+    {
+      "lines": {
+        "e4": 22,
+        "两个": 5,
+        "分母": 22,
+        "对数": 22
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "Dirichlet147.md"
+    },
+    {
+      "lines": {
+        "e4": 22,
+        "两个": 20,
+        "分母": 20,
+        "对数": 16
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "Fold150.md"
+    },
+    {
+      "lines": {
+        "e4": 18,
+        "两个": 44,
+        "分母": 34,
+        "对数": 3
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "Fold150Overlap.md"
+    },
+    {
+      "lines": {
+        "e4": 38,
+        "两个": 38,
+        "分母": 38,
+        "对数": 9
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "Grade44.md"
+    },
+    {
+      "lines": {
+        "e4": 5,
+        "两个": 29,
+        "分母": 125,
+        "对数": 23
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "Legendre192.md"
+    },
+    {
+      "lines": {
+        "e4": 29,
+        "两个": 19,
+        "分母": 14,
+        "对数": 17
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "PairAnalytic146.md"
+    },
+    {
+      "lines": {
+        "e4": 153,
+        "两个": 55,
+        "分母": 144,
+        "对数": 45
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "e4": 10,
+        "两个": 3,
+        "分母": 5,
+        "对数": 10
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "ResidueGrowth143Audit.md"
+    },
+    {
+      "lines": {
+        "e4": 56,
+        "两个": 19,
+        "分母": 23,
+        "对数": 23
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "Resume178.md"
+    },
+    {
+      "lines": {
+        "e4": 64,
+        "两个": 37,
+        "分母": 25,
+        "对数": 61
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "Resume179.md"
+    },
+    {
+      "lines": {
+        "e4": 81,
+        "两个": 14,
+        "分母": 28,
+        "对数": 12
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "Resume182.md"
+    },
+    {
+      "lines": {
+        "e4": 40,
+        "两个": 35,
+        "分母": 27,
+        "对数": 33
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "Resume183.md"
+    },
+    {
+      "lines": {
+        "e4": 126,
+        "两个": 19,
+        "分母": 234,
+        "对数": 37
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "Resume184.md"
+    },
+    {
+      "lines": {
+        "e4": 7,
+        "两个": 9,
+        "分母": 26,
+        "对数": 41
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "Resume97.md"
+    },
+    {
+      "lines": {
+        "algebraic": 148,
+        "energy": 131,
+        "independence": 123,
+        "joint": 51,
+        "normalized": 123,
+        "pressure": 52
+      },
+      "matched": [
+        "normalized&joint&independence",
+        "algebraic&independence&pressure&energy"
+      ],
+      "source": "TiltedCluster.lean"
+    },
+    {
+      "lines": {
+        "e4": 36,
+        "两个": 62,
+        "分母": 12,
+        "对数": 106
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "Tropical149Barrier.md"
+    },
+    {
+      "lines": {
+        "algebraic": 38,
+        "energy": 157,
+        "independence": 136,
+        "jets": 98,
+        "partition": 18,
+        "pressure": 18,
+        "transcendence": 22
+      },
+      "matched": [
+        "partition&jets&transcendence",
+        "algebraic&independence&pressure&energy"
+      ],
+      "source": "checkpoints/github-failures-4ddaa4e/README.en.md"
+    },
+    {
+      "lines": {
+        "e4": 53,
+        "两个": 7,
+        "分母": 52,
+        "对数": 34
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "checkpoints/github-failures-4ddaa4e/docs/FAILURES.md"
+    },
+    {
+      "lines": {
+        "algebraic": 36,
+        "energy": 155,
+        "independence": 134,
+        "jets": 96,
+        "partition": 16,
+        "pressure": 16,
+        "transcendence": 20
+      },
+      "matched": [
+        "partition&jets&transcendence",
+        "algebraic&independence&pressure&energy"
+      ],
+      "source": "checkpoints/github-readme-d9d92e7/README.en.md"
+    },
+    {
+      "lines": {
+        "algebraic": 38,
+        "energy": 157,
+        "independence": 136,
+        "jets": 98,
+        "partition": 18,
+        "pressure": 18,
+        "transcendence": 22
+      },
+      "matched": [
+        "partition&jets&transcendence",
+        "algebraic&independence&pressure&energy"
+      ],
+      "source": "checkpoints/github-token-use-bc0a934/README.en.md"
+    },
+    {
+      "lines": {
+        "e4": 13,
+        "两个": 7,
+        "分母": 15,
+        "对数": 13
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "proof205/Stacks.md"
+    },
+    {
+      "lines": {
+        "e4": 88,
+        "两个": 9,
+        "分母": 60,
+        "对数": 65
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "research/METHODS-203.md"
+    },
+    {
+      "lines": {
+        "e4": 15,
+        "两个": 16,
+        "分母": 33,
+        "对数": 3
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "research/versions/pre203-review/research/topics.tsv"
+    },
+    {
+      "lines": {
+        "e4": 15,
+        "两个": 16,
+        "分母": 33,
+        "对数": 3
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "research/versions/pre204-screen/topics.tsv"
+    },
+    {
+      "lines": {
+        "e4": 153,
+        "两个": 55,
+        "分母": 144,
+        "对数": 45
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "checkpoints/ising3d-20261127T011744Z-972d2bed.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "e4": 153,
+        "两个": 55,
+        "分母": 144,
+        "对数": 45
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "checkpoints/ising3d-20261127T013357Z-f9e5a607.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "e4": 153,
+        "两个": 55,
+        "分母": 144,
+        "对数": 45
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "checkpoints/ising3d-20261127T013936Z-aded21aa.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "e4": 153,
+        "两个": 55,
+        "分母": 144,
+        "对数": 45
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "checkpoints/ising3d-20261127T014704Z-72e0c4d5.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "e4": 29,
+        "两个": 19,
+        "分母": 14,
+        "对数": 17
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "checkpoints/ising3d-20261210T142712Z-5c9f310e.zip!PairAnalytic146.md"
+    },
+    {
+      "lines": {
+        "e4": 22,
+        "两个": 5,
+        "分母": 22,
+        "对数": 22
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "checkpoints/ising3d-20261210T143912Z-096a4509.zip!Dirichlet147.md"
+    },
+    {
+      "lines": {
+        "e4": 15,
+        "两个": 16,
+        "分母": 33,
+        "对数": 3
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "checkpoints/ising3d-20261216T022427Z-2b674d0c.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "e4": 15,
+        "两个": 16,
+        "分母": 33,
+        "对数": 3
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "checkpoints/ising3d-20261216T022736Z-5372ace2.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "e4": 15,
+        "两个": 16,
+        "分母": 33,
+        "对数": 3
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "e4": 15,
+        "两个": 16,
+        "分母": 33,
+        "对数": 3
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "e4": 13,
+        "两个": 7,
+        "分母": 15,
+        "对数": 13
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "checkpoints/ising3d-20261216T045127Z-96a64037.zip!proof205/Stacks.md"
+    },
+    {
+      "lines": {
+        "e4": 15,
+        "两个": 16,
+        "分母": 33,
+        "对数": 3
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "e4": 5,
+        "两个": 29,
+        "分母": 125,
+        "对数": 23
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "checkpoints/round192-cleaner.zip!Legendre192.md"
+    },
+    {
+      "lines": {
+        "e4": 5,
+        "两个": 29,
+        "分母": 125,
+        "对数": 23
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "checkpoints/round192-first.zip!Legendre192.md"
+    },
+    {
+      "lines": {
+        "e4": 153,
+        "两个": 159,
+        "分母": 321,
+        "对数": 29
+      },
+      "matched": [
+        "分母&两个&对数",
+        "e4&分母&对数"
+      ],
+      "source": "checkpoints/round194-audited.zip!ising3d/research/TOPICS.md"
+    },
+    {
+      "lines": {
+        "两个": 3,
+        "分母": 13,
+        "对数": 3
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "AllSeams139.md"
+    },
+    {
+      "lines": {
+        "两个": 17,
+        "分母": 10,
+        "对数": 30
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "AllWidth36.md"
+    },
+    {
+      "lines": {
+        "两个": 34,
+        "分母": 3,
+        "对数": 28
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "Arithmetic187.md"
+    },
+    {
+      "lines": {
+        "两个": 14,
+        "分母": 13,
+        "对数": 70
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "Audit147.md"
+    },
+    {
+      "lines": {
+        "两个": 37,
+        "分母": 21,
+        "对数": 39
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "BinaryBand148.md"
+    },
+    {
+      "lines": {
+        "两个": 3,
+        "分母": 13,
+        "对数": 3
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "BranchCheck144.md"
+    },
+    {
+      "lines": {
+        "wg": 21,
+        "单位": 3
+      },
+      "matched": [
+        "wg&单位"
+      ],
+      "source": "BranchTrain144.md"
+    },
+    {
+      "lines": {
+        "wg": 3,
+        "单位": 71
+      },
+      "matched": [
+        "wg&单位"
+      ],
+      "source": "Bridge151.md"
+    },
+    {
+      "lines": {
+        "两个": 9,
+        "分母": 60,
+        "对数": 89
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "Bridge154.md"
+    },
+    {
+      "lines": {
+        "两个": 3,
+        "分母": 76,
+        "对数": 42
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "BridgeJets143.md"
+    },
+    {
+      "lines": {
+        "两个": 32,
+        "分母": 23,
+        "对数": 19
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "BulkOdd143.md"
+    },
+    {
+      "lines": {
+        "wg": 65,
+        "单位": 84
+      },
+      "matched": [
+        "wg&单位"
+      ],
+      "source": "Channel154.md"
+    },
+    {
+      "lines": {
+        "两个": 13,
+        "分母": 7,
+        "对数": 27
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "Collective39.md"
+    },
+    {
+      "lines": {
+        "两个": 9,
+        "分母": 47,
+        "对数": 5
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "ColumnBound142.md"
+    },
+    {
+      "lines": {
+        "两个": 7,
+        "分母": 68,
+        "对数": 7
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "Corridor143.md"
+    },
+    {
+      "lines": {
+        "两个": 16,
+        "分母": 25,
+        "对数": 21
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "Crossover99.md"
+    },
+    {
+      "lines": {
+        "wg": 17,
+        "单位": 3
+      },
+      "matched": [
+        "wg&单位"
+      ],
+      "source": "Defect144.md"
+    },
+    {
+      "lines": {
+        "两个": 7,
+        "分母": 11,
+        "对数": 22
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "Defect189.md"
+    },
+    {
+      "lines": {
+        "两个": 30,
+        "分母": 42,
+        "对数": 3
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "DirectCap140.md"
+    },
+    {
+      "lines": {
+        "两个": 1,
+        "分母": 31,
+        "对数": 57
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "Disjoint153.md"
+    },
+    {
+      "lines": {
+        "两个": 7,
+        "分母": 34,
+        "对数": 34
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "DomainWall22.md"
+    },
+    {
+      "lines": {
+        "两个": 21,
+        "分母": 17,
+        "对数": 3
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "DoubleBridge136.md"
+    },
+    {
+      "lines": {
+        "两个": 1,
+        "分母": 25,
+        "对数": 21
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "DoubleStar143.md"
+    },
+    {
+      "lines": {
+        "wg": 25,
+        "单位": 3
+      },
+      "matched": [
+        "wg&单位"
+      ],
+      "source": "Fold151.md"
+    },
+    {
+      "lines": {
+        "两个": 43,
+        "分母": 118,
+        "对数": 110
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "Fold154.md"
+    },
+    {
+      "lines": {
+        "两个": 3,
+        "分母": 13,
+        "对数": 7
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "FullFork144.md"
+    },
+    {
+      "lines": {
+        "两个": 9,
+        "分母": 28,
+        "对数": 5
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "FullTrain144.md"
+    },
+    {
+      "lines": {
+        "wg": 33,
+        "单位": 17
+      },
+      "matched": [
+        "wg&单位"
+      ],
+      "source": "Geom188.md"
+    },
+    {
+      "lines": {
+        "两个": 11,
+        "分母": 11,
+        "对数": 34
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "Gray164.md"
+    },
+    {
+      "lines": {
+        "两个": 23,
+        "分母": 23,
+        "对数": 3
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "Grouped21.md"
+    },
+    {
+      "lines": {
+        "两个": 31,
+        "分母": 11,
+        "对数": 1
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "Growth148.md"
+    },
+    {
+      "lines": {
+        "两个": 11,
+        "分母": 38,
+        "对数": 11
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "Hidden31.md"
+    },
+    {
+      "lines": {
+        "两个": 18,
+        "分母": 22,
+        "对数": 19
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "HistoricalAudit74.md"
+    },
+    {
+      "lines": {
+        "两个": 29,
+        "分母": 43,
+        "对数": 33
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "Isotropic148.md"
+    },
+    {
+      "lines": {
+        "两个": 5,
+        "分母": 5,
+        "对数": 11
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "LayerPower99.md"
+    },
+    {
+      "lines": {
+        "wg": 25,
+        "单位": 37
+      },
+      "matched": [
+        "wg&单位"
+      ],
+      "source": "Local187.md"
+    },
+    {
+      "lines": {
+        "e4": 26,
+        "分母": 69,
+        "对数": 7
+      },
+      "matched": [
+        "e4&分母&对数"
+      ],
+      "source": "Match187.md"
+    },
+    {
+      "lines": {
+        "两个": 26,
+        "分母": 33,
+        "对数": 79
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "Mirror149.md"
+    },
+    {
+      "lines": {
+        "wg": 16,
+        "单位": 3
+      },
+      "matched": [
+        "wg&单位"
+      ],
+      "source": "ModeJet100.md"
+    },
+    {
+      "lines": {
+        "两个": 14,
+        "分母": 11,
+        "对数": 61
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "NextShell190.md"
+    },
+    {
+      "lines": {
+        "两个": 15,
+        "分母": 15,
+        "对数": 13
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "PairCorrection139.md"
+    },
+    {
+      "lines": {
+        "两个": 40,
+        "分母": 40,
+        "对数": 48
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "PairMemory148.md"
+    },
+    {
+      "lines": {
+        "两个": 17,
+        "分母": 30,
+        "对数": 30
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "PairMonodromy136.md"
+    },
+    {
+      "lines": {
+        "两个": 8,
+        "分母": 47,
+        "对数": 43
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "PairObstruction146.md"
+    },
+    {
+      "lines": {
+        "两个": 9,
+        "分母": 3,
+        "对数": 9
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "PlanarPoles142.md"
+    },
+    {
+      "lines": {
+        "两个": 36,
+        "分母": 17,
+        "对数": 9
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "PlanarSupports142.md"
+    },
+    {
+      "lines": {
+        "两个": 20,
+        "分母": 49,
+        "对数": 20
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "ProfilePole140.md"
+    },
+    {
+      "lines": {
+        "两个": 28,
+        "分母": 64,
+        "对数": 72
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "Radius189.md"
+    },
+    {
+      "lines": {
+        "两个": 13,
+        "分母": 15,
+        "对数": 9
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "Resume100.md"
+    },
+    {
+      "lines": {
+        "wg": 15,
+        "单位": 9
+      },
+      "matched": [
+        "wg&单位"
+      ],
+      "source": "Resume101.md"
+    },
+    {
+      "lines": {
+        "两个": 1,
+        "分母": 7,
+        "对数": 28
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "Resume106.md"
+    },
+    {
+      "lines": {
+        "两个": 11,
+        "分母": 21,
+        "对数": 29
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "Resume110.md"
+    },
+    {
+      "lines": {
+        "两个": 7,
+        "分母": 11,
+        "对数": 37
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "Resume111.md"
+    },
+    {
+      "lines": {
+        "两个": 5,
+        "分母": 18,
+        "对数": 3
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "Resume118.md"
+    },
+    {
+      "lines": {
+        "两个": 6,
+        "分母": 16,
+        "对数": 10
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "Resume123.md"
+    },
+    {
+      "lines": {
+        "两个": 8,
+        "分母": 13,
+        "对数": 7
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "Resume132.md"
+    },
+    {
+      "lines": {
+        "两个": 5,
+        "分母": 18,
+        "对数": 15
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "Resume136.md"
+    },
+    {
+      "lines": {
+        "两个": 3,
+        "分母": 7,
+        "对数": 6
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "Resume139.md"
+    },
+    {
+      "lines": {
+        "两个": 3,
+        "分母": 24,
+        "对数": 9
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "Resume141.md"
+    },
+    {
+      "lines": {
+        "两个": 29,
+        "分母": 45,
+        "对数": 31
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "Resume174.md"
+    },
+    {
+      "lines": {
+        "两个": 9,
+        "分母": 41,
+        "对数": 13
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "Resume181.md"
+    },
+    {
+      "lines": {
+        "independence": 46,
+        "joint": 43,
+        "normalized": 7
+      },
+      "matched": [
+        "normalized&joint&independence"
+      ],
+      "source": "Resume68.md"
+    },
+    {
+      "lines": {
+        "两个": 3,
+        "分母": 13,
+        "对数": 18
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "Resume83.md"
+    },
+    {
+      "lines": {
+        "两个": 13,
+        "分母": 7,
+        "对数": 7
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "Resume84.md"
+    },
+    {
+      "lines": {
+        "两个": 28,
+        "分母": 62,
+        "对数": 26
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "Resume92.md"
+    },
+    {
+      "lines": {
+        "代数独立": 15,
+        "联合": 29,
+        "配分函数": 3
+      },
+      "matched": [
+        "联合&配分函数&代数独立"
+      ],
+      "source": "Resume93.md"
+    },
+    {
+      "lines": {
+        "wg": 38,
+        "单位": 9
+      },
+      "matched": [
+        "wg&单位"
+      ],
+      "source": "Resume99.md"
+    },
+    {
+      "lines": {
+        "两个": 17,
+        "分母": 38,
+        "对数": 17
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "Routes186.md"
+    },
+    {
+      "lines": {
+        "两个": 15,
+        "分母": 5,
+        "对数": 3
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "SixthSeams139.md"
+    },
+    {
+      "lines": {
+        "两个": 3,
+        "分母": 11,
+        "对数": 5
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "SlantedTube7.md"
+    },
+    {
+      "lines": {
+        "两个": 13,
+        "分母": 39,
+        "对数": 3
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "SquarePair136.md"
+    },
+    {
+      "lines": {
+        "两个": 3,
+        "分母": 13,
+        "对数": 21
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "WeightedFilm144.md"
+    },
+    {
+      "lines": {
+        "两个": 52,
+        "分母": 77,
+        "对数": 25
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "Winding194.md"
+    },
+    {
+      "lines": {
+        "两个": 18,
+        "分母": 74,
+        "对数": 39
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "Words152.md"
+    },
+    {
+      "lines": {
+        "两个": 36,
+        "分母": 7,
+        "对数": 18
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "checkpoints/github-failures-4ddaa4e/README.md"
+    },
+    {
+      "lines": {
+        "两个": 36,
+        "分母": 7,
+        "对数": 18
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "checkpoints/github-token-use-bc0a934/README.md"
+    },
+    {
+      "lines": {
+        "两个": 52,
+        "分母": 77,
+        "对数": 25
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "checkpoints/review194-original/Winding194.md"
+    },
+    {
+      "lines": {
+        "wg": 28,
+        "单位": 18
+      },
+      "matched": [
+        "wg&单位"
+      ],
+      "source": "proof197/Log.md"
+    },
+    {
+      "lines": {
+        "e4": 47,
+        "分母": 47,
+        "对数": 7
+      },
+      "matched": [
+        "e4&分母&对数"
+      ],
+      "source": "proof202/Fejer.md"
+    },
+    {
+      "lines": {
+        "两个": 3,
+        "分母": 25,
+        "对数": 10
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "proof204/Rim.md"
+    },
+    {
+      "lines": {
+        "两个": 21,
+        "分母": 13,
+        "对数": 90
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "research/README.md"
+    },
+    {
+      "lines": {
+        "两个": 18,
+        "分母": 182,
+        "对数": 197
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "两个": 19,
+        "分母": 11,
+        "对数": 86
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "research/versions/pre203-review/research/README.md"
+    },
+    {
+      "lines": {
+        "两个": 21,
+        "分母": 13,
+        "对数": 88
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "research/versions/pre204-screen/README.md"
+    },
+    {
+      "lines": {
+        "两个": 18,
+        "分母": 182,
+        "对数": 197
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "research/versions/pre204-screen/rounds.tsv"
+    },
+    {
+      "lines": {
+        "两个": 7,
+        "分母": 9,
+        "对数": 22
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "sector-elimination.md"
+    },
+    {
+      "lines": {
+        "两个": 7,
+        "分母": 9,
+        "对数": 22
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "checkpoints/ising3d-20261126T142529Z-3716e3b8.zip!sector-elimination.md"
+    },
+    {
+      "lines": {
+        "两个": 17,
+        "分母": 10,
+        "对数": 30
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "checkpoints/ising3d-20261126T182959Z-eacaed90.zip!AllWidth36.md"
+    },
+    {
+      "lines": {
+        "两个": 55,
+        "分母": 144,
+        "对数": 45
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "checkpoints/ising3d-20261127T004804Z-fc2d25f6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "两个": 55,
+        "分母": 144,
+        "对数": 45
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "checkpoints/ising3d-20261127T005647Z-fbb9d87e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "两个": 55,
+        "分母": 144,
+        "对数": 45
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "checkpoints/ising3d-20261127T010528Z-5db3446f.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "两个": 28,
+        "分母": 48,
+        "对数": 26
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "checkpoints/ising3d-20261127T054152Z-a4989ccc.zip!Resume92.md"
+    },
+    {
+      "lines": {
+        "两个": 28,
+        "分母": 62,
+        "对数": 26
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "checkpoints/ising3d-20261127T054545Z-537deb8b.zip!Resume92.md"
+    },
+    {
+      "lines": {
+        "wg": 15,
+        "单位": 9
+      },
+      "matched": [
+        "wg&单位"
+      ],
+      "source": "checkpoints/ising3d-20261127T074232Z-146bc4b1.zip!Resume101.md"
+    },
+    {
+      "lines": {
+        "wg": 15,
+        "单位": 9
+      },
+      "matched": [
+        "wg&单位"
+      ],
+      "source": "checkpoints/ising3d-20261127T074357Z-bb894bae.zip!Resume101.md"
+    },
+    {
+      "lines": {
+        "两个": 8,
+        "分母": 13,
+        "对数": 7
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "checkpoints/ising3d-20261127T195114Z-04f6cce9.zip!Resume132.md"
+    },
+    {
+      "lines": {
+        "两个": 8,
+        "分母": 45,
+        "对数": 43
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "checkpoints/ising3d-20261210T142601Z-2769295f.zip!PairObstruction146.md"
+    },
+    {
+      "lines": {
+        "两个": 8,
+        "分母": 45,
+        "对数": 43
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "checkpoints/ising3d-20261210T142712Z-5c9f310e.zip!PairObstruction146.md"
+    },
+    {
+      "lines": {
+        "两个": 8,
+        "分母": 45,
+        "对数": 43
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "checkpoints/ising3d-20261210T142744Z-277d818a.zip!PairObstruction146.md"
+    },
+    {
+      "lines": {
+        "两个": 40,
+        "分母": 40,
+        "对数": 48
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "checkpoints/ising3d-20261212T091450Z-4807b0ce.zip!PairMemory148.md"
+    },
+    {
+      "lines": {
+        "两个": 37,
+        "分母": 21,
+        "对数": 39
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "checkpoints/ising3d-20261212T092020Z-8b2411d8.zip!BinaryBand148.md"
+    },
+    {
+      "lines": {
+        "两个": 9,
+        "分母": 41,
+        "对数": 13
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "checkpoints/ising3d-20261212T174110Z-7e7e5b9c.zip!Resume181.md"
+    },
+    {
+      "lines": {
+        "两个": 7,
+        "分母": 11,
+        "对数": 22
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "checkpoints/ising3d-20261215T053614Z-aece4c35.zip!Defect189.md"
+    },
+    {
+      "lines": {
+        "两个": 52,
+        "分母": 77,
+        "对数": 25
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "checkpoints/ising3d-20261216T015937Z-229cb168.zip!Winding194.md"
+    },
+    {
+      "lines": {
+        "wg": 28,
+        "单位": 18
+      },
+      "matched": [
+        "wg&单位"
+      ],
+      "source": "checkpoints/ising3d-20261216T030250Z-b60caa5b.zip!proof197/Log.md"
+    },
+    {
+      "lines": {
+        "e4": 47,
+        "分母": 47,
+        "对数": 7
+      },
+      "matched": [
+        "e4&分母&对数"
+      ],
+      "source": "checkpoints/ising3d-20261216T033930Z-f3dc1fb0.zip!proof202/Fejer.md"
+    },
+    {
+      "lines": {
+        "两个": 21,
+        "分母": 13,
+        "对数": 88
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/README.md"
+    },
+    {
+      "lines": {
+        "两个": 18,
+        "分母": 182,
+        "对数": 197
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "两个": 21,
+        "分母": 13,
+        "对数": 90
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/README.md"
+    },
+    {
+      "lines": {
+        "两个": 18,
+        "分母": 182,
+        "对数": 197
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "两个": 21,
+        "分母": 13,
+        "对数": 90
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/README.md"
+    },
+    {
+      "lines": {
+        "两个": 18,
+        "分母": 182,
+        "对数": 197
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "两个": 17,
+        "分母": 30,
+        "对数": 30
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "checkpoints/round136-progress-20261203T134036Z.zip!PairMonodromy136.md"
+    },
+    {
+      "lines": {
+        "两个": 5,
+        "分母": 18,
+        "对数": 15
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "checkpoints/round136-progress-20261203T134036Z.zip!Resume136.md"
+    },
+    {
+      "lines": {
+        "两个": 3,
+        "分母": 7,
+        "对数": 6
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "checkpoints/round139-profiles-20261210T092542Z.zip!Resume139.md"
+    },
+    {
+      "lines": {
+        "两个": 52,
+        "分母": 77,
+        "对数": 25
+      },
+      "matched": [
+        "分母&两个&对数"
+      ],
+      "source": "checkpoints/round194-wound.zip!Winding194.md"
+    }
+  ],
+  "id": "207-joint",
+  "overlap": [],
+  "plan_state": "41677c91804c3b82f275069a7884f161cdec401b0b495924c3191f03c644836d",
+  "spec": {
+    "formula": "z=tanh K, G=exp(F), H=G′/G, P=F+log2-3/2 log(1-z²); trdeg C(z)(G,H,H′,F,P)=5?",
+    "inputs": "真实等温高温单位 G 和原始归一化导数，E.1 的特征零有限生成代数，两个压强的对数",
+    "obstacle": "206中W_G本身只有三次，增加G后特征零代价是否也多一维。单独的对数超越不能保证联立无关",
+    "question": "等耦合三维零场能否用配分函数本身的幂和导数乘积建立四次增长，排除二阶非线性方程并检验两种压强的联合独立",
+    "target": "联合排除G的一般二阶代数微分方程，给出F P G H H′联立限制",
+    "terms": "联合&配分函数&代数独立|G,H,H′&超越|normalized&joint&independence|Kolchin|Ostrowski&log|原函数&代数独立|分母&两个&对数|对数&分母素数|四次增长|W_G&单位|W_G&G幂|Hasse&零场&非线性|partition&jets&transcendence|algebraic&independence&pressure&energy|E.4&分母&对数",
+    "via": "把约化单位本身的不同次幂乘进W_G并比较特征零同权上限，同时对两个原函数检验有理线性组合能否在有限分母域内"
+  },
+  "topics": [
+    "CUBICDIM",
+    "TEMP"
+  ]
+}

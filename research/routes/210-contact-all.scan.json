@@ -1,0 +1,4410 @@
+{
+  "audit_after_plan": false,
+  "coverage": {
+    "archive_unique": 4119,
+    "current_files": 3541,
+    "current_unique": 3394,
+    "entries": 850122,
+    "historical_only": 738,
+    "new_zips": 1,
+    "total_unique": 4132,
+    "zips": 786
+  },
+  "hits": [
+    {
+      "lines": {
+        "1-t": 13,
+        "1-t2": 13,
+        "分支": 70,
+        "接触": 14,
+        "方差": 15,
+        "源": 12,
+        "碰撞": 29
+      },
+      "matched": [
+        "接触&方差&分支",
+        "碰撞&1-t",
+        "碰撞&1-t",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "Audit147.md"
+    },
+    {
+      "lines": {
+        "1-t": 142,
+        "1-t2": 144,
+        "分支": 83,
+        "接触": 1,
+        "方差": 109,
+        "源": 134,
+        "碰撞": 31
+      },
+      "matched": [
+        "接触&方差&分支",
+        "碰撞&1-t",
+        "碰撞&1-t",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "Momentum148.md"
+    },
+    {
+      "lines": {
+        "1-t": 33,
+        "1-t2": 53,
+        "接触": 14,
+        "源": 8,
+        "碰撞": 27
+      },
+      "matched": [
+        "碰撞&1-t",
+        "碰撞&1-t",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "PairObstruction146.md"
+    },
+    {
+      "lines": {
+        "1-t": 27,
+        "偶数": 18,
+        "分支": 205,
+        "升位": 194,
+        "四次": 212,
+        "权": 18,
+        "条件平均": 1,
+        "模16": 1,
+        "碰撞": 51,
+        "第二位": 12
+      },
+      "matched": [
+        "碰撞&1-t",
+        "碰撞&1-t",
+        "条件平均&偶数&权",
+        "第二位&四次",
+        "分支&模16&升位"
+      ],
+      "source": "proof209/Return.md"
+    },
+    {
+      "lines": {
+        "1-t": 33,
+        "1-t2": 51,
+        "接触": 14,
+        "源": 8,
+        "碰撞": 27
+      },
+      "matched": [
+        "碰撞&1-t",
+        "碰撞&1-t",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261210T142601Z-2769295f.zip!PairObstruction146.md"
+    },
+    {
+      "lines": {
+        "1-t": 33,
+        "1-t2": 51,
+        "接触": 14,
+        "源": 8,
+        "碰撞": 27
+      },
+      "matched": [
+        "碰撞&1-t",
+        "碰撞&1-t",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261210T142712Z-5c9f310e.zip!PairObstruction146.md"
+    },
+    {
+      "lines": {
+        "1-t": 33,
+        "1-t2": 51,
+        "接触": 14,
+        "源": 8,
+        "碰撞": 27
+      },
+      "matched": [
+        "碰撞&1-t",
+        "碰撞&1-t",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261210T142744Z-277d818a.zip!PairObstruction146.md"
+    },
+    {
+      "lines": {
+        "1-t": 5,
+        "1-t2": 5,
+        "源": 3,
+        "碰撞": 15
+      },
+      "matched": [
+        "碰撞&1-t",
+        "碰撞&1-t",
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "CubeBasis.md"
+    },
+    {
+      "lines": {
+        "1-t": 23,
+        "1-t2": 23,
+        "接触": 32,
+        "碰撞": 113
+      },
+      "matched": [
+        "碰撞&1-t",
+        "碰撞&1-t",
+        "1-t2",
+        "接触&1-t"
+      ],
+      "source": "Diagonal148.md"
+    },
+    {
+      "lines": {
+        "1-t": 24,
+        "分支": 48,
+        "接触": 14,
+        "方差": 52,
+        "碰撞": 9
+      },
+      "matched": [
+        "接触&方差&分支",
+        "碰撞&1-t",
+        "碰撞&1-t",
+        "接触&1-t"
+      ],
+      "source": "DipoleCheck146.md"
+    },
+    {
+      "lines": {
+        "1-t": 9,
+        "1-t2": 9,
+        "源": 17,
+        "碰撞": 1
+      },
+      "matched": [
+        "碰撞&1-t",
+        "碰撞&1-t",
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "Fold149Collision.md"
+    },
+    {
+      "lines": {
+        "1-t": 39,
+        "1-t2": 39,
+        "奇偶": 1,
+        "接触": 64,
+        "源": 3,
+        "自动": 26
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t",
+        "源&奇偶&自动"
+      ],
+      "source": "Fold154.md"
+    },
+    {
+      "lines": {
+        "1-t": 17,
+        "1-t2": 17,
+        "分支": 14,
+        "接触": 29,
+        "方差": 17,
+        "源": 9
+      },
+      "matched": [
+        "接触&方差&分支",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "PairAnalytic146.md"
+    },
+    {
+      "lines": {
+        "1-t": 9,
+        "1-t2": 9,
+        "源": 22,
+        "碰撞": 42
+      },
+      "matched": [
+        "碰撞&1-t",
+        "碰撞&1-t",
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "PathCaps139.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "分支": 103,
+        "接触": 55,
+        "方差": 89,
+        "源": 45
+      },
+      "matched": [
+        "接触&方差&分支",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 33,
+        "1-t2": 33,
+        "源": 8,
+        "碰撞": 65
+      },
+      "matched": [
+        "碰撞&1-t",
+        "碰撞&1-t",
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "Transfer147.md"
+    },
+    {
+      "lines": {
+        "1-t": 90,
+        "1-t2": 90,
+        "奇偶": 91,
+        "接触": 38,
+        "源": 52,
+        "自动": 81
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t",
+        "源&奇偶&自动"
+      ],
+      "source": "checkpoints/github-failures-4ddaa4e/docs/FAILURES.md"
+    },
+    {
+      "lines": {
+        "二进": 22,
+        "四次": 11,
+        "接触": 6,
+        "格林": 58,
+        "模幂": 24,
+        "源": 1,
+        "特征零": 24,
+        "禁点": 58,
+        "第二位": 58
+      },
+      "matched": [
+        "接触&模幂",
+        "禁点&格林",
+        "源&二进&特征零",
+        "第二位&四次"
+      ],
+      "source": "research/topics.tsv"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "分支": 103,
+        "接触": 55,
+        "方差": 89,
+        "源": 45
+      },
+      "matched": [
+        "接触&方差&分支",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T162825Z-69768c8d.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "分支": 103,
+        "接触": 55,
+        "方差": 89,
+        "源": 45
+      },
+      "matched": [
+        "接触&方差&分支",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T163121Z-3e22d2b6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "分支": 103,
+        "接触": 55,
+        "方差": 89,
+        "源": 45
+      },
+      "matched": [
+        "接触&方差&分支",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T163224Z-d159a759.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "分支": 103,
+        "接触": 55,
+        "方差": 89,
+        "源": 45
+      },
+      "matched": [
+        "接触&方差&分支",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T163750Z-c63c1580.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "分支": 103,
+        "接触": 55,
+        "方差": 89,
+        "源": 45
+      },
+      "matched": [
+        "接触&方差&分支",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T164235Z-18d0cd22.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "分支": 103,
+        "接触": 55,
+        "方差": 89,
+        "源": 45
+      },
+      "matched": [
+        "接触&方差&分支",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T164521Z-89c33645.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "分支": 103,
+        "接触": 55,
+        "方差": 89,
+        "源": 45
+      },
+      "matched": [
+        "接触&方差&分支",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T165101Z-078d8715.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "分支": 103,
+        "接触": 55,
+        "方差": 89,
+        "源": 45
+      },
+      "matched": [
+        "接触&方差&分支",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T165150Z-0c22f42a.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "分支": 103,
+        "接触": 55,
+        "方差": 89,
+        "源": 45
+      },
+      "matched": [
+        "接触&方差&分支",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T165734Z-0f4d871f.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "分支": 103,
+        "接触": 55,
+        "方差": 89,
+        "源": 45
+      },
+      "matched": [
+        "接触&方差&分支",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T165956Z-05a637b3.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "分支": 103,
+        "接触": 55,
+        "方差": 89,
+        "源": 45
+      },
+      "matched": [
+        "接触&方差&分支",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T170008Z-028eebbd.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "分支": 103,
+        "接触": 55,
+        "方差": 89,
+        "源": 45
+      },
+      "matched": [
+        "接触&方差&分支",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T170826Z-54638850.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "分支": 103,
+        "接触": 55,
+        "方差": 89,
+        "源": 45
+      },
+      "matched": [
+        "接触&方差&分支",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T172043Z-dbc41daa.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "分支": 103,
+        "接触": 55,
+        "方差": 89,
+        "源": 45
+      },
+      "matched": [
+        "接触&方差&分支",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T173132Z-c8b8832e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "分支": 103,
+        "接触": 55,
+        "方差": 89,
+        "源": 45
+      },
+      "matched": [
+        "接触&方差&分支",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T173804Z-97e22560.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "分支": 103,
+        "接触": 55,
+        "方差": 89,
+        "源": 45
+      },
+      "matched": [
+        "接触&方差&分支",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T174636Z-0af7b472.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "分支": 103,
+        "接触": 55,
+        "方差": 89,
+        "源": 45
+      },
+      "matched": [
+        "接触&方差&分支",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T175638Z-011787d6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "分支": 103,
+        "接触": 55,
+        "方差": 89,
+        "源": 45
+      },
+      "matched": [
+        "接触&方差&分支",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T180541Z-0ad49001.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "分支": 103,
+        "接触": 55,
+        "方差": 89,
+        "源": 45
+      },
+      "matched": [
+        "接触&方差&分支",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T181430Z-6bdbd8b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "分支": 103,
+        "接触": 55,
+        "方差": 89,
+        "源": 45
+      },
+      "matched": [
+        "接触&方差&分支",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T183300Z-4a570428.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "分支": 103,
+        "接触": 55,
+        "方差": 89,
+        "源": 45
+      },
+      "matched": [
+        "接触&方差&分支",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261127T004804Z-fc2d25f6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "分支": 103,
+        "接触": 55,
+        "方差": 89,
+        "源": 45
+      },
+      "matched": [
+        "接触&方差&分支",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261127T005647Z-fbb9d87e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "分支": 103,
+        "接触": 55,
+        "方差": 89,
+        "源": 45
+      },
+      "matched": [
+        "接触&方差&分支",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261127T010528Z-5db3446f.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "分支": 103,
+        "接触": 55,
+        "方差": 89,
+        "源": 45
+      },
+      "matched": [
+        "接触&方差&分支",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261127T011744Z-972d2bed.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "分支": 103,
+        "接触": 55,
+        "方差": 89,
+        "源": 45
+      },
+      "matched": [
+        "接触&方差&分支",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261127T013357Z-f9e5a607.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "分支": 103,
+        "接触": 55,
+        "方差": 89,
+        "源": 45
+      },
+      "matched": [
+        "接触&方差&分支",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261127T013936Z-aded21aa.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "分支": 103,
+        "接触": 55,
+        "方差": 89,
+        "源": 45
+      },
+      "matched": [
+        "接触&方差&分支",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261127T014704Z-72e0c4d5.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 17,
+        "1-t2": 17,
+        "分支": 14,
+        "接触": 29,
+        "方差": 17,
+        "源": 9
+      },
+      "matched": [
+        "接触&方差&分支",
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261210T142712Z-5c9f310e.zip!PairAnalytic146.md"
+    },
+    {
+      "lines": {
+        "1-t": 108,
+        "1-t2": 108,
+        "接触": 79,
+        "源": 110
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "Band188.md"
+    },
+    {
+      "lines": {
+        "1-t": 9,
+        "1-t2": 9,
+        "接触": 44,
+        "源": 3
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "CrossPort146.md"
+    },
+    {
+      "lines": {
+        "1-t": 9,
+        "1-t2": 9,
+        "接触": 13,
+        "源": 7
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "Crossing32.md"
+    },
+    {
+      "lines": {
+        "1-t": 7,
+        "1-t2": 7,
+        "接触": 48,
+        "源": 48
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "Dimension190.md"
+    },
+    {
+      "lines": {
+        "1-t": 13,
+        "1-t2": 13,
+        "接触": 15,
+        "源": 5
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "EightStar140.md"
+    },
+    {
+      "lines": {
+        "1-t2": 11,
+        "奇偶": 73,
+        "源": 3,
+        "自动": 25
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源",
+        "源&奇偶&自动"
+      ],
+      "source": "Feedback35.md"
+    },
+    {
+      "lines": {
+        "1-t": 155,
+        "1-t2": 155,
+        "分支": 96,
+        "接触": 176,
+        "方差": 18
+      },
+      "matched": [
+        "接触&方差&分支",
+        "1-t2",
+        "接触&1-t"
+      ],
+      "source": "Legendre192.md"
+    },
+    {
+      "lines": {
+        "1-t": 33,
+        "1-t2": 33,
+        "分支": 3,
+        "接触": 14,
+        "方差": 22
+      },
+      "matched": [
+        "接触&方差&分支",
+        "1-t2",
+        "接触&1-t"
+      ],
+      "source": "Loop188.md"
+    },
+    {
+      "lines": {
+        "1-t2": 12,
+        "奇偶": 7,
+        "源": 7,
+        "自动": 39
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源",
+        "源&奇偶&自动"
+      ],
+      "source": "PrincipalXY144.md"
+    },
+    {
+      "lines": {
+        "1-t": 23,
+        "1-t2": 23,
+        "接触": 31,
+        "源": 7
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "Resume103.md"
+    },
+    {
+      "lines": {
+        "1-t2": 19,
+        "1-tanh": 19,
+        "源": 35
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源",
+        "1-tanh&源"
+      ],
+      "source": "Resume79.md"
+    },
+    {
+      "lines": {
+        "1-t": 10,
+        "1-t2": 10,
+        "接触": 17,
+        "源": 13
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "WingPack16.md"
+    },
+    {
+      "lines": {
+        "二进": 13,
+        "模幂": 14,
+        "源": 9,
+        "特征零": 8,
+        "自动": 14,
+        "自动机": 14,
+        "饱和": 13
+      },
+      "matched": [
+        "自动机&模幂",
+        "源&二进&特征零",
+        "饱和&自动"
+      ],
+      "source": "research/CONTINUE-207.md"
+    },
+    {
+      "lines": {
+        "1-t2": 11,
+        "奇偶": 73,
+        "源": 3,
+        "自动": 25
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源",
+        "源&奇偶&自动"
+      ],
+      "source": "checkpoints/Feedback35.zip!Feedback35.md"
+    },
+    {
+      "lines": {
+        "1-t": 41,
+        "1-t2": 41,
+        "接触": 25,
+        "源": 49
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T145839Z-177f6e31.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 25,
+        "1-t2": 25,
+        "接触": 31,
+        "源": 23
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T151006Z-4cc39d87.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 25,
+        "1-t2": 25,
+        "接触": 35,
+        "源": 25
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T151332Z-765fdaf1.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 27,
+        "1-t2": 27,
+        "接触": 37,
+        "源": 27
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T151701Z-82601d77.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 29,
+        "1-t2": 29,
+        "接触": 39,
+        "源": 29
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T151731Z-e5e8ade4.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 35,
+        "1-t2": 35,
+        "接触": 45,
+        "源": 35
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T152430Z-e29fa295.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 43,
+        "1-t2": 43,
+        "接触": 53,
+        "源": 43
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T153220Z-07652916.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "接触": 55,
+        "源": 45
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T153334Z-afb830b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "接触": 55,
+        "源": 45
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T154344Z-c701e0ed.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "接触": 55,
+        "源": 45
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T155130Z-8fc7d4b8.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "接触": 55,
+        "源": 45
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T155655Z-654a335d.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "接触": 55,
+        "源": 45
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T160227Z-0e2362af.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "接触": 55,
+        "源": 45
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T161125Z-c139a4b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "接触": 55,
+        "源": 45
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T161704Z-f7aa9666.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "接触": 55,
+        "源": 45
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261126T162415Z-c4269cf8.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t": 7,
+        "1-t2": 7,
+        "接触": 47,
+        "源": 47
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261215T062723Z-18c7c786.zip!Dimension190.md"
+    },
+    {
+      "lines": {
+        "二进": 13,
+        "模幂": 14,
+        "源": 9,
+        "特征零": 8,
+        "自动": 14,
+        "自动机": 14,
+        "饱和": 13
+      },
+      "matched": [
+        "自动机&模幂",
+        "源&二进&特征零",
+        "饱和&自动"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/CONTINUE-207.md"
+    },
+    {
+      "lines": {
+        "1-t": 27,
+        "偶数": 18,
+        "权": 18,
+        "条件平均": 1,
+        "碰撞": 51
+      },
+      "matched": [
+        "碰撞&1-t",
+        "碰撞&1-t",
+        "条件平均&偶数&权"
+      ],
+      "source": "checkpoints/ising3d-20261216T055250Z-478d5089.zip!proof209/Return.md"
+    },
+    {
+      "lines": {
+        "1-t": 108,
+        "1-t2": 108,
+        "接触": 79,
+        "源": 110
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/round188-after-bridge.zip!Band188.md"
+    },
+    {
+      "lines": {
+        "1-t": 7,
+        "1-t2": 7,
+        "接触": 48,
+        "源": 48
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/round190-rebuild-a.zip!Dimension190.md"
+    },
+    {
+      "lines": {
+        "1-t": 155,
+        "1-t2": 155,
+        "分支": 96,
+        "接触": 176,
+        "方差": 18
+      },
+      "matched": [
+        "接触&方差&分支",
+        "1-t2",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/round192-first.zip!Legendre192.md"
+    },
+    {
+      "lines": {
+        "1-t": 44,
+        "1-t2": 44,
+        "接触": 41
+      },
+      "matched": [
+        "1-t2",
+        "接触&1-t"
+      ],
+      "source": "Bridge159Search.md"
+    },
+    {
+      "lines": {
+        "1-t2": 72,
+        "源": 23
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "BridgeJets143.md"
+    },
+    {
+      "lines": {
+        "1-t2": 30,
+        "源": 7
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "CausalClosure18.md"
+    },
+    {
+      "lines": {
+        "1-t2": 15,
+        "源": 7
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "CausalTriple19.md"
+    },
+    {
+      "lines": {
+        "1-t2": 32,
+        "源": 5
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "Center33.md"
+    },
+    {
+      "lines": {
+        "1-t": 6,
+        "1-t2": 6,
+        "接触": 20
+      },
+      "matched": [
+        "1-t2",
+        "接触&1-t"
+      ],
+      "source": "ConeCheck148.md"
+    },
+    {
+      "lines": {
+        "任意源": 9,
+        "奇偶": 4,
+        "模": 4,
+        "源": 4,
+        "自动": 5
+      },
+      "matched": [
+        "任意源&模",
+        "源&奇偶&自动"
+      ],
+      "source": "Digital194.md"
+    },
+    {
+      "lines": {
+        "1-t2": 33,
+        "源": 7
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "FKThree23.md"
+    },
+    {
+      "lines": {
+        "1-t2": 7,
+        "源": 12
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "Flip155.md"
+    },
+    {
+      "lines": {
+        "1-t2": 34,
+        "源": 64
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "Flip156.md"
+    },
+    {
+      "lines": {
+        "1-t2": 16,
+        "源": 52
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "Flip159.md"
+    },
+    {
+      "lines": {
+        "1-t2": 36,
+        "源": 7
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "HamiltonWindow22.md"
+    },
+    {
+      "lines": {
+        "1-t2": 40,
+        "源": 30
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "Hidden31.md"
+    },
+    {
+      "lines": {
+        "1-t": 20,
+        "1-t2": 20,
+        "接触": 1
+      },
+      "matched": [
+        "1-t2",
+        "接触&1-t"
+      ],
+      "source": "History154.md"
+    },
+    {
+      "lines": {
+        "1-t2": 12,
+        "源": 36
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "MirrorTrial37.md"
+    },
+    {
+      "lines": {
+        "1-t2": 40,
+        "源": 26
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "PairCorrection139.md"
+    },
+    {
+      "lines": {
+        "1-t2": 3,
+        "源": 3
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "PartitionDesign15.md"
+    },
+    {
+      "lines": {
+        "1-t": 47,
+        "1-t2": 47,
+        "接触": 47
+      },
+      "matched": [
+        "1-t2",
+        "接触&1-t"
+      ],
+      "source": "Plane147.md"
+    },
+    {
+      "lines": {
+        "1-t2": 33,
+        "源": 37
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "Principal155.md"
+    },
+    {
+      "lines": {
+        "1-t2": 29,
+        "源": 29
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "RGTree27.md"
+    },
+    {
+      "lines": {
+        "1-t2": 28,
+        "源": 3
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "Resume106.md"
+    },
+    {
+      "lines": {
+        "1-t2": 7,
+        "源": 9
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "Resume139.md"
+    },
+    {
+      "lines": {
+        "1-t2": 15,
+        "源": 13
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "Resume145.md"
+    },
+    {
+      "lines": {
+        "1-t2": 13,
+        "源": 26
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "Resume156.md"
+    },
+    {
+      "lines": {
+        "1-t2": 12,
+        "源": 27
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "Resume157.md"
+    },
+    {
+      "lines": {
+        "1-t2": 7,
+        "源": 13
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "Resume159.md"
+    },
+    {
+      "lines": {
+        "1-t2": 43,
+        "源": 47
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "Resume171.md"
+    },
+    {
+      "lines": {
+        "1-t2": 37,
+        "源": 66
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "Resume178.md"
+    },
+    {
+      "lines": {
+        "1-t2": 25,
+        "源": 64
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "Resume179.md"
+    },
+    {
+      "lines": {
+        "1-t2": 21,
+        "源": 87
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "Resume180.md"
+    },
+    {
+      "lines": {
+        "二进": 179,
+        "任意": 27,
+        "有理对角": 224,
+        "有理对角线": 224,
+        "温度": 29
+      },
+      "matched": [
+        "有理对角&二进",
+        "温度&任意&有理对角线"
+      ],
+      "source": "Resume183.md"
+    },
+    {
+      "lines": {
+        "1-t2": 13,
+        "源": 16
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "Resume192.md"
+    },
+    {
+      "lines": {
+        "1-t2": 13,
+        "源": 13
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "Resume76.md"
+    },
+    {
+      "lines": {
+        "1-t2": 18,
+        "源": 7
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "Resume77.md"
+    },
+    {
+      "lines": {
+        "1-t2": 27,
+        "源": 25
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "Resume80.md"
+    },
+    {
+      "lines": {
+        "1-t2": 15,
+        "源": 7
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "Resume81.md"
+    },
+    {
+      "lines": {
+        "1-t2": 9,
+        "源": 3
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "Resume82.md"
+    },
+    {
+      "lines": {
+        "1-t2": 5,
+        "源": 11
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "Resume84.md"
+    },
+    {
+      "lines": {
+        "1-t2": 11,
+        "源": 7
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "Resume85.md"
+    },
+    {
+      "lines": {
+        "1-t2": 44,
+        "源": 19
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "Resume90.md"
+    },
+    {
+      "lines": {
+        "1-t2": 41,
+        "源": 3
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "Return34.md"
+    },
+    {
+      "lines": {
+        "1-t2": 5,
+        "源": 36
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "ScalarCone148.md"
+    },
+    {
+      "lines": {
+        "1-t": 17,
+        "1-t2": 17,
+        "接触": 33
+      },
+      "matched": [
+        "1-t2",
+        "接触&1-t"
+      ],
+      "source": "Shell188.md"
+    },
+    {
+      "lines": {
+        "1-t": 109,
+        "1-t2": 109,
+        "接触": 24
+      },
+      "matched": [
+        "1-t2",
+        "接触&1-t"
+      ],
+      "source": "Short188.md"
+    },
+    {
+      "lines": {
+        "1-t2": 53,
+        "源": 57
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "Transport166.md"
+    },
+    {
+      "lines": {
+        "1-t2": 7,
+        "源": 3
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "TubeAlgebra20.md"
+    },
+    {
+      "lines": {
+        "1-t2": 17,
+        "源": 46
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "Words157.md"
+    },
+    {
+      "lines": {
+        "分支": 18,
+        "接触": 94,
+        "方差": 11,
+        "模幂": 92
+      },
+      "matched": [
+        "接触&模幂",
+        "接触&方差&分支"
+      ],
+      "source": "checkpoints/github-failures-4ddaa4e/README.md"
+    },
+    {
+      "lines": {
+        "分支": 16,
+        "接触": 92,
+        "方差": 9,
+        "模幂": 90
+      },
+      "matched": [
+        "接触&模幂",
+        "接触&方差&分支"
+      ],
+      "source": "checkpoints/github-readme-d9d92e7/README.md"
+    },
+    {
+      "lines": {
+        "分支": 18,
+        "接触": 94,
+        "方差": 11,
+        "模幂": 92
+      },
+      "matched": [
+        "接触&模幂",
+        "接触&方差&分支"
+      ],
+      "source": "checkpoints/github-token-use-bc0a934/README.md"
+    },
+    {
+      "lines": {
+        "任意源": 21,
+        "奇偶": 12,
+        "模": 12,
+        "源": 3,
+        "自动": 13
+      },
+      "matched": [
+        "任意源&模",
+        "源&奇偶&自动"
+      ],
+      "source": "checkpoints/review194-original/Resume194.md"
+    },
+    {
+      "lines": {
+        "1-t2": 15,
+        "源": 10
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "partition-trials.md"
+    },
+    {
+      "lines": {
+        "分支": 163,
+        "接触": 16,
+        "方差": 120,
+        "模幂": 135
+      },
+      "matched": [
+        "接触&模幂",
+        "接触&方差&分支"
+      ],
+      "source": "research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "分支": 163,
+        "接触": 16,
+        "方差": 120,
+        "模幂": 135
+      },
+      "matched": [
+        "接触&模幂",
+        "接触&方差&分支"
+      ],
+      "source": "research/versions/pre203-review/research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "二进": 22,
+        "接触": 6,
+        "模幂": 24,
+        "源": 1,
+        "特征零": 24
+      },
+      "matched": [
+        "接触&模幂",
+        "源&二进&特征零"
+      ],
+      "source": "research/versions/pre203-review/research/topics.tsv"
+    },
+    {
+      "lines": {
+        "分支": 163,
+        "接触": 16,
+        "方差": 120,
+        "模幂": 135
+      },
+      "matched": [
+        "接触&模幂",
+        "接触&方差&分支"
+      ],
+      "source": "research/versions/pre204-screen/rounds.tsv"
+    },
+    {
+      "lines": {
+        "二进": 22,
+        "接触": 6,
+        "模幂": 24,
+        "源": 1,
+        "特征零": 24
+      },
+      "matched": [
+        "接触&模幂",
+        "源&二进&特征零"
+      ],
+      "source": "research/versions/pre204-screen/topics.tsv"
+    },
+    {
+      "lines": {
+        "1-t2": 13,
+        "源": 5
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "sector-elimination.md"
+    },
+    {
+      "lines": {
+        "1-t2": 29,
+        "源": 29
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "checkpoints/RGTree27.zip!RGTree27.md"
+    },
+    {
+      "lines": {
+        "1-t2": 13,
+        "源": 5
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "checkpoints/ising3d-20261126T142529Z-3716e3b8.zip!sector-elimination.md"
+    },
+    {
+      "lines": {
+        "1-t2": 23,
+        "源": 21
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "checkpoints/ising3d-20261126T143830Z-7f5c736d.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t2": 23,
+        "源": 31
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "checkpoints/ising3d-20261126T144459Z-7649763e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t2": 31,
+        "源": 39
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "checkpoints/ising3d-20261126T144929Z-ffef4812.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-t2": 15,
+        "源": 10
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "checkpoints/ising3d-20261126T151006Z-4cc39d87.zip!partition-trials.md"
+    },
+    {
+      "lines": {
+        "1-t2": 15,
+        "源": 10
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "checkpoints/ising3d-20261126T151332Z-765fdaf1.zip!partition-trials.md"
+    },
+    {
+      "lines": {
+        "1-t2": 15,
+        "源": 10
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "checkpoints/ising3d-20261126T151701Z-82601d77.zip!partition-trials.md"
+    },
+    {
+      "lines": {
+        "1-t2": 29,
+        "源": 29
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "checkpoints/ising3d-20261126T165956Z-05a637b3.zip!RGTree27.md"
+    },
+    {
+      "lines": {
+        "1-t2": 41,
+        "源": 3
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "checkpoints/ising3d-20261126T180444Z-d54df13d.zip!Return34.md"
+    },
+    {
+      "lines": {
+        "1-t2": 11,
+        "源": 3
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "checkpoints/ising3d-20261126T181250Z-ba3a1cb0.zip!Feedback35.md"
+    },
+    {
+      "lines": {
+        "1-t2": 18,
+        "源": 7
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "checkpoints/ising3d-20261127T035235Z-224b2d97.zip!Resume77.md"
+    },
+    {
+      "lines": {
+        "1-t": 45,
+        "1-t2": 45,
+        "接触": 45
+      },
+      "matched": [
+        "1-t2",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261210T143912Z-096a4509.zip!Plane147.md"
+    },
+    {
+      "lines": {
+        "1-t": 20,
+        "1-t2": 20,
+        "接触": 1
+      },
+      "matched": [
+        "1-t2",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261212T112925Z-bdc4bdf4.zip!History154.md"
+    },
+    {
+      "lines": {
+        "1-t2": 5,
+        "源": 10
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "checkpoints/ising3d-20261212T113203Z-184f793a.zip!Flip155.md"
+    },
+    {
+      "lines": {
+        "1-t2": 53,
+        "源": 57
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "checkpoints/ising3d-20261212T132431Z-3b6cde87.zip!Transport166.md"
+    },
+    {
+      "lines": {
+        "任意源": 17,
+        "奇偶": 8,
+        "模": 8,
+        "源": 3,
+        "自动": 9
+      },
+      "matched": [
+        "任意源&模",
+        "源&奇偶&自动"
+      ],
+      "source": "checkpoints/ising3d-20261216T015937Z-229cb168.zip!Resume194.md"
+    },
+    {
+      "lines": {
+        "任意源": 17,
+        "奇偶": 8,
+        "模": 8,
+        "源": 3,
+        "自动": 9
+      },
+      "matched": [
+        "任意源&模",
+        "源&奇偶&自动"
+      ],
+      "source": "checkpoints/ising3d-20261216T020701Z-2e81321a.zip!Resume194.md"
+    },
+    {
+      "lines": {
+        "二进": 22,
+        "接触": 6,
+        "模幂": 24,
+        "源": 1,
+        "特征零": 24
+      },
+      "matched": [
+        "接触&模幂",
+        "源&二进&特征零"
+      ],
+      "source": "checkpoints/ising3d-20261216T022427Z-2b674d0c.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "二进": 22,
+        "接触": 6,
+        "模幂": 24,
+        "源": 1,
+        "特征零": 24
+      },
+      "matched": [
+        "接触&模幂",
+        "源&二进&特征零"
+      ],
+      "source": "checkpoints/ising3d-20261216T022736Z-5372ace2.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "分支": 163,
+        "接触": 16,
+        "方差": 120,
+        "模幂": 135
+      },
+      "matched": [
+        "接触&模幂",
+        "接触&方差&分支"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "二进": 22,
+        "接触": 6,
+        "模幂": 24,
+        "源": 1,
+        "特征零": 24
+      },
+      "matched": [
+        "接触&模幂",
+        "源&二进&特征零"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "分支": 163,
+        "接触": 16,
+        "方差": 120,
+        "模幂": 135
+      },
+      "matched": [
+        "接触&模幂",
+        "接触&方差&分支"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "二进": 22,
+        "接触": 6,
+        "模幂": 24,
+        "源": 1,
+        "特征零": 24
+      },
+      "matched": [
+        "接触&模幂",
+        "源&二进&特征零"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "分支": 163,
+        "接触": 16,
+        "方差": 120,
+        "模幂": 135
+      },
+      "matched": [
+        "接触&模幂",
+        "接触&方差&分支"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "二进": 22,
+        "接触": 6,
+        "模幂": 24,
+        "源": 1,
+        "特征零": 24
+      },
+      "matched": [
+        "接触&模幂",
+        "源&二进&特征零"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "分支": 163,
+        "接触": 16,
+        "方差": 120,
+        "模幂": 135
+      },
+      "matched": [
+        "接触&模幂",
+        "接触&方差&分支"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "二进": 22,
+        "接触": 6,
+        "模幂": 24,
+        "源": 1,
+        "特征零": 24
+      },
+      "matched": [
+        "接触&模幂",
+        "源&二进&特征零"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "分支": 163,
+        "接触": 16,
+        "方差": 120,
+        "模幂": 135
+      },
+      "matched": [
+        "接触&模幂",
+        "接触&方差&分支"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "二进": 22,
+        "接触": 6,
+        "模幂": 24,
+        "源": 1,
+        "特征零": 24
+      },
+      "matched": [
+        "接触&模幂",
+        "源&二进&特征零"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "分支": 163,
+        "接触": 16,
+        "方差": 120,
+        "模幂": 135
+      },
+      "matched": [
+        "接触&模幂",
+        "接触&方差&分支"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "二进": 22,
+        "接触": 6,
+        "模幂": 24,
+        "源": 1,
+        "特征零": 24
+      },
+      "matched": [
+        "接触&模幂",
+        "源&二进&特征零"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "1-t2": 7,
+        "源": 9
+      },
+      "matched": [
+        "1-t2",
+        "1-t2&源"
+      ],
+      "source": "checkpoints/round139-profiles-20261210T092542Z.zip!Resume139.md"
+    },
+    {
+      "lines": {
+        "1-t": 17,
+        "1-t2": 17,
+        "接触": 33
+      },
+      "matched": [
+        "1-t2",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/round188-30-verified.zip!Shell188.md"
+    },
+    {
+      "lines": {
+        "1-t": 109,
+        "1-t2": 109,
+        "接触": 24
+      },
+      "matched": [
+        "1-t2",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/round188-30-verified.zip!Short188.md"
+    },
+    {
+      "lines": {
+        "1-t": 109,
+        "1-t2": 109,
+        "接触": 24
+      },
+      "matched": [
+        "1-t2",
+        "接触&1-t"
+      ],
+      "source": "checkpoints/round188-before-boundary-test.zip!Short188.md"
+    },
+    {
+      "lines": {
+        "分支": 3,
+        "接触": 24,
+        "方差": 128,
+        "模幂": 143
+      },
+      "matched": [
+        "接触&模幂",
+        "接触&方差&分支"
+      ],
+      "source": "checkpoints/round194-audited.zip!ising3d/research/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "二进": 217,
+        "接触": 249,
+        "模幂": 237,
+        "源": 9,
+        "特征零": 239
+      },
+      "matched": [
+        "接触&模幂",
+        "源&二进&特征零"
+      ],
+      "source": "checkpoints/round194-audited.zip!ising3d/research/TOPICS.md"
+    },
+    {
+      "lines": {
+        "任意源": 17,
+        "奇偶": 8,
+        "模": 8,
+        "源": 3,
+        "自动": 9
+      },
+      "matched": [
+        "任意源&模",
+        "源&奇偶&自动"
+      ],
+      "source": "checkpoints/round194-wound.zip!Resume194.md"
+    },
+    {
+      "lines": {
+        "1-t2": 44
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Arithmetic187.md"
+    },
+    {
+      "lines": {
+        "1-t2": 91
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Audit147.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 37
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Back192.py"
+    },
+    {
+      "lines": {
+        "1-t2": 16
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Bands190.md"
+    },
+    {
+      "lines": {
+        "1-t2": 20
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Boundary82.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 21
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Bracket90.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 40
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "BranchApprox144.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 23
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "BranchApprox144.md"
+    },
+    {
+      "lines": {
+        "1-t2": 56
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "BranchTrain144.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 56
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "BranchTrain144.md"
+    },
+    {
+      "lines": {
+        "1-t2": 86
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Bridge159Near.py"
+    },
+    {
+      "lines": {
+        "1-t2": 52
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Bridge159Small.py"
+    },
+    {
+      "lines": {
+        "1-t2": 20
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "BundledBlocks16.md"
+    },
+    {
+      "lines": {
+        "1-t2": 47
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Cap80.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 79
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "CausalClosure18.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 48
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "CausalTriple19.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 109
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Center33.lean"
+    },
+    {
+      "lines": {
+        "奇偶": 13,
+        "源": 3,
+        "自动": 43
+      },
+      "matched": [
+        "源&奇偶&自动"
+      ],
+      "source": "ChainPort143.md"
+    },
+    {
+      "lines": {
+        "1-t": 5,
+        "接触": 1
+      },
+      "matched": [
+        "接触&1-t"
+      ],
+      "source": "Channel154.md"
+    },
+    {
+      "lines": {
+        "1-t2": 17
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Channels130.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 35
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "CheckOrbit190.py"
+    },
+    {
+      "lines": {
+        "collision": 7,
+        "green": 34,
+        "source": 7
+      },
+      "matched": [
+        "green&collision&source"
+      ],
+      "source": "Collective38.md"
+    },
+    {
+      "lines": {
+        "1-t2": 6
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Columns56.lean"
+    },
+    {
+      "lines": {
+        "1-t": 73,
+        "接触": 1
+      },
+      "matched": [
+        "接触&1-t"
+      ],
+      "source": "Contacts189.md"
+    },
+    {
+      "lines": {
+        "1-t2": 47
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Corner156Cross.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 64
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Corner156Fold.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 33
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Corner157Local.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 45
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Corner157Neighbor.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 16
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Corner157Recover.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 9
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Corner159Gate.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 30
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Corner180Certificate.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 11
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Corner180Local.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 13
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Counter186.md"
+    },
+    {
+      "lines": {
+        "分支": 1,
+        "接触": 17,
+        "方差": 110
+      },
+      "matched": [
+        "接触&方差&分支"
+      ],
+      "source": "Cross188.md"
+    },
+    {
+      "lines": {
+        "1-t2": 29
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "CrossedWheel32.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 52
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Crossing32.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 6
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Cut75.lean"
+    },
+    {
+      "lines": {
+        "-2k-1": 42,
+        "奇偶": 11
+      },
+      "matched": [
+        "-2k-1&奇偶"
+      ],
+      "source": "DoubleStar143.md"
+    },
+    {
+      "lines": {
+        "1-t2": 31
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Dressed69.lean"
+    },
+    {
+      "lines": {
+        "奇偶": 30,
+        "源": 32,
+        "自动": 70
+      },
+      "matched": [
+        "源&奇偶&自动"
+      ],
+      "source": "Eighth193.md"
+    },
+    {
+      "lines": {
+        "1-t2": 22
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "FilmCut144.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 25
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "FilmCut144.md"
+    },
+    {
+      "lines": {
+        "1-t2": 26
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Flight100.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 10
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Flip155.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 10
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Flip155Dual.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 49
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Flip155Wire.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 24
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Flip156Triangle.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 15
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Flip159.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 19
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Flip160.md"
+    },
+    {
+      "lines": {
+        "1-t2": 31
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Flip160Vertical.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 72
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Fold149Collision.lean"
+    },
+    {
+      "lines": {
+        "偶数": 104,
+        "权": 44,
+        "条件平均": 46
+      },
+      "matched": [
+        "条件平均&偶数&权"
+      ],
+      "source": "Fold150Overlap.md"
+    },
+    {
+      "lines": {
+        "1-t2": 16
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Fold154Switch.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 9
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "ForkNorm143.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 66
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "ForkNorm143.py"
+    },
+    {
+      "lines": {
+        "1-t2": 15
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "FullFork144.md"
+    },
+    {
+      "lines": {
+        "1-t2": 30
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "FullTrain144.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 15
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "FullTrain144.md"
+    },
+    {
+      "lines": {
+        "1-t2": 10
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Geom188.md"
+    },
+    {
+      "lines": {
+        "1-t2": 110
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Geom188Cuts.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 31
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Grouped21.py"
+    },
+    {
+      "lines": {
+        "1-t2": 65
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Hidden31.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 12
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "History84.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 11
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "HotrgSpectrum22.md"
+    },
+    {
+      "lines": {
+        "1-t2": 29
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Isotropic148.md"
+    },
+    {
+      "lines": {
+        "任意源": 39,
+        "模": 41
+      },
+      "matched": [
+        "任意源&模"
+      ],
+      "source": "Jet36.md"
+    },
+    {
+      "lines": {
+        "1-t2": 46
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Lens190.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 64
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Local187.md"
+    },
+    {
+      "lines": {
+        "1-t2": 72
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Local79.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 77
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Loop188.py"
+    },
+    {
+      "lines": {
+        "1-t2": 17
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Match187.md"
+    },
+    {
+      "lines": {
+        "1-t2": 39
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Memory32.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 54
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Memory76.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 10
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Mirror149.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 18
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Mirror149.md"
+    },
+    {
+      "lines": {
+        "偶数": 39,
+        "权": 23,
+        "条件平均": 18
+      },
+      "matched": [
+        "条件平均&偶数&权"
+      ],
+      "source": "Mirror37.md"
+    },
+    {
+      "lines": {
+        "1-t2": 14
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "MirrorTrial37.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 31
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Mixed179Gap.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 11
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "OctaTilt25.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 5
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "OctaTilt25.md"
+    },
+    {
+      "lines": {
+        "1-t2": 45
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "PairNext136.md"
+    },
+    {
+      "lines": {
+        "1-t2": 31
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "PairPlane136.md"
+    },
+    {
+      "lines": {
+        "1-t2": 30
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "PartitionDesign2.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 26
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "PartitionDesign2.md"
+    },
+    {
+      "lines": {
+        "1-t2": 3
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "PartitionDesign3.md"
+    },
+    {
+      "lines": {
+        "1-t2": 38
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "PathCaps139.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 14
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Pauli149.md"
+    },
+    {
+      "lines": {
+        "1-t2": 31
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Pauli149H.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 57
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Phase167.md"
+    },
+    {
+      "lines": {
+        "1-t2": 12
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "PlaneElim144.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 29
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "PlaneElim144.md"
+    },
+    {
+      "lines": {
+        "1-t2": 19
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Pole42.md"
+    },
+    {
+      "lines": {
+        "自动": 9,
+        "饱和": 29
+      },
+      "matched": [
+        "饱和&自动"
+      ],
+      "source": "Ports35.md"
+    },
+    {
+      "lines": {
+        "1-t2": 17
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "RG29Seam.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 100
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "RGTree27.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 56
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Recover187.md"
+    },
+    {
+      "lines": {
+        "奇偶": 9,
+        "源": 9,
+        "自动": 15
+      },
+      "matched": [
+        "源&奇偶&自动"
+      ],
+      "source": "Resume122.md"
+    },
+    {
+      "lines": {
+        "任意源": 7,
+        "模": 9
+      },
+      "matched": [
+        "任意源&模"
+      ],
+      "source": "Resume129.md"
+    },
+    {
+      "lines": {
+        "二进": 31,
+        "源": 15,
+        "特征零": 33
+      },
+      "matched": [
+        "源&二进&特征零"
+      ],
+      "source": "Resume130.md"
+    },
+    {
+      "lines": {
+        "1-tanh": 41,
+        "源": 32
+      },
+      "matched": [
+        "1-tanh&源"
+      ],
+      "source": "Resume134.md"
+    },
+    {
+      "lines": {
+        "1-t": 15,
+        "接触": 1
+      },
+      "matched": [
+        "接触&1-t"
+      ],
+      "source": "Resume137.md"
+    },
+    {
+      "lines": {
+        "奇偶": 25,
+        "源": 23,
+        "自动": 9
+      },
+      "matched": [
+        "源&奇偶&自动"
+      ],
+      "source": "Resume164.md"
+    },
+    {
+      "lines": {
+        "1-t2": 53
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Resume182.md"
+    },
+    {
+      "lines": {
+        "任意": 31,
+        "有理对角线": 218,
+        "温度": 1
+      },
+      "matched": [
+        "温度&任意&有理对角线"
+      ],
+      "source": "Resume184.md"
+    },
+    {
+      "lines": {
+        "1-t2": 83
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Resume69.md"
+    },
+    {
+      "lines": {
+        "1-t2": 3
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Resume78.md"
+    },
+    {
+      "lines": {
+        "奇偶": 39,
+        "源": 7,
+        "自动": 43
+      },
+      "matched": [
+        "源&奇偶&自动"
+      ],
+      "source": "Resume88.md"
+    },
+    {
+      "lines": {
+        "奇偶": 18,
+        "源": 12,
+        "自动": 22
+      },
+      "matched": [
+        "源&奇偶&自动"
+      ],
+      "source": "Resume92.md"
+    },
+    {
+      "lines": {
+        "二进": 50,
+        "源": 11,
+        "特征零": 24
+      },
+      "matched": [
+        "源&二进&特征零"
+      ],
+      "source": "Resume98.md"
+    },
+    {
+      "lines": {
+        "1-t2": 37
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Return34Diagonal.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 61
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Routes186.md"
+    },
+    {
+      "lines": {
+        "1-t2": 7
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Sheet168.md"
+    },
+    {
+      "lines": {
+        "1-t2": 28
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Shell187Checks.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 22
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Shell187Local.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 8
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Shell81.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 113
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Signed179.py"
+    },
+    {
+      "lines": {
+        "1-t2": 4
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Skew189.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 6
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Slope43.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 12
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "SolutionHistory84.md"
+    },
+    {
+      "lines": {
+        "偶数": 63,
+        "权": 72,
+        "条件平均": 49
+      },
+      "matched": [
+        "条件平均&偶数&权"
+      ],
+      "source": "Sparse168.md"
+    },
+    {
+      "lines": {
+        "1-t2": 9
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Speed178Map.lean"
+    },
+    {
+      "lines": {
+        "奇偶": 39,
+        "源": 37,
+        "自动": 51
+      },
+      "matched": [
+        "源&奇偶&自动"
+      ],
+      "source": "Spokes193.md"
+    },
+    {
+      "lines": {
+        "1-t2": 34
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "SquarePair136.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 86
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "SquareParity.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 22
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "SquareParity.md"
+    },
+    {
+      "lines": {
+        "1-t2": 181
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "StarOrbit142.lean"
+    },
+    {
+      "lines": {
+        "两点": 13,
+        "有限精度": 15
+      },
+      "matched": [
+        "有限精度&两点"
+      ],
+      "source": "StraightColumn21.md"
+    },
+    {
+      "lines": {
+        "任意源": 8,
+        "模": 1
+      },
+      "matched": [
+        "任意源&模"
+      ],
+      "source": "Structure129.md"
+    },
+    {
+      "lines": {
+        "1-t2": 50
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "TetrahedralPeel.lean"
+    },
+    {
+      "lines": {
+        "分支": 56,
+        "接触": 24,
+        "方差": 3
+      },
+      "matched": [
+        "接触&方差&分支"
+      ],
+      "source": "ThermoTail148.md"
+    },
+    {
+      "lines": {
+        "diagonal": 97,
+        "suzuki": 121
+      },
+      "matched": [
+        "suzuki&diagonal"
+      ],
+      "source": "ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "1-t2": 9
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "ThreeArm126.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 22
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Transport166Potts.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 72
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "TreeKernel189.py"
+    },
+    {
+      "lines": {
+        "1-t2": 151
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Tropical149.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 21
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Tropical149.md"
+    },
+    {
+      "lines": {
+        "1-t2": 95
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "TurnFootprints.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 6
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Vacuum165Actual.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 14
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Vacuum165Chart.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 8
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Vacuum165Real.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 11
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Vacuum166.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 11
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Vacuum166.md"
+    },
+    {
+      "lines": {
+        "1-t2": 13
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Vacuum166Rows.lean"
+    },
+    {
+      "lines": {
+        "任意源": 25,
+        "模": 9
+      },
+      "matched": [
+        "任意源&模"
+      ],
+      "source": "Width37.md"
+    },
+    {
+      "lines": {
+        "1-t2": 23
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Winding194.md"
+    },
+    {
+      "lines": {
+        "1-t2": 10
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Witness148.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 5
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Witness148.md"
+    },
+    {
+      "lines": {
+        "1-t2": 92
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Words154.md"
+    },
+    {
+      "lines": {
+        "1-t2": 34
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "Words155.md"
+    },
+    {
+      "lines": {
+        "1-t2": 90
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "checkpoints/github-failures-4ddaa4e/docs/FAILURES.en.md"
+    },
+    {
+      "lines": {
+        "1-t2": 23
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "checkpoints/review194-original/Winding194.md"
+    },
+    {
+      "lines": {
+        "偶数": 33,
+        "权": 72,
+        "条件平均": 83
+      },
+      "matched": [
+        "条件平均&偶数&权"
+      ],
+      "source": "proof201/Modulus.md"
+    },
+    {
+      "lines": {
+        "1-t2": 15
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "proof203/Gain203.lean"
+    },
+    {
+      "lines": {
+        "二进": 1,
+        "源": 89,
+        "特征零": 34
+      },
+      "matched": [
+        "源&二进&特征零"
+      ],
+      "source": "proof208/Saturation.md"
+    },
+    {
+      "lines": {
+        "分支": 34,
+        "接触": 22,
+        "方差": 23
+      },
+      "matched": [
+        "接触&方差&分支"
+      ],
+      "source": "research/README.md"
+    },
+    {
+      "lines": {
+        "二进": 2,
+        "源": 2,
+        "特征零": 2
+      },
+      "matched": [
+        "源&二进&特征零"
+      ],
+      "source": "research/plans/208-saturation.result.json"
+    },
+    {
+      "lines": {
+        "二进": 1,
+        "源": 89,
+        "特征零": 34
+      },
+      "matched": [
+        "源&二进&特征零"
+      ],
+      "source": "research/versions/pin208-for209/Saturation.md"
+    },
+    {
+      "lines": {
+        "1-t2": 16
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "research/versions/pre203-review/proof203/Gain203.lean"
+    },
+    {
+      "lines": {
+        "分支": 32,
+        "接触": 20,
+        "方差": 21
+      },
+      "matched": [
+        "接触&方差&分支"
+      ],
+      "source": "research/versions/pre203-review/research/README.md"
+    },
+    {
+      "lines": {
+        "分支": 34,
+        "接触": 22,
+        "方差": 23
+      },
+      "matched": [
+        "接触&方差&分支"
+      ],
+      "source": "research/versions/pre204-screen/README.md"
+    },
+    {
+      "lines": {
+        "奇偶": 7,
+        "源": 5,
+        "自动": 9
+      },
+      "matched": [
+        "源&奇偶&自动"
+      ],
+      "source": "sixth-order-and-winding.md"
+    },
+    {
+      "lines": {
+        "1-t2": 48
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "checkpoints/ising3d-20261126T160012Z-da701bfa.zip!CausalTriple19.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 29
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "checkpoints/ising3d-20261126T174351Z-f18f9ce9.zip!CrossedWheel32.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 37
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "checkpoints/ising3d-20261126T180444Z-d54df13d.zip!Return34Diagonal.lean"
+    },
+    {
+      "lines": {
+        "任意源": 25,
+        "模": 9
+      },
+      "matched": [
+        "任意源&模"
+      ],
+      "source": "checkpoints/ising3d-20261127T004342Z-78515dc1.zip!Width37.md"
+    },
+    {
+      "lines": {
+        "奇偶": 18,
+        "源": 12,
+        "自动": 22
+      },
+      "matched": [
+        "源&奇偶&自动"
+      ],
+      "source": "checkpoints/ising3d-20261127T054152Z-a4989ccc.zip!Resume92.md"
+    },
+    {
+      "lines": {
+        "奇偶": 18,
+        "源": 12,
+        "自动": 22
+      },
+      "matched": [
+        "源&奇偶&自动"
+      ],
+      "source": "checkpoints/ising3d-20261127T054545Z-537deb8b.zip!Resume92.md"
+    },
+    {
+      "lines": {
+        "任意源": 8,
+        "模": 1
+      },
+      "matched": [
+        "任意源&模"
+      ],
+      "source": "checkpoints/ising3d-20261127T180102Z-0442d385.zip!Structure129.md"
+    },
+    {
+      "lines": {
+        "二进": 25,
+        "源": 9,
+        "特征零": 27
+      },
+      "matched": [
+        "源&二进&特征零"
+      ],
+      "source": "checkpoints/ising3d-20261127T182646Z-b12fb19b.zip!Resume130.md"
+    },
+    {
+      "lines": {
+        "二进": 25,
+        "源": 9,
+        "特征零": 27
+      },
+      "matched": [
+        "源&二进&特征零"
+      ],
+      "source": "checkpoints/ising3d-20261127T183320Z-b5586c4f.zip!Resume130.md"
+    },
+    {
+      "lines": {
+        "二进": 31,
+        "源": 15,
+        "特征零": 33
+      },
+      "matched": [
+        "源&二进&特征零"
+      ],
+      "source": "checkpoints/ising3d-20261127T184338Z-2daeece7.zip!Resume130.md"
+    },
+    {
+      "lines": {
+        "二进": 31,
+        "源": 15,
+        "特征零": 33
+      },
+      "matched": [
+        "源&二进&特征零"
+      ],
+      "source": "checkpoints/ising3d-20261127T184454Z-49bec2bd.zip!Resume130.md"
+    },
+    {
+      "lines": {
+        "二进": 31,
+        "源": 15,
+        "特征零": 33
+      },
+      "matched": [
+        "源&二进&特征零"
+      ],
+      "source": "checkpoints/ising3d-20261127T184640Z-8df58d43.zip!Resume130.md"
+    },
+    {
+      "lines": {
+        "1-t2": 29
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "checkpoints/ising3d-20261210T134651Z-c3b290ce.zip!PlaneElim144.md"
+    },
+    {
+      "lines": {
+        "1-t2": 22
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "checkpoints/ising3d-20261210T140250Z-6c2ab8a4.zip!FilmCut144.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 25
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "checkpoints/ising3d-20261210T140250Z-6c2ab8a4.zip!FilmCut144.md"
+    },
+    {
+      "lines": {
+        "1-t2": 25
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "checkpoints/ising3d-20261210T140503Z-5f793de3.zip!FilmCut144.md"
+    },
+    {
+      "lines": {
+        "分支": 83,
+        "接触": 1,
+        "方差": 109
+      },
+      "matched": [
+        "接触&方差&分支"
+      ],
+      "source": "checkpoints/ising3d-20261212T091450Z-4807b0ce.zip!Momentum148.md"
+    },
+    {
+      "lines": {
+        "分支": 56,
+        "接触": 24,
+        "方差": 3
+      },
+      "matched": [
+        "接触&方差&分支"
+      ],
+      "source": "checkpoints/ising3d-20261212T092614Z-650afb16.zip!ThermoTail148.md"
+    },
+    {
+      "lines": {
+        "1-t2": 6
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "checkpoints/ising3d-20261212T093141Z-f748c79c.zip!ConeCheck148.md"
+    },
+    {
+      "lines": {
+        "1-t2": 14
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "checkpoints/ising3d-20261212T095436Z-9d4d1dfa.zip!Pauli149.md"
+    },
+    {
+      "lines": {
+        "1-t2": 151
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "checkpoints/ising3d-20261212T095436Z-9d4d1dfa.zip!Tropical149.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 21
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "checkpoints/ising3d-20261212T095436Z-9d4d1dfa.zip!Tropical149.md"
+    },
+    {
+      "lines": {
+        "1-t2": 10
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "checkpoints/ising3d-20261212T100029Z-a8ddd7e9.zip!Mirror149.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 18
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "checkpoints/ising3d-20261212T100611Z-ab0bbdf1.zip!Mirror149.md"
+    },
+    {
+      "lines": {
+        "1-t2": 16
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "checkpoints/ising3d-20261212T111242Z-cff4742e.zip!Fold153Switch.lean"
+    },
+    {
+      "lines": {
+        "1-t": 7,
+        "接触": 5
+      },
+      "matched": [
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261212T111242Z-cff4742e.zip!Resume154.md"
+    },
+    {
+      "lines": {
+        "1-t": 7,
+        "接触": 5
+      },
+      "matched": [
+        "接触&1-t"
+      ],
+      "source": "checkpoints/ising3d-20261212T111825Z-ec92c0ea.zip!Resume154.md"
+    },
+    {
+      "lines": {
+        "1-t2": 48
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "checkpoints/ising3d-20261212T113541Z-0ad3b1e2.zip!Flip155Wire.lean"
+    },
+    {
+      "lines": {
+        "1-t2": 13
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "checkpoints/ising3d-20261212T132753Z-44ff215d.zip!Vacuum166Rows.lean"
+    },
+    {
+      "lines": {
+        "奇偶": 8,
+        "源": 3,
+        "自动": 3
+      },
+      "matched": [
+        "源&奇偶&自动"
+      ],
+      "source": "checkpoints/ising3d-20261215T181523Z-0adb6c1a.zip!Resume194.md"
+    },
+    {
+      "lines": {
+        "1-t2": 23
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "checkpoints/ising3d-20261216T015937Z-229cb168.zip!Winding194.md"
+    },
+    {
+      "lines": {
+        "分支": 24,
+        "接触": 12,
+        "方差": 13
+      },
+      "matched": [
+        "接触&方差&分支"
+      ],
+      "source": "checkpoints/ising3d-20261216T022736Z-5372ace2.zip!research/README.md"
+    },
+    {
+      "lines": {
+        "分支": 34,
+        "接触": 22,
+        "方差": 23
+      },
+      "matched": [
+        "接触&方差&分支"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/README.md"
+    },
+    {
+      "lines": {
+        "分支": 34,
+        "接触": 22,
+        "方差": 23
+      },
+      "matched": [
+        "接触&方差&分支"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/README.md"
+    },
+    {
+      "lines": {
+        "分支": 34,
+        "接触": 22,
+        "方差": 23
+      },
+      "matched": [
+        "接触&方差&分支"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/README.md"
+    },
+    {
+      "lines": {
+        "分支": 34,
+        "接触": 22,
+        "方差": 23
+      },
+      "matched": [
+        "接触&方差&分支"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/README.md"
+    },
+    {
+      "lines": {
+        "分支": 34,
+        "接触": 22,
+        "方差": 23
+      },
+      "matched": [
+        "接触&方差&分支"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/README.md"
+    },
+    {
+      "lines": {
+        "分支": 34,
+        "接触": 22,
+        "方差": 23
+      },
+      "matched": [
+        "接触&方差&分支"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/README.md"
+    },
+    {
+      "lines": {
+        "1-t": 15,
+        "接触": 1
+      },
+      "matched": [
+        "接触&1-t"
+      ],
+      "source": "checkpoints/round137-contact-20261203T134717Z.zip!Resume137.md"
+    },
+    {
+      "lines": {
+        "1-t": 15,
+        "接触": 1
+      },
+      "matched": [
+        "接触&1-t"
+      ],
+      "source": "checkpoints/round137-contact-verified-20261203T134821Z.zip!Resume137.md"
+    },
+    {
+      "lines": {
+        "分支": 1,
+        "接触": 17,
+        "方差": 110
+      },
+      "matched": [
+        "接触&方差&分支"
+      ],
+      "source": "checkpoints/round188-30-verified.zip!Cross188.md"
+    },
+    {
+      "lines": {
+        "1-t2": 23
+      },
+      "matched": [
+        "1-t2"
+      ],
+      "source": "checkpoints/round194-wound.zip!Winding194.md"
+    }
+  ],
+  "id": "210-contact-all",
+  "overlap": [
+    {
+      "id": "210-contact",
+      "same": [
+        "inputs",
+        "via",
+        "target"
+      ]
+    }
+  ],
+  "plan_state": "1c9289a78463b22fd32dbfe3f08a05c91ca3fdbbc2553f11813c3a295885bd63",
+  "spec": {
+    "formula": "C(x,S)−〈Tₓ σS〉=1[x∈S]〈(1−Tₓ²) σ(S\\{x})〉; C_A(z) mod 2^r = CT_X R_{A,r}(z,X); z=tanh K",
+    "inputs": "105任意源的物理条件更新、209模十六轴向核、六邻居局部权αβγ",
+    "obstacle": "184的矩阵逆只针对距离，196是辅助高场的多项式和。位置依赖的禁点逆不是单项有理对角线。各位自动不蕴含特征零代数或D-finite",
+    "question": "任意有限自旋相关能否沿无禁点格林核与偶数接触权分解，构造任意二进精度都有效的有理常数项表示和收敛的高温解析级数",
+    "target": "对各阶温度统一的有限态算术精确解，实复高温收敛且所有饱和单余数代数。检查能否排除已有有限扩张判据的单个证人。",
+    "terms": "自动机&模幂|automatic&prime powers|diagonal&modulo powers|有理对角&二进|有理&常数项&任意源|对角线&任意精度|接触&模幂|接触&方差&分支|撞点&二进|碰撞&1-T|碰撞&1−T|1−T²|1-T^2&源|1−tanh&源|任意源&模|有限精度&两点|禁点&格林|Green&collision&source|Suzuki&diagonal|条件平均&偶数&权|有限自动机&三维|prime power&Ising|自动序列&相关|源&二进&特征零|温度&任意&有理对角线|Rowland|Yassawi|2-automatic|2自动|Cartier&模|饱和&自动|第二位&四次|接触&1-T|重复源&容斥|(-2)^(k-1)&奇偶|源&奇偶&自动|分支&模16&升位|有理常数项&方差",
+    "via": "碰撞位置也使用自由游走的逆算符，局部方差中一切非平凡贡献带2，保留低代价分支树，用坐标相等事件的容斥而非位置相关的矩阵倒数。每项为有限维有理Laurent常数项"
+  },
+  "topics": [
+    "RETURN16",
+    "LITERATURE",
+    "SUBSEQ",
+    "MOD"
+  ]
+}

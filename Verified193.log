@@ -1,0 +1,101 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Cycles193.lean exit=0
+'Cycles193.census' does not depend on any axioms
+
+Frobenius193.lean exit=0
+'Frobenius193.vanish' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Frobenius193.diagonal' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Frobenius193.square' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Frobenius193.dyadic' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Frobenius193.steps' depends on axioms: [propext, Quot.sound]
+'Frobenius193.pair_zero' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gauss193.lean exit=0
+'Gauss193.sign_add' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gauss193.reject' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gauss193.character' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gauss193.sum_white' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gauss193.evaluate' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Gauss193.zero' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Shift193.lean exit=0
+'Shift193.solve' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Shift193.radical' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Shift193.drop' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Shift193.pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Shift193.signed_sum' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Shift193.expand' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Dilation193.lean exit=0
+'Dilation193.coupled' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Dilation193.dilation' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Dilation193.rescale' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Dilation193.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dilation193.nearby' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dilation193.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dilation193.types' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Four193.lean exit=0
+'Four193.coverage' depends on axioms: [propext]
+'Four193.tally' depends on axioms: [propext]
+'Four193.signed' depends on axioms: [propext]
+
+Grid193.lean exit=0
+Try this: abel_nf
+'Grid193.decode' depends on axioms: [Quot.sound, propext]
+'Grid193.invert' depends on axioms: [propext, Quot.sound]
+'Grid193.overlap' depends on axioms: [propext]
+'Grid193.pairs' depends on axioms: [propext]
+'Grid193.telescope' depends on axioms: [propext]
+'Grid193.reverse' depends on axioms: [propext]
+
+Layers193.lean exit=0
+'Layers193.extends_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Layers193.unique' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Layers193.doubled' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Layers193.periodic' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+LocalEight193.lean exit=0
+'LocalEight193.all_choices' depends on axioms: [propext]
+
+OctetCheck193.lean exit=0
+'OctetCheck193.table' depends on axioms: [propext]
+'OctetCheck193.positives' depends on axioms: [propext]
+'OctetCheck193.lines' depends on axioms: [propext]
+
+Orbit193.lean exit=0
+'Orbit193.valid' depends on axioms: [propext]
+'Orbit193.sizes' depends on axioms: [propext]
+'Orbit193.different' depends on axioms: [propext]
+'Orbit193.no_stabilizer' depends on axioms: [propext]
+
+Paths193.lean exit=0
+'Paths193.long_radial' depends on axioms: [propext]
+'Paths193.double_star' depends on axioms: [propext]
+'Paths193.single_star' depends on axioms: [propext]
+
+Scale193.lean exit=0
+'Scale193.physical_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scale193.physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scale193.assembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scale193.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scale193.special' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scale193.differences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scale193.symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scale193.symmetric_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scale193.cannot_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Shell193.lean exit=0
+'Shell193.tri' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell193.count' depends on axioms: [propext]
+'Shell193.odd' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Shell193.regroup' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Shell193.peak' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Shell193.mark' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Shell193.two_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Triangle193.lean exit=0
+'Triangle193.sphere' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Triangle193.compatible' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Triangle193.readable' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,45 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Capacity210.lean exit=0
+'Contact210.radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contact210.radius_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contact210.tree_cap' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Contact210.weighted_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Contact210.lean exit=0
+'Contact210.contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contact210.even_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contact210.variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contact210.bulk' depends on axioms: [propext]
+
+Cartier210.lean exit=0
+'Contact210.fresh' depends on axioms: [propext]
+'Contact210.same_denominator' depends on axioms: [propext]
+'Contact210.active_step' depends on axioms: [propext]
+'Contact210.count_box' depends on axioms: [Classical.choice, propext, Quot.sound]
+'Contact210.exponent_match' depends on axioms: [Classical.choice, propext, Quot.sound]
+'Contact210.automaton_correct' does not depend on any axioms
+
+Constraints210.lean exit=0
+'Contact210.prepend' depends on axioms: [propext]
+'Contact210.expand' depends on axioms: [propext, Quot.sound]
+'Contact210.constrained' depends on axioms: [propext, Quot.sound]
+'Contact210.reject' depends on axioms: [propext]
+
+Frobenius210.lean exit=0
+'Contact210.square_sum' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Contact210.square_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contact210.stable' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Contact210.algebraic_output' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+History210.lean exit=0
+'Contact210.census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contact210.split_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contact210.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contact210.stop_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Resolvent210.lean exit=0
+'Contact210.free_resolvent' depends on axioms: [propext, Quot.sound]
+'Contact210.scalar_run' depends on axioms: [propext, Quot.sound]
+'Contact210.all_lengths' depends on axioms: [propext, Quot.sound]
+'Contact210.no_boundary' depends on axioms: [propext, Quot.sound]

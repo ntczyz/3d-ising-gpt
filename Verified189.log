@@ -1,0 +1,256 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Bracket189.lean exit=0
+'Bracket189.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bracket189.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bracket189.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bracket189.finiteSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bracket189.converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bracket189.series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bracket189.uniform' depends on axioms: [Quot.sound, propext, Classical.choice]
+
+Shell188.lean exit=0
+'Shell188.central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell188.primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell188.convolution' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Shell188.renew' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Shell188.collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shell188.first' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Catalan189.lean exit=0
+'Catalan189.normalized' depends on axioms: [propext, Quot.sound]
+'Catalan189.equal_leaves' depends on axioms: [propext, Quot.sound]
+'Catalan189.return_unique' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Catalan189.first_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Catalan189.shell_weight' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Column189.lean exit=0
+'Column189.tail_sum' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Column189.full' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Column189.covariance' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Column189.connected_kernel' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Column189.hankel' depends on axioms: [propext, Quot.sound]
+'Column189.rank' depends on axioms: [propext, Quot.sound]
+'Column189.two_coordinates' depends on axioms: [propext, Quot.sound]
+
+FourFunctions102.lean exit=0
+
+WordMass102.lean exit=0
+
+Bands34.lean exit=0
+
+Collective38.lean exit=0
+
+Collective39.lean exit=0
+
+Hidden42.lean exit=0
+
+Pole42.lean exit=0
+
+Kink44.lean exit=0
+
+Line44.lean exit=0
+
+Local46.lean exit=0
+
+Excess47.lean exit=0
+
+Reciprocal48.lean exit=0
+
+Poles49.lean exit=0
+
+Trees50.lean exit=0
+
+Bulk51.lean exit=0
+
+Channel52.lean exit=0
+
+Quintic53.lean exit=0
+
+Spatial55.lean exit=0
+
+Columns56.lean exit=0
+
+Sparse57.lean exit=0
+
+Incident102.lean exit=0
+
+GraphSources105.lean exit=0
+
+Double105.lean exit=0
+
+SourceTrail105.lean exit=0
+
+LebowitzPath136.lean exit=0
+'LebowitzPath136.partner' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+LebowitzPairs136.lean exit=0
+'LebowitzPairs136.gibbs_four' depends on axioms: [propext, Quot.sound, Classical.choice]
+'LebowitzPairs136.degree_split' depends on axioms: [propext, Quot.sound, Classical.choice]
+'LebowitzPairs136.chosen' depends on axioms: [propext, Quot.sound, Classical.choice]
+'LebowitzPairs136.involution' depends on axioms: [propext, Quot.sound, Classical.choice]
+'LebowitzPairs136.card_preserved' depends on axioms: [propext, Quot.sound, Classical.choice]
+'LebowitzPairs136.transfer' depends on axioms: [propext, Quot.sound, Classical.choice]
+'LebowitzPairs136.triangle' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Cross189.lean exit=0
+'Cross189.sector' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cross189.sharpen' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cross189.physical' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Defect189.lean exit=0
+'Defect189.bond' depends on axioms: [propext]
+'Defect189.rotate' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Defect189.reduce' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Defect189.projected' does not depend on any axioms
+'Defect189.read' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Detour189.lean exit=0
+'Detour189.convolve' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Detour189.all' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Detour189.west' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Detour189.both' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Detour189.subtract_axes' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Feedback189.lean exit=0
+'Feedback189.cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Feedback189.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Feedback189.aggregate' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Renew189.lean exit=0
+'Renew189.coordinates' depends on axioms: [propext, Quot.sound]
+'Renew189.rank_update' depends on axioms: [propext, Quot.sound]
+'Renew189.from_free' depends on axioms: [propext, Quot.sound]
+'Renew189.from_interacting' depends on axioms: [propext, Quot.sound]
+'Renew189.cramer' depends on axioms: [propext, Quot.sound]
+'Renew189.neighbour' depends on axioms: [propext, Quot.sound]
+
+Front189.lean exit=0
+'Front189.coordinates' depends on axioms: [propext, Quot.sound]
+'Front189.from_free' depends on axioms: [propext, Quot.sound]
+'Front189.from_interacting' depends on axioms: [propext, Quot.sound]
+'Front189.read' depends on axioms: [propext, Quot.sound]
+
+Kernel189.lean exit=0
+'Kernel189.all_three' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Kernel189.point' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Kernel189.sum_ref' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Kernel189.winding_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Lift189.lean exit=0
+'Lift189.gap_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lift189.lift_unique' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Lift189.degree_bound' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+ShellGF188.lean exit=0
+'ShellGF188.ladder_pow' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ShellGF188.product' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ShellGF188.inverse' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ShellGF188.square' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ShellGF188.base_root' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ShellGF188.roots' depends on axioms: [propext, Quot.sound, Classical.choice]
+Try this: ring_nf
+'ShellGF188.two_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellGF188.layer_sum' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ShellGF188.evaluate' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ShellGF188.expansion' depends on axioms: [propext, Quot.sound, Classical.choice]
+'ShellGF188.closed' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Sum189.lean exit=0
+'Sum189.six' depends on axioms: [propext, Quot.sound]
+'Sum189.split' depends on axioms: [propext, Quot.sound]
+'Sum189.coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PlaneGF189.lean exit=0
+Try this: ring_nf
+'PlaneGF189.stretch' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PlaneGF189.cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneGF189.fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneGF189.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneGF189.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Meet189.lean exit=0
+'Meet189.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meet189.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meet189.fifth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meet189.marked' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Meet189.one_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Meet189.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Pair189.lean exit=0
+'Pair189.four_tree' depends on axioms: [propext, Quot.sound]
+'Pair189.four_cycle' depends on axioms: [propext, Quot.sound]
+'Pair189.inserted' depends on axioms: [propext, Quot.sound]
+'Pair189.walk' depends on axioms: [propext]
+'Pair189.restart' depends on axioms: [propext, Quot.sound]
+'Pair189.propagator' depends on axioms: [propext, Quot.sound]
+'Pair189.suffix' depends on axioms: [propext, Quot.sound]
+'Pair189.local_sum' depends on axioms: [propext, Quot.sound]
+'Pair189.merge' depends on axioms: [propext, Quot.sound]
+
+Pencil189.lean exit=0
+'Pencil189.change_resolvent' depends on axioms: [propext]
+'Pencil189.scalar' depends on axioms: [Quot.sound, propext]
+'Pencil189.stationary' depends on axioms: [Quot.sound, propext]
+'Pencil189.doubled' depends on axioms: [Quot.sound, propext]
+'Pencil189.error' depends on axioms: [propext]
+'Pencil189.half_order' depends on axioms: [Quot.sound, propext]
+'Pencil189.congruence' depends on axioms: [Quot.sound, propext]
+'Pencil189.scale_high' depends on axioms: [propext]
+
+Perron189.lean exit=0
+'Perron189.spread' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Perron189.common' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Perron189.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Perron189.weighted' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Perron189.variation' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Pin189.lean exit=0
+'Pin189.affine' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pin189.one' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pin189.keep' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pin189.covariance' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pin189.stronger' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Return189.lean exit=0
+'Return189.ret_ok' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Return189.finite_bound' depends on axioms: [propext]
+'Return189.gap_pos' depends on axioms: [propext]
+
+Radius189.lean exit=0
+'Radius189.link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radius189.ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radius189.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radius189.summation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radius189.smallCycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radius189.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radius189.nearest' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Separator189.lean exit=0
+'Separator189.diagonal' depends on axioms: [propext, Quot.sound]
+'Separator189.separation' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Separator189.gluing' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Separator189.next_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Skew189.lean exit=0
+'Skew189.orientation' depends on axioms: [propext, Quot.sound]
+'Skew189.solve' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Skew189.symmetry' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Skew189.weight' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Skew189.skew' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Star189.lean exit=0
+'Star189.reduced' depends on axioms: [propext, Quot.sound]
+'Star189.factor' depends on axioms: [propext, Quot.sound]
+'Star189.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Star189.anisotropic' depends on axioms: [propext, Quot.sound]
+'Star189.triple_scaled' depends on axioms: [propext, Quot.sound]
+'Star189.pair_scaled' depends on axioms: [propext, Quot.sound]
+'Star189.single_scaled' depends on axioms: [propext, Quot.sound]
+'Star189.survives' depends on axioms: [propext, Quot.sound]
+
+Trace189.lean exit=0
+'Trace189.append' depends on axioms: [propext]
+'Trace189.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trace189.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trace189.reduce' depends on axioms: [propext, Quot.sound, Classical.choice]

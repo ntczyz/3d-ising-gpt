@@ -1,0 +1,92 @@
+{
+  "python": "3.11.7",
+  "numpy": "1.26.3",
+  "numba": "0.59.0",
+  "wide_source": "2f50fa15eafa56bf101bd44a5fb7dc7d8000b17b4f8fc6fa8c9042d549a6d4dd",
+  "tables": {
+    "Tube188.json": {
+      "source": "df62fe618e5b46bf739e80a2a2bc6e6da6451d65ac278597132fa4f3623cc1f1",
+      "pinned": "fca8c78efa58780371b4e2d8b47b070e6b3fd73d3e33287d060fb839b45a7e86",
+      "recomputed": "fca8c78efa58780371b4e2d8b47b070e6b3fd73d3e33287d060fb839b45a7e86",
+      "equal_values": true,
+      "equal_bytes": true
+    },
+    "Tail188.json": {
+      "source": "177d88824014c52d4f11402f42f88b2ccdb33d8138dcf15db129679f319b8054",
+      "pinned": "92292f5a02cbb8d40b2e61c54424fa24d59af385aa0c6cfdf5a5d2e25bf0e953",
+      "recomputed": "92292f5a02cbb8d40b2e61c54424fa24d59af385aa0c6cfdf5a5d2e25bf0e953",
+      "equal_values": true,
+      "equal_bytes": true
+    },
+    "Fast188.json": {
+      "source": "2e571fd2ee25e2c2ec823f220b19fe06a212ccc7ee0da9c4afa97ea6f9fa49d0",
+      "pinned": "ea525f5b34ea1e725593bd87d5278dc9d6f4fa545e7e50a12046366fa4f7bcbf",
+      "recomputed": "ea525f5b34ea1e725593bd87d5278dc9d6f4fa545e7e50a12046366fa4f7bcbf",
+      "equal_values": true,
+      "equal_bytes": true
+    },
+    "Loop188.json": {
+      "source": "4df122d8cfbb27cedf020b37d497f514db1ce4706ac73cc46ad3e71be4474f11",
+      "pinned": "b86e45550ca0636665b510400197c1a3ea23fca6ee5cc17e6c6b14e820c43b6d",
+      "recomputed": "b86e45550ca0636665b510400197c1a3ea23fca6ee5cc17e6c6b14e820c43b6d",
+      "equal_values": true,
+      "equal_bytes": true
+    },
+    "Band188.json": {
+      "source": "50a9719e658b8c8bb445223d2b1b3b2ae07f082b65ac9a0a1be7f01ce70fd026",
+      "pinned": "16db127edda174437bd4448eb2e6cc406ce131284d265d9992b7ed5968d4e058",
+      "recomputed": "16db127edda174437bd4448eb2e6cc406ce131284d265d9992b7ed5968d4e058",
+      "equal_values": true,
+      "equal_bytes": true
+    },
+    "Neighborhood188.json": {
+      "source": "57059517284861aa9ca7a1d73c0bfca3d45390f8d238649b9c06f7e044ceabc5",
+      "pinned": "3b2704f63bd491068c56acfc88bd18b48d42b673e48aa4debb91b61714acf983",
+      "recomputed": "3b2704f63bd491068c56acfc88bd18b48d42b673e48aa4debb91b61714acf983",
+      "equal_values": true,
+      "equal_bytes": true
+    },
+    "Band188Tube.json": {
+      "source": "52e1e140d7cf6bfac36d06ebae11e123b43c712f153ff48eb82180a3cfb2fb5c",
+      "pinned": "01e4984405bd1a42257b381d58be1a0f527285d320fdc462d1817e9cc57fc5de",
+      "recomputed": "01e4984405bd1a42257b381d58be1a0f527285d320fdc462d1817e9cc57fc5de",
+      "equal_values": true,
+      "equal_bytes": true
+    },
+    "Check188.json": {
+      "source": "8f1c1f154ac4e03a9e439dd1cf6c4e11509be636f5dbef53f87957001f85ecd6",
+      "pinned": "0807f99330c96dc111277bdc648c7465b0de53148a147714d88681d478cdad52",
+      "recomputed": "0807f99330c96dc111277bdc648c7465b0de53148a147714d88681d478cdad52",
+      "equal_values": true,
+      "equal_bytes": true
+    },
+    "Shell188.json": {
+      "source": "7a1fba5364e3e781ff8fbd313466d71a045134188a997548acbe20f4a58fd037",
+      "pinned": "994aa537790278e4017d1e6eccb597e0417decaebb758a2b24924e0c23ebf2a6",
+      "recomputed": "994aa537790278e4017d1e6eccb597e0417decaebb758a2b24924e0c23ebf2a6",
+      "equal_values": true,
+      "equal_bytes": true
+    },
+    "Cross188.json": {
+      "source": "17ec08bf774564ac5667e934f30be6cf3ae8c8f37701c4902b9fd487ee5ba8aa",
+      "pinned": "f14d10d1fdb6d4595387310900df61838111a512d7c8463de38db2349f8813f6",
+      "recomputed": "f14d10d1fdb6d4595387310900df61838111a512d7c8463de38db2349f8813f6",
+      "equal_values": true,
+      "equal_bytes": true
+    },
+    "Next188.json": {
+      "source": "0edf9520c3bf41014e1852ab09179fd357a882f62891eb97fc4637bb42147fbd",
+      "pinned": "9cfaf4b4a9fa3dfdf6035b97869cb8f918fe3db26157bc6d4daf67d4f063bc6a",
+      "recomputed": "9cfaf4b4a9fa3dfdf6035b97869cb8f918fe3db26157bc6d4daf67d4f063bc6a",
+      "equal_values": true,
+      "equal_bytes": true
+    },
+    "Long188.json": {
+      "source": "165b3a6ade66016d13f99be39dba114a3ec07bf614d27e80907e976d53c525c0",
+      "pinned": "e908a79848b826c8b76de50f46d4f6f8cd01d3896d91ce93dad6e8a8b21a8f43",
+      "recomputed": "e908a79848b826c8b76de50f46d4f6f8cd01d3896d91ce93dad6e8a8b21a8f43",
+      "equal_values": true,
+      "equal_bytes": true
+    }
+  }
+}

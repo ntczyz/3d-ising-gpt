@@ -1,0 +1,21 @@
+{
+  "delta": "对每个平移以概率u同时锁定图案各边。先取对数再平均，由逐键增益将u方向导数控制到K导数，用第201轮温度模和202的Fejer界求出局部相关。检验局部性、重叠、临界左移以及小K退化。",
+  "id": "203-quenched",
+  "kind": "extend",
+  "prior": {
+    "proof198/Lock.md": "a9975d8c04091826c28ab22c58e35d9a378fa724dd78f270169d48cbf9ca22dd",
+    "proof201/Modulus.md": "3db080ec1f8c4ed8c7f59a8c701f178ae900124d1ce6065c04427340344c7024",
+    "proof202/Fejer.md": "90eb34ab84c8953e0417b8f10c8df49b9979adb8aa3bd97deecb8ac899b51a2b"
+  },
+  "question": "能否从有限个局部高场系数定量生成任意偶数点相关，包含Kc与K=0",
+  "reference_history": {
+    "original": "research/versions/203-quenched.before-202-appendix.json",
+    "prefix_bytes": 4621,
+    "prior_hash": "b47785fdbf9813dbc09aa6d9ac384c976ad3fb53918319fd7875cd7b84b1dad0",
+    "reason": "原 1 至 4 节字节无变化。第 202 轮封存时仅追加第 5 节验证范围。开题条件保持原样。",
+    "snapshot": "ising3d-20261216T034406Z-356fa3d4.zip"
+  },
+  "scope": "均匀三维铁磁最近邻，0≤K≤Kc，固定有限格边图案及其平移，零场局部量",
+  "stop": "给出仅需真实局部多项式的统一精度、独立小图检验和Lean关键桥梁，或找到随机多边约束导致的首个失败条件",
+  "topics": []
+}

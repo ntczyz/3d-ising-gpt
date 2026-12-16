@@ -1,0 +1,340 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "Band188.lean",
+    "Boundary188.lean",
+    "Box188.lean",
+    "Certificate188.lean",
+    "Closure188.lean",
+    "Cross188.lean",
+    "Degree188.lean",
+    "Formal188.lean",
+    "Frontier188.lean",
+    "Geom188Cuts.lean",
+    "Geom188Line.lean",
+    "Joint188.lean",
+    "Long188.lean",
+    "Loop188.lean",
+    "March188.lean",
+    "Mini188.lean",
+    "Next188.lean",
+    "One188.lean",
+    "Pack188.lean",
+    "Quot188.lean",
+    "Resolvent188.lean",
+    "Rows188.lean",
+    "Scale188.lean",
+    "Sharp188.lean",
+    "Shell188.lean",
+    "ShellGF188.lean",
+    "Shift188.lean",
+    "Short188.lean",
+    "Star188.lean",
+    "Tiny188.lean",
+    "Transfer188.lean",
+    "Walk188.lean",
+    "Zero188.lean",
+    "ZeroGF188.lean"
+  ],
+  "sources": {
+    "Band188.lean": {
+      "source": "e9989529b5ca479811df913b2497c2fe2f4083d69232ea7685129e28b94d5332",
+      "inputs": {},
+      "deps": {},
+      "object": "c3cc666f3a98feef23f24a896b6169e96307b00f3a3ea9d8246673504bf5b1bc",
+      "log": "'Band188.const_term' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Band188.linear_term' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Band188.quad_term' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Band188.extract' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Pack188.lean": {
+      "source": "d5290250270935faf98463ba637e877d29d1e6920c375951f54bd822b87c6bf5",
+      "inputs": {},
+      "deps": {},
+      "object": "a20600ee965d2861f2d44dec9e434b4d315a1cff242753a55ccb30c047ef44d6",
+      "log": "'Pack188.lowDigit' depends on axioms: [propext]\n'Pack188.skipDigit' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Closure188.lean": {
+      "source": "6f9d5e3ddc9585d31b1128ec4d0ac8dcba7c8ed97218e5bda99f73f4e477a726",
+      "inputs": {},
+      "deps": {
+        "Band188.lean": "c3cc666f3a98feef23f24a896b6169e96307b00f3a3ea9d8246673504bf5b1bc"
+      },
+      "object": "d0d06fd65adcede8116cf95fae7feb342ae4a8cd1013ed432091dfb62fe9cbc1",
+      "log": "'Closure188.Patch.source_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Closure188.Patch.zero_all' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Closure188.Patch.complete' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Closure188.Patch.from_spins' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Closure188.Patch.from_walks' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Closure188.Patch.from_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Closure188.Patch.spectral' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Closure188.identify' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Closure188.closure' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Closure188.bulk' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Closure188.five_to_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Short188.lean": {
+      "source": "5d7aa20d36b49bcfc76e54dbe267d104ce150f6cae6a27e907d38cc9cc69a4e5",
+      "inputs": {},
+      "deps": {
+        "Closure188.lean": "d0d06fd65adcede8116cf95fae7feb342ae4a8cd1013ed432091dfb62fe9cbc1"
+      },
+      "object": "53da75de703445d177ba558a7855920246893fe6828f624ca7a64a2b8dba30f3",
+      "log": "Try this: ring_nf\n'Short188.cores' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Short188.complete' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Short188.decode' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Short188.all_n' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Short188.only_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Short188.bulk' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Short188.step' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Short188.missing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Short188.scalar_gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Short188.ambiguity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Short188.examples' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Boundary188.lean": {
+      "source": "caf7b031a37eb1ab3fa246dffdfcf81116398cb648e15e0ae138eb623f490108",
+      "inputs": {},
+      "deps": {
+        "Pack188.lean": "a20600ee965d2861f2d44dec9e434b4d315a1cff242753a55ccb30c047ef44d6",
+        "Short188.lean": "53da75de703445d177ba558a7855920246893fe6828f624ca7a64a2b8dba30f3"
+      },
+      "object": "3816df0bb59599ae692e5ea954a36eb3221a6b775e76aab64cb2a5a0489fec1b",
+      "log": "'Boundary188.left0' depends on axioms: [propext]\n'Boundary188.right0' depends on axioms: [propext]\n'Boundary188.both' depends on axioms: [propext]\n'Boundary188.counter' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Box188.lean": {
+      "source": "c4fa60b117671eea044c1d838bbefe3d61383cf4265e546fb8d5600602d2feb7",
+      "inputs": {},
+      "deps": {
+        "Pack188.lean": "a20600ee965d2861f2d44dec9e434b4d315a1cff242753a55ccb30c047ef44d6"
+      },
+      "object": "5b3e7f95a6e21607e930bea9474bdd7b712244795bc6df13fc5fc80deebdbc89",
+      "log": "'Box188.r21' depends on axioms: [propext]\n'Box188.r22' depends on axioms: [propext]\n'Box188.r31' depends on axioms: [propext]\n'Box188.r23' depends on axioms: [propext]\n'Box188.r32' depends on axioms: [propext]\n'Box188.r41' depends on axioms: [propext]\n'Box188.result' depends on axioms: [propext]\n"
+    },
+    "Transfer188.lean": {
+      "source": "bce988143859663db0ffa98fbc3fbf8f3c301e4c88c8d7d9c6cea92dcef9879c",
+      "inputs": {},
+      "deps": {},
+      "object": "42a96274ecdcca362cee88d846f0880b698a14329cb9c983ee1f0fddb16fe585",
+      "log": "'Transfer188.orderTwo' depends on axioms: [propext]\n'Transfer188.polynomial_tail' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Transfer188.annihilate' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Rows188.lean": {
+      "source": "57dcbe51371ea045baa8483af2d61ff2ba5ecf8feccb0faa890fcac7642c90b5",
+      "inputs": {},
+      "deps": {
+        "Transfer188.lean": "42a96274ecdcca362cee88d846f0880b698a14329cb9c983ee1f0fddb16fe585"
+      },
+      "object": "94ff52d4223cfb61da252fff88c4c16d48c5209a08d8a4b3eb6b7fe64cfa73af",
+      "log": "'Rows188.gen_succ' depends on axioms: [propext]\n'Rows188.gen_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rows188.unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rows188.certify' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rows188.combine' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "Certificate188.lean": {
+      "source": "b87071d5f4a8feab896f6e6cd70b38ac964404e9e39fd605af3e705aedf23932",
+      "inputs": {},
+      "deps": {
+        "Rows188.lean": "94ff52d4223cfb61da252fff88c4c16d48c5209a08d8a4b3eb6b7fe64cfa73af"
+      },
+      "object": "02f60708d87b717ea99f93af221916804a70a9e3e86867926c2ade9dd3e38cc9",
+      "log": "'Certificate188.table8' does not depend on any axioms\n'Certificate188.table10' does not depend on any axioms\n'Certificate188.all8' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Certificate188.all10' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Certificate188.run_block' depends on axioms: [propext]\n'Certificate188.eight_only_positive' does not depend on any axioms\n'Certificate188.ten_only_positive' does not depend on any axioms\n'Certificate188.check12' depends on axioms: [propext]\n"
+    },
+    "Shell188.lean": {
+      "source": "8682da71038dfebd731503e790c7947cff15c82c15b56d25f91e33afdddaacb3",
+      "inputs": {},
+      "deps": {},
+      "object": "909a491b39c96af71cbf24ed637791876ba235776d292dfdc4a4e96b78ae7494",
+      "log": "'Shell188.central' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Shell188.primitive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Shell188.convolution' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Shell188.renew' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Shell188.collapse' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Shell188.first' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Cross188.lean": {
+      "source": "70ee2e5db3d15f0847069406ca92e4763aa495e0991bc9cb763c65e32913bd72",
+      "inputs": {},
+      "deps": {
+        "Shell188.lean": "909a491b39c96af71cbf24ed637791876ba235776d292dfdc4a4e96b78ae7494"
+      },
+      "object": "8785a6e872b02ac72a72d4100502d48b4afcce930a30506a745552e4c948d031",
+      "log": "'Cross188.trim_step' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cross188.all_diff' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Cross188.same_diff' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Cross188.recurrence' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Cross188.first_checks' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "ShellGF188.lean": {
+      "source": "5dbb0d71cbacc43cb805c68a1e641162d1ca8490f60893d2dcdacfa8098b0557",
+      "inputs": {},
+      "deps": {
+        "Shell188.lean": "909a491b39c96af71cbf24ed637791876ba235776d292dfdc4a4e96b78ae7494"
+      },
+      "object": "080ae54d1bf3ead0f50dfb2478094b25239b75686b8e0560e9a86db6a5735837",
+      "log": "'ShellGF188.ladder_pow' depends on axioms: [propext, Quot.sound, Classical.choice]\n'ShellGF188.product' depends on axioms: [propext, Quot.sound, Classical.choice]\n'ShellGF188.inverse' depends on axioms: [propext, Quot.sound, Classical.choice]\n'ShellGF188.square' depends on axioms: [propext, Quot.sound, Classical.choice]\n'ShellGF188.base_root' depends on axioms: [propext, Quot.sound, Classical.choice]\n'ShellGF188.roots' depends on axioms: [propext, Quot.sound, Classical.choice]\nTry this: ring_nf\n'ShellGF188.two_indices' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShellGF188.layer_sum' depends on axioms: [propext, Quot.sound, Classical.choice]\n'ShellGF188.evaluate' depends on axioms: [propext, Quot.sound, Classical.choice]\n'ShellGF188.expansion' depends on axioms: [propext, Quot.sound, Classical.choice]\n'ShellGF188.closed' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Joint188.lean": {
+      "source": "249e967d752ad57f579b30e19f89525dcf63838f5a38f1d924f9bd4b3abe4749",
+      "inputs": {},
+      "deps": {
+        "ShellGF188.lean": "080ae54d1bf3ead0f50dfb2478094b25239b75686b8e0560e9a86db6a5735837",
+        "Cross188.lean": "8785a6e872b02ac72a72d4100502d48b4afcce930a30506a745552e4c948d031"
+      },
+      "object": "688d2562ef8f27869efe66fec76c574158283afc8a859184a01c40fad77b49c0",
+      "log": "'Joint188.initial_diff' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Joint188.row_zero' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Joint188.row_step' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Joint188.assemble' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Joint188.first_series' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Joint188.axes_series' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Joint188.joint' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Joint188.closed' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Joint188.recover' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Scale188.lean": {
+      "source": "59a021648a002afccc61fa2951cbdce8c6da7eba487ad557f19098728f7ded36",
+      "inputs": {},
+      "deps": {
+        "Joint188.lean": "688d2562ef8f27869efe66fec76c574158283afc8a859184a01c40fad77b49c0"
+      },
+      "object": "454960867ecc28076feff4cd621c57a7c5db5c2ea048c101721d2703c8191a84",
+      "log": "'Scale188.coeff_swap' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Scale188.invol' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Scale188.spinD_eq' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Scale188.geomD_eq' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Scale188.shellD_eq' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Scale188.tailD_eq' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Scale188.spin0' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Scale188.base_root' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "March188.lean": {
+      "source": "8b50df743c31f07463c1f323869d94548baf61f65222f00c675a39f9327f016a",
+      "inputs": {},
+      "deps": {
+        "Scale188.lean": "454960867ecc28076feff4cd621c57a7c5db5c2ea048c101721d2703c8191a84"
+      },
+      "object": "e2b30c8da3165a2a74e9a72a223e5bb6f031c15a818f41de292cb3731d5b05a8",
+      "log": "'March188.spinODE' depends on axioms: [propext, Quot.sound, Classical.choice]\n'March188.start' depends on axioms: [propext, Quot.sound, Classical.choice]\n'March188.legendre' depends on axioms: [propext, Quot.sound, Classical.choice]\n'March188.geom_start' depends on axioms: [propext, Quot.sound, Classical.choice]\n'March188.geom_step' depends on axioms: [propext, Quot.sound, Classical.choice]\n'March188.tails_start' depends on axioms: [propext, Quot.sound, Classical.choice]\n'March188.tails_step' depends on axioms: [propext, Quot.sound, Classical.choice]\n'March188.shell_start' depends on axioms: [propext, Quot.sound, Classical.choice]\n'March188.shell_step' depends on axioms: [propext, Quot.sound, Classical.choice]\n'March188.output_read' depends on axioms: [propext, Classical.choice, Quot.sound]\n'March188.output' depends on axioms: [propext, Quot.sound, Classical.choice]\n'March188.unique_read' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Degree188.lean": {
+      "source": "eaefbe98a3c5927b92cff0c2b448670577f80dcc70d14143e14ac50b6370f750",
+      "inputs": {},
+      "deps": {
+        "March188.lean": "e2b30c8da3165a2a74e9a72a223e5bb6f031c15a818f41de292cb3731d5b05a8"
+      },
+      "object": "ed85f4b18c505b7015a6c01124f42800d3f249a4e3711fc4a928a8a1f32be9fb",
+      "log": "'Degree188.degree' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Degree188.irrational' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Degree188.r_rat' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Degree188.g_rat' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Degree188.u_rat' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Degree188.v_rat' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Degree188.split' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Degree188.both' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Degree188.quadratic' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Degree188.first_difference' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Degree188.radical_first' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Degree188.radical_ne' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Degree188.not_rational' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Frontier188.lean": {
+      "source": "1d706e893d09b4ab0f33897ba54b26439619bc8e64e60b1cd914830fd0eab3c5",
+      "inputs": {},
+      "deps": {
+        "Rows188.lean": "94ff52d4223cfb61da252fff88c4c16d48c5209a08d8a4b3eb6b7fe64cfa73af"
+      },
+      "object": "f441b92e1e6e0cb84fb08bb0431b25d8a66e5cb8ad0f0156b2dbdcc069e63243",
+      "log": "'Frontier188.pulse' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Frontier188.pulses' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Frontier188.frontier' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Frontier188.exact_start' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Frontier188.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Frontier188.arithmetic' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "Formal188.lean": {
+      "source": "fa6a0d32fa49da882b5217ff78746501e3d3fbde37273995360928b5eab30cb4",
+      "inputs": {},
+      "deps": {
+        "Frontier188.lean": "f441b92e1e6e0cb84fb08bb0431b25d8a66e5cb8ad0f0156b2dbdcc069e63243"
+      },
+      "object": "dda963438728c92cd7d21aea9714c2af2ddf269e1441cde6a009590f8095ac60",
+      "log": "'Formal188.lower_dif' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Formal188.degree' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Formal188.below' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Formal188.first' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Formal188.second' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Formal188.identify' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Formal188.laws' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Geom188Cuts.lean": {
+      "source": "84aacc00160a04c34d49e7ac649bb17ef86471e2260217045bf6ed0c7e7ac5b6",
+      "inputs": {},
+      "deps": {},
+      "object": "3e355646f7f6c29149c8d24a36132b617c26e6852befebca0628cc217e66b1ce",
+      "log": "'Geom188.incidence' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Geom188.cut_ge_two' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Geom188.projection' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Geom188.support_cutoff' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Geom188.marked_budget' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Geom188Line.lean": {
+      "source": "7b5a3ec5168595c27a0b09dd4517d2c030b71de06604e13a42f56f983a0a9800",
+      "inputs": {},
+      "deps": {},
+      "object": "25ae040f1b6b393a5c89e4f21122b0e0567234a848eed5d420745935d0104a93",
+      "log": "'Geom188.line_dx' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Geom188.line_dy' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Geom188.reduce_to_line' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Geom188.one_shape' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Geom188.box_extract' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Quot188.lean": {
+      "source": "1105ca003ff012065f74a3b7d9d1eb43e4cea4b0ef1f3c3b2447ace3d8365e5c",
+      "inputs": {},
+      "deps": {
+        "Transfer188.lean": "42a96274ecdcca362cee88d846f0880b698a14329cb9c983ee1f0fddb16fe585"
+      },
+      "object": "89477f03556be3355411bdecc4feb77f90ccde90851295b54dae73378d194f88",
+      "log": "'Quot188.deflate' depends on axioms: [propext]\n'Quot188.split_of_rows' depends on axioms: [propext]\n'Quot188.lift_orbit' depends on axioms: [propext]\n'Quot188.covariance' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "Shift188.lean": {
+      "source": "6ca35f89026e67dd92a589f5b06f8b490585d8e99580166e0b43603cdf364301",
+      "inputs": {},
+      "deps": {
+        "Quot188.lean": "89477f03556be3355411bdecc4feb77f90ccde90851295b54dae73378d194f88"
+      },
+      "object": "a50f2eaa670771c248d785051db8a515219997512ac8186d18752f53c5f8668a",
+      "log": "'Shift188.both' depends on axioms: [Quot.sound, propext]\n'Shift188.orthogonal' depends on axioms: [Quot.sound, propext]\n'Shift188.shifted' depends on axioms: [Quot.sound, propext, Classical.choice]\n'Shift188.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Long188.lean": {
+      "source": "239d77b0841c2a1836180bc0a61155a49e2cbf35b205a2bf1d216ce748644a9b",
+      "inputs": {},
+      "deps": {
+        "Certificate188.lean": "02f60708d87b717ea99f93af221916804a70a9e3e86867926c2ade9dd3e38cc9",
+        "Frontier188.lean": "f441b92e1e6e0cb84fb08bb0431b25d8a66e5cb8ad0f0156b2dbdcc069e63243",
+        "Shift188.lean": "a50f2eaa670771c248d785051db8a515219997512ac8186d18752f53c5f8668a"
+      },
+      "object": "27bbd5968673442888b719b1a4d2022233f2da1ce1d848b27d40f282ded44856",
+      "log": "'Long188.positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Long188.initial' does not depend on any axioms\n'Long188.check' does not depend on any axioms\n'Long188.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Long188.recovery' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Long188.forward' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Loop188.lean": {
+      "source": "f55345fff22e46b7a14ee44c401bdad7947a9865ea25b4c33631b0fae1e46e51",
+      "inputs": {},
+      "deps": {},
+      "object": "5b8f2f3d61f013994fc1bf7ccad9409c9901b473d3127c8ce5da7a8dd668c50b",
+      "log": "'Loop188.logCorrection' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Loop188.multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Loop188.bulk' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Mini188.lean": {
+      "source": "952129e48a4d1c41843d090a9b1302859c087ef24d5ad6a00dbeabb8d4af12ea",
+      "inputs": {},
+      "deps": {
+        "Pack188.lean": "a20600ee965d2861f2d44dec9e434b4d315a1cff242753a55ccb30c047ef44d6",
+        "Rows188.lean": "94ff52d4223cfb61da252fff88c4c16d48c5209a08d8a4b3eb6b7fe64cfa73af"
+      },
+      "object": "6b60f46ee2b81fa650bdd5dddeaa76703e55736afc4a32a3c0da42a2725f729d",
+      "log": "'Mini188.values' depends on axioms: [propext]\n'Mini188.table' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Next188.lean": {
+      "source": "eef4693f81f0763fe9b8b7cfe220ba3f1eae8278f276e6d0ad53b354fd2f6781",
+      "inputs": {},
+      "deps": {
+        "Cross188.lean": "8785a6e872b02ac72a72d4100502d48b4afcce930a30506a745552e4c948d031",
+        "Frontier188.lean": "f441b92e1e6e0cb84fb08bb0431b25d8a66e5cb8ad0f0156b2dbdcc069e63243",
+        "Certificate188.lean": "02f60708d87b717ea99f93af221916804a70a9e3e86867926c2ade9dd3e38cc9"
+      },
+      "object": "8499a3ccd92a47d5598e73099ee48d571c05a92679a75509cc6bcd3f79c0c701",
+      "log": "'Next188.three' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Next188.one_shell' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Next188.two_shell' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Next188.outer_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Next188.interior' depends on axioms: [propext]\n'Next188.bulk_start' depends on axioms: [propext]\n'Next188.outer' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Next188.all_n' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Walk188.lean": {
+      "source": "bcff2ca46d207495d36209d1d45b0c9110af9639e33707944d4d492455c0d199",
+      "inputs": {},
+      "deps": {
+        "Boundary188.lean": "3816df0bb59599ae692e5ea954a36eb3221a6b775e76aab64cb2a5a0489fec1b",
+        "Box188.lean": "5b3e7f95a6e21607e930bea9474bdd7b712244795bc6df13fc5fc80deebdbc89"
+      },
+      "object": "eb5077979ff7b14022159501f6615eda4007c9466ce447e36340a84628193837",
+      "log": "'Walk188.orient' depends on axioms: [Classical.choice, propext, Quot.sound]\n'Walk188.common' depends on axioms: [Classical.choice, propext, Quot.sound]\n'Walk188.shell' does not depend on any axioms\n'Walk188.masks' depends on axioms: [propext]\n'Walk188.direct' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Walk188.from_bulk' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Walk188.link' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "One188.lean": {
+      "source": "3aff9147b564b585be448ad929fa13020228884fb9842fcf2dc6d324e4e57149",
+      "inputs": {},
+      "deps": {
+        "Walk188.lean": "eb5077979ff7b14022159501f6615eda4007c9466ce447e36340a84628193837"
+      },
+      "object": "7d0f57f5a96fb1d4117812dc38d252456a2a1b7bdf521eb69ab358dcc26a3a30",
+      "log": "'One188.read' depends on axioms: [propext, Classical.choice, Quot.sound]\n'One188.recover' depends on axioms: [propext, Classical.choice, Quot.sound]\n'One188.localBounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'One188.extremal' depends on axioms: [Classical.choice, propext, Quot.sound]\n'One188.correspondence' depends on axioms: [propext, Classical.choice, Quot.sound]\n'One188.force' depends on axioms: [propext, Classical.choice, Quot.sound]\n'One188.one_box_input' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Resolvent188.lean": {
+      "source": "b2d22928ff8abf48a58ea69ab6e1ba64ea45fff41222ed2273348f6734c4d7db",
+      "inputs": {},
+      "deps": {},
+      "object": "8be2d68610e2bdd2dd1dd9ade17e92ce87c8291f5a5d3f2cb719dcac8615824b",
+      "log": "'Resolvent188.truncate' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Resolvent188.cubic' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Resolvent188.simple' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Resolvent188.terms' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Resolvent188.summed' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Star188.lean": {
+      "source": "ab120e59c9ade595ca14f75e98c6443c263c103197ee8307055c233346600d19",
+      "inputs": {},
+      "deps": {
+        "Walk188.lean": "eb5077979ff7b14022159501f6615eda4007c9466ce447e36340a84628193837"
+      },
+      "object": "f141f2c0e9e44610803484253484abd56df2f245c3aba46be6e60c552eadab13",
+      "log": "'Star188.size' depends on axioms: [propext]\n'Star188.lead' depends on axioms: [propext]\n'Star188.linear' depends on axioms: [propext]\n'Star188.second' depends on axioms: [propext]\n'Star188.source' depends on axioms: [propext]\n'Star188.horiz' depends on axioms: [propext]\n'Star188.results' depends on axioms: [propext]\n'Star188.all_distances' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Sharp188.lean": {
+      "source": "625bbd1484457ea479cbf3def1dc2ddc7aac477248f9dcc049ac77c317c7f2ab",
+      "inputs": {},
+      "deps": {
+        "Next188.lean": "8499a3ccd92a47d5598e73099ee48d571c05a92679a75509cc6bcd3f79c0c701",
+        "One188.lean": "7d0f57f5a96fb1d4117812dc38d252456a2a1b7bdf521eb69ab358dcc26a3a30",
+        "Star188.lean": "f141f2c0e9e44610803484253484abd56df2f245c3aba46be6e60c552eadab13"
+      },
+      "object": "714593d39e470640ae276e16e61e28b40a8a1651c6ac7095e990bc1e399b40bf",
+      "log": "'Sharp188.axis_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Sharp188.strict' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Sharp188.no_fixed_rows' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Sharp188.third_shell' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Sharp188.axial_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Sharp188.increments' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Sharp188.third_digit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Sharp188.q22_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Sharp188.bulk_check' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Sharp188.compare' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Tiny188.lean": {
+      "source": "41021809df02a43cbc8e95a09de919ed1f0789b6a97c50f00751691077d888c1",
+      "inputs": {},
+      "deps": {},
+      "object": "1368cc6feb630f46321d6fe5ffff78cde867a9c80697c65567d35f09508acdb1",
+      "log": "'Tiny188.root' depends on axioms: [propext]\n'Tiny188.one' depends on axioms: [propext]\n'Tiny188.same' depends on axioms: [propext]\n'Tiny188.cross' depends on axioms: [propext]\n'Tiny188.rail' depends on axioms: [propext]\n"
+    },
+    "Zero188.lean": {
+      "source": "ede7777870ee4d854a1640220a3d24b182151b8d6a5da599aa8c708320dcc853",
+      "inputs": {},
+      "deps": {
+        "Cross188.lean": "8785a6e872b02ac72a72d4100502d48b4afcce930a30506a745552e4c948d031"
+      },
+      "object": "83b14ba5f2cb046d8b10a03a42fdcd0d0a73b5ae290ce71c61d4898e7bbf8153",
+      "log": "'Zero188.height_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Zero188.collapse' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Zero188.sum_eq' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Zero188.second' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Zero188.at_root' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "ZeroGF188.lean": {
+      "source": "170d5668c6bda74aaa6f9e760cad0cf06457ab85c5c5fc69bbcaffe1f5ce6218",
+      "inputs": {},
+      "deps": {
+        "Zero188.lean": "83b14ba5f2cb046d8b10a03a42fdcd0d0a73b5ae290ce71c61d4898e7bbf8153",
+        "Resolvent188.lean": "8be2d68610e2bdd2dd1dd9ade17e92ce87c8291f5a5d3f2cb719dcac8615824b"
+      },
+      "object": "cde602cd56405c400e2f2c48d086a525ae2313cbac2a4f4c75cc3c9c845b0005",
+      "log": "'ZeroGF188.unit' depends on axioms: [propext, Quot.sound, Classical.choice]\n'ZeroGF188.sq' depends on axioms: [propext, Quot.sound, Classical.choice]\n'ZeroGF188.square' depends on axioms: [propext, Quot.sound, Classical.choice]\n'ZeroGF188.drop' depends on axioms: [propext, Quot.sound, Classical.choice]\n'ZeroGF188.third' depends on axioms: [propext, Quot.sound, Classical.choice]\n'ZeroGF188.root' depends on axioms: [propext, Quot.sound, Classical.choice]\n'ZeroGF188.closed' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    }
+  }
+}

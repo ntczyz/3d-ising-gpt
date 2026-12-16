@@ -1,0 +1,17 @@
+{
+  "delta": "把三路求和的温度微分关系用双级数环清分母，在投影后分母为 -3x 时证明非零算符保留，直接使用第136轮的微分特化",
+  "id": "194-chart",
+  "kind": "formalize",
+  "prior": {
+    "Direct194.md": "e50cf5631ad5423fe175b59076e7605eccf1a0c50488e200d8fd281316f8657b",
+    "NoRange88.md": "727f5af58a961301d4ed6c272fea7d135f7de2174ba097f14c615b5cfdf38398",
+    "PairMonodromy136.lean": "ab10d212f25c3f1d60e24ac778861d3a07d291f6a030dc33983663a1d1246d5f",
+    "Resume91.md": "9fae7ea5d5f910e7f7eda24fbd2710d7e1329d08a315f051f1bd9fab37227fc9"
+  },
+  "question": "体对角线结构因子的温度方程能否在分母首项非单位时下降",
+  "scope": "无限简单立方格，t=xu 与 W=u^(-3)，固定 W 求温度导数",
+  "stop": "若能从 QH=aR 和 Q 的首项为 a 推出任意阶 Euler 关系的投影，则完成该接口。若丢失最高系数则记录反例。",
+  "topics": [
+    "DIAGONAL"
+  ]
+}

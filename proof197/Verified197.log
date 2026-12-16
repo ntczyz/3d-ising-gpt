@@ -1,0 +1,26 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Jump197.lean exit=0
+'Jump197.diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jump197.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jump197.geom_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jump197.jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LogKernel197.lean exit=0
+'LogKernel197.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogKernel197.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogKernel197.flow' depends on axioms: [propext, Quot.sound, Classical.choice]
+'LogKernel197.coefficient' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Mass197.lean exit=0
+'Mass197.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mass197.update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mass197.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Power197.lean exit=0
+'Power197.differentiated' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Power197.transform' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Tail197.lean exit=0
+'Tail197.absolute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tail197.upper' depends on axioms: [propext, Classical.choice, Quot.sound]

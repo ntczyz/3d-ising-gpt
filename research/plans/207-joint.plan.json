@@ -1,0 +1,30 @@
+{
+  "delta": "验证G本身与归一化乘积之间的独立维数因子，特征零新增G在假设二阶关系时是否不增加增长指数。以两个对数的同一原函数域判据检验五量联立。",
+  "id": "207-joint",
+  "kind": "extend",
+  "prior": {
+    "Local187.md": "b1abc54ef38f5c19b448d83d05e1235d27506d4e4beebc0f2eb5c41aa46edcc5",
+    "MovingPole148.md": "70fc72e8e935498aef09ae31e2e53e58d954ad921964b429eef96205e60686f2",
+    "Routes186.md": "d7a87b6d93d7005a5adcb6a097e9d04f879602bc1862ad322758ec93f25a9d5d",
+    "Temperature186.md": "639025a7d49d959822a8790f72f007b82f62be2e20041085f8a5868d77816cb6",
+    "Winding194.md": "6e714b18b42cd596369362d54461a282906bf2fa0707219b1f1845c1f1077bc8",
+    "docs/2026-12-10.md": "6a781c39f5d4be8c13651113f5c41f78deff5911f82bcf4e80083a48186e7026",
+    "proof206/Binary206.lean": "5ebbc58fa2db30c65c9fd34810e9936062ea644bad1b83db04b132d2d793ad92",
+    "proof206/Count206.lean": "b223dc3ebedcc6756e2453a0c12fba9870f8b60ac065795db2c799fb8ca857e7",
+    "proof206/Cubic.md": "497d20acce79e3bd2c38bb9fc0143e59b162499640efeb6c46b15c917037f10b",
+    "proof206/Monom206.lean": "cd289f42e13332ee268c6ba9e7e52bd24d15f8576514c300b273f952a59302a6"
+  },
+  "question": "等耦合三维零场能否用配分函数本身的幂和导数乘积建立四次增长，排除二阶非线性方程并检验两种压强的联合独立",
+  "route": {
+    "baseline": "论文E.1–4分别给归一化导数空间、单一对数与能量及压力射流。206给出原空间的三次上限。186讨论有距离权的温度函数和微分代数等价，187的w_G为有限图权。都未检验同一温度下G自身幂列的增长和F、P联立。",
+    "checked_topics": [
+      "CUBICDIM",
+      "TEMP"
+    ],
+    "screen": "research/routes/207-joint.scan.json",
+    "sha256": "5e4c59403ee1a9a8b85c22d375ed500f1acd912f9ab1ba1300416808b24eeffc"
+  },
+  "scope": "原三维零场均匀z高温形式芽。系数域C(z)，非线性代数方程，模二导数塔为输入。",
+  "stop": "若G的模二幂在同一导数塔中相关，或特征零代价在二阶关系下仍升至四次，则不能用此法。不能把两个对数各自超越当成联合超越。",
+  "topics": []
+}

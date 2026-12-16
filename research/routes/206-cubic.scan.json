@@ -1,0 +1,1085 @@
+{
+  "audit_after_plan": false,
+  "coverage": {
+    "archive_unique": 4040,
+    "current_files": 3480,
+    "current_unique": 3333,
+    "entries": 816639,
+    "historical_only": 720,
+    "new_zips": 3,
+    "total_unique": 4053,
+    "zips": 776
+  },
+  "hits": [
+    {
+      "lines": {
+        "261202396": 3,
+        "45": 11,
+        "igusa": 15,
+        "导数": 27,
+        "极点": 11,
+        "模二": 27
+      },
+      "matched": [
+        "igusa",
+        "模二&极点&导数",
+        "45&261202396"
+      ],
+      "source": "checkpoints/2612.02396v1-literature-tree-2026-12-03.md"
+    },
+    {
+      "lines": {
+        "cubic": 243,
+        "derivative": 326,
+        "pole": 1,
+        "superquadratic": 327
+      },
+      "matched": [
+        "cubic&derivative&pole",
+        "superquadratic"
+      ],
+      "source": "Growth148.lean"
+    },
+    {
+      "lines": {
+        "261202396": 17,
+        "45": 103,
+        "cubic": 3,
+        "derivative": 57,
+        "pole": 7
+      },
+      "matched": [
+        "cubic&derivative&pole",
+        "45&261202396"
+      ],
+      "source": "TraceChamber136.md"
+    },
+    {
+      "lines": {
+        "45": 35,
+        "d9": 42,
+        "growth": 82,
+        "isotropic": 86,
+        "weighted": 93
+      },
+      "matched": [
+        "d9&45",
+        "weighted&growth&isotropic"
+      ],
+      "source": "checkpoints/github-failures-4ddaa4e/docs/FAILURES.en.md"
+    },
+    {
+      "lines": {
+        "growth": 154,
+        "wg": 238
+      },
+      "matched": [
+        "wg&growth"
+      ],
+      "source": "BulkOdd143.lean"
+    },
+    {
+      "lines": {
+        "261202396": 28,
+        "45": 15
+      },
+      "matched": [
+        "45&261202396"
+      ],
+      "source": "BulkOdd143.md"
+    },
+    {
+      "lines": {
+        "45": 162,
+        "d9": 89
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "Check188.py"
+    },
+    {
+      "lines": {
+        "wg": 65
+      },
+      "matched": [
+        "wg&growth"
+      ],
+      "source": "Corner159Core.lean"
+    },
+    {
+      "lines": {
+        "cubic": 3,
+        "derivative": 8,
+        "pole": 9
+      },
+      "matched": [
+        "cubic&derivative&pole"
+      ],
+      "source": "CriticalHidden102.md"
+    },
+    {
+      "lines": {
+        "growth": 5,
+        "wg": 36
+      },
+      "matched": [
+        "wg&growth"
+      ],
+      "source": "FK26Growth.lean"
+    },
+    {
+      "lines": {
+        "45": 31,
+        "d9": 108
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "Fiber136.lean"
+    },
+    {
+      "lines": {
+        "261202396": 3,
+        "45": 7
+      },
+      "matched": [
+        "45&261202396"
+      ],
+      "source": "Fiber136.md"
+    },
+    {
+      "lines": {
+        "45": 5,
+        "d9": 7
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "Flip157.txt"
+    },
+    {
+      "lines": {
+        "45": 3,
+        "d9": 5
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "Flip157Check.txt"
+    },
+    {
+      "lines": {
+        "growth": 53,
+        "wg": 60
+      },
+      "matched": [
+        "wg&growth"
+      ],
+      "source": "GrowDecision131.lean"
+    },
+    {
+      "lines": {
+        "超二次": 1
+      },
+      "matched": [
+        "超二次"
+      ],
+      "source": "Growth148.md"
+    },
+    {
+      "lines": {
+        "45": 31,
+        "d9": 31
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "Harmonic87.py"
+    },
+    {
+      "lines": {
+        "261202396": 7,
+        "45": 63
+      },
+      "matched": [
+        "45&261202396"
+      ],
+      "source": "MultiScale143.md"
+    },
+    {
+      "lines": {
+        "45": 59,
+        "d9": 73
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "NextShell190.md"
+    },
+    {
+      "lines": {
+        "growth": 70,
+        "wg": 19
+      },
+      "matched": [
+        "wg&growth"
+      ],
+      "source": "Pauli149Bridge.lean"
+    },
+    {
+      "lines": {
+        "45": 28,
+        "d9": 89
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "Pin188.py"
+    },
+    {
+      "lines": {
+        "cubic": 3,
+        "derivative": 92,
+        "pole": 1
+      },
+      "matched": [
+        "cubic&derivative&pole"
+      ],
+      "source": "PlaneShell135.md"
+    },
+    {
+      "lines": {
+        "261202396": 19,
+        "45": 62
+      },
+      "matched": [
+        "45&261202396"
+      ],
+      "source": "PortMod135.md"
+    },
+    {
+      "lines": {
+        "cubic": 105,
+        "derivative": 125,
+        "pole": 159
+      },
+      "matched": [
+        "cubic&derivative&pole"
+      ],
+      "source": "RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "45": 23,
+        "d9": 52
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "RG29Seam.py"
+    },
+    {
+      "lines": {
+        "45": 11,
+        "d9": 16
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "Radius99.md"
+    },
+    {
+      "lines": {
+        "cubic": 3,
+        "derivative": 25,
+        "pole": 11
+      },
+      "matched": [
+        "cubic&derivative&pole"
+      ],
+      "source": "Reciprocal135.md"
+    },
+    {
+      "lines": {
+        "261202396": 25,
+        "45": 21
+      },
+      "matched": [
+        "45&261202396"
+      ],
+      "source": "Resume133.md"
+    },
+    {
+      "lines": {
+        "261202396": 3,
+        "45": 5
+      },
+      "matched": [
+        "45&261202396"
+      ],
+      "source": "Resume135.md"
+    },
+    {
+      "lines": {
+        "261202396": 3,
+        "45": 5
+      },
+      "matched": [
+        "45&261202396"
+      ],
+      "source": "Resume136.md"
+    },
+    {
+      "lines": {
+        "45": 66,
+        "d9": 66
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "Resume178.md"
+    },
+    {
+      "lines": {
+        "45": 87,
+        "d9": 87
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "Resume180.md"
+    },
+    {
+      "lines": {
+        "45": 41,
+        "d9": 41
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "Resume181.md"
+    },
+    {
+      "lines": {
+        "45": 212,
+        "d9": 224
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "Resume183.md"
+    },
+    {
+      "lines": {
+        "45": 166,
+        "d9": 267
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "Resume185.md"
+    },
+    {
+      "lines": {
+        "cubic": 2,
+        "derivative": 21,
+        "pole": 14
+      },
+      "matched": [
+        "cubic&derivative&pole"
+      ],
+      "source": "Resume52.md"
+    },
+    {
+      "lines": {
+        "45": 14,
+        "d9": 14
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "Resume53.md"
+    },
+    {
+      "lines": {
+        "growth": 19,
+        "isotropic": 83,
+        "weighted": 78
+      },
+      "matched": [
+        "weighted&growth&isotropic"
+      ],
+      "source": "Resume71.md"
+    },
+    {
+      "lines": {
+        "hasse": 41,
+        "权重": 25
+      },
+      "matched": [
+        "hasse&权重"
+      ],
+      "source": "Resume89.md"
+    },
+    {
+      "lines": {
+        "45": 31,
+        "d9": 31
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "Resume97.md"
+    },
+    {
+      "lines": {
+        "45": 38,
+        "d9": 44
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "Resume98.md"
+    },
+    {
+      "lines": {
+        "45": 21,
+        "d9": 9
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "Resume99.md"
+    },
+    {
+      "lines": {
+        "261202396": 8,
+        "45": 116
+      },
+      "matched": [
+        "45&261202396"
+      ],
+      "source": "Saturated135.md"
+    },
+    {
+      "lines": {
+        "growth": 42,
+        "wg": 14
+      },
+      "matched": [
+        "wg&growth"
+      ],
+      "source": "Shell186Indicial.lean"
+    },
+    {
+      "lines": {
+        "cubic": 139,
+        "derivative": 2,
+        "pole": 5
+      },
+      "matched": [
+        "cubic&derivative&pole"
+      ],
+      "source": "Shell186Valued.lean"
+    },
+    {
+      "lines": {
+        "growth": 4,
+        "wg": 26
+      },
+      "matched": [
+        "wg&growth"
+      ],
+      "source": "Stride174Free.lean"
+    },
+    {
+      "lines": {
+        "growth": 3,
+        "wg": 26
+      },
+      "matched": [
+        "wg&growth"
+      ],
+      "source": "Stride174Separate.lean"
+    },
+    {
+      "lines": {
+        "45": 9,
+        "d9": 9
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "Stride191.lean"
+    },
+    {
+      "lines": {
+        "45": 15,
+        "d9": 30
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "Sum190.py"
+    },
+    {
+      "lines": {
+        "45": 26,
+        "d9": 4
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "TiltedWitness.lean"
+    },
+    {
+      "lines": {
+        "growth": 3,
+        "wg": 126
+      },
+      "matched": [
+        "wg&growth"
+      ],
+      "source": "Tropical150Audit.py"
+    },
+    {
+      "lines": {
+        "45": 46,
+        "d9": 49
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "Ursell101.md"
+    },
+    {
+      "lines": {
+        "45": 2,
+        "d9": 1
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "checkpoints/github-187-1631e32/SHA256SUMS.txt"
+    },
+    {
+      "lines": {
+        "cubic": 5,
+        "derivative": 26,
+        "pole": 85
+      },
+      "matched": [
+        "cubic&derivative&pole"
+      ],
+      "source": "checkpoints/github-failures-4ddaa4e/README.en.md"
+    },
+    {
+      "lines": {
+        "45": 3,
+        "d9": 4
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "checkpoints/github-failures-4ddaa4e/SHA256SUMS.txt"
+    },
+    {
+      "lines": {
+        "cubic": 5,
+        "derivative": 24,
+        "pole": 83
+      },
+      "matched": [
+        "cubic&derivative&pole"
+      ],
+      "source": "checkpoints/github-readme-d9d92e7/README.en.md"
+    },
+    {
+      "lines": {
+        "45": 1,
+        "d9": 3
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "checkpoints/github-readme-d9d92e7/SHA256SUMS.txt"
+    },
+    {
+      "lines": {
+        "cubic": 5,
+        "derivative": 26,
+        "pole": 85
+      },
+      "matched": [
+        "cubic&derivative&pole"
+      ],
+      "source": "checkpoints/github-token-use-bc0a934/README.en.md"
+    },
+    {
+      "lines": {
+        "261202396": 3,
+        "45": 20
+      },
+      "matched": [
+        "45&261202396"
+      ],
+      "source": "docs/2026-12-10.md"
+    },
+    {
+      "lines": {
+        "growth": 38,
+        "wg": 36
+      },
+      "matched": [
+        "wg&growth"
+      ],
+      "source": "proof204/Lower204.lean"
+    },
+    {
+      "lines": {
+        "261202396": 5,
+        "45": 9
+      },
+      "matched": [
+        "45&261202396"
+      ],
+      "source": "research/CONTINUE-204.md"
+    },
+    {
+      "lines": {
+        "45": 5,
+        "d9": 8
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "research/plans/194-chart.result.json"
+    },
+    {
+      "lines": {
+        "45": 7,
+        "d9": 7
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "research/plans/195-euler.plan.json"
+    },
+    {
+      "lines": {
+        "45": 8,
+        "d9": 6
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "research/plans/195-euler.result.json"
+    },
+    {
+      "lines": {
+        "45": 11,
+        "d9": 7
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "research/plans/196-sech.result.json"
+    },
+    {
+      "lines": {
+        "45": 4,
+        "d9": 10
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "research/plans/197-log.result.json"
+    },
+    {
+      "lines": {
+        "45": 4,
+        "d9": 10
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "research/plans/198-lock.result.json"
+    },
+    {
+      "lines": {
+        "45": 4,
+        "d9": 6
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "research/plans/199-moments.result.json"
+    },
+    {
+      "lines": {
+        "45": 9,
+        "d9": 8
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "research/plans/201-modulus.result.json"
+    },
+    {
+      "lines": {
+        "45": 4,
+        "d9": 9
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "research/plans/202-fejer.result.json"
+    },
+    {
+      "lines": {
+        "45": 12,
+        "d9": 6
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "research/plans/203-quenched.result.json"
+    },
+    {
+      "lines": {
+        "45": 8,
+        "d9": 9
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "research/plans/204-rim.plan.json"
+    },
+    {
+      "lines": {
+        "45": 5,
+        "d9": 6
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "research/plans/204-rim.result.json"
+    },
+    {
+      "lines": {
+        "45": 4,
+        "d9": 5
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "research/plans/205-stacks.result.json"
+    },
+    {
+      "lines": {
+        "45": 45
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "261202396": 37,
+        "45": 15
+      },
+      "matched": [
+        "45&261202396"
+      ],
+      "source": "research/topics.tsv"
+    },
+    {
+      "lines": {
+        "45": 45
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "research/versions/pre203-review/research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "261202396": 37,
+        "45": 15
+      },
+      "matched": [
+        "45&261202396"
+      ],
+      "source": "research/versions/pre203-review/research/topics.tsv"
+    },
+    {
+      "lines": {
+        "45": 45
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "research/versions/pre204-screen/rounds.tsv"
+    },
+    {
+      "lines": {
+        "261202396": 37,
+        "45": 15
+      },
+      "matched": [
+        "45&261202396"
+      ],
+      "source": "research/versions/pre204-screen/topics.tsv"
+    },
+    {
+      "lines": {
+        "261202396": 3,
+        "45": 7
+      },
+      "matched": [
+        "45&261202396"
+      ],
+      "source": "checkpoints/fiber136-r18-20261203T131931Z.zip!Fiber136.md"
+    },
+    {
+      "lines": {
+        "cubic": 105,
+        "derivative": 125,
+        "pole": 159
+      },
+      "matched": [
+        "cubic&derivative&pole"
+      ],
+      "source": "checkpoints/ising3d-20261127T013936Z-aded21aa.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "cubic": 105,
+        "derivative": 125,
+        "pole": 159
+      },
+      "matched": [
+        "cubic&derivative&pole"
+      ],
+      "source": "checkpoints/ising3d-20261127T014704Z-72e0c4d5.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "45": 31,
+        "d9": 31
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "checkpoints/ising3d-20261127T050521Z-a687cba2.zip!Harmonic87.py"
+    },
+    {
+      "lines": {
+        "hasse": 41,
+        "权重": 25
+      },
+      "matched": [
+        "hasse&权重"
+      ],
+      "source": "checkpoints/ising3d-20261127T051825Z-8d5bcf5c.zip!Resume89.md"
+    },
+    {
+      "lines": {
+        "45": 29,
+        "d9": 28
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "checkpoints/ising3d-20261127T074232Z-146bc4b1.zip!Ursell101.md"
+    },
+    {
+      "lines": {
+        "45": 41,
+        "d9": 40
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "checkpoints/ising3d-20261127T074357Z-bb894bae.zip!Ursell101.md"
+    },
+    {
+      "lines": {
+        "cubic": 3,
+        "derivative": 6,
+        "pole": 7
+      },
+      "matched": [
+        "cubic&derivative&pole"
+      ],
+      "source": "checkpoints/ising3d-20261127T075030Z-e1783a4e.zip!CriticalHidden102.md"
+    },
+    {
+      "lines": {
+        "45": 41,
+        "d9": 41
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "checkpoints/ising3d-20261212T174110Z-7e7e5b9c.zip!Resume181.md"
+    },
+    {
+      "lines": {
+        "261202396": 37,
+        "45": 15
+      },
+      "matched": [
+        "45&261202396"
+      ],
+      "source": "checkpoints/ising3d-20261216T022427Z-2b674d0c.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "261202396": 37,
+        "45": 15
+      },
+      "matched": [
+        "45&261202396"
+      ],
+      "source": "checkpoints/ising3d-20261216T022736Z-5372ace2.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "45": 45
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "261202396": 37,
+        "45": 15
+      },
+      "matched": [
+        "45&261202396"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "45": 45
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "261202396": 37,
+        "45": 15
+      },
+      "matched": [
+        "45&261202396"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "261202396": 5,
+        "45": 9
+      },
+      "matched": [
+        "45&261202396"
+      ],
+      "source": "checkpoints/ising3d-20261216T045127Z-96a64037.zip!research/CONTINUE-204.md"
+    },
+    {
+      "lines": {
+        "261202396": 5,
+        "45": 9
+      },
+      "matched": [
+        "45&261202396"
+      ],
+      "source": "checkpoints/ising3d-20261216T045551Z-8d5c4a6f.zip!research/CONTINUE-204.md"
+    },
+    {
+      "lines": {
+        "cubic": 3,
+        "derivative": 25,
+        "pole": 11
+      },
+      "matched": [
+        "cubic&derivative&pole"
+      ],
+      "source": "checkpoints/reciprocal135-20261203T125315Z.zip!Reciprocal135.md"
+    },
+    {
+      "lines": {
+        "cubic": 3,
+        "derivative": 25,
+        "pole": 11
+      },
+      "matched": [
+        "cubic&derivative&pole"
+      ],
+      "source": "checkpoints/reciprocal135-physical-20261203T130216Z.zip!Reciprocal135.md"
+    },
+    {
+      "lines": {
+        "261202396": 3,
+        "45": 5
+      },
+      "matched": [
+        "45&261202396"
+      ],
+      "source": "checkpoints/round136-progress-20261203T134036Z.zip!Resume136.md"
+    },
+    {
+      "lines": {
+        "261202396": 3,
+        "45": 5
+      },
+      "matched": [
+        "45&261202396"
+      ],
+      "source": "checkpoints/round136-proof-sources-20261203T132303Z.zip!Resume136.md"
+    },
+    {
+      "lines": {
+        "45": 28,
+        "d9": 89
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "checkpoints/round188-30-verified.zip!Pin188.py"
+    },
+    {
+      "lines": {
+        "45": 9,
+        "d9": 9
+      },
+      "matched": [
+        "d9&45"
+      ],
+      "source": "checkpoints/round191-full-vector.zip!Stride191.lean"
+    }
+  ],
+  "id": "206-cubic",
+  "overlap": [],
+  "plan_state": "753898ac11ac470c8d7ea236f527567f3db78d2421522280527b7064c94f7f29",
+  "spec": {
+    "formula": "z=tanh K (以原文坐标为准), W_G(N)=span z^k prod a_j(G)^e_j, k+sum j e_j<=N, dim=O(N^3)?",
+    "inputs": "原简单立方零场等温高温模二单位，Li等D.6、D.8、D.9的极点、基和可积性",
+    "obstacle": "4.5只证超二次，E.1对能量二阶给三次。独立变量的极点在等温合并，分层乘积可能线性相关",
+    "question": "等耦合三维零场模二 Hasse 导数乘积加权维数的上限与多尺度下界能否决定三阶压强方程的排除能力",
+    "target": "直接约束未增加辅助变量的等温导数空间增长，找出用其排除三阶压强方程的真实极限",
+    "terms": "Igusa|伊古萨|超二次|Hasse&权重|Hasse&分歧|模二&极点&导数|导数代数&三次|超三次&维数|cubic&derivative&pole|D.9&4.5|Riemann&Roch&高温|W_G&growth|4.5&2612.02396|superquadratic|加权维数|导数域塔|weighted&growth&isotropic",
+    "via": "共同导数域的有限极点和无穷处消失阶估维数，分层使用多种极点与子域避免单个范数的损失"
+  },
+  "topics": [
+    "LITERATURE"
+  ]
+}

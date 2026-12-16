@@ -1,0 +1,35 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Kernel202.lean exit=0
+'Kernel202.cascade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kernel202.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kernel202.fall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kernel202.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kernel202.mass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Poisson202.lean exit=0
+'Poisson202.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Poisson202.average' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Dirichlet202.lean exit=0
+'Dirichlet202.geom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dirichlet202.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dirichlet202.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dirichlet202.poisson_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dirichlet202.fejer_average' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Tails202.lean exit=0
+'Tails202.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tails202.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Bridge202.lean exit=0
+'Bridge202.one_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge202.weighted_moment' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge202.difference' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge202.telescope' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Bridge202.error' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Secant202.lean exit=0
+'Secant202.step_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Secant202.amplification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Secant202.total' depends on axioms: [propext, Classical.choice, Quot.sound]

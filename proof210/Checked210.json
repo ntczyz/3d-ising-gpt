@@ -1,0 +1,67 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "Capacity210.lean",
+    "Cartier210.lean",
+    "Constraints210.lean",
+    "Contact210.lean",
+    "Frobenius210.lean",
+    "History210.lean",
+    "Resolvent210.lean"
+  ],
+  "sources": {
+    "Capacity210.lean": {
+      "source": "9979541a8fab9e12cefc6b782bd356e431eec42f81ac58bd5bec155e1da66077",
+      "inputs": {},
+      "deps": {},
+      "object": "8a44b3d6161333dcbeb82a05e087cfeb30a8960e80c160abc9ffef8d6a864d1b",
+      "log": "'Contact210.radius' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Contact210.radius_row' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Contact210.tree_cap' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Contact210.weighted_tail' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Contact210.lean": {
+      "source": "c5fd914508f0403c6b88443b6c458c6ceb549f595240ad03d783be14ceca141f",
+      "inputs": {},
+      "deps": {},
+      "object": "672885003fe0b76d5e4d59002ca303bd78bbeac9cfdef50c2d4011507c4be73d",
+      "log": "'Contact210.contact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Contact210.even_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Contact210.variance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Contact210.bulk' depends on axioms: [propext]\n"
+    },
+    "Cartier210.lean": {
+      "source": "012f960d453e9ac25222247508e6fa52f9a77d1886a0ef5ee7f276d2a116de89",
+      "inputs": {},
+      "deps": {
+        "Contact210.lean": "672885003fe0b76d5e4d59002ca303bd78bbeac9cfdef50c2d4011507c4be73d"
+      },
+      "object": "b556bedc53371fb47aa5ded30374767753c95fc9300e0f529da8fcf253c14d01",
+      "log": "'Contact210.fresh' depends on axioms: [propext]\n'Contact210.same_denominator' depends on axioms: [propext]\n'Contact210.active_step' depends on axioms: [propext]\n'Contact210.count_box' depends on axioms: [Classical.choice, propext, Quot.sound]\n'Contact210.exponent_match' depends on axioms: [Classical.choice, propext, Quot.sound]\n'Contact210.automaton_correct' does not depend on any axioms\n"
+    },
+    "Constraints210.lean": {
+      "source": "88a9a8b352a88de36af30b6b46b8fbe68e0fc5e376a235cd80db5bd1a0469c66",
+      "inputs": {},
+      "deps": {},
+      "object": "33a9fbd3d88e68488ea9b922a0af37c6039a470b7430bc22cc89b9324a16cf1a",
+      "log": "'Contact210.prepend' depends on axioms: [propext]\n'Contact210.expand' depends on axioms: [propext, Quot.sound]\n'Contact210.constrained' depends on axioms: [propext, Quot.sound]\n'Contact210.reject' depends on axioms: [propext]\n"
+    },
+    "Frobenius210.lean": {
+      "source": "629bd90c6f66a3be603b36263d062261a551d6379696edc56904e65233fbc845",
+      "inputs": {},
+      "deps": {},
+      "object": "0daf7b88b666772c634667a0f52cd6a08e238379da2258bbc6d2c1dc0b0bfe29",
+      "log": "'Contact210.square_sum' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Contact210.square_span' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Contact210.stable' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Contact210.algebraic_output' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "History210.lean": {
+      "source": "b3c56719aa187ce1ffb40b7a6b0f63075b54e4842cb48d9b7c24a57bbf50ef53",
+      "inputs": {},
+      "deps": {
+        "Contact210.lean": "672885003fe0b76d5e4d59002ca303bd78bbeac9cfdef50c2d4011507c4be73d"
+      },
+      "object": "f81419acf2550615a686dc2df9e44e3f924dd8736303f1fddf3292278ba45322",
+      "log": "'Contact210.census' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Contact210.split_price' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Contact210.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Contact210.stop_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Resolvent210.lean": {
+      "source": "960c5be50f312a0d8f810996922563cfb6d47fcdfa7bd80a5666945d9fa3243b",
+      "inputs": {},
+      "deps": {},
+      "object": "4ae5e16b05fbed1fca19d81714bad1bb76195600d41aa1e66c83f2dca638af97",
+      "log": "'Contact210.free_resolvent' depends on axioms: [propext, Quot.sound]\n'Contact210.scalar_run' depends on axioms: [propext, Quot.sound]\n'Contact210.all_lengths' depends on axioms: [propext, Quot.sound]\n'Contact210.no_boundary' depends on axioms: [propext, Quot.sound]\n"
+    }
+  }
+}

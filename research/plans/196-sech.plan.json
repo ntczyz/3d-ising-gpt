@@ -1,0 +1,16 @@
+{
+  "delta": "从负自旋集合和 Lee–Yang 根矩构造单个变量的直接零场求和。检验每阶符号，若失败则利用复域和边界收敛绕过单调性",
+  "id": "196-sech",
+  "kind": "construct",
+  "prior": {
+    "Field192.md": "af0e8ef9cf2948b4c567f43eeb1cadc22aebb265afa0305cbe0ceeddbe52f6d1",
+    "Pin192.lean": "bc1159f32889ec889aa01e73164e43f617f52e827f792e3359941f6ce9a88491",
+    "Prefix190.md": "5ac0fb0029f5e55944496e4c27b822b7311359d4fee87df72fce40da85f323d4",
+    "Resume192.md": "eb50d8ad53de72ede531d9e062b4afc35c05abf073747b585e25ae9e8c37f865",
+    "Yang192.lean": "b65889aca5f5b68bac29e31258d481cc03b48573c00dbddf0e4f10cd0bc71975"
+  },
+  "question": "最近邻自旋相关的 sech² 外场展开能否在零场逐项非负求和",
+  "scope": "简单立方无限格均匀 K≥0，先在有限铁磁图上检验 1-Uij，变量 s=4z/(1+z)^2=sech²h；需和第192轮分组表示区别",
+  "stop": "给出全部阶数的非负性或首个反例，若更一般的零场直接收敛成立则验证所需关键恒等式和模型接入",
+  "topics": []
+}

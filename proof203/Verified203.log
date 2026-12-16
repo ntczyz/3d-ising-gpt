@@ -1,0 +1,163 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Average203.lean exit=0
+'Average203.insert_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Average203.avg_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Average203.avg_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Along203.lean exit=0
+'Average203.along' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Average203.dominate' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Charge203.lean exit=0
+'Average203.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Average203.pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Average203.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Shift203.lean exit=0
+'Shift203.tune' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shift203.step_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shift203.step_big' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shift203.tuning' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FourFunctions102.lean exit=0
+
+WordMass102.lean exit=0
+
+Bands34.lean exit=0
+
+Collective38.lean exit=0
+
+Collective39.lean exit=0
+
+Hidden42.lean exit=0
+
+Pole42.lean exit=0
+
+Kink44.lean exit=0
+
+Line44.lean exit=0
+
+Local46.lean exit=0
+
+Excess47.lean exit=0
+
+Reciprocal48.lean exit=0
+
+Poles49.lean exit=0
+
+Trees50.lean exit=0
+
+Bulk51.lean exit=0
+
+Channel52.lean exit=0
+
+Quintic53.lean exit=0
+
+Spatial55.lean exit=0
+
+Columns56.lean exit=0
+
+Sparse57.lean exit=0
+
+Incident102.lean exit=0
+
+GraphSources105.lean exit=0
+
+Double105.lean exit=0
+
+Ferro198.lean exit=0
+'Ferro198.zpos' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.mstep' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.interval' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.mask' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+GKS198.lean exit=0
+'Ferro198.identity' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.duplicate_sum' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.gks' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Cut198.lean exit=0
+'Ferro198.remove' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.delete' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.exact_cut' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.cut' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Path198.lean exit=0
+'Ferro198.path' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ferro198.price_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ferro198.price_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Gain198.lean exit=0
+'Ferro198.ferro_grows' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.can_grows' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.gain' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.grows' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.compare' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.uniform' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Lock203.lean exit=0
+'Lock203.average' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Lock203.den_lower' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Lock203.exact_ratio' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Lock203.characteristic' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gain203.lean exit=0
+'Lock203.lower' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Lock203.sharp' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Lock203.dstep' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Lock203.block_cost' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Lock203.gain_all' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Translate203.lean exit=0
+'Translate203.cost_grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Translate203.price_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Translate203.shift_sum' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Translate203.tariff' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Translate203.bill' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Kernel202.lean exit=0
+'Kernel202.cascade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kernel202.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kernel202.fall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kernel202.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kernel202.mass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Error203.lean exit=0
+'Error203.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Error203.scale_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Error203.error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Error203.nuisance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Error203.local_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Thermal198.lean exit=0
+'Ferro198.factor' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.can_all' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.phys' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.measured' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.real_compare' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+GibbsCap28.lean exit=0
+
+Physical203.lean exit=0
+'Physical203.from_base' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Physical203.dmean' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Physical203.physical_shift' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Physical203.move_gain' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Quenched203.lean exit=0
+'Quenched203.lower_tanh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quenched203.quenched' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Quenched203.avg_gsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quenched203.all_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Restore203.lean exit=0
+'Restore203.avoid' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Restore203.no_hit' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Restore203.reconstruct' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Restore203.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Sparse203.lean exit=0
+'Sparse203.sparse' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Sparse203.local_error' depends on axioms: [propext, Classical.choice, Quot.sound]

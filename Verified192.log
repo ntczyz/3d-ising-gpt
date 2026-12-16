@@ -1,0 +1,151 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Asano192.lean exit=0
+'Asano192.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Asano192.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Asano192.slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Asano192.radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Asano192.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Asano192.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Axis192.lean exit=0
+'Axis192.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Axis192.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Axis192.annihilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Axis192.annihilate_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Axis192.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Axis192.dim3' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Cavity192.lean exit=0
+'Cavity192.binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cavity192.centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cavity192.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cavity192.leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cavity192.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cavity192.fork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cavity192.contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cavity192.theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cavity192.kiss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cavity192.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cavity192.zero_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cavity192.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cavity192.cubic_remainders' depends on axioms: [propext, Quot.sound]
+
+Core192.lean exit=0
+'Core192.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Core192.zero_field' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Core192.group' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Core192.independent' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Core192.expand' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Core192.no_leaf' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Core192.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Core192.even' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Core192.edge_prod' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Core192.resummed' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Scale192.lean exit=0
+'Scale192.exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scale192.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scale192.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scale192.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scale192.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Back192.lean exit=0
+'Back192.count' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Back192.factor' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Back192.source' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Back192.differential' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Back192.original' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Back192.global' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Back192.point' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Back192.recover' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Tails192.lean exit=0
+'Tails192.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tails192.partial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tails192.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tails192.coarse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tails192.dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Bracket192.lean exit=0
+'Bracket192.secant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bracket192.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bracket192.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bracket192.sum_err' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bracket192.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bracket192.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bracket192.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Insert192.lean exit=0
+'Insert192.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Circle192.lean exit=0
+'Circle192.site2' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Circle192.original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle192.inside2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Circle192.sectors' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Circle192.before' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Circle192.after' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Circle192.empty' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Circle192.ferromagnetic' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+First192.lean exit=0
+'First192.pair_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'First192.lower_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'First192.planar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'First192.missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'First192.every' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Irreducible192.lean exit=0
+'Irreducible192.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Irreducible192.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Irreducible192.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Irreducible192.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Irreducible192.ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Irreducible192.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Irreducible192.bond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Irreducible192.symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Irreducible192.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Irreducible192.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Legendre192.lean exit=0
+'Legendre192.spin_sum' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Legendre192.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Legendre192.marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Legendre192.occupation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Legendre192.fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Legendre192.partitions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Legendre192.glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Legendre192.mixed_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Sharp192.lean exit=0
+'Sharp192.plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp192.diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp192.peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp192.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Matching192.lean exit=0
+'Matching192.repeat_edge' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Matching192.pos' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Matching192.minimum' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Yang192.lean exit=0
+'Yang192.flip' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Yang192.spin' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Yang192.reverse' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Yang192.unit' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Pin192.lean exit=0
+'Pin192.pos_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pin192.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pin192.isolate' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pin192.physical' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Pin192.pair_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pin192.convolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Width192.lean exit=0
+'Width192.axes' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Width192.excess' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Width192.width' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Width192.truncation' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Width192.first_loss' depends on axioms: [propext, Classical.choice, Quot.sound]

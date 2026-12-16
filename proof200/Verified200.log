@@ -1,0 +1,28 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Series199.lean exit=0
+'Series199.mul' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Series199.pow' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Series199.divide' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Series199.divideX' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Good199.lean exit=0
+'Series199.divideGood' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Series199.scaled' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Series199.glue' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Site200.lean exit=0
+'Site200.spectrum' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Site200.site' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Rails200.lean exit=0
+'Rails200.point' depends on axioms: [propext, Quot.sound]
+'Rails200.old_pair' depends on axioms: [propext, Quot.sound]
+'Rails200.sequential' depends on axioms: [propext, Quot.sound]
+'Rails200.lift_good' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rails200.all' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Cell200.lean exit=0
+'Cell200.configurations' depends on axioms: [propext, Quot.sound]
+'Cell200.difference' depends on axioms: [propext, Quot.sound]
+'Cell200.stable_order' depends on axioms: [propext, Quot.sound, Classical.choice]

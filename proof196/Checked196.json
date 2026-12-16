@@ -1,0 +1,106 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "Abel196.lean",
+    "Boundary196.lean",
+    "Cauchy196.lean",
+    "Cubic196.lean",
+    "Kernel196.lean",
+    "Sector196.lean"
+  ],
+  "sources": {
+    "Abel196.lean": {
+      "source": "ace41a0febb13a9f9aa5e07b1d8fafc9b754a3b3b28dc80146667efa488742ae",
+      "inputs": {},
+      "deps": {},
+      "object": "34abea4dba7d95be9039e0e1547cad03cc415ba31d0d5f33989b0e86d7276a82",
+      "log": "'Abel196.radius' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Abel196.weight' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Abel196.head' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Abel196.early' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Abel196.late' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Boundary196.lean": {
+      "source": "192332c96fe1ae75178bad3a0ddeb4c75f5dbfb9718d334a8e032adbb002196c",
+      "inputs": {},
+      "deps": {
+        "Abel196.lean": "34abea4dba7d95be9039e0e1547cad03cc415ba31d0d5f33989b0e86d7276a82"
+      },
+      "object": "fa72690d6639fab218fc02e95ce2951f64cd9295442440d7d37074f2a6ae4f6c",
+      "log": "'Boundary196.compare' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Boundary196.ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Cauchy196.lean": {
+      "source": "a6c91e6f061eab9358f77b44dccd74d1e20e04122c31e89a9ce0f5cf5aa82c9d",
+      "inputs": {},
+      "deps": {
+        "Boundary196.lean": "fa72690d6639fab218fc02e95ce2951f64cd9295442440d7d37074f2a6ae4f6c"
+      },
+      "object": "ab1e7824cb9826a56e7f23e93b688aca55159cd4a51bf095180ebd58cd54de16",
+      "log": "'Cauchy196.circle' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cauchy196.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cauchy196.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cauchy196.combine' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Kernel196.lean": {
+      "source": "c55cd6e4aa222bdc43aaa55085ea5b4b0bae063938c331f2c4e74698c939ccfa",
+      "inputs": {},
+      "deps": {},
+      "object": "c7fdbb6d101c54e14ac24eca195df6a8dcda90e9f76387e3dfabdfa13d682400",
+      "log": "'Kernel196.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Kernel196.diag' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Kernel196.power' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Kernel196.integrate' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Cubic196.lean": {
+      "source": "9eaded59a66e694a1bac4223c42797e8dd23e90ead056a40c26b7c05f0e8cbbf",
+      "inputs": {},
+      "deps": {
+        "Kernel196.lean": "c7fdbb6d101c54e14ac24eca195df6a8dcda90e9f76387e3dfabdfa13d682400"
+      },
+      "object": "91a255b73fe16db98d6963eb15552195cede75098706e5beeb00b38c30c91478",
+      "log": "'Cubic196.row1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cubic196.pos1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cubic196.row2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cubic196.pos2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cubic196.row3' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cubic196.pos3' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cubic196.row4' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cubic196.pos4' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cubic196.row5' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cubic196.pos5' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cubic196.row6' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cubic196.pos6' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cubic196.row7' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cubic196.pos7' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cubic196.row8' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cubic196.pos8' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Asano192.lean": {
+      "source": "85f6e510d622e33c85490f709da321ad9b07271203e0688f8c354450b49e1b61",
+      "inputs": {},
+      "deps": {},
+      "object": "8919123547b96323b2d5980952b524d42fa976c757017003170308289745a6f3",
+      "log": "'Asano192.affine' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Asano192.small' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Asano192.slice' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Asano192.radial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Asano192.contract' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Asano192.edge' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Insert192.lean": {
+      "source": "111ac5244ec212ea2c86c5895ff22f9a5d80aef8eec332b1cbab9e420e76f88c",
+      "inputs": {},
+      "deps": {
+        "Asano192.lean": "8919123547b96323b2d5980952b524d42fa976c757017003170308289745a6f3"
+      },
+      "object": "2a98fc4d157edab3f63f7d08f688bb3d64438cedcd5fe4b7a2b3933416b55ed4",
+      "log": "'Insert192.join' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Circle192.lean": {
+      "source": "a6c937db927101f37a34ddb1f16c6473f5106c7de29c2b9620b7a3705bafceeb",
+      "inputs": {},
+      "deps": {
+        "Insert192.lean": "2a98fc4d157edab3f63f7d08f688bb3d64438cedcd5fe4b7a2b3933416b55ed4"
+      },
+      "object": "996c2272406de7c3b74f337c0ade740fe0e871a963b5d81207bd84531515f686",
+      "log": "'Circle192.site2' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Circle192.original' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Circle192.inside2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Circle192.sectors' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Circle192.before' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Circle192.after' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Circle192.empty' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Circle192.ferromagnetic' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Yang192.lean": {
+      "source": "b65889aca5f5b68bac29e31258d481cc03b48573c00dbddf0e4f10cd0bc71975",
+      "inputs": {},
+      "deps": {
+        "Circle192.lean": "996c2272406de7c3b74f337c0ade740fe0e871a963b5d81207bd84531515f686"
+      },
+      "object": "6d5f5ea073508a41530e684d7e57cb71f985787f1f9e953a79578d64cfc5cdf7",
+      "log": "'Yang192.flip' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Yang192.spin' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Yang192.reverse' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Yang192.unit' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Pin192.lean": {
+      "source": "bc1159f32889ec889aa01e73164e43f617f52e827f792e3359941f6ce9a88491",
+      "inputs": {},
+      "deps": {
+        "Yang192.lean": "6d5f5ea073508a41530e684d7e57cb71f985787f1f9e953a79578d64cfc5cdf7"
+      },
+      "object": "15331114aaa49e3f4a60eaa353cf5e4a1e9813198482f63bca524fdecad5d942",
+      "log": "'Pin192.pos_re' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Pin192.slope' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Pin192.isolate' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pin192.physical' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Pin192.pair_product' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Pin192.convolution' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Sector196.lean": {
+      "source": "231d741db303fe4421747ddc5a42ca16fe591e320f0eb42ae78f519d7bf22436",
+      "inputs": {},
+      "deps": {
+        "Pin192.lean": "15331114aaa49e3f4a60eaa353cf5e4a1e9813198482f63bca524fdecad5d942"
+      },
+      "object": "f37a2cb2ec42dfac38b726b0241a55e059269c6c63d6af51770e54dfcfd87c69",
+      "log": "'Sector196.disk' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Sector196.aperture' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Sector196.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Sector196.real_part' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    }
+  }
+}

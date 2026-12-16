@@ -1,0 +1,138 @@
+{
+ "2": {
+  "1": {
+   "discarded_supports": 0,
+   "histories": 1,
+   "levels": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "multiple": 0,
+   "walks": 1
+  },
+  "3": {
+   "discarded_supports": 0,
+   "histories": 2,
+   "levels": [
+    0,
+    2,
+    0,
+    0
+   ],
+   "multiple": 0,
+   "walks": 2
+  },
+  "5": {
+   "discarded_supports": 2,
+   "histories": 12,
+   "levels": [
+    0,
+    -2,
+    6,
+    0
+   ],
+   "multiple": 2,
+   "walks": 10
+  },
+  "7": {
+   "discarded_supports": 10,
+   "histories": 64,
+   "levels": [
+    0,
+    -4,
+    -2,
+    18
+   ],
+   "multiple": 10,
+   "walks": 54
+  },
+  "9": {
+   "discarded_supports": 33,
+   "histories": 292,
+   "levels": [
+    0,
+    2,
+    -44,
+    30
+   ],
+   "multiple": 42,
+   "walks": 242
+  },
+  "11": {
+   "discarded_supports": 130,
+   "histories": 1404,
+   "levels": [
+    0,
+    10,
+    -66,
+    -160
+   ],
+   "multiple": 236,
+   "walks": 1110
+  }
+ },
+ "3": {
+  "1": {
+   "discarded_supports": 0,
+   "histories": 1,
+   "levels": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "multiple": 0,
+   "walks": 1
+  },
+  "3": {
+   "discarded_supports": 0,
+   "histories": 4,
+   "levels": [
+    0,
+    4,
+    0,
+    0
+   ],
+   "multiple": 0,
+   "walks": 4
+  },
+  "5": {
+   "discarded_supports": 4,
+   "histories": 56,
+   "levels": [
+    0,
+    -4,
+    44,
+    0
+   ],
+   "multiple": 4,
+   "walks": 52
+  },
+  "7": {
+   "discarded_supports": 88,
+   "histories": 824,
+   "levels": [
+    0,
+    -16,
+    108,
+    364
+   ],
+   "multiple": 88,
+   "walks": 736
+  },
+  "9": {
+   "discarded_supports": 1002,
+   "histories": 9876,
+   "levels": [
+    0,
+    -4,
+    -376,
+    3700
+   ],
+   "multiple": 1254,
+   "walks": 8542
+  }
+ }
+}

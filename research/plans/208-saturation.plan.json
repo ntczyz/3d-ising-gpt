@@ -1,0 +1,30 @@
+{
+  "delta": "相对旧塔任何有限独立族在饱和代数的代价都可被同一大网格吸收，以此检验二阶H方程能否允许无限扩张。将首个真实高位H/4化到明确的函数域，测试此判据。",
+  "id": "208-saturation",
+  "kind": "extend",
+  "prior": {
+    "Resume105.md": "4eaa9e91ca4abc68aa61be1855a39c8506f796b110bd955a202da5f48b02084f",
+    "Resume106.md": "1928f2cb9e5f2adaf70cf07fb9e35097142295f98e03d0e44c68b4d014512577",
+    "Resume98.md": "49a81ad0b3c38cde249e2c3f6d5b1ff9042f2cb8c5656853b94819d13cd62ec8",
+    "proof206/Binary206.lean": "5ebbc58fa2db30c65c9fd34810e9936062ea644bad1b83db04b132d2d793ad92",
+    "proof206/Cubic.md": "497d20acce79e3bd2c38bb9fc0143e59b162499640efeb6c46b15c917037f10b",
+    "proof207/Bridge207.lean": "596fb079a94380e51e03bf590c0293ba9023e5d7cc908c19d435a17163c9ed66",
+    "proof207/Jets207.lean": "6d73c5cec177a981ad0cfe92a7531e58295375a71ab1c9f36c9b426f9ddff31d",
+    "proof207/Joint.md": "c26d0a9f3c2247e7aefb5ca3246987ebb91670c634c51563fa7ced15c127bf37",
+    "proof207/Rise207.lean": "2bc10b04a75cf1a2eef6ea2b6727d175b2e933bb07f93c4a4b048fbf16079541"
+  },
+  "question": "等耦合三维高温能量H的归一化导数代数先取二进整饱和再模二，若H满足二阶代数微分方程，饱和像相对旧导数塔是否只能有限扩张，真实格点第一高位是否已越出旧塔",
+  "route": {
+    "baseline": "MOD 第98与105轮给出任意轴向C3与2C2-z模8，第106轮给出模16折叠。CUBICDIM 206给出加权三次网格，JOINT 207通过单独添加G得到四次。135与144的饱和指占边，148的h/4是谱带截止。",
+    "checked_topics": [
+      "MOD",
+      "CUBICDIM",
+      "JOINT"
+    ],
+    "screen": "research/routes/208-saturation.scan.json",
+    "sha256": "60c11b0b4bf05956fae3346f3af5e04fba9f0d9d1047b69c30b14d5782c5c3a7"
+  },
+  "scope": "同一等温零场模型固定z=tanh K。只允许原归一化导数的有理多项式为整级数后约化，不添加G。",
+  "stop": "若H/4已在旧塔中便停止把它当新方向。若只有有限新扩张而无无界族，不推断排除压强三阶。",
+  "topics": []
+}

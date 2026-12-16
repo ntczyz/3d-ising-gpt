@@ -1,0 +1,92 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "Bridge212.lean",
+    "Central212.lean",
+    "Cycles212.lean",
+    "Parity212.lean",
+    "Square212.lean",
+    "Symmetry212.lean"
+  ],
+  "sources": {
+    "Euler211.lean": {
+      "source": "5ffa58c4b87f758cff240a7ff1d61f640052921c24df76f1caace88b57f17095",
+      "inputs": {},
+      "deps": {},
+      "object": "5bedb59234b124f87dda1e9ff487c5bbc2fab6ad425fc7d624dbe5624b12edae",
+      "log": "'Ghost211.coeff_theta' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ghost211.theta_mul' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ghost211.ratio' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ghost211.lift_step' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Tower211.lean": {
+      "source": "ac10ac900a09369c078a3544367a067cec1c78dec4e8bec8c23fb5d9c13d4ae7",
+      "inputs": {},
+      "deps": {
+        "Euler211.lean": "5bedb59234b124f87dda1e9ff487c5bbc2fab6ad425fc7d624dbe5624b12edae"
+      },
+      "object": "642ec0ad3e8366714b9be7ff8ed2b39320ca57d53571535be1848ef82cc9fefa",
+      "log": "'Ghost211.tower' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ghost211.ghost_digit' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ghost211.ghost' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ghost211.transfer' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Contact210.lean": {
+      "source": "c5fd914508f0403c6b88443b6c458c6ceb549f595240ad03d783be14ceca141f",
+      "inputs": {},
+      "deps": {},
+      "object": "672885003fe0b76d5e4d59002ca303bd78bbeac9cfdef50c2d4011507c4be73d",
+      "log": "'Contact210.contact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Contact210.even_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Contact210.variance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Contact210.bulk' depends on axioms: [propext]\n"
+    },
+    "Cartier210.lean": {
+      "source": "012f960d453e9ac25222247508e6fa52f9a77d1886a0ef5ee7f276d2a116de89",
+      "inputs": {},
+      "deps": {
+        "Contact210.lean": "672885003fe0b76d5e4d59002ca303bd78bbeac9cfdef50c2d4011507c4be73d"
+      },
+      "object": "b556bedc53371fb47aa5ded30374767753c95fc9300e0f529da8fcf253c14d01",
+      "log": "'Contact210.fresh' depends on axioms: [propext]\n'Contact210.same_denominator' depends on axioms: [propext]\n'Contact210.active_step' depends on axioms: [propext]\n'Contact210.count_box' depends on axioms: [Classical.choice, propext, Quot.sound]\n'Contact210.exponent_match' depends on axioms: [Classical.choice, propext, Quot.sound]\n'Contact210.automaton_correct' does not depend on any axioms\n"
+    },
+    "Bridge212.lean": {
+      "source": "6649b4b249af4f576d04ff641ca415e54cb39100204af1563cf25e7795d5a2bb",
+      "inputs": {},
+      "deps": {
+        "Tower211.lean": "642ec0ad3e8366714b9be7ff8ed2b39320ca57d53571535be1848ef82cc9fefa",
+        "Cartier210.lean": "b556bedc53371fb47aa5ded30374767753c95fc9300e0f529da8fcf253c14d01"
+      },
+      "object": "dd3fb5f4ad5579f2d3374edd1cee99a20f885cebb6b41fca49be86df1349346e",
+      "log": "'Plane212.shifted_power' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Plane212.theta_Xsq' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Plane212.corrected' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Plane212.final_transfer' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Central212.lean": {
+      "source": "865253711fb9d0fe0208511b0a68566eca68255b088896583f168f9f765557dd",
+      "inputs": {},
+      "deps": {},
+      "object": "db8fc753848e750d288290c4dadfee12f260a9def7575ad7c2f93c42780ab397",
+      "log": "'Plane212.odd_den' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Plane212.cb_factor' depends on axioms: [propext, Quot.sound]\n'Plane212.twice_factor' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Plane212.central_ratio' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Plane212.cb_odd' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Cycles212.lean": {
+      "source": "736dcf89f990d8b39abc0a9763e640d7ddd7cb08c2f9319eb67a0fd2449f0cfb",
+      "inputs": {},
+      "deps": {},
+      "object": "c29b224ac77a8e9344be75e37ee5f614124f0d59732613182d1dd2f75d6622e2",
+      "log": "'Plane212.reverse_rotation' depends on axioms: [propext]\n'Plane212.flip_trivial' depends on axioms: [propext]\n'Plane212.short_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Plane212.fixed_odd' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Parity212.lean": {
+      "source": "4f4a7f1be87006ac61e998f5eccc76fa1469a38c26c36bf7bd50742a1f4984ee",
+      "inputs": {},
+      "deps": {},
+      "object": "a0c8e3f9401b6e5f509ab3c12a370378ddb00dd1c829154e9b8503be61afb89f",
+      "log": "'Plane212.even_block' depends on axioms: [propext, Quot.sound]\n'Plane212.odd_pair' depends on axioms: [propext, Quot.sound]\n'Plane212.all_even' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Plane212.double_cycle' depends on axioms: [propext, Quot.sound]\n'Plane212.correction' depends on axioms: [propext, Quot.sound]\n'Plane212.odd_root' depends on axioms: [propext, Quot.sound]\n'Plane212.common_factor' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "Square212.lean": {
+      "source": "3febe4010ccaa99a07ecd3887f7a949b153ac7a877f84fd82cbec0e69c59d515",
+      "inputs": {},
+      "deps": {
+        "Central212.lean": "db8fc753848e750d288290c4dadfee12f260a9def7575ad7c2f93c42780ab397"
+      },
+      "object": "c2121aace4d36efed7cb538808a60ebdd604db0c9718bf288bed65695c4e1d84",
+      "log": "'Plane212.shifted_product' depends on axioms: [propext, Quot.sound]\n'Plane212.cb_shift' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Plane212.log_even' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Plane212.plus_prefactor' depends on axioms: [propext, Quot.sound]\n'Plane212.three_base' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "Symmetry212.lean": {
+      "source": "30131cdadeb8c11f761306e85fd765d377e82adfe9ed5596a9cf4aca5eee4228",
+      "inputs": {},
+      "deps": {},
+      "object": "e860c222d8f31066cbe6e86c8c9399592503a2978382c7ca9aa33a38c57a399d",
+      "log": "'Plane212.keep' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Plane212.keep_quarter' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Plane212.reduce' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Plane212.fixed_matching' does not depend on any axioms\n"
+    }
+  }
+}

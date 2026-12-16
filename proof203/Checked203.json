@@ -1,0 +1,398 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "Along203.lean",
+    "Average203.lean",
+    "Charge203.lean",
+    "Error203.lean",
+    "Gain203.lean",
+    "Lock203.lean",
+    "Physical203.lean",
+    "Quenched203.lean",
+    "Restore203.lean",
+    "Shift203.lean",
+    "Sparse203.lean",
+    "Translate203.lean"
+  ],
+  "sources": {
+    "Average203.lean": {
+      "source": "7e848f1c8efc9268590d49b1f575eff98daca69fc137980bc0703360c5430e2d",
+      "inputs": {},
+      "deps": {},
+      "object": "c2cd8345d65534f4bcd02b8cba384f697919169a2af8a33c4eaefcacf5bfc28e",
+      "log": "'Average203.insert_avg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Average203.avg_mono' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Average203.avg_log' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Along203.lean": {
+      "source": "33fa04678d420354ca73c7fea094b8e37afeff2cf1b7f1fe347cd3ef03fa22ae",
+      "inputs": {},
+      "deps": {
+        "Average203.lean": "c2cd8345d65534f4bcd02b8cba384f697919169a2af8a33c4eaefcacf5bfc28e"
+      },
+      "object": "3f24f96f62bd0edcee36e93b3164c2a0d4641e5f08ba36ba45cceaa8ff809aa4",
+      "log": "'Average203.along' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Average203.dominate' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Charge203.lean": {
+      "source": "26f14b61364a6a0f0a8bba876c20d98d92615cfb1d5862ad5b9d9d00cc9596b2",
+      "inputs": {},
+      "deps": {
+        "Along203.lean": "3f24f96f62bd0edcee36e93b3164c2a0d4641e5f08ba36ba45cceaa8ff809aa4"
+      },
+      "object": "e36c281de998731529d192c4aa7815166139f194320e4b474ed226a7cf1c567c",
+      "log": "'Average203.charge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Average203.pay' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Average203.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Shift203.lean": {
+      "source": "3ce6e2a8d7e236495411b4a5a22763a686ba1302b1f0d4070660e8c866d62185",
+      "inputs": {},
+      "deps": {},
+      "object": "8a481921f542b1a9bba79696836479c9586d9eb5986b74a0aaad34f7c3188a58",
+      "log": "'Shift203.tune' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Shift203.step_shift' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Shift203.step_big' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Shift203.tuning' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "FourFunctions102.lean": {
+      "source": "d0cb7df46e81b3cc7fa1e02dbbb5384665dd21bf2e84bb3857e64c9aa8bb1fb6",
+      "inputs": {},
+      "deps": {},
+      "object": "976c47dc9904b2a3b6982706f415f093520f2c390a07d6e57c4fef31d1ddeb75",
+      "log": ""
+    },
+    "WordMass102.lean": {
+      "source": "ad8292b93c2534652fe9d9a4a4f4fb7928b3eb83a132cdf6477ff1b4f572df2c",
+      "inputs": {},
+      "deps": {
+        "FourFunctions102.lean": "976c47dc9904b2a3b6982706f415f093520f2c390a07d6e57c4fef31d1ddeb75"
+      },
+      "object": "6271523d75fd01eeb32ccacd9793dce704ff9e0024f8e6864c7e66b6b356a545",
+      "log": ""
+    },
+    "Bands34.lean": {
+      "source": "78ee44bfedc030d93351344c7f402e240e84bfccdc770d2604b19547ca30e621",
+      "inputs": {},
+      "deps": {},
+      "object": "a466cee1f9c325e36d1082b0f334b7a4fc38176663c36a362ac8eb86f2874509",
+      "log": ""
+    },
+    "Collective38.lean": {
+      "source": "6bb35308fbdde832fd95fc23bda88037a6a185b7446a914a60cc95c64d58d39e",
+      "inputs": {},
+      "deps": {
+        "Bands34.lean": "a466cee1f9c325e36d1082b0f334b7a4fc38176663c36a362ac8eb86f2874509"
+      },
+      "object": "e981cc1a0085574fa8f143fcb82111ecc0e3aaad5d13cacad97f2824fae67c4f",
+      "log": ""
+    },
+    "Collective39.lean": {
+      "source": "ee16bdd06a4f2b9516806690198dc61b6cd9eff95843a2090e7f7c7da558c9d6",
+      "inputs": {},
+      "deps": {
+        "Collective38.lean": "e981cc1a0085574fa8f143fcb82111ecc0e3aaad5d13cacad97f2824fae67c4f"
+      },
+      "object": "066815949ef87961733fcaf245c433f36d09cc6fec7b8527b14b7e4b5bce9a03",
+      "log": ""
+    },
+    "Hidden42.lean": {
+      "source": "7f3738894432ac7a20237e2675d67d56cb0a79366288c55d03b5e5f1b3f942d1",
+      "inputs": {},
+      "deps": {
+        "Collective39.lean": "066815949ef87961733fcaf245c433f36d09cc6fec7b8527b14b7e4b5bce9a03"
+      },
+      "object": "544752741419b6539822340d81e1808bbee937faf551d716925972b1fd510853",
+      "log": ""
+    },
+    "Pole42.lean": {
+      "source": "ce6c6f5d17fd9953247d1e6e1e86af6739ee8bfeb987768590ea0b26d2a2a5e0",
+      "inputs": {},
+      "deps": {
+        "Hidden42.lean": "544752741419b6539822340d81e1808bbee937faf551d716925972b1fd510853"
+      },
+      "object": "9a32040a78307c3c5036259ae2b451d1f98810e225c714c03485856009c34bd1",
+      "log": ""
+    },
+    "Kink44.lean": {
+      "source": "4105be5149928a7200cf0ef53f3e7ef154b8e05d590b28a59254e13ba928a310",
+      "inputs": {},
+      "deps": {
+        "Pole42.lean": "9a32040a78307c3c5036259ae2b451d1f98810e225c714c03485856009c34bd1"
+      },
+      "object": "fa6922aa36aa2a0d376dd03bf63bd53db2c06650ca20bbc769a5d8a1128890ec",
+      "log": ""
+    },
+    "Line44.lean": {
+      "source": "600c251af0b9dbbcf17b8e3469ba36621203dd020b9db37a581e59ba8eb10d90",
+      "inputs": {},
+      "deps": {
+        "Kink44.lean": "fa6922aa36aa2a0d376dd03bf63bd53db2c06650ca20bbc769a5d8a1128890ec"
+      },
+      "object": "ccf3c46c496506934dd75c82909d2b39377e812a0a791281be920cf52b30a120",
+      "log": ""
+    },
+    "Local46.lean": {
+      "source": "e279d8c4755378ae94bb4a0334e736f7e71b2a4a64ed14c8a36ce4746efad5c7",
+      "inputs": {},
+      "deps": {
+        "Line44.lean": "ccf3c46c496506934dd75c82909d2b39377e812a0a791281be920cf52b30a120"
+      },
+      "object": "2aefdab6a7730a61cf6d0cd1a84923ed07a7b3cc3cac1d300205cbe76ae11227",
+      "log": ""
+    },
+    "Excess47.lean": {
+      "source": "0cef58e27a19e86e9a3ff79837d49cca11f8fdf40d1798dc4d8af359863cb60f",
+      "inputs": {},
+      "deps": {
+        "Local46.lean": "2aefdab6a7730a61cf6d0cd1a84923ed07a7b3cc3cac1d300205cbe76ae11227"
+      },
+      "object": "40e30835b3364ef451bf16a8b2a91b363487e8b4d539f08a27bc3b395beb481b",
+      "log": ""
+    },
+    "Reciprocal48.lean": {
+      "source": "441e6a8865d49015e8ce725de970d80fa8977d409a3e957cb3d244180b875e88",
+      "inputs": {},
+      "deps": {
+        "Excess47.lean": "40e30835b3364ef451bf16a8b2a91b363487e8b4d539f08a27bc3b395beb481b"
+      },
+      "object": "b216a631c545a4d3893a2de5089a14681e0085253c8c499468e7428115e41b32",
+      "log": ""
+    },
+    "Poles49.lean": {
+      "source": "debcfa148698c3c2cf5201aeffda47c755abb68ad111e37056842409dff77f12",
+      "inputs": {},
+      "deps": {
+        "Reciprocal48.lean": "b216a631c545a4d3893a2de5089a14681e0085253c8c499468e7428115e41b32"
+      },
+      "object": "2ee0d0ec68d7630c15bf4deaeedd20ca9df256c1ddbfe263a7c63691cdaa15c9",
+      "log": ""
+    },
+    "Trees50.lean": {
+      "source": "96333b021c2402d97506fb829d33d1b2b88c845f7c0d45653fc4c7c0c18d4d73",
+      "inputs": {},
+      "deps": {
+        "Poles49.lean": "2ee0d0ec68d7630c15bf4deaeedd20ca9df256c1ddbfe263a7c63691cdaa15c9"
+      },
+      "object": "298fcd3600114eec02f7734211d62579a0f2c9a7af77e87704326b122e0149bf",
+      "log": ""
+    },
+    "Bulk51.lean": {
+      "source": "9a91786c7ddccc1cd954f53bb0e3f7c5bc9af2d49d590602ee1b8d51dcef66fa",
+      "inputs": {},
+      "deps": {
+        "Trees50.lean": "298fcd3600114eec02f7734211d62579a0f2c9a7af77e87704326b122e0149bf"
+      },
+      "object": "261c3d0ff3c59c12717ef01b76d3e93b2ff05986e12ea7e4fd267cd7eed0adc3",
+      "log": ""
+    },
+    "Channel52.lean": {
+      "source": "b949c8d5dfcb0e0b62f69e0b1846900690c46f256848766cd04b390f8f68b1c4",
+      "inputs": {},
+      "deps": {
+        "Bulk51.lean": "261c3d0ff3c59c12717ef01b76d3e93b2ff05986e12ea7e4fd267cd7eed0adc3"
+      },
+      "object": "1e553613c0344b971cc7ca9e1fffcc5d02b223262e8aa22d276bd56c45739174",
+      "log": ""
+    },
+    "Quintic53.lean": {
+      "source": "3c316d7f9f67014d5d1a025a9e407f9d2d39ef7c182e5e46d927384c64a5df13",
+      "inputs": {},
+      "deps": {
+        "Channel52.lean": "1e553613c0344b971cc7ca9e1fffcc5d02b223262e8aa22d276bd56c45739174"
+      },
+      "object": "8fa3d30d5e3be869409aa9b0ecc0cdb680b4f27b5033f66f0ffdb74ef90ec960",
+      "log": ""
+    },
+    "Spatial55.lean": {
+      "source": "638f3c5d11aa202bafe4f9bc432a7586be4bbcd469788e4accf38ff11b7d99b5",
+      "inputs": {},
+      "deps": {
+        "Quintic53.lean": "8fa3d30d5e3be869409aa9b0ecc0cdb680b4f27b5033f66f0ffdb74ef90ec960"
+      },
+      "object": "2888dad093b697130cd334321929c5da024c86ee490ea7ac160593dc2999bf61",
+      "log": ""
+    },
+    "Columns56.lean": {
+      "source": "c8fd71610e0970cfb9c5ace4c00f7ee31cf8e5b3ff91cd538242a10f6da30f30",
+      "inputs": {},
+      "deps": {
+        "Spatial55.lean": "2888dad093b697130cd334321929c5da024c86ee490ea7ac160593dc2999bf61"
+      },
+      "object": "7a47455205db98856fcfd0138da31be12dd9186ed16d417b9924f68652dbd842",
+      "log": ""
+    },
+    "Sparse57.lean": {
+      "source": "1b1dac0610b7f41cdf597dcc5ebae95f81ad23fe95c1224f866fd3917ac36795",
+      "inputs": {},
+      "deps": {
+        "Columns56.lean": "7a47455205db98856fcfd0138da31be12dd9186ed16d417b9924f68652dbd842"
+      },
+      "object": "7012e0a4bb7c2b06816096f8fcee44f4d2bd24f2afe7a3b136b51a6cb871f443",
+      "log": ""
+    },
+    "Incident102.lean": {
+      "source": "dd38b1fa8d8d827a351b6d65697c178efd03e6a240d4b4860caa2291e510c2d1",
+      "inputs": {},
+      "deps": {
+        "WordMass102.lean": "6271523d75fd01eeb32ccacd9793dce704ff9e0024f8e6864c7e66b6b356a545",
+        "Sparse57.lean": "7012e0a4bb7c2b06816096f8fcee44f4d2bd24f2afe7a3b136b51a6cb871f443"
+      },
+      "object": "60fe347dddaffeed449200c036a65b7742dbc8732767402c49b66e809e8d6c92",
+      "log": ""
+    },
+    "GraphSources105.lean": {
+      "source": "5d20fdbd1e7236b8a0bd3cdda8e7b7dae4569e103cbdc362f4eb2012a98a35b8",
+      "inputs": {},
+      "deps": {
+        "Incident102.lean": "60fe347dddaffeed449200c036a65b7742dbc8732767402c49b66e809e8d6c92"
+      },
+      "object": "eff3b1c55bd42557a440028c9b7a60b52bd52bb870f4c5c543434fefa8fbdb82",
+      "log": ""
+    },
+    "Double105.lean": {
+      "source": "1aa508b938b84e5d49f47514dae946b09614b7dfd97df64d2f1772659f91639d",
+      "inputs": {},
+      "deps": {
+        "GraphSources105.lean": "eff3b1c55bd42557a440028c9b7a60b52bd52bb870f4c5c543434fefa8fbdb82"
+      },
+      "object": "68161fb6b2654c452d1eff3257af89bc40fe8f6d8ba42f53aa943b08b8e8a406",
+      "log": ""
+    },
+    "Ferro198.lean": {
+      "source": "121172ee10d17f7f0a01a3870fa294a729c1f2c6b31d1fae232e18cc4bcc46b1",
+      "inputs": {},
+      "deps": {
+        "Double105.lean": "68161fb6b2654c452d1eff3257af89bc40fe8f6d8ba42f53aa943b08b8e8a406"
+      },
+      "object": "aafe8d49faac62b7e12a9fb53338e4247b8cd815f47743c4f04be44505c9f4d1",
+      "log": "'Ferro198.zpos' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ferro198.mstep' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ferro198.interval' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ferro198.mask' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "GKS198.lean": {
+      "source": "089ff2dd1bae7b53ae7f3bcf19054d5b4675ff82ab3bf01fb145848a644ef131",
+      "inputs": {},
+      "deps": {
+        "Ferro198.lean": "aafe8d49faac62b7e12a9fb53338e4247b8cd815f47743c4f04be44505c9f4d1"
+      },
+      "object": "a437656d1d1480d018a2f4c5eb811fc8b1c50ca808d0659c0dc04aa74152edb3",
+      "log": "'Ferro198.identity' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ferro198.duplicate_sum' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ferro198.gks' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Cut198.lean": {
+      "source": "5f8df634ef4182dd1306a98e361986a688b7cc8d139e0298657da2ba9700a3ac",
+      "inputs": {},
+      "deps": {
+        "GKS198.lean": "a437656d1d1480d018a2f4c5eb811fc8b1c50ca808d0659c0dc04aa74152edb3"
+      },
+      "object": "a96d2104738ce83d719f28e7429a36bb0561ad8c5ea4c83ba521dcdd28eff865",
+      "log": "'Ferro198.remove' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ferro198.delete' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ferro198.exact_cut' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ferro198.cut' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Path198.lean": {
+      "source": "9009879d11801308d3eba61d1e4dfacef34f0d3f7adf07b1c88ec6a882f04871",
+      "inputs": {},
+      "deps": {
+        "Cut198.lean": "a96d2104738ce83d719f28e7429a36bb0561ad8c5ea4c83ba521dcdd28eff865"
+      },
+      "object": "07f9098c7b7fd5bf8f7b8a3b167492d5fdc0d30cb2ca6754fe86655267fa93ea",
+      "log": "'Ferro198.path' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ferro198.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Ferro198.price_add' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Ferro198.price_scale' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Gain198.lean": {
+      "source": "9b533a2acb6965aacb10b613703ee1cc6e34326850bc413c0850411eddcb9bed",
+      "inputs": {},
+      "deps": {
+        "Path198.lean": "07f9098c7b7fd5bf8f7b8a3b167492d5fdc0d30cb2ca6754fe86655267fa93ea"
+      },
+      "object": "f44ea83ae924d929a4e7506a9633453694f4f4d8406f95b88b6b87021544e9b0",
+      "log": "'Ferro198.ferro_grows' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ferro198.can_grows' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ferro198.gain' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ferro198.grows' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ferro198.compare' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ferro198.uniform' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Lock203.lean": {
+      "source": "dec355e63d61e1b778461b268a4f8ba3d50ce09532828722456edeb7687a3157",
+      "inputs": {},
+      "deps": {
+        "Gain198.lean": "f44ea83ae924d929a4e7506a9633453694f4f4d8406f95b88b6b87021544e9b0"
+      },
+      "object": "27959c4307a3e4ccb19efca4ee4f8a6615ad65cda99129e946de8efdb1116539",
+      "log": "'Lock203.average' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Lock203.den_lower' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Lock203.exact_ratio' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Lock203.characteristic' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Gain203.lean": {
+      "source": "150fd687ce3ae735a0d54fb55014d08885ae0c85730717f6c63515f0ea952f61",
+      "inputs": {},
+      "deps": {
+        "Lock203.lean": "27959c4307a3e4ccb19efca4ee4f8a6615ad65cda99129e946de8efdb1116539"
+      },
+      "object": "bf09713008708b7697146ccd3b273a50d61b4f8754df1a69f68dbb4fae1d796b",
+      "log": "'Lock203.lower' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Lock203.sharp' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Lock203.dstep' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Lock203.block_cost' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Lock203.gain_all' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Translate203.lean": {
+      "source": "e5b56e3a8c84c118afc0ff67db9c52ef8fe86fe14854cdf93d276f8cc71cd562",
+      "inputs": {},
+      "deps": {
+        "Charge203.lean": "e36c281de998731529d192c4aa7815166139f194320e4b474ed226a7cf1c567c",
+        "Gain203.lean": "bf09713008708b7697146ccd3b273a50d61b4f8754df1a69f68dbb4fae1d796b"
+      },
+      "object": "e6551de7cfb90ad25470c5623efba20f523700876584c77bbbc11a69bdb3e3e2",
+      "log": "'Translate203.cost_grow' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Translate203.price_image' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Translate203.shift_sum' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Translate203.tariff' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Translate203.bill' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Kernel202.lean": {
+      "source": "26e28fab7bc71a3aff97428ea7e0757ac04144713976365d82ca636fd42971de",
+      "inputs": {},
+      "deps": {},
+      "object": "984eafc327662faccb4a66f202ba5bf3e96b9446d039eb08a202662a84fa87d7",
+      "log": "'Kernel202.cascade' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Kernel202.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Kernel202.fall' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Kernel202.tail' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Kernel202.mass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Error203.lean": {
+      "source": "f19cadd90bd410410f1effb57d59d19e95280174334a54435ff87586277e26e1",
+      "inputs": {},
+      "deps": {
+        "Shift203.lean": "8a481921f542b1a9bba79696836479c9586d9eb5986b74a0aaad34f7c3188a58",
+        "Translate203.lean": "e6551de7cfb90ad25470c5623efba20f523700876584c77bbbc11a69bdb3e3e2",
+        "Kernel202.lean": "984eafc327662faccb4a66f202ba5bf3e96b9446d039eb08a202662a84fa87d7"
+      },
+      "object": "38cc659b92cf7f99044b9b92dd5701d58ff8241de7743573574c4fd6111eb875",
+      "log": "'Error203.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Error203.scale_error' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Error203.error' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Error203.nuisance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Error203.local_probability' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Thermal198.lean": {
+      "source": "c77ec7da1b094b836bd7efcb6eaba60abece7f7d56262bc714bf3db12844746c",
+      "inputs": {},
+      "deps": {
+        "Gain198.lean": "f44ea83ae924d929a4e7506a9633453694f4f4d8406f95b88b6b87021544e9b0"
+      },
+      "object": "3e6392559932f8b725906bdf303ea3f29a0a11be9fdf145b2baa5e5f733a0d82",
+      "log": "'Ferro198.factor' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ferro198.can_all' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ferro198.phys' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ferro198.measured' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ferro198.real_compare' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "GibbsCap28.lean": {
+      "source": "7a812f7f1eda15528dc9fb26104e5be49ccc6156f5d18de7e34864743e94c1ea",
+      "inputs": {},
+      "deps": {},
+      "object": "507eb2d473d933eed6d38b06dabf7168e22433518131e99784a6217f9b1fac20",
+      "log": ""
+    },
+    "Physical203.lean": {
+      "source": "addad97fdeb29947a2dbf68cc01492875920d66112bcf73a26449e7329b6425e",
+      "inputs": {},
+      "deps": {
+        "Translate203.lean": "e6551de7cfb90ad25470c5623efba20f523700876584c77bbbc11a69bdb3e3e2",
+        "Thermal198.lean": "3e6392559932f8b725906bdf303ea3f29a0a11be9fdf145b2baa5e5f733a0d82",
+        "GibbsCap28.lean": "507eb2d473d933eed6d38b06dabf7168e22433518131e99784a6217f9b1fac20"
+      },
+      "object": "fb93b9daabf38df9b1ac09b37a2e87e70e9c2e575d615d19ecc00cb143358af3",
+      "log": "'Physical203.from_base' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Physical203.dmean' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Physical203.physical_shift' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Physical203.move_gain' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Quenched203.lean": {
+      "source": "5095ddee33be511cc248d96039cf99d6522b4cfb6f5452b2e613c7c8ada823f8",
+      "inputs": {},
+      "deps": {
+        "Physical203.lean": "fb93b9daabf38df9b1ac09b37a2e87e70e9c2e575d615d19ecc00cb143358af3"
+      },
+      "object": "8e314642c254cd211b6c041ba326f0304fbb8dc0a93354314d09c2da35a6f2dd",
+      "log": "'Quenched203.lower_tanh' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Quenched203.quenched' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Quenched203.avg_gsum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Quenched203.all_equal' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Restore203.lean": {
+      "source": "b5fd6eb1555d46e102192bb202c05630477b784e3ad798913ed94965420581e6",
+      "inputs": {},
+      "deps": {
+        "Average203.lean": "c2cd8345d65534f4bcd02b8cba384f697919169a2af8a33c4eaefcacf5bfc28e"
+      },
+      "object": "fdd86b9435826da1756d32e90f7505532946cf913df54373d31783e34c4ae679",
+      "log": "'Restore203.avoid' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Restore203.no_hit' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Restore203.reconstruct' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Restore203.stable' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Sparse203.lean": {
+      "source": "cb6348b4bc6369813b350f7969b810476da0f92da66074934f55a0cfe2a66da4",
+      "inputs": {},
+      "deps": {},
+      "object": "f5a0bca464355fd044dd729823773cee83b7d7efae421ddfd9aa68859c411b0a",
+      "log": "'Sparse203.sparse' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Sparse203.local_error' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  }
+}

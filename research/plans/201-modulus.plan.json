@@ -1,0 +1,15 @@
+{
+  "delta": "移用第27轮单镜比较给正交有限盒的键误差，接入第198轮非均匀删键增量。用自由盒内的热响应求和和尺度优化直接给相关函数的显式收敛和正则性，不借混合压强外推",
+  "id": "201-modulus",
+  "kind": "extend",
+  "prior": {
+    "Infrared20.md": "fd56bd4c553a6bba96ece6dd91b7ea97f714ddafa2fcade572cab73477de727a",
+    "Octa27.md": "bf171aa22838a6e4e635f4c85eae174e01a3f6fafec78f7c409d9d06b461c58c",
+    "proof198/Gain198.lean": "9b533a2acb6965aacb10b613703ee1cc6e34326850bc413c0850411eddcb9bed",
+    "proof198/Lock.md": "a9975d8c04091826c28ab22c58e35d9a378fa724dd78f270169d48cbf9ca22dd"
+  },
+  "question": "临界及整个高温相上，任意局部偶数点相关的有限盒误差与温度连续模",
+  "scope": "简单立方三维均匀 K 在 [a,Kc]，a>0，固定局部乘积；评估 Kc 处外场的可证速率，避免假定临界指数",
+  "stop": "证实具体的 Kc 单侧指数及有限温度函数表示，列出向临界右侧或外场方向的真实障碍；不得把以前的单镜比较作为新发现",
+  "topics": []
+}

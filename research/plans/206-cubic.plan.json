@@ -1,0 +1,26 @@
+{
+  "delta": "建立与4.5相反方向的维数上限，并检验多层极点乘积能否缩小下界损失。检验能否排除下一阶。",
+  "id": "206-cubic",
+  "kind": "extend",
+  "prior": {
+    "Growth148.md": "2f39a269d89b80f745cf9e8ea149d0ba5c662da7a14ccdce3b8947be5a19a390",
+    "Reciprocal135.md": "d202281030ceb11743debe2913c1ab2aee9d6db44cdb6af0ea50ae60e702dd82",
+    "Resume143.md": "8a42383970ff27162e16b682c71996a7becafa087e4ebbd91f2c5bf12df04fb2",
+    "Resume89.md": "d9ecbbbf17959482659265ea9b503f211491676a2d2a62f31659eab0faff077a",
+    "checkpoints/2612.02396v1-literature-tree-2026-12-03.md": "c0df670ab9b7aa69b53c196898184fae11babb73f81c00e324e0f8ff9a9a37f1",
+    "docs/2026-12-10.md": "6a781c39f5d4be8c13651113f5c41f78deff5911f82bcf4e80083a48186e7026",
+    "research/ROUTES.md": "e9d24c245b9e1ebaeb932cfc615a826c808bbc48449dacf8895bfc8e8c3662f9"
+  },
+  "question": "等耦合三维零场模二 Hasse 导数乘积加权维数的上限与多尺度下界能否决定三阶压强方程的排除能力",
+  "route": {
+    "baseline": "Li等4.5只给等温高温约化单位模二导数代数的超二次下界。其D.6给基，D.8界定赋值，D.9选择单个极点。148是距离逆矩，143研究独立耦合留数，89是常数项的Hasse不变量。这些未给整个等温导数空间的双向增长。",
+    "checked_topics": [
+      "LITERATURE"
+    ],
+    "screen": "research/routes/206-cubic.scan.json",
+    "sha256": "5c1b557a5533829b4f91539a82df1022c32df4da8c7b0ccd71a75ca7bb6d8e40"
+  },
+  "scope": "原模型零场z=tanh K，高温模二有界权的归一化导数乘积及其对真实压强的限制。",
+  "stop": "整塔上界若达不到超三次，就停止只靠原始模二空间排除三阶的尝试。不得把此上界套到特征零。",
+  "topics": []
+}

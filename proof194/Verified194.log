@@ -1,0 +1,40 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+PairMonodromy136.lean exit=0
+'PairMonodromy136.separate_shifts' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairMonodromy136.map_deriv' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairMonodromy136.map_jet' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairMonodromy136.specialize_ode' depends on axioms: [propext, Quot.sound, Classical.choice]
+'PairMonodromy136.first_return' depends on axioms: [propext, Quot.sound]
+'PairMonodromy136.reciprocal_pf' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Quotient194.lean exit=0
+'PairMonodromy136.map_deriv' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Quotient194.commute' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Quotient194.leibniz' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Quotient194.clear' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Quotient194.push' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Quotient194.mapped' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Quotient194.inj_series' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Descend194.lean exit=0
+'Descend194.ode' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Descend194.evaluate' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Descend194.descent' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Floor194.lean exit=0
+'Floor194.polynomial' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Floor194.pivot' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Floor194.normalize' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Chart194.lean exit=0
+'Chart194.specialize' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Chart194.cubic' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Apply194.lean exit=0
+'Apply194.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Apply194.u_ne' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Apply194.scale_row' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Apply194.factor' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Apply194.reciprocal' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Apply194.transfer' depends on axioms: [propext, Quot.sound, Classical.choice]

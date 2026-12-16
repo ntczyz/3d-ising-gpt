@@ -1,0 +1,252 @@
+{
+  "audit_after_plan": true,
+  "coverage": {
+    "archive_unique": 3997,
+    "current_files": 3451,
+    "current_unique": 3300,
+    "entries": 800102,
+    "historical_only": 713,
+    "new_zips": 0,
+    "total_unique": 4013,
+    "zips": 771
+  },
+  "hits": [
+    {
+      "lines": {
+        "261020569": 12,
+        "261108033": 12,
+        "低温": 9,
+        "微分": 10,
+        "混合": 25
+      },
+      "matched": [
+        "低温&混合&微分",
+        "261108033",
+        "261020569"
+      ],
+      "source": "checkpoints/2612.02396v1-literature-tree-2026-12-03.md"
+    },
+    {
+      "lines": {
+        "代数独立": 155,
+        "低温": 46,
+        "微分": 22,
+        "混合": 144
+      },
+      "matched": [
+        "低温&混合&微分",
+        "低温&代数独立"
+      ],
+      "source": "checkpoints/github-failures-4ddaa4e/README.md"
+    },
+    {
+      "lines": {
+        "代数独立": 153,
+        "低温": 44,
+        "微分": 20,
+        "混合": 142
+      },
+      "matched": [
+        "低温&混合&微分",
+        "低温&代数独立"
+      ],
+      "source": "checkpoints/github-readme-d9d92e7/README.md"
+    },
+    {
+      "lines": {
+        "代数独立": 155,
+        "低温": 46,
+        "微分": 22,
+        "混合": 144
+      },
+      "matched": [
+        "低温&混合&微分",
+        "低温&代数独立"
+      ],
+      "source": "checkpoints/github-token-use-bc0a934/README.md"
+    },
+    {
+      "lines": {
+        "pde": 2,
+        "代数独立": 13,
+        "低温": 13,
+        "混合": 2
+      },
+      "matched": [
+        "低温&混合&pde",
+        "低温&代数独立"
+      ],
+      "source": "research/plans/204-rim.plan.json"
+    },
+    {
+      "lines": {
+        "亏损": 57,
+        "横向": 59,
+        "纵向": 3
+      },
+      "matched": [
+        "亏损&横向&纵向"
+      ],
+      "source": "Disjoint153.md"
+    },
+    {
+      "lines": {
+        "微分": 18,
+        "顶带": 60
+      },
+      "matched": [
+        "顶带&微分"
+      ],
+      "source": "Feedback35.md"
+    },
+    {
+      "lines": {
+        "b3": 126,
+        "微分": 156
+      },
+      "matched": [
+        "b3&微分"
+      ],
+      "source": "Local187.md"
+    },
+    {
+      "lines": {
+        "b3": 3,
+        "微分": 35
+      },
+      "matched": [
+        "b3&微分"
+      ],
+      "source": "Resume175.md"
+    },
+    {
+      "lines": {
+        "b3": 3,
+        "微分": 1
+      },
+      "matched": [
+        "b3&微分"
+      ],
+      "source": "Resume178.md"
+    },
+    {
+      "lines": {
+        "b3": 3,
+        "微分": 3
+      },
+      "matched": [
+        "b3&微分"
+      ],
+      "source": "Resume179.md"
+    },
+    {
+      "lines": {
+        "b3": 3,
+        "微分": 11
+      },
+      "matched": [
+        "b3&微分"
+      ],
+      "source": "Resume186.md"
+    },
+    {
+      "lines": {
+        "低温": 38,
+        "微分": 60,
+        "混合": 52
+      },
+      "matched": [
+        "低温&混合&微分"
+      ],
+      "source": "Resume98.md"
+    },
+    {
+      "lines": {
+        "低温": 66,
+        "微分": 84,
+        "混合": 63
+      },
+      "matched": [
+        "低温&混合&微分"
+      ],
+      "source": "checkpoints/github-failures-4ddaa4e/docs/FAILURES.md"
+    },
+    {
+      "lines": {
+        "b3": 9,
+        "微分": 2
+      },
+      "matched": [
+        "b3&微分"
+      ],
+      "source": "research/plans/194-chart.plan.json"
+    },
+    {
+      "lines": {
+        "低温": 130,
+        "微分": 148,
+        "混合": 25
+      },
+      "matched": [
+        "低温&混合&微分"
+      ],
+      "source": "research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "低温": 130,
+        "微分": 148,
+        "混合": 25
+      },
+      "matched": [
+        "低温&混合&微分"
+      ],
+      "source": "research/versions/pre203-review/research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "微分": 18,
+        "顶带": 60
+      },
+      "matched": [
+        "顶带&微分"
+      ],
+      "source": "checkpoints/Feedback35.zip!Feedback35.md"
+    },
+    {
+      "lines": {
+        "低温": 130,
+        "微分": 148,
+        "混合": 25
+      },
+      "matched": [
+        "低温&混合&微分"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "低温": 138,
+        "微分": 156,
+        "混合": 33
+      },
+      "matched": [
+        "低温&混合&微分"
+      ],
+      "source": "checkpoints/round194-audited.zip!ising3d/research/ROUNDS.md"
+    }
+  ],
+  "id": "204-rim",
+  "overlap": [],
+  "plan_state": "d18cb12e0b6bced3cdf0de934245f7922a1e323a097ba64e4800ae7ecc0ef1e1",
+  "spec": {
+    "formula": "Q^(r²-k) V^(2r), 4θ_Q-δ_V², theta(w) P(w)^4, mixed jets",
+    "inputs": "零场三维纵横独立低温压力整段面积亏损系数",
+    "obstacle": "只保留每阶最高项与附录B.3的混合PDE相容。二维计数需要先排除三维多层贡献。",
+    "question": "零场低温各向异性压强的所有混合导数能否由整段极端面积亏损判为代数独立",
+    "target": "零场三维低温混合导数代数独立",
+    "terms": "低温&混合&微分|低温&混合&PDE|亏损&横向&纵向|四角&分拆|顶带&微分|面积&混合偏微分|B.3&微分|Young diagram&droplet|mixed&lowtemperature&PDE|Pólya&微分|2611.08033|2610.20569|θ_Q&δ_V|低温&代数独立|横向半周长&导数|4theta-delta^2|theta(w)&P(w)^4|lowtemperature&jet&droplet",
+    "via": "首个非零梯度行投到固定亏损带得到线性递推"
+  },
+  "topics": []
+}

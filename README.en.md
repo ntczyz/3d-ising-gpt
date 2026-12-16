@@ -1,8 +1,23 @@
 # The three-dimensional Ising model and the search for an exact solution
 
-[简体中文](README.md) · **English**　|　[Preprint](paper/ising3d_distance_gf_zenodo.pdf) · [Literature formal audit](formal-audit/FORMALIZATION_SUMMARY.md) · [Failed approaches](docs/FAILURES.en.md) · [Reasoning token guide](docs/TOKEN-USE.en.md) · [Verification](#verify) · [Round index](#round-index) · [Research plan](docs/next-187.md)
+[简体中文](README.md) · **English**　|　[Preprint](paper/ising3d_distance_gf_zenodo.pdf) · [Literature formal audit](formal-audit/FORMALIZATION_SUMMARY.md) · [Failed approaches](docs/FAILURES.en.md) · [Reasoning token guide](docs/TOKEN-USE.en.md) · [Verification](#verify) · [Round index](#round-index) · [Latest guide](docs/2026-12-16.en.md)
 
-**Updated 13 December 2026 through round 187.** This project studies the zero-field ferromagnetic Ising model on the simple cubic lattice with uniform nearest-neighbor coupling. We seek an exact solution at all temperatures and investigate which classes of functions can represent it. An all-temperature closed form remains open. The exclusions obtained so far apply to specific classes of representations.
+**Updated through round 212 on 16 December 2026.** This project studies the zero-field ferromagnetic Ising model on the simple cubic lattice with uniform nearest-neighbor coupling. We seek an exact all-temperature solution and test which classes of representations are possible. An all-temperature closed form and the general differential-transcendence question for the isotropic pressure remain open.
+
+## Recent results
+
+[Round 212](proof212/Plane.md) reduces the surviving single-cycle contribution modulo four to the square lattice. Let $z=\tanh K$ and $G_3=\exp F_3$, where $F_3$ is the pressure per site after subtracting $\log 2+3\log\cosh K$. The research note derives the following coefficientwise congruence at the high-temperature origin.
+
+$$
+G_3(z)\equiv\frac{1+z^2}{1-z^2}(1+z)^3
+\Phi_3\!\left(\frac{\sqrt z}{1+z}\right)\pmod4 .
+$$
+
+$\Phi_3$ uses only return counts of unrestricted walks on the cubic lattice. The formula fixes some binary digits at every order. Using the same expression modulo eight fails at order three. The first failure at an even order occurs at order four. Parts of the graph correspondence and the thermodynamic limit remain paper arguments. See the [Lean hypotheses](proof212/Bridge212.lean) and [verification scope](docs/2026-12-16.en.md).
+
+- [Round 210](proof210/Contact.md) gives a high-temperature expansion for finite spin products with an explicit tail bound on $|z|\le 1/20$.
+- The formulas in [rounds 209](proof209/Return.md) and [212](proof212/Plane.md) agree on their shared binary digits through order 1024. The independent published series ends at order 46. [Code](proof212/Additional212.py) · [Output](docs/checks-209-212.log)
+- [Guide to rounds 188–212](docs/2026-12-16.en.md) · [Index of all 212 rounds](research/ROUNDS.md) · [Topics and obstructions](research/TOPICS.md) · [Review of repeated methods](research/METHODS-203.md)
 
 **[Failed approaches and corrections, rounds 1–187](docs/FAILURES.en.md)**　Which conjectures have counterexamples, and which still lack a proof? The review covers the small-section quartic, a ranking reversal caused by shared spins, a missing denominator term in round 182 and the recurring line 11 diagnostic in Lean runs.
 
@@ -14,30 +29,24 @@ Consider two aligned horizontal bonds separated by $n$ layers. Let $\varepsilon_
 
 $$
 c_n(K)=\operatorname{Cov}_K(\varepsilon_0,\varepsilon_n),
-\qquad G(K,z)=\sum_{n\ge0}c_n(K)z^n .
+\qquad G(K,\xi)=\sum_{n\ge0}c_n(K)\,\xi^n .
 $$
 
-At $z=0$ only the variance of one bond remains. Since $\varepsilon_0^2=1$, we have $G(K,0)=1-u(K)^2$, where $u(K)=\langle\varepsilon_0\rangle_K$ is the nearest-neighbor correlation. Knowing this term would determine $u$ on the high-temperature branch. We could then recover the pressure $p$, the log partition function per site, from $p'(K)=3u(K)$ and $p(0)=\log 2$.
+At $\xi=0$ only the variance of one bond remains. Since $\varepsilon_0^2=1$, we have $G(K,0)=1-u(K)^2$, where $u(K)=\langle\varepsilon_0\rangle_K$ is the nearest-neighbor correlation. Knowing this term would determine $u$ on the high-temperature branch. We could then recover the pressure $p$, the log partition function per site, from $p'(K)=3u(K)$ and $p(0)=\log 2$.
 
 | Held fixed | Variable | Result and scope |
 | --- | --- | --- |
-| $0<K<\infty$ | Distance weight $z$ | The [round 148 preprint](paper/ising3d_distance_gf_zenodo.pdf) gives an argument for differential transcendence of $G$ in $z$. The [Lean theorem](DiffTransform148.lean) states the required spectral and path hypotheses. |
-| A transcendental number $0<z<1$ | Coupling $K$ | [Round 186](Temperature186.md) argues for differential transcendence of $G$ in $K$ near the high-temperature expansion point. [Lean](Shell186Order.lean) checks a key formal step. |
-| $z=0$ | Coupling $K$ | [Round 187](Resume187.md) gives an order-by-order reconstruction. Differential transcendence of $G(K,0)$ and of $p(K)$ in $K$ remains open. |
+| $0<K<\infty$ | Distance weight $\xi$ | The [round 148 preprint](paper/ising3d_distance_gf_zenodo.pdf) gives an argument for differential transcendence of $G$ in $\xi$. The [Lean theorem](DiffTransform148.lean) states the required spectral and path hypotheses. |
+| A transcendental number $0<\xi<1$ | Coupling $K$ | [Round 186](Temperature186.md) argues for differential transcendence of $G$ in $K$ near the high-temperature expansion point. [Lean](Shell186Order.lean) checks a key formal step. |
+| $\xi=0$ | Coupling $K$ | [Round 187](Resume187.md) gives an order-by-order reconstruction. Differential transcendence of $G(K,0)$ and of $p(K)$ in $K$ remains open. |
 
-A function is **differentially transcendental** over a given field if no nonzero polynomial over that field vanishes on the function and finitely many of its derivatives. Round 186 uses the fact that a transcendental number cannot be a root of a nonzero polynomial with rational coefficients. At $z=0$ every term with a factor of $z$ disappears, so that argument breaks down.
+A function is **differentially transcendental** over a given field if no nonzero polynomial over that field vanishes on the function and finitely many of its derivatives. Round 186 uses the fact that a transcendental number cannot be a root of a nonzero polynomial with rational coefficients. At $\xi=0$ every term with a factor of $\xi$ disappears, so that argument breaks down.
 
-### The next independent check
+### The check proposed in round 187
 
-Write $t=\tanh K$. The [eighth-order identity](Recover187.md) relates the zero-distance coefficient to nine positive-distance coefficients.
+[Round 188](Resume188.md) computed the nine positive-distance coefficients directly on the infinite cubic lattice for the [eighth-order identity](Recover187.md). Their weighted sum at order eight is $-1256$. Adding the four-spin correction $24$ gives $-1232$, in agreement with [direct polygon enumeration](Loop188.md). The order-ten correction is $Q_{2,1}(n)=168n^2+568n+776$. Its constant term follows from two local pair coefficients and the lattice geometry. [Difference table](Distance188.md) · [Lean proof](One188.lean)
 
-$$
-[t^8]c_0=24+\sum_{j=1}^{9}(-1)^{j+1}\binom{9}{j}[t^{8+2j}]c_j .
-$$
-
-The correction 24 comes from six final states in the four-spin spectral band, each with leading amplitude 2. [Two calculations](TestTransfer187.log) test different geometries. On an infinite tube with a $4\times3$ cross section, the identity holds with $-988$ on the left. Independent polygon counts on the infinite cubic lattice give $-1232$, which predicts a weighted sum of $-1256$. **The next test is to compute those nine terms directly on the infinite lattice**, then examine the new four-spin correction at order ten.
-
-[An alternative positive spectrum](Match187.md) can match a prescribed finite expansion window and a finite set of compatible local tests while its zero-distance function remains differentially algebraic. The construction does not realize an infinite-volume Gibbs state. The [research plan](docs/next-187.md) therefore prioritizes local identities and coupling derivatives that must hold at all separations in the same state.
+The [alternative positive spectrum](Match187.md) still shows why agreement through any fixed order does not identify the infinite-volume Gibbs state. The [round 187 plan](docs/next-187.md) is retained as a historical reference.
 
 ## Where to start
 
@@ -65,14 +74,17 @@ python verify_rounds.py
 | --- | --- |
 | [Extended round 148 package](verify_all.py) | The [manifest](CheckedAll148.json) and [log](VerifiedAll148.log) cover 31 modules. Of these, 26 avoid native evaluation and 5 report `Lean.ofReduceBool`. |
 | [Rounds 149–187](verify_rounds.py) | 651 targets across 39 rounds, or 663 distinct local modules including dependencies. The [rounds 149–173 guide](docs/2026-12-12.md) identifies the two files using native evaluation. The [rounds 174–187 guide](docs/2026-12-13.md) includes a [fresh build log for rounds 186–187](docs/replay-186-187.log). |
+| [Rounds 188–212](docs/2026-12-16.en.md) | 25 rounds, 26 manifests, 298 Lean targets and 339 distinct local sources with dependencies. Round 194 has an [original bundle](Checked194.json) and a [supplement](proof194/Checked194.json). [Selected rebuild log](docs/replay-194-210-212.log) |
 
-For a fresh build, use [Lean 4.8.0](lean-toolchain) and [Mathlib 4.8.0](lakefile.lean). The example builds the [round 148 subset without native evaluation](Ising148Pure.lean), then recompiles round 187 and its dependencies in a temporary directory.
+For a fresh build, use [Lean 4.8.0](lean-toolchain) and [Mathlib 4.8.0](lakefile.lean). The example builds the [round 148 subset without native evaluation](Ising148Pure.lean), then recompiles both round 194 bundles and rounds 210–212 with their dependencies in a temporary directory.
 
 ~~~sh
 lake exe cache get
 lake build Ising148Pure
-lake env python verify_rounds.py --replay 187
+lake env python verify_rounds.py --replay 194 210 211 212
 ~~~
+
+Pass any selection of rounds 149–212 to `verify_rounds.py`. With no round arguments it audits all 64 rounds, covering 65 manifests, 949 targets and 998 distinct local sources. `--replay` leaves archived records unchanged.
 
 The [full round 148 build](Ising148All.lean) includes modules that use native evaluation. Running `python verify_all.py` rewrites that package’s manifest and log. Each Lean result is only as broad as its stated hypotheses and conclusion. Parts of the spectral representation, thermodynamic limits and lattice counting arguments still rely on written proofs. Independent computations test specific instances.
 
@@ -169,6 +181,56 @@ Expand any group for the research notes, a representative Lean source and a veri
 | [185](Resume185.md) | A cubic change of variable for four extra lattice bonds | [Shell185Change](Shell185Change.lean) | [Verified185.log](Verified185.log) |
 | [186](Resume186.md) | Differential transcendence in the coupling at a fixed transcendental distance weight | [Shell186Order](Shell186Order.lean) | [Verified186.log](Verified186.log) |
 | [187](Resume187.md) | Leading inverse moments of both parities, alternative spectra and zero-distance recovery | [Shell187Recover](Shell187Recover.lean) | [Verified187.log](Verified187.log) |
+
+</details>
+
+<details>
+<summary>Rounds 188–194 · Four-spin corrections, arbitrary dimensions and complex temperature</summary>
+
+| Round | Result | Lean source | Manifest | Log |
+| --- | --- | --- | --- | --- |
+| [188](Resume188.md) | Nine positive-distance coefficients and the order-ten correction 776 | [One188](One188.lean) | [JSON](Checked188.json) | [Log](Verified188.log) |
+| [189](Resume189.md) | Next four-spin correction and planar defect kernels | [Defect189](Defect189.lean) | [JSON](Checked189.json) | [Log](Verified189.log) |
+| [190](Resume190.md) | Dimension-dependent series and specialization to three dimensions | [Dimension190](Dimension190.lean) | [JSON](Checked190.json) | [Log](Verified190.log) |
+| [191](Resume191.md) | Pairs of walks with a common endpoint | [Green191](Green191.lean) | [JSON](Checked191.json) | [Log](Verified191.log) |
+| [192](Resume192.md) | High-field expansion, occupancy inversion and the zero-field limit | [Bracket192](Bracket192.lean) | [JSON](Checked192.json) | [Log](Verified192.log) |
+| [193](Resume193.md) | Arithmetic tensors and eighth-order terms at complex temperature | [Scale193](Scale193.lean) | [JSON](Checked193.json) | [Log](Verified193.log) |
+| [194](Resume194.md) | Digital recursion, root selection and the body diagonal | [Wound194](Wound194.lean) | [JSON](Checked194.json) | [Log](Verified194.log) |
+| [194 supplement](proof194/Chart.md) | Supplement on nonzero operators after projection | [Apply194](proof194/Apply194.lean) | [JSON](proof194/Checked194.json) | [Log](proof194/Verified194.log) |
+
+</details>
+
+<details>
+<summary>Rounds 195–205 · Zero-field correlations, error bounds and mixed derivatives</summary>
+
+| Round | Result | Lean source | Manifest | Log |
+| --- | --- | --- | --- | --- |
+| [195](proof195/Euler.md) | Eliminating the leading term in an Euler equation | [Assemble195](proof195/Assemble195.lean) | [JSON](proof195/Checked195.json) | [Log](proof195/Verified195.log) |
+| [196](proof196/Sech.md) | Temperature polynomials for zero-field spin correlations | [Abel196](proof196/Abel196.lean) | [JSON](proof196/Checked196.json) | [Log](proof196/Verified196.log) |
+| [197](proof197/Log.md) | Absolute convergence and tails after a logarithmic change of variable | [Tail197](proof197/Tail197.lean) | [JSON](proof197/Checked197.json) | [Log](proof197/Verified197.log) |
+| [198](proof198/Lock.md) | Nonuniform couplings, deletion and forced bonds | [Cut198](proof198/Cut198.lean) | [JSON](proof198/Checked198.json) | [Log](proof198/Verified198.log) |
+| [199](proof199/Moments.md) | Counterexamples to a residue criterion and signs on chains | [Obstruction199](proof199/Obstruction199.lean) | [JSON](proof199/Checked199.json) | [Log](proof199/Verified199.log) |
+| [200](proof200/Rails.md) | Transfer across loops with correlated endpoints | [Rails200](proof200/Rails200.lean) | [JSON](proof200/Checked200.json) | [Log](proof200/Verified200.log) |
+| [201](proof201/Modulus.md) | Error bounds and temperature continuity for local spin laws | [Modulus201](proof201/Modulus201.lean) | [JSON](proof201/Checked201.json) | [Log](proof201/Verified201.log) |
+| [202](proof202/Fejer.md) | Fejér summation of high-field coefficients for nearest neighbors | [Kernel202](proof202/Kernel202.lean) | [JSON](proof202/Checked202.json) | [Log](proof202/Verified202.log) |
+| [203](proof203/Quenched.md) | Overlapping patterns and errors for local spin correlations | [Quenched203](proof203/Quenched203.lean) | [JSON](proof203/Checked203.json) | [Log](proof203/Verified203.log) |
+| [204](proof204/Rim.md) | Mixed derivatives of the two-variable low-temperature pressure | [Mixed204](proof204/Mixed204.lean) | [JSON](proof204/Checked204.json) | [Log](proof204/Verified204.log) |
+
+</details>
+
+<details>
+<summary>Rounds 206–212 · Isotropic high-temperature series and arithmetic reduction</summary>
+
+| Round | Result | Lean source | Manifest | Log |
+| --- | --- | --- | --- | --- |
+| [205](proof205/Stacks.md) | Multilayer remainders at fixed longitudinal weight | [Remainder205](proof205/Remainder205.lean) | [JSON](proof205/Checked205.json) | [Log](proof205/Verified205.log) |
+| [206](proof206/Cubic.md) | Cubic growth of a mod-two derivative space | [Cost206](proof206/Cost206.lean) | [JSON](proof206/Checked206.json) | [Log](proof206/Verified206.log) |
+| [207](proof207/Joint.md) | Conditional joint independence of five thermodynamic quantities | [Five207](proof207/Five207.lean) | [JSON](proof207/Checked207.json) | [Log](proof207/Verified207.log) |
+| [208](proof208/Saturation.md) | Higher binary digits of the energy and a finite-extension criterion | [First208](proof208/First208.lean) | [JSON](proof208/Checked208.json) | [Log](proof208/Verified208.log) |
+| [209](proof209/Return.md) | Nearest-neighbor correlations modulo 16 and off-axis returns | [Readout209](proof209/Readout209.lean) | [JSON](proof209/Checked209.json) | [Log](proof209/Verified209.log) |
+| [210](proof210/Contact.md) | Constant-term expansion and bounds for finite spin products | [History210](proof210/History210.lean) | [JSON](proof210/Checked210.json) | [Log](proof210/Verified210.log) |
+| [211](proof211/Ghost.md) | Increasing precision along subsequences and the converse | [Inverse211](proof211/Inverse211.lean) | [JSON](proof211/Checked211.json) | [Log](proof211/Verified211.log) |
+| [212](proof212/Plane.md) | Reduction to planar cycles and the partition function modulo four | [Bridge212](proof212/Bridge212.lean) | [JSON](proof212/Checked212.json) | [Log](proof212/Verified212.log) |
 
 </details>
 

@@ -1,0 +1,28 @@
+{
+  "effective_shapes": 9409,
+  "distinct_low_inputs": 995,
+  "bulk_inputs": [
+    3,
+    7,
+    11,
+    3,
+    7,
+    11,
+    2
+  ],
+  "bulk_prediction": {
+    "leading": 24,
+    "dot_d1": 104,
+    "dot_v_d2": 240,
+    "dot_g_d1": -120,
+    "dot_A": 88,
+    "dot_L": 120,
+    "dot_H2": 336,
+    "raw_coefficients": [
+      584,
+      -272,
+      336
+    ],
+    "Q_at_zero": 776
+  }
+}

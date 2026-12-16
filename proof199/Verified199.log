@@ -1,0 +1,31 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Series199.lean exit=0
+'Series199.mul' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Series199.pow' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Series199.divide' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Series199.divideX' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Good199.lean exit=0
+'Series199.divideGood' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Series199.scaled' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Series199.glue' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Chain199.lean exit=0
+'Series199.shift' depends on axioms: [propext, Quot.sound]
+'Series199.inject_field' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Series199.paired' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Series199.any_bond' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Obstruction199.lean exit=0
+'Obstruction199.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction199.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction199.signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction199.path_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction199.intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Star199.lean exit=0
+'Series199.grow' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Series199.star' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Series199.central' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Series199.mirrorStar' depends on axioms: [propext, Quot.sound, Classical.choice]

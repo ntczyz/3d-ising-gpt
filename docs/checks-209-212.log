@@ -1,0 +1,71 @@
+python -B -X utf8 proof209/Check209.py
+C3 mod 16 agrees through degree 45
+zH/4 mod 4 agrees through degree 46
+missing [11, 13, 15, 17, 23, 25, 27, 29, 31, 33, 43, 45]
+shallow [19, 21, 23, 25, 27, 29, 31, 33]
+back []
+Post-reduction identity agrees to degree 512, without lattice input above 46
+
+python -B -X utf8 proof210/Test210.py
+torus () [1, 1, 1] 1
+torus (0, 1) [284, 28, 28] 28
+torus (0, 2) [284, 28, 28] 28
+torus (0, 0) [49, 385, 1] 1
+torus (0, 0, 0, 1) [92, 28, 28] 28
+torus (0, 1, 0, 0) [92, 28, 28] 28
+torus (0, 2, 1, 3) [32, 32, 32] 32
+torus (0, 0, 0, 0) [353, 1, 1] 1
+torus (0, 1, 2, 2, 3, 3) [412, 28, 28] 28
+screw () [1, 1, 1] 1
+screw (0, 1) [250, 490, 490] 490
+screw (0, 2) [250, 362, 490] 490
+screw (0, 0) [137, 129, 1] 1
+screw (0, 0, 0, 1) [458, 106, 490] 490
+screw (0, 1, 0, 0) [458, 106, 490] 490
+screw (0, 2, 1, 3) [108, 12, 140] 140
+screw (0, 0, 0, 0) [337, 193, 1] 1
+screw (0, 1, 2, 2, 3, 3) [282, 106, 490] 490
+
+python -B -X utf8 proof211/Test211.py
+index, modulus, predicted, actual, high: 1 2 0 0 0
+index, modulus, predicted, actual, high: 2 4 0 0 1
+index, modulus, predicted, actual, high: 3 2 0 0 0
+index, modulus, predicted, actual, high: 4 8 4 4 0
+index, modulus, predicted, actual, high: 5 2 0 0 0
+index, modulus, predicted, actual, high: 6 4 0 0 1
+index, modulus, predicted, actual, high: 7 2 0 0 0
+index, modulus, predicted, actual, high: 8 16 12 12 0
+index, modulus, predicted, actual, high: 16 32 28 28 0
+index, modulus, predicted, actual, high: 24 16 0 0 0
+index, modulus, predicted, actual, high: 32 64 28 28 0
+index, modulus, predicted, actual, high: 40 16 4 4 0
+extra-bit failures: [2, 6, 10, 14, 18, 22, 26, 30, 34, 38, 42, 46]
+odd coefficients of (G/A-1)/2: [2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40, 42, 44, 46]
+first g, B: [0, 0, 0, 0, 12, 0, 132, 0] [0, 0, -36, -684, -15780, -393000, -10320912, -281423268]
+
+python -B -X utf8 proof212/Additional212.py
+C4 edges 4 cycles 1 first uncorrected failure in w [4]
+K5 edges 10 cycles 37 first uncorrected failure in w [4]
+K33 edges 9 cycles 15 first uncorrected failure in w [4]
+cube edges 12 cycles 28 first uncorrected failure in w []
+square torus 3 edges 18 cycles 312 first uncorrected failure in w [4]
+log(G / corrected A) in 4 Z_(2) to 46 first failures mod8 [3, 4, 7, 11, 15, 19, 20, 23, 24, 27]
+disconnected triangles edges 6 cycles 2 first uncorrected failure in w []
+bridge and leaf edges 8 cycles 2 first uncorrected failure in w []
+mixed degrees edges 8 cycles 6 first uncorrected failure in w [3]
+degree six edges 9 cycles 3 first uncorrected failure in w [3]
+square with diagonal and leaf edges 6 cycles 3 first uncorrected failure in w [4]
+cycle 3 and leaf edges 4 cycles 1 first uncorrected failure in w [3]
+wrong degree convention changes the answer at w^ 5
+cycle 4 and leaf edges 5 cycles 1 first uncorrected failure in w [4]
+wrong degree convention changes the answer at w^ 6
+square lattice determinant (A.3) OK, 11 monomials
+index, round 212 modulus, round 212 prediction
+16 64 28
+32 128 92
+64 256 92
+128 512 92
+256 1024 604
+512 2048 1628
+1024 4096 1628
+209 and 212 agree on all shared bits through order 1024

@@ -1,0 +1,1623 @@
+{
+  "audit_after_plan": false,
+  "coverage": {
+    "archive_unique": 4140,
+    "current_files": 3556,
+    "current_unique": 3409,
+    "entries": 863668,
+    "historical_only": 744,
+    "new_zips": 4,
+    "total_unique": 4153,
+    "zips": 790
+  },
+  "hits": [
+    {
+      "lines": {
+        "cartier": 60,
+        "frobenius": 60,
+        "升位": 60,
+        "格林": 58,
+        "模二": 52,
+        "模幂": 24,
+        "温度": 3,
+        "缩半": 10,
+        "能量": 2,
+        "配分函数": 54
+      },
+      "matched": [
+        "缩半&温度",
+        "缩半&格林",
+        "cartier&能量",
+        "cartier&升位",
+        "升位&模二&能量",
+        "升位&配分函数",
+        "模幂&格林",
+        "frobenius&升位"
+      ],
+      "source": "research/topics.tsv"
+    },
+    {
+      "lines": {
+        "二幂": 133,
+        "升位": 194,
+        "模二": 51,
+        "能量": 1,
+        "配分函数": 8
+      },
+      "matched": [
+        "升位&模二&能量",
+        "升位&配分函数",
+        "配分函数&二幂&能量"
+      ],
+      "source": "proof209/Return.md"
+    },
+    {
+      "lines": {
+        "二幂": 133,
+        "升位": 194,
+        "模二": 51,
+        "能量": 1,
+        "配分函数": 8
+      },
+      "matched": [
+        "升位&模二&能量",
+        "升位&配分函数",
+        "配分函数&二幂&能量"
+      ],
+      "source": "checkpoints/ising3d-20261216T055250Z-478d5089.zip!proof209/Return.md"
+    },
+    {
+      "lines": {
+        "格林": 58,
+        "模幂": 24,
+        "温度": 3,
+        "缩半": 10
+      },
+      "matched": [
+        "缩半&温度",
+        "缩半&格林",
+        "模幂&格林"
+      ],
+      "source": "checkpoints/ising3d-20261216T060238Z-b4112bb9.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "v2n": 34,
+        "模": 37
+      },
+      "matched": [
+        "v2n",
+        "v2n&模"
+      ],
+      "source": "Flip155.md"
+    },
+    {
+      "lines": {
+        "v2n": 11,
+        "模": 25
+      },
+      "matched": [
+        "v2n",
+        "v2n&模"
+      ],
+      "source": "LayerPower99.md"
+    },
+    {
+      "lines": {
+        "v2n": 23,
+        "模": 21
+      },
+      "matched": [
+        "v2n",
+        "v2n&模"
+      ],
+      "source": "LocalBond147.md"
+    },
+    {
+      "lines": {
+        "v2n": 20,
+        "模": 9
+      },
+      "matched": [
+        "v2n",
+        "v2n&模"
+      ],
+      "source": "PlanarPoles142.md"
+    },
+    {
+      "lines": {
+        "b2": 11,
+        "提取": 49,
+        "整除": 37,
+        "温度": 31,
+        "行列式": 49
+      },
+      "matched": [
+        "b2&整除",
+        "行列式&温度&提取"
+      ],
+      "source": "Resume89.md"
+    },
+    {
+      "lines": {
+        "提取": 14,
+        "温度": 71,
+        "特征二": 14,
+        "行列式": 123
+      },
+      "matched": [
+        "特征二&行列式",
+        "行列式&温度&提取"
+      ],
+      "source": "proof206/Cubic.md"
+    },
+    {
+      "lines": {
+        "cartier": 10,
+        "frobenius": 10,
+        "升位": 10
+      },
+      "matched": [
+        "cartier&升位",
+        "frobenius&升位"
+      ],
+      "source": "proof210/Contact.md"
+    },
+    {
+      "lines": {
+        "二幂": 9,
+        "模": 9,
+        "系数": 13,
+        "能量": 9,
+        "返回数": 25,
+        "配分函数": 9
+      },
+      "matched": [
+        "配分函数&二幂&能量",
+        "系数&返回数&模"
+      ],
+      "source": "research/README.md"
+    },
+    {
+      "lines": {
+        "二幂": 9,
+        "模": 9,
+        "系数": 13,
+        "能量": 9,
+        "返回数": 25,
+        "配分函数": 9
+      },
+      "matched": [
+        "配分函数&二幂&能量",
+        "系数&返回数&模"
+      ],
+      "source": "checkpoints/ising3d-20261216T060238Z-b4112bb9.zip!research/README.md"
+    },
+    {
+      "lines": {},
+      "matched": [
+        "v2n"
+      ],
+      "source": "CausalPerron17.lean"
+    },
+    {
+      "lines": {
+        "ghost": 14,
+        "ising": 3
+      },
+      "matched": [
+        "ghost&ising"
+      ],
+      "source": "Crossover99.md"
+    },
+    {
+      "lines": {
+        "温度": 1,
+        "缩半": 4
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "Digital194.md"
+    },
+    {
+      "lines": {
+        "温度": 5,
+        "缩半": 66
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "Eighth193.md"
+    },
+    {
+      "lines": {
+        "v2n": 39
+      },
+      "matched": [
+        "v2n"
+      ],
+      "source": "Flip156.py"
+    },
+    {
+      "lines": {
+        "提取": 22,
+        "温度": 14,
+        "行列式": 16
+      },
+      "matched": [
+        "行列式&温度&提取"
+      ],
+      "source": "Fold150.md"
+    },
+    {
+      "lines": {
+        "ghost": 7,
+        "ising": 3
+      },
+      "matched": [
+        "ghost&ising"
+      ],
+      "source": "Lobe130.md"
+    },
+    {
+      "lines": {
+        "b2": 6,
+        "整除": 165
+      },
+      "matched": [
+        "b2&整除"
+      ],
+      "source": "Momentum148.md"
+    },
+    {
+      "lines": {
+        "b2": 11,
+        "整除": 39
+      },
+      "matched": [
+        "b2&整除"
+      ],
+      "source": "Octa25.md"
+    },
+    {
+      "lines": {},
+      "matched": [
+        "v2n"
+      ],
+      "source": "OctaSurface23.lean"
+    },
+    {
+      "lines": {},
+      "matched": [
+        "v2n"
+      ],
+      "source": "OctaTwist23.lean"
+    },
+    {
+      "lines": {
+        "b2": 17,
+        "整除": 36
+      },
+      "matched": [
+        "b2&整除"
+      ],
+      "source": "Pair125.md"
+    },
+    {
+      "lines": {
+        "模": 1,
+        "系数": 10,
+        "返回数": 39
+      },
+      "matched": [
+        "系数&返回数&模"
+      ],
+      "source": "PairObstruction146.md"
+    },
+    {
+      "lines": {
+        "b2": 23,
+        "整除": 45
+      },
+      "matched": [
+        "b2&整除"
+      ],
+      "source": "PairWalk146.md"
+    },
+    {
+      "lines": {
+        "单粒子": 20,
+        "行列式": 20
+      },
+      "matched": [
+        "行列式&单粒子"
+      ],
+      "source": "PathCaps139.md"
+    },
+    {
+      "lines": {
+        "component": 115,
+        "ghost": 8
+      },
+      "matched": [
+        "ghost&component"
+      ],
+      "source": "PeiCurrents.lean"
+    },
+    {
+      "lines": {
+        "b2": 13,
+        "整除": 30
+      },
+      "matched": [
+        "b2&整除"
+      ],
+      "source": "PlanarSupports142.md"
+    },
+    {
+      "lines": {
+        "模": 146,
+        "系数": 18,
+        "返回数": 58
+      },
+      "matched": [
+        "系数&返回数&模"
+      ],
+      "source": "Plane189.md"
+    },
+    {
+      "lines": {
+        "提取": 46,
+        "温度": 154,
+        "行列式": 75
+      },
+      "matched": [
+        "行列式&温度&提取"
+      ],
+      "source": "ProofGapIndex39.md"
+    },
+    {
+      "lines": {
+        "模": 1,
+        "系数": 68,
+        "返回数": 17
+      },
+      "matched": [
+        "系数&返回数&模"
+      ],
+      "source": "Radius189.md"
+    },
+    {
+      "lines": {
+        "dwork": 13
+      },
+      "matched": [
+        "dwork"
+      ],
+      "source": "Reciprocal135.md"
+    },
+    {
+      "lines": {
+        "温度": 3,
+        "缩半": 1
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "Refined186.md"
+    },
+    {
+      "lines": {
+        "b2": 15,
+        "整除": 17
+      },
+      "matched": [
+        "b2&整除"
+      ],
+      "source": "Resume101.md"
+    },
+    {
+      "lines": {
+        "倍数": 17,
+        "对数导数": 29
+      },
+      "matched": [
+        "对数导数&倍数"
+      ],
+      "source": "Resume110.md"
+    },
+    {
+      "lines": {
+        "二进": 11,
+        "对数导数": 7
+      },
+      "matched": [
+        "对数导数&二进"
+      ],
+      "source": "Resume132.md"
+    },
+    {
+      "lines": {
+        "提取": 7,
+        "温度": 16,
+        "行列式": 5
+      },
+      "matched": [
+        "行列式&温度&提取"
+      ],
+      "source": "Resume135.md"
+    },
+    {
+      "lines": {
+        "提取": 26,
+        "温度": 9,
+        "行列式": 7
+      },
+      "matched": [
+        "行列式&温度&提取"
+      ],
+      "source": "Resume136.md"
+    },
+    {
+      "lines": {
+        "温度": 3,
+        "缩半": 1
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "Resume174.md"
+    },
+    {
+      "lines": {
+        "温度": 1,
+        "缩半": 3
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "Resume177.md"
+    },
+    {
+      "lines": {
+        "温度": 1,
+        "缩半": 3
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "Resume178.md"
+    },
+    {
+      "lines": {
+        "温度": 1,
+        "缩半": 13
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "Resume179.md"
+    },
+    {
+      "lines": {
+        "温度": 1,
+        "缩半": 53
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "Resume180.md"
+    },
+    {
+      "lines": {
+        "温度": 3,
+        "缩半": 51
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "Resume182.md"
+    },
+    {
+      "lines": {
+        "温度": 1,
+        "缩半": 33
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "Resume186.md"
+    },
+    {
+      "lines": {
+        "温度": 1,
+        "缩半": 19
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "Resume193.md"
+    },
+    {
+      "lines": {
+        "b2": 62,
+        "整除": 12
+      },
+      "matched": [
+        "b2&整除"
+      ],
+      "source": "Resume92.md"
+    },
+    {
+      "lines": {
+        "温度": 5,
+        "特征二": 15,
+        "缩放": 13
+      },
+      "matched": [
+        "温度&缩放&特征二"
+      ],
+      "source": "Resume93.md"
+    },
+    {
+      "lines": {
+        "提取": 51,
+        "温度": 1,
+        "行列式": 16
+      },
+      "matched": [
+        "行列式&温度&提取"
+      ],
+      "source": "Resume95.md"
+    },
+    {
+      "lines": {
+        "b2": 27,
+        "整除": 15
+      },
+      "matched": [
+        "b2&整除"
+      ],
+      "source": "Resume99.md"
+    },
+    {
+      "lines": {
+        "温度": 1,
+        "缩半": 57
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "Routes186.md"
+    },
+    {
+      "lines": {
+        "component": 39,
+        "ghost": 13
+      },
+      "matched": [
+        "ghost&component"
+      ],
+      "source": "Row104.lean"
+    },
+    {
+      "lines": {
+        "v2n": 21
+      },
+      "matched": [
+        "v2n"
+      ],
+      "source": "Screw27.py"
+    },
+    {
+      "lines": {
+        "提取": 5,
+        "温度": 20,
+        "行列式": 16
+      },
+      "matched": [
+        "行列式&温度&提取"
+      ],
+      "source": "Shell89.md"
+    },
+    {
+      "lines": {
+        "dwork": 77
+      },
+      "matched": [
+        "dwork"
+      ],
+      "source": "Split136Orbit.py"
+    },
+    {
+      "lines": {
+        "determinant": 55,
+        "lift": 49,
+        "logarithmic": 87
+      },
+      "matched": [
+        "logarithmic&determinant&lift"
+      ],
+      "source": "ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "b2": 71,
+        "整除": 64
+      },
+      "matched": [
+        "b2&整除"
+      ],
+      "source": "Train144.md"
+    },
+    {
+      "lines": {
+        "dwork": 227
+      },
+      "matched": [
+        "dwork"
+      ],
+      "source": "Tropical150.py"
+    },
+    {
+      "lines": {
+        "温度": 41,
+        "缩半": 62
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "Uniform193.md"
+    },
+    {
+      "lines": {
+        "b2": 19,
+        "整除": 38
+      },
+      "matched": [
+        "b2&整除"
+      ],
+      "source": "Walk190.md"
+    },
+    {
+      "lines": {
+        "二幂": 25,
+        "子列": 39
+      },
+      "matched": [
+        "二幂&子列"
+      ],
+      "source": "Weight164.md"
+    },
+    {
+      "lines": {
+        "提取": 93,
+        "温度": 1,
+        "行列式": 106
+      },
+      "matched": [
+        "行列式&温度&提取"
+      ],
+      "source": "Winding194.md"
+    },
+    {
+      "lines": {
+        "v2n": 43
+      },
+      "matched": [
+        "v2n"
+      ],
+      "source": "Words155Action.lean"
+    },
+    {
+      "lines": {
+        "v2n": 91
+      },
+      "matched": [
+        "v2n"
+      ],
+      "source": "Words155Geometry.lean"
+    },
+    {
+      "lines": {
+        "v2n": 31
+      },
+      "matched": [
+        "v2n"
+      ],
+      "source": "Words155Reflection.lean"
+    },
+    {
+      "lines": {
+        "dwork": 34
+      },
+      "matched": [
+        "dwork"
+      ],
+      "source": "Words158.lean"
+    },
+    {
+      "lines": {
+        "dwork": 21
+      },
+      "matched": [
+        "dwork"
+      ],
+      "source": "Words158Close.lean"
+    },
+    {
+      "lines": {
+        "dwork": 38
+      },
+      "matched": [
+        "dwork"
+      ],
+      "source": "Words158Split.lean"
+    },
+    {
+      "lines": {
+        "温度": 5,
+        "缩半": 26
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "checkpoints/github-187-1631e32/2026-12-13.md"
+    },
+    {
+      "lines": {
+        "温度": 36,
+        "缩半": 54
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "checkpoints/github-187-1631e32/next-187.md"
+    },
+    {
+      "lines": {
+        "温度": 38,
+        "缩半": 130
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "checkpoints/github-failures-4ddaa4e/README.md"
+    },
+    {
+      "lines": {
+        "温度": 57,
+        "缩半": 69
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "checkpoints/github-failures-4ddaa4e/docs/FAILURES.md"
+    },
+    {
+      "lines": {
+        "温度": 36,
+        "缩半": 128
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "checkpoints/github-readme-d9d92e7/README.md"
+    },
+    {
+      "lines": {
+        "温度": 38,
+        "缩半": 130
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "checkpoints/github-token-use-bc0a934/README.md"
+    },
+    {
+      "lines": {
+        "dwork": 19
+      },
+      "matched": [
+        "dwork"
+      ],
+      "source": "checkpoints/github-token-use-bc0a934/docs/TOKEN-USE.en.md"
+    },
+    {
+      "lines": {
+        "温度": 1,
+        "缩半": 12
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "checkpoints/review194-original/Resume194.md"
+    },
+    {
+      "lines": {
+        "提取": 93,
+        "温度": 1,
+        "行列式": 106
+      },
+      "matched": [
+        "行列式&温度&提取"
+      ],
+      "source": "checkpoints/review194-original/Winding194.md"
+    },
+    {
+      "lines": {
+        "v2n": 36
+      },
+      "matched": [
+        "v2n"
+      ],
+      "source": "proof203/Quenched203.lean"
+    },
+    {
+      "lines": {
+        "p进": 82,
+        "对数导数": 116
+      },
+      "matched": [
+        "p进&对数导数"
+      ],
+      "source": "proof205/Stacks.md"
+    },
+    {
+      "lines": {
+        "二幂": 11,
+        "能量": 1,
+        "配分函数": 1
+      },
+      "matched": [
+        "配分函数&二幂&能量"
+      ],
+      "source": "proof207/Joint.md"
+    },
+    {
+      "lines": {
+        "b2": 80,
+        "整除": 22
+      },
+      "matched": [
+        "b2&整除"
+      ],
+      "source": "proof208/Saturation.md"
+    },
+    {
+      "lines": {
+        "v2n": 52
+      },
+      "matched": [
+        "v2n"
+      ],
+      "source": "proof209/Trace209.lean"
+    },
+    {
+      "lines": {
+        "二幂": 28,
+        "能量": 19,
+        "配分函数": 17
+      },
+      "matched": [
+        "配分函数&二幂&能量"
+      ],
+      "source": "research/plans/207-joint.plan.json"
+    },
+    {
+      "lines": {
+        "格林": 2,
+        "模幂": 29
+      },
+      "matched": [
+        "模幂&格林"
+      ],
+      "source": "research/plans/210-contact-all.plan.json"
+    },
+    {
+      "lines": {
+        "温度": 111,
+        "缩半": 175
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "b2": 80,
+        "整除": 22
+      },
+      "matched": [
+        "b2&整除"
+      ],
+      "source": "research/versions/pin208-for209/Saturation.md"
+    },
+    {
+      "lines": {
+        "模": 9,
+        "系数": 11,
+        "返回数": 23
+      },
+      "matched": [
+        "系数&返回数&模"
+      ],
+      "source": "research/versions/pre203-review/research/README.md"
+    },
+    {
+      "lines": {
+        "温度": 111,
+        "缩半": 175
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "research/versions/pre203-review/research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "温度": 3,
+        "缩半": 10
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "research/versions/pre203-review/research/topics.tsv"
+    },
+    {
+      "lines": {
+        "模": 11,
+        "系数": 13,
+        "返回数": 25
+      },
+      "matched": [
+        "系数&返回数&模"
+      ],
+      "source": "research/versions/pre204-screen/README.md"
+    },
+    {
+      "lines": {
+        "温度": 111,
+        "缩半": 175
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "research/versions/pre204-screen/rounds.tsv"
+    },
+    {
+      "lines": {
+        "温度": 3,
+        "缩半": 10
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "research/versions/pre204-screen/topics.tsv"
+    },
+    {
+      "lines": {},
+      "matched": [
+        "v2n"
+      ],
+      "source": "checkpoints/ising3d-20261126T155035Z-5adfbabb.zip!CausalPerron17.lean"
+    },
+    {
+      "lines": {
+        "v2n": 21
+      },
+      "matched": [
+        "v2n"
+      ],
+      "source": "checkpoints/ising3d-20261126T165722Z-4773a4a0.zip!Screw27.py"
+    },
+    {
+      "lines": {
+        "b2": 11,
+        "整除": 37
+      },
+      "matched": [
+        "b2&整除"
+      ],
+      "source": "checkpoints/ising3d-20261127T051825Z-8d5bcf5c.zip!Resume89.md"
+    },
+    {
+      "lines": {
+        "b2": 48,
+        "整除": 12
+      },
+      "matched": [
+        "b2&整除"
+      ],
+      "source": "checkpoints/ising3d-20261127T054152Z-a4989ccc.zip!Resume92.md"
+    },
+    {
+      "lines": {
+        "b2": 62,
+        "整除": 12
+      },
+      "matched": [
+        "b2&整除"
+      ],
+      "source": "checkpoints/ising3d-20261127T054545Z-537deb8b.zip!Resume92.md"
+    },
+    {
+      "lines": {
+        "b2": 15,
+        "整除": 17
+      },
+      "matched": [
+        "b2&整除"
+      ],
+      "source": "checkpoints/ising3d-20261127T074232Z-146bc4b1.zip!Resume101.md"
+    },
+    {
+      "lines": {
+        "b2": 15,
+        "整除": 17
+      },
+      "matched": [
+        "b2&整除"
+      ],
+      "source": "checkpoints/ising3d-20261127T074357Z-bb894bae.zip!Resume101.md"
+    },
+    {
+      "lines": {
+        "determinant": 55,
+        "lift": 49,
+        "logarithmic": 87
+      },
+      "matched": [
+        "logarithmic&determinant&lift"
+      ],
+      "source": "checkpoints/ising3d-20261127T092309Z-4d7c2db1.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "determinant": 55,
+        "lift": 49,
+        "logarithmic": 87
+      },
+      "matched": [
+        "logarithmic&determinant&lift"
+      ],
+      "source": "checkpoints/ising3d-20261127T092518Z-bca13ab7.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "determinant": 55,
+        "lift": 49,
+        "logarithmic": 87
+      },
+      "matched": [
+        "logarithmic&determinant&lift"
+      ],
+      "source": "checkpoints/ising3d-20261127T092959Z-c92aa16d.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "determinant": 55,
+        "lift": 49,
+        "logarithmic": 87
+      },
+      "matched": [
+        "logarithmic&determinant&lift"
+      ],
+      "source": "checkpoints/ising3d-20261127T093233Z-24bc6ce0.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "determinant": 55,
+        "lift": 49,
+        "logarithmic": 87
+      },
+      "matched": [
+        "logarithmic&determinant&lift"
+      ],
+      "source": "checkpoints/ising3d-20261127T093816Z-e0959e8e.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "determinant": 55,
+        "lift": 49,
+        "logarithmic": 87
+      },
+      "matched": [
+        "logarithmic&determinant&lift"
+      ],
+      "source": "checkpoints/ising3d-20261127T094211Z-059e9c23.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "determinant": 55,
+        "lift": 49,
+        "logarithmic": 87
+      },
+      "matched": [
+        "logarithmic&determinant&lift"
+      ],
+      "source": "checkpoints/ising3d-20261127T094556Z-92b11cd8.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "b2": 17,
+        "整除": 36
+      },
+      "matched": [
+        "b2&整除"
+      ],
+      "source": "checkpoints/ising3d-20261127T095026Z-b02c691d.zip!Pair125.md"
+    },
+    {
+      "lines": {
+        "determinant": 55,
+        "lift": 49,
+        "logarithmic": 87
+      },
+      "matched": [
+        "logarithmic&determinant&lift"
+      ],
+      "source": "checkpoints/ising3d-20261127T095034Z-079ff6ae.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "二进": 11,
+        "对数导数": 7
+      },
+      "matched": [
+        "对数导数&二进"
+      ],
+      "source": "checkpoints/ising3d-20261127T194814Z-8c6f94a7.zip!Resume132.md"
+    },
+    {
+      "lines": {
+        "二进": 11,
+        "对数导数": 7
+      },
+      "matched": [
+        "对数导数&二进"
+      ],
+      "source": "checkpoints/ising3d-20261127T195114Z-04f6cce9.zip!Resume132.md"
+    },
+    {
+      "lines": {
+        "模": 1,
+        "系数": 10,
+        "返回数": 39
+      },
+      "matched": [
+        "系数&返回数&模"
+      ],
+      "source": "checkpoints/ising3d-20261210T142601Z-2769295f.zip!PairObstruction146.md"
+    },
+    {
+      "lines": {
+        "模": 1,
+        "系数": 10,
+        "返回数": 39
+      },
+      "matched": [
+        "系数&返回数&模"
+      ],
+      "source": "checkpoints/ising3d-20261210T142712Z-5c9f310e.zip!PairObstruction146.md"
+    },
+    {
+      "lines": {
+        "模": 1,
+        "系数": 10,
+        "返回数": 39
+      },
+      "matched": [
+        "系数&返回数&模"
+      ],
+      "source": "checkpoints/ising3d-20261210T142744Z-277d818a.zip!PairObstruction146.md"
+    },
+    {
+      "lines": {
+        "dwork": 171
+      },
+      "matched": [
+        "dwork"
+      ],
+      "source": "checkpoints/ising3d-20261212T101701Z-eab75ceb.zip!Tropical150.py"
+    },
+    {
+      "lines": {
+        "dwork": 34
+      },
+      "matched": [
+        "dwork"
+      ],
+      "source": "checkpoints/ising3d-20261212T115810Z-b0500572.zip!Words158.lean"
+    },
+    {
+      "lines": {
+        "温度": 11,
+        "缩半": 8
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "checkpoints/ising3d-20261215T181523Z-0adb6c1a.zip!Resume194.md"
+    },
+    {
+      "lines": {
+        "温度": 1,
+        "缩半": 8
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "checkpoints/ising3d-20261216T015937Z-229cb168.zip!Resume194.md"
+    },
+    {
+      "lines": {
+        "提取": 93,
+        "温度": 1,
+        "行列式": 106
+      },
+      "matched": [
+        "行列式&温度&提取"
+      ],
+      "source": "checkpoints/ising3d-20261216T015937Z-229cb168.zip!Winding194.md"
+    },
+    {
+      "lines": {
+        "温度": 1,
+        "缩半": 8
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "checkpoints/ising3d-20261216T020701Z-2e81321a.zip!Resume194.md"
+    },
+    {
+      "lines": {
+        "温度": 3,
+        "缩半": 10
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "checkpoints/ising3d-20261216T022427Z-2b674d0c.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "温度": 3,
+        "缩半": 10
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "checkpoints/ising3d-20261216T022736Z-5372ace2.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "模": 11,
+        "系数": 13,
+        "返回数": 25
+      },
+      "matched": [
+        "系数&返回数&模"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/README.md"
+    },
+    {
+      "lines": {
+        "温度": 111,
+        "缩半": 175
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "温度": 3,
+        "缩半": 10
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "模": 11,
+        "系数": 13,
+        "返回数": 25
+      },
+      "matched": [
+        "系数&返回数&模"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/README.md"
+    },
+    {
+      "lines": {
+        "温度": 111,
+        "缩半": 175
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "温度": 3,
+        "缩半": 10
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "模": 11,
+        "系数": 13,
+        "返回数": 25
+      },
+      "matched": [
+        "系数&返回数&模"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/README.md"
+    },
+    {
+      "lines": {
+        "温度": 111,
+        "缩半": 175
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "温度": 3,
+        "缩半": 10
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "模": 9,
+        "系数": 13,
+        "返回数": 25
+      },
+      "matched": [
+        "系数&返回数&模"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/README.md"
+    },
+    {
+      "lines": {
+        "温度": 111,
+        "缩半": 175
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "温度": 3,
+        "缩半": 10
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "二幂": 11,
+        "能量": 1,
+        "配分函数": 1
+      },
+      "matched": [
+        "配分函数&二幂&能量"
+      ],
+      "source": "checkpoints/ising3d-20261216T052413Z-9dd03447.zip!proof207/Joint.md"
+    },
+    {
+      "lines": {
+        "二幂": 11,
+        "能量": 1,
+        "配分函数": 1
+      },
+      "matched": [
+        "配分函数&二幂&能量"
+      ],
+      "source": "checkpoints/ising3d-20261216T053156Z-649f3e31.zip!proof207/Joint.md"
+    },
+    {
+      "lines": {
+        "模": 9,
+        "系数": 13,
+        "返回数": 25
+      },
+      "matched": [
+        "系数&返回数&模"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/README.md"
+    },
+    {
+      "lines": {
+        "温度": 111,
+        "缩半": 175
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "温度": 3,
+        "缩半": 10
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "模": 9,
+        "系数": 13,
+        "返回数": 25
+      },
+      "matched": [
+        "系数&返回数&模"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/README.md"
+    },
+    {
+      "lines": {
+        "温度": 111,
+        "缩半": 175
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "温度": 3,
+        "缩半": 10
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "温度": 111,
+        "缩半": 175
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "checkpoints/ising3d-20261216T060238Z-b4112bb9.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "dwork": 13
+      },
+      "matched": [
+        "dwork"
+      ],
+      "source": "checkpoints/reciprocal135-20261203T125315Z.zip!Reciprocal135.md"
+    },
+    {
+      "lines": {
+        "dwork": 13
+      },
+      "matched": [
+        "dwork"
+      ],
+      "source": "checkpoints/reciprocal135-physical-20261203T130216Z.zip!Reciprocal135.md"
+    },
+    {
+      "lines": {
+        "温度": 1,
+        "缩半": 19
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "checkpoints/round193-octets.zip!Resume193.md"
+    },
+    {
+      "lines": {
+        "温度": 39,
+        "缩半": 60
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "checkpoints/round193-uniform6.zip!Uniform193.md"
+    },
+    {
+      "lines": {
+        "温度": 119,
+        "缩半": 183
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "checkpoints/round194-audited.zip!ising3d/research/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "温度": 29,
+        "缩半": 99
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "checkpoints/round194-audited.zip!ising3d/research/TOPICS.md"
+    },
+    {
+      "lines": {
+        "温度": 25,
+        "缩半": 50
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "checkpoints/round194-audited.zip!ising3d/research/test_protocol.py"
+    },
+    {
+      "lines": {
+        "温度": 1,
+        "缩半": 8
+      },
+      "matched": [
+        "缩半&温度"
+      ],
+      "source": "checkpoints/round194-wound.zip!Resume194.md"
+    },
+    {
+      "lines": {
+        "提取": 93,
+        "温度": 1,
+        "行列式": 106
+      },
+      "matched": [
+        "行列式&温度&提取"
+      ],
+      "source": "checkpoints/round194-wound.zip!Winding194.md"
+    }
+  ],
+  "id": "211-ghost",
+  "overlap": [],
+  "plan_state": "4ebcbc01e9b687014ac961ba33f93454e5eb4f4841003311647f82af99ddd78e",
+  "spec": {
+    "formula": "G(z)^2=(1+z²)^3 Φ(z/(1+z²)) mod 2; g=zF′=zG′/G; b_n=[z^n]g; b_{2^a n} mod 2^{a+1}; z=tanh K; v₂(n)+1; ghost(C_0^a)",
+    "inputs": "Li等(4.2)特征二对角配分函数、立方格返回数、209能量低位、210有限精度自动性",
+    "obstacle": "缩半空间和温度抽取不同。对整模二式普通求导会丢失信息，209只有固定模数，210的精度增长要求增加分支。检验能否统一升位，不把二进极限当实解析解",
+    "question": "由配分函数的特征二行列式，可否只用单粒子格林函数决定能量沿任意二幂倍数子列的递增精度，是否能可逆恢复其全部二进行列式资料或给出更高位",
+    "target": "各向同性温度变量单格林核任意二幂子列的全阶精确同余、额外一位能否预测，给出解析解算术约束",
+    "terms": "Witt|Dwork|ghost&component|鬼分量|幽灵分量|鬼坐标|对数导数&倍数|对数导数&行列式|对数导数&二进|二幂&子列|欧拉积&能量|欧拉乘积&行列式|Gauss&congruence|高斯同余|Artin-Hasse|Artin–Hasse|p-adic&logarithmic derivative|p进&对数导数|1+2u&能量|缩半&温度|温度&缩放&特征二|缩半&格林|Cartier&能量|Cartier&升位|b_{2^&整除|行列式&单粒子|特征二&行列式|升位&模二&能量|升位&配分函数|v₂(n)|ν₂(n)|v_2(n)&模|二进极限|行列式&温度&提取|配分函数&二幂&能量|logarithmic&determinant&lift|模幂&格林|Frobenius&升位|截位&二进|系数&返回数&模|ghost&Ising",
+    "via": "行列式先在特征二降平方，构造整特征零提升，再以Euler或Witt分量、对数导数的除法与Gauss同余消去未知升位，检查逆向能否用稀疏能量恢复配分函数模二"
+  },
+  "topics": [
+    "SATJET",
+    "CONTACTALL",
+    "LITERATURE",
+    "HALF",
+    "MOD"
+  ]
+}

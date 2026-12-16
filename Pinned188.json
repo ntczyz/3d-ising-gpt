@@ -1,0 +1,52 @@
+{
+  "lean": {
+    "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+    "targets": 34,
+    "sources": 34,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "axiom_reports": 223,
+    "warnings": 0,
+    "native": [],
+    "lean_log_sha256": "452ed49e98509a76c589c4b6a0ec961074bfd8231b3928afde87d1326c9ae1f5"
+  },
+  "temperature_state": {
+    "distance_max": 40,
+    "order_max": 32,
+    "positive_order_checks": 1312,
+    "fraction_pairs": 50,
+    "planar_agreements": 45,
+    "zero_distance_closed_forms": 5
+  },
+  "independent_runs": {
+    "Tube": "fca8c78efa58780371b4e2d8b47b070e6b3fd73d3e33287d060fb839b45a7e86",
+    "Tail": "92292f5a02cbb8d40b2e61c54424fa24d59af385aa0c6cfdf5a5d2e25bf0e953",
+    "Fast": "ea525f5b34ea1e725593bd87d5278dc9d6f4fa545e7e50a12046366fa4f7bcbf",
+    "Check": "0807f99330c96dc111277bdc648c7465b0de53148a147714d88681d478cdad52",
+    "Shell": "994aa537790278e4017d1e6eccb597e0417decaebb758a2b24924e0c23ebf2a6",
+    "Cross": "f14d10d1fdb6d4595387310900df61838111a512d7c8463de38db2349f8813f6",
+    "Next": "9cfaf4b4a9fa3dfdf6035b97869cb8f918fe3db26157bc6d4daf67d4f063bc6a"
+  },
+  "exact_tables_checked": [
+    "row8",
+    "row10",
+    "diag12",
+    "core",
+    "addRow",
+    "bulk",
+    "held",
+    "w"
+  ],
+  "positive_orbits": 80,
+  "first_shell_comparisons": 84,
+  "planar_comparisons": 45,
+  "fourth_order_D_tests": 18,
+  "evaluated_distances": 21,
+  "positive_extension": 4444029255448460,
+  "recomputed_values": 12,
+  "recomputed_bytes": 12,
+  "links": "ok"
+}

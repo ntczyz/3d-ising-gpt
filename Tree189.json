@@ -1,0 +1,69 @@
+{
+ "cases": [
+  {
+   "count": 2,
+   "shape": [
+    1,
+    2
+   ],
+   "sign": 1
+  },
+  {
+   "count": 2,
+   "shape": [
+    1,
+    2
+   ],
+   "sign": -1
+  },
+  {
+   "count": 16,
+   "shape": [
+    2,
+    2
+   ],
+   "sign": 1
+  },
+  {
+   "count": 16,
+   "shape": [
+    2,
+    2
+   ],
+   "sign": -1
+  },
+  {
+   "count": 128,
+   "shape": [
+    2,
+    3
+   ],
+   "sign": 1
+  },
+  {
+   "count": 128,
+   "shape": [
+    2,
+    3
+   ],
+   "sign": -1
+  },
+  {
+   "count": 260,
+   "shape": [
+    3,
+    3
+   ],
+   "sign": 1
+  },
+  {
+   "count": 260,
+   "shape": [
+    3,
+    3
+   ],
+   "sign": -1
+  }
+ ],
+ "checks": 812
+}

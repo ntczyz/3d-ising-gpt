@@ -1,0 +1,45 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "Euler211.lean",
+    "Inverse211.lean",
+    "Lead211.lean",
+    "Tower211.lean"
+  ],
+  "sources": {
+    "Euler211.lean": {
+      "source": "5ffa58c4b87f758cff240a7ff1d61f640052921c24df76f1caace88b57f17095",
+      "inputs": {},
+      "deps": {},
+      "object": "5bedb59234b124f87dda1e9ff487c5bbc2fab6ad425fc7d624dbe5624b12edae",
+      "log": "'Ghost211.coeff_theta' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ghost211.theta_mul' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ghost211.ratio' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ghost211.lift_step' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Tower211.lean": {
+      "source": "ac10ac900a09369c078a3544367a067cec1c78dec4e8bec8c23fb5d9c13d4ae7",
+      "inputs": {},
+      "deps": {
+        "Euler211.lean": "5bedb59234b124f87dda1e9ff487c5bbc2fab6ad425fc7d624dbe5624b12edae"
+      },
+      "object": "642ec0ad3e8366714b9be7ff8ed2b39320ca57d53571535be1848ef82cc9fefa",
+      "log": "'Ghost211.tower' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ghost211.ghost_digit' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ghost211.ghost' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ghost211.transfer' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Lead211.lean": {
+      "source": "9f8c3e56f3ba5ac0d3d96366f8b0a999a04865c7a65b06eb070eca0e67c83d76",
+      "inputs": {},
+      "deps": {
+        "Tower211.lean": "642ec0ad3e8366714b9be7ff8ed2b39320ca57d53571535be1848ef82cc9fefa"
+      },
+      "object": "0defb96ec05e9931024e3562e4dd30fff1ecd1e5424fbcd21bc73990820ba712",
+      "log": "'Ghost211.lead_mul' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Ghost211.clear_index' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Ghost211.lead_ratio' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Inverse211.lean": {
+      "source": "328d1dfe39dc4ce7a6d9c76bfe9fee4136beb6deb8cfe38cafebada261431cdb",
+      "inputs": {},
+      "deps": {
+        "Lead211.lean": "0defb96ec05e9931024e3562e4dd30fff1ecd1e5424fbcd21bc73990820ba712"
+      },
+      "object": "7635827516e38171a8e7d964fadc8ecb9ba3f72b6158127b74cefe8573d07b8f",
+      "log": "'Ghost211.even_iff' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    }
+  }
+}

@@ -1,0 +1,122 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+MovingPole148.lean exit=0
+'MovingPole148.expand' depends on axioms: [propext, Quot.sound]
+'MovingPole148.gradient' depends on axioms: [propext, Quot.sound, Classical.choice]
+'MovingPole148.initial_product' depends on axioms: [propext, Quot.sound, Classical.choice]
+'MovingPole148.first_pole_equation' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Growth148.lean exit=0
+'Growth148.product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Growth148.too_fast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Growth148.remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Growth148.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Growth148.polynomial_lower' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Growth148.euler_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Shell186Valued.lean exit=0
+'Temp186.cut_coeff' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Temp186.remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Temp186.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Shell186Minimal.lean exit=0
+'Temp186.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Gauge204.lean exit=0
+'Rim204.gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rim204.degree_gauge' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.squareMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rim204.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Lower204.lean exit=0
+'Rim204.large_row' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Slice204.lean exit=0
+'Rim204.occupied' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.slice_upper' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.spike_weight' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.run_upper' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Single204.lean exit=0
+'Rim204.deficit_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rim204.unique_slice' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.sum_slice' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Product204.lean exit=0
+'Rim204.double_gap' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.good_mul' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.pow_off_rim' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.high_power_off' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Jet204.lean exit=0
+'Rim204.coeff_jet' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.jet_upper' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.rim_jet' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.read_product' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+LogBox204.lean exit=0
+'Rim204.log_upper' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.log_rim' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.count_at' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.good_excitation' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Box204.lean exit=0
+'Rim204.two_good' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.three_good' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.exact_slice' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.box_band' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.normalized_band' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Separation204.lean exit=0
+'Rim204.packed_eval' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.packed_coeff' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.separate' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.nonrecurrence' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Tally204.lean exit=0
+'Rim204.tally_product' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.tally_mul_le' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.factor_stable' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.tally_geom_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Corners204.lean exit=0
+'Rim204.stable_deficit' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.full_partial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rim204.corners_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rim204.partial_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Mixed204.lean exit=0
+'Rim204.obstruction_mixed' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.independent' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Limit204.lean exit=0
+'Rim204.limit_band' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.no_mixed_relation' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Grid204.lean exit=0
+'Rim204.ev_transport' depends on axioms: [propext]
+'Rim204.bounded_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rim204.finite_extent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rim204.table_free' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Euler204.lean exit=0
+'Rim204.bounded_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rim204.scalar_inv_four' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.decodes' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.decoded_coeff' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.ordinary_free' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.no_euler_relation' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Growth204.lean exit=0
+'Rim204.add_factor' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.keep_colors' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.doubling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rim204.deficit_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rim204.exceeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Pressure204.lean exit=0
+'Rim204.disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rim204.nonrecursive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rim204.first_deficit' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.pressure_exclusion' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.old_operator' depends on axioms: [propext, Quot.sound, Classical.choice]

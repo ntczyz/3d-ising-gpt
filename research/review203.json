@@ -1,0 +1,118 @@
+{
+  "counts": {
+    "binder": 229,
+    "definition": 85,
+    "goal": 158,
+    "proof": 177,
+    "proof32": 13253,
+    "prose": 81,
+    "python": 14,
+    "statement": 229
+  },
+  "earlier_sources": 3143,
+  "matches": [
+    {
+      "here": "proof195/Euler195.lean:49:eval_sum",
+      "hits": 1,
+      "prior": "Pauli149Update.lean:26:act_sum",
+      "type": "goal"
+    },
+    {
+      "here": "proof198/Enclose198.lean:27:certified",
+      "hits": 1,
+      "prior": "proof198/Enclose198.lean:17:enclose",
+      "type": "goal"
+    },
+    {
+      "here": "proof198/Ferro198.lean:27:chi_add",
+      "hits": 1,
+      "prior": "SizeFlow.lean:203:mon_add",
+      "type": "goal"
+    },
+    {
+      "here": "proof198/Ferro198.lean:35:bound",
+      "hits": 1,
+      "prior": "Suffix191.lean:41:small",
+      "type": "goal"
+    },
+    {
+      "here": "proof203/Average203.lean:55:avg_scale",
+      "hits": 1,
+      "prior": "GibbsCap28.lean:116:avg_scale",
+      "type": "goal"
+    },
+    {
+      "here": "proof203/Average203.lean:55:avg_scale",
+      "hits": 1,
+      "prior": "HotrgSpectrum22.lean:29:transfer_scalar",
+      "type": "goal"
+    },
+    {
+      "here": "proof203/Lock203.lean:19:gsum_add",
+      "hits": 1,
+      "prior": "Decimation.lean:138:total_add",
+      "type": "goal"
+    },
+    {
+      "here": "proof203/Lock203.lean:30:gsum_mul",
+      "hits": 1,
+      "prior": "Butterfly131.lean:50:total_scale",
+      "type": "goal"
+    },
+    {
+      "here": "proof203/Lock203.lean:30:gsum_mul",
+      "hits": 1,
+      "prior": "Fold152Project.lean:43:mean_scale",
+      "type": "goal"
+    },
+    {
+      "here": "proof203/Lock203.lean:30:gsum_mul",
+      "hits": 1,
+      "prior": "ForestLeaf129.lean:53:sum_scale",
+      "type": "goal"
+    },
+    {
+      "here": "proof203/Lock203.lean:30:gsum_mul",
+      "hits": 1,
+      "prior": "Marked175Contrast.lean:16:mean_mul",
+      "type": "goal"
+    },
+    {
+      "here": "proof203/Lock203.lean:30:gsum_mul",
+      "hits": 1,
+      "prior": "PlaneVariance134.lean:31:mean_scale",
+      "type": "goal"
+    },
+    {
+      "here": "proof203/Lock203.lean:30:gsum_mul",
+      "hits": 1,
+      "prior": "Reciprocal48.lean:10:pull",
+      "type": "goal"
+    },
+    {
+      "here": "proof203/Average203.lean:33:empty_prob",
+      "hits": 1,
+      "prior": "WalkWords105.lean:44:length",
+      "type": "proof"
+    },
+    {
+      "here": "proof203/Average203.lean:49:avg_sub",
+      "hits": 1,
+      "prior": "proof203/Average203.lean:43:avg_add",
+      "type": "proof"
+    },
+    {
+      "here": "proof198/GKS198.lean:21:duplicate_sum",
+      "hits": 6,
+      "prior": "Double105.lean:69:covariance",
+      "type": "proof32"
+    },
+    {
+      "here": "proof203/Gain203.lean:8:lower",
+      "hits": 2,
+      "prior": "proof203/Gain203.lean:18:sharp",
+      "type": "proof32"
+    }
+  ],
+  "scope": 63
+}

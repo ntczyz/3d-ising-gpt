@@ -1,0 +1,5 @@
+sha256 4d82db4552c91ef09291faf445476eb0dd7338d2f715eea72a7a0cf9e708051b
+'CompareMethods.same_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompareMethods.feedback_same' depends on axioms: [propext, Quot.sound, Classical.choice]
+'CompareMethods.radius_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompareMethods.direct' depends on axioms: [propext, Classical.choice, Quot.sound]

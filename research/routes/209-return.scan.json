@@ -1,0 +1,1783 @@
+{
+  "audit_after_plan": false,
+  "coverage": {
+    "archive_unique": 4097,
+    "current_files": 3523,
+    "current_unique": 3376,
+    "entries": 840023,
+    "historical_only": 734,
+    "new_zips": 1,
+    "total_unique": 4110,
+    "zips": 783
+  },
+  "hits": [
+    {
+      "lines": {
+        "artin": 56,
+        "三维": 35,
+        "二进": 22,
+        "六邻居": 1,
+        "分叉": 15,
+        "四点": 7,
+        "归一化": 33,
+        "折叠": 54,
+        "最近邻": 15,
+        "有限域": 24,
+        "模": 1,
+        "模16": 24,
+        "模二": 52,
+        "模幂": 24,
+        "能量": 2,
+        "轴": 19,
+        "高位": 56
+      },
+      "matched": [
+        "分叉&模16",
+        "四点&模二",
+        "最近邻&模16",
+        "最近邻&二进",
+        "三维&有限域&模幂",
+        "最近邻&折叠",
+        "轴&模幂",
+        "归一化&高位",
+        "artin&能量",
+        "六邻居&模"
+      ],
+      "source": "research/topics.tsv"
+    },
+    {
+      "lines": {
+        "三维": 35,
+        "二进": 22,
+        "六邻居": 1,
+        "分叉": 15,
+        "四点": 7,
+        "折叠": 54,
+        "最近邻": 15,
+        "有限域": 24,
+        "模": 1,
+        "模16": 24,
+        "模二": 52,
+        "模幂": 24,
+        "轴": 19
+      },
+      "matched": [
+        "分叉&模16",
+        "四点&模二",
+        "最近邻&模16",
+        "最近邻&二进",
+        "三维&有限域&模幂",
+        "最近邻&折叠",
+        "轴&模幂",
+        "六邻居&模"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "三维": 35,
+        "二进": 22,
+        "六邻居": 1,
+        "分叉": 15,
+        "四点": 7,
+        "最近邻": 15,
+        "有限域": 24,
+        "模": 1,
+        "模16": 24,
+        "模二": 52,
+        "模幂": 24,
+        "轴": 19
+      },
+      "matched": [
+        "分叉&模16",
+        "四点&模二",
+        "最近邻&模16",
+        "最近邻&二进",
+        "三维&有限域&模幂",
+        "轴&模幂",
+        "六邻居&模"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "三维": 67,
+        "二进": 213,
+        "分支": 163,
+        "四点": 20,
+        "归一化": 46,
+        "最近邻": 131,
+        "有限域": 14,
+        "模二": 209,
+        "模幂": 135,
+        "轴": 105,
+        "高位": 213
+      },
+      "matched": [
+        "分支&二进",
+        "四点&模二",
+        "最近邻&二进",
+        "三维&有限域&模幂",
+        "轴&模幂",
+        "归一化&高位"
+      ],
+      "source": "research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "三维": 35,
+        "二进": 22,
+        "六邻居": 1,
+        "分叉": 15,
+        "最近邻": 15,
+        "有限域": 24,
+        "模": 1,
+        "模16": 24,
+        "模幂": 24,
+        "轴": 19
+      },
+      "matched": [
+        "分叉&模16",
+        "最近邻&模16",
+        "最近邻&二进",
+        "三维&有限域&模幂",
+        "轴&模幂",
+        "六邻居&模"
+      ],
+      "source": "research/versions/pre203-review/research/topics.tsv"
+    },
+    {
+      "lines": {
+        "三维": 35,
+        "二进": 22,
+        "六邻居": 1,
+        "分叉": 15,
+        "最近邻": 15,
+        "有限域": 24,
+        "模": 1,
+        "模16": 24,
+        "模幂": 24,
+        "轴": 19
+      },
+      "matched": [
+        "分叉&模16",
+        "最近邻&模16",
+        "最近邻&二进",
+        "三维&有限域&模幂",
+        "轴&模幂",
+        "六邻居&模"
+      ],
+      "source": "research/versions/pre204-screen/topics.tsv"
+    },
+    {
+      "lines": {
+        "三维": 35,
+        "二进": 22,
+        "六邻居": 1,
+        "分叉": 15,
+        "最近邻": 15,
+        "有限域": 24,
+        "模": 1,
+        "模16": 24,
+        "模幂": 24,
+        "轴": 19
+      },
+      "matched": [
+        "分叉&模16",
+        "最近邻&模16",
+        "最近邻&二进",
+        "三维&有限域&模幂",
+        "轴&模幂",
+        "六邻居&模"
+      ],
+      "source": "checkpoints/ising3d-20261216T022427Z-2b674d0c.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "三维": 35,
+        "二进": 22,
+        "六邻居": 1,
+        "分叉": 15,
+        "最近邻": 15,
+        "有限域": 24,
+        "模": 1,
+        "模16": 24,
+        "模幂": 24,
+        "轴": 19
+      },
+      "matched": [
+        "分叉&模16",
+        "最近邻&模16",
+        "最近邻&二进",
+        "三维&有限域&模幂",
+        "轴&模幂",
+        "六邻居&模"
+      ],
+      "source": "checkpoints/ising3d-20261216T022736Z-5372ace2.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "三维": 35,
+        "二进": 22,
+        "六邻居": 1,
+        "分叉": 15,
+        "最近邻": 15,
+        "有限域": 24,
+        "模": 1,
+        "模16": 24,
+        "模幂": 24,
+        "轴": 19
+      },
+      "matched": [
+        "分叉&模16",
+        "最近邻&模16",
+        "最近邻&二进",
+        "三维&有限域&模幂",
+        "轴&模幂",
+        "六邻居&模"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "三维": 35,
+        "二进": 22,
+        "六邻居": 1,
+        "分叉": 15,
+        "最近邻": 15,
+        "有限域": 24,
+        "模": 1,
+        "模16": 24,
+        "模幂": 24,
+        "轴": 19
+      },
+      "matched": [
+        "分叉&模16",
+        "最近邻&模16",
+        "最近邻&二进",
+        "三维&有限域&模幂",
+        "轴&模幂",
+        "六邻居&模"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "三维": 35,
+        "二进": 22,
+        "六邻居": 1,
+        "分叉": 15,
+        "最近邻": 15,
+        "有限域": 24,
+        "模": 1,
+        "模16": 24,
+        "模幂": 24,
+        "轴": 19
+      },
+      "matched": [
+        "分叉&模16",
+        "最近邻&模16",
+        "最近邻&二进",
+        "三维&有限域&模幂",
+        "轴&模幂",
+        "六邻居&模"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "二进": 50,
+        "分支": 3,
+        "整除": 50,
+        "最近邻": 3,
+        "条件求和": 52,
+        "模16": 40,
+        "相关": 17,
+        "连通": 11
+      },
+      "matched": [
+        "分支&二进",
+        "连通&整除&相关",
+        "最近邻&模16",
+        "最近邻&二进",
+        "最近邻&条件求和"
+      ],
+      "source": "Resume98.md"
+    },
+    {
+      "lines": {
+        "二进": 1,
+        "折叠": 13,
+        "最近邻": 47,
+        "模16": 60,
+        "模幂": 58,
+        "轴": 52
+      },
+      "matched": [
+        "最近邻&模16",
+        "最近邻&二进",
+        "最近邻&折叠",
+        "轴&模幂"
+      ],
+      "source": "proof208/Saturation.md"
+    },
+    {
+      "lines": {
+        "二进": 13,
+        "折叠": 14,
+        "最近邻": 3,
+        "模16": 14,
+        "模幂": 14,
+        "轴": 14
+      },
+      "matched": [
+        "最近邻&模16",
+        "最近邻&二进",
+        "最近邻&折叠",
+        "轴&模幂"
+      ],
+      "source": "research/CONTINUE-207.md"
+    },
+    {
+      "lines": {
+        "二进": 13,
+        "折叠": 14,
+        "最近邻": 3,
+        "模16": 14,
+        "模幂": 14,
+        "轴": 14
+      },
+      "matched": [
+        "最近邻&模16",
+        "最近邻&二进",
+        "最近邻&折叠",
+        "轴&模幂"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/CONTINUE-207.md"
+    },
+    {
+      "lines": {
+        "折叠": 30,
+        "整除": 7,
+        "最近邻": 28,
+        "模16": 22,
+        "相关": 3,
+        "连通": 22
+      },
+      "matched": [
+        "连通&整除&相关",
+        "最近邻&模16",
+        "最近邻&折叠"
+      ],
+      "source": "Resume106.md"
+    },
+    {
+      "lines": {
+        "二进": 179,
+        "整除": 179,
+        "最近邻": 3,
+        "相关": 17,
+        "调和": 84,
+        "连通": 33
+      },
+      "matched": [
+        "连通&整除&相关",
+        "调和&二进",
+        "最近邻&二进"
+      ],
+      "source": "Resume183.md"
+    },
+    {
+      "lines": {
+        "wick": 42,
+        "整除": 15,
+        "最近邻": 3,
+        "模": 3,
+        "模16": 21,
+        "相关": 15,
+        "连通": 13
+      },
+      "matched": [
+        "wick&模",
+        "连通&整除&相关",
+        "最近邻&模16"
+      ],
+      "source": "Resume99.md"
+    },
+    {
+      "lines": {
+        "mod": 18,
+        "suzuki": 49,
+        "二进": 27,
+        "分支": 33,
+        "最近邻": 3
+      },
+      "matched": [
+        "suzuki&mod",
+        "分支&二进",
+        "最近邻&二进"
+      ],
+      "source": "partition-literature.md"
+    },
+    {
+      "lines": {
+        "三维": 67,
+        "四点": 20,
+        "有限域": 14,
+        "模二": 209,
+        "模幂": 135,
+        "轴": 105
+      },
+      "matched": [
+        "四点&模二",
+        "三维&有限域&模幂",
+        "轴&模幂"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "三维": 67,
+        "四点": 20,
+        "有限域": 14,
+        "模二": 209,
+        "模幂": 135,
+        "轴": 105
+      },
+      "matched": [
+        "四点&模二",
+        "三维&有限域&模幂",
+        "轴&模幂"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "三维": 337,
+        "二进": 217,
+        "最近邻": 149,
+        "有限域": 239,
+        "模幂": 237,
+        "轴": 189
+      },
+      "matched": [
+        "最近邻&二进",
+        "三维&有限域&模幂",
+        "轴&模幂"
+      ],
+      "source": "checkpoints/round194-audited.zip!ising3d/research/TOPICS.md"
+    },
+    {
+      "lines": {
+        "二进": 3,
+        "整除": 98,
+        "最近邻": 3,
+        "相关": 79,
+        "连通": 28
+      },
+      "matched": [
+        "连通&整除&相关",
+        "最近邻&二进"
+      ],
+      "source": "ATG193.md"
+    },
+    {
+      "lines": {
+        "其余": 42,
+        "奇子集": 42,
+        "模": 3,
+        "源": 17,
+        "避开": 17
+      },
+      "matched": [
+        "避开&其余&源",
+        "奇子集&模"
+      ],
+      "source": "Fold149Collision.md"
+    },
+    {
+      "lines": {
+        "六邻居": 41,
+        "奇子集": 41,
+        "模": 7
+      },
+      "matched": [
+        "六邻居&模",
+        "奇子集&模"
+      ],
+      "source": "NoRange88.md"
+    },
+    {
+      "lines": {
+        "二进": 9,
+        "分支": 23,
+        "最近邻": 3
+      },
+      "matched": [
+        "分支&二进",
+        "最近邻&二进"
+      ],
+      "source": "Resume133.md"
+    },
+    {
+      "lines": {
+        "二进": 24,
+        "分支": 14,
+        "最近邻": 3
+      },
+      "matched": [
+        "分支&二进",
+        "最近邻&二进"
+      ],
+      "source": "Resume193.md"
+    },
+    {
+      "lines": {
+        "wick": 32,
+        "整除": 12,
+        "模": 22,
+        "相关": 28,
+        "连通": 32
+      },
+      "matched": [
+        "wick&模",
+        "连通&整除&相关"
+      ],
+      "source": "Resume92.md"
+    },
+    {
+      "lines": {
+        "归一化": 3,
+        "折叠": 5,
+        "最近邻": 3,
+        "高位": 5
+      },
+      "matched": [
+        "最近邻&折叠",
+        "归一化&高位"
+      ],
+      "source": "Screw27.md"
+    },
+    {
+      "lines": {
+        "二进": 31,
+        "最近邻": 3,
+        "累积量": 31
+      },
+      "matched": [
+        "二进&累积量",
+        "最近邻&二进"
+      ],
+      "source": "Split136.md"
+    },
+    {
+      "lines": {
+        "二进": 1,
+        "分支": 12,
+        "最近邻": 3
+      },
+      "matched": [
+        "分支&二进",
+        "最近邻&二进"
+      ],
+      "source": "checkpoints/review194-original/Resume194.md"
+    },
+    {
+      "lines": {
+        "三维": 67,
+        "有限域": 14,
+        "模幂": 135,
+        "轴": 105
+      },
+      "matched": [
+        "三维&有限域&模幂",
+        "轴&模幂"
+      ],
+      "source": "research/versions/pre203-review/research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "三维": 67,
+        "有限域": 14,
+        "模幂": 135,
+        "轴": 105
+      },
+      "matched": [
+        "三维&有限域&模幂",
+        "轴&模幂"
+      ],
+      "source": "research/versions/pre204-screen/rounds.tsv"
+    },
+    {
+      "lines": {
+        "wick": 32,
+        "整除": 12,
+        "模": 22,
+        "相关": 28,
+        "连通": 32
+      },
+      "matched": [
+        "wick&模",
+        "连通&整除&相关"
+      ],
+      "source": "checkpoints/ising3d-20261127T054545Z-537deb8b.zip!Resume92.md"
+    },
+    {
+      "lines": {
+        "二进": 7,
+        "分支": 8,
+        "最近邻": 3
+      },
+      "matched": [
+        "分支&二进",
+        "最近邻&二进"
+      ],
+      "source": "checkpoints/ising3d-20261215T181523Z-0adb6c1a.zip!Resume194.md"
+    },
+    {
+      "lines": {
+        "二进": 1,
+        "分支": 8,
+        "最近邻": 3
+      },
+      "matched": [
+        "分支&二进",
+        "最近邻&二进"
+      ],
+      "source": "checkpoints/ising3d-20261216T015937Z-229cb168.zip!Resume194.md"
+    },
+    {
+      "lines": {
+        "二进": 1,
+        "分支": 8,
+        "最近邻": 3
+      },
+      "matched": [
+        "分支&二进",
+        "最近邻&二进"
+      ],
+      "source": "checkpoints/ising3d-20261216T020701Z-2e81321a.zip!Resume194.md"
+    },
+    {
+      "lines": {
+        "三维": 67,
+        "有限域": 14,
+        "模幂": 135,
+        "轴": 105
+      },
+      "matched": [
+        "三维&有限域&模幂",
+        "轴&模幂"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "三维": 67,
+        "有限域": 14,
+        "模幂": 135,
+        "轴": 105
+      },
+      "matched": [
+        "三维&有限域&模幂",
+        "轴&模幂"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "三维": 67,
+        "有限域": 14,
+        "模幂": 135,
+        "轴": 105
+      },
+      "matched": [
+        "三维&有限域&模幂",
+        "轴&模幂"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "二进": 22,
+        "最近邻": 3,
+        "累积量": 22
+      },
+      "matched": [
+        "二进&累积量",
+        "最近邻&二进"
+      ],
+      "source": "checkpoints/round136-proof-sources-20261203T132303Z.zip!Split136.md"
+    },
+    {
+      "lines": {
+        "三维": 75,
+        "有限域": 22,
+        "模幂": 143,
+        "轴": 113
+      },
+      "matched": [
+        "三维&有限域&模幂",
+        "轴&模幂"
+      ],
+      "source": "checkpoints/round194-audited.zip!ising3d/research/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "二进": 1,
+        "分支": 8,
+        "最近邻": 3
+      },
+      "matched": [
+        "分支&二进",
+        "最近邻&二进"
+      ],
+      "source": "checkpoints/round194-wound.zip!Resume194.md"
+    },
+    {
+      "lines": {
+        "二进": 25,
+        "最近邻": 3,
+        "累积量": 25
+      },
+      "matched": [
+        "二进&累积量",
+        "最近邻&二进"
+      ],
+      "source": "checkpoints/split136-with-c266-20261203T132649Z.zip!Split136.md"
+    },
+    {
+      "lines": {
+        "四点": 48,
+        "模二": 5
+      },
+      "matched": [
+        "四点&模二"
+      ],
+      "source": "Axis166.md"
+    },
+    {
+      "lines": {
+        "二进": 3,
+        "最近邻": 9
+      },
+      "matched": [
+        "最近邻&二进"
+      ],
+      "source": "Bridge160.md"
+    },
+    {
+      "lines": {
+        "归一化": 3,
+        "高位": 36
+      },
+      "matched": [
+        "归一化&高位"
+      ],
+      "source": "BulkOdd143.md"
+    },
+    {
+      "lines": {
+        "wick": 45,
+        "模": 55
+      },
+      "matched": [
+        "wick&模"
+      ],
+      "source": "BulkPortSix146.md"
+    },
+    {
+      "lines": {
+        "二进": 9,
+        "最近邻": 3
+      },
+      "matched": [
+        "最近邻&二进"
+      ],
+      "source": "CausalPerron17.md"
+    },
+    {
+      "lines": {
+        "其余": 25,
+        "源": 7,
+        "避开": 17
+      },
+      "matched": [
+        "避开&其余&源"
+      ],
+      "source": "Collective39.md"
+    },
+    {
+      "lines": {
+        "其余": 44,
+        "源": 3,
+        "避开": 28
+      },
+      "matched": [
+        "避开&其余&源"
+      ],
+      "source": "CrossPort146.md"
+    },
+    {
+      "lines": {
+        "green": 3,
+        "modulo": 19
+      },
+      "matched": [
+        "green&modulo"
+      ],
+      "source": "CyclotomicJet134.md"
+    },
+    {
+      "lines": {
+        "二进": 3,
+        "分支": 4
+      },
+      "matched": [
+        "分支&二进"
+      ],
+      "source": "Digital194.md"
+    },
+    {
+      "lines": {
+        "其余": 65,
+        "源": 10,
+        "避开": 18
+      },
+      "matched": [
+        "避开&其余&源"
+      ],
+      "source": "Flight100.md"
+    },
+    {
+      "lines": {
+        "wick": 94,
+        "模": 45
+      },
+      "matched": [
+        "wick&模"
+      ],
+      "source": "Fold150Overlap.md"
+    },
+    {
+      "lines": {
+        "wick": 3,
+        "模": 5
+      },
+      "matched": [
+        "wick&模"
+      ],
+      "source": "GaussianTest147.md"
+    },
+    {
+      "lines": {
+        "wick": 20,
+        "模": 1
+      },
+      "matched": [
+        "wick&模"
+      ],
+      "source": "HistoricalAudit74.md"
+    },
+    {
+      "lines": {
+        "二进": 13,
+        "最近邻": 3
+      },
+      "matched": [
+        "最近邻&二进"
+      ],
+      "source": "InverseCancellation.md"
+    },
+    {
+      "lines": {
+        "其余": 5,
+        "源": 9,
+        "避开": 23
+      },
+      "matched": [
+        "避开&其余&源"
+      ],
+      "source": "LayerPower99.md"
+    },
+    {
+      "lines": {
+        "折叠": 39,
+        "最近邻": 92
+      },
+      "matched": [
+        "最近邻&折叠"
+      ],
+      "source": "Lens190.md"
+    },
+    {
+      "lines": {
+        "四点": 21,
+        "模二": 43
+      },
+      "matched": [
+        "四点&模二"
+      ],
+      "source": "Lift94.md"
+    },
+    {
+      "lines": {
+        "其余": 14,
+        "源": 14,
+        "避开": 38
+      },
+      "matched": [
+        "避开&其余&源"
+      ],
+      "source": "Mirror37.md"
+    },
+    {
+      "lines": {
+        "整除": 165,
+        "相关": 3,
+        "连通": 3
+      },
+      "matched": [
+        "连通&整除&相关"
+      ],
+      "source": "Momentum148.md"
+    },
+    {
+      "lines": {
+        "wick": 3,
+        "模": 7
+      },
+      "matched": [
+        "wick&模"
+      ],
+      "source": "OddWick99.md"
+    },
+    {
+      "lines": {
+        "其余": 57,
+        "源": 18,
+        "避开": 45
+      },
+      "matched": [
+        "避开&其余&源"
+      ],
+      "source": "PairFlight146.md"
+    },
+    {
+      "lines": {
+        "六邻居": 7,
+        "模": 3
+      },
+      "matched": [
+        "六邻居&模"
+      ],
+      "source": "PairGeometry.md"
+    },
+    {
+      "lines": {
+        "green": 73,
+        "modulo": 96
+      },
+      "matched": [
+        "green&modulo"
+      ],
+      "source": "PairPlane136.py"
+    },
+    {
+      "lines": {
+        "六邻居": 22,
+        "模": 7
+      },
+      "matched": [
+        "六邻居&模"
+      ],
+      "source": "PartitionClassification.md"
+    },
+    {
+      "lines": {
+        "二进": 26,
+        "最近邻": 3
+      },
+      "matched": [
+        "最近邻&二进"
+      ],
+      "source": "PartitionDesign2.md"
+    },
+    {
+      "lines": {
+        "四点": 37,
+        "模二": 17
+      },
+      "matched": [
+        "四点&模二"
+      ],
+      "source": "Phase167.md"
+    },
+    {
+      "lines": {
+        "green": 55,
+        "modulo": 186
+      },
+      "matched": [
+        "green&modulo"
+      ],
+      "source": "PlaneShell135.md"
+    },
+    {
+      "lines": {
+        "折叠": 7,
+        "最近邻": 1
+      },
+      "matched": [
+        "最近邻&折叠"
+      ],
+      "source": "PrincipalXY144.md"
+    },
+    {
+      "lines": {
+        "其余": 58,
+        "源": 44,
+        "避开": 52
+      },
+      "matched": [
+        "避开&其余&源"
+      ],
+      "source": "Radius189.md"
+    },
+    {
+      "lines": {
+        "green": 15,
+        "modulo": 41
+      },
+      "matched": [
+        "green&modulo"
+      ],
+      "source": "Reciprocal135.md"
+    },
+    {
+      "lines": {
+        "整除": 17,
+        "相关": 17,
+        "连通": 23
+      },
+      "matched": [
+        "连通&整除&相关"
+      ],
+      "source": "Resume101.md"
+    },
+    {
+      "lines": {
+        "整除": 19,
+        "相关": 1,
+        "连通": 11
+      },
+      "matched": [
+        "连通&整除&相关"
+      ],
+      "source": "Resume105.md"
+    },
+    {
+      "lines": {
+        "其余": 15,
+        "源": 7,
+        "避开": 25
+      },
+      "matched": [
+        "避开&其余&源"
+      ],
+      "source": "Resume107.md"
+    },
+    {
+      "lines": {
+        "二进": 31,
+        "最近邻": 3
+      },
+      "matched": [
+        "最近邻&二进"
+      ],
+      "source": "Resume130.md"
+    },
+    {
+      "lines": {
+        "二进": 11,
+        "最近邻": 3
+      },
+      "matched": [
+        "最近邻&二进"
+      ],
+      "source": "Resume132.md"
+    },
+    {
+      "lines": {
+        "最近邻": 3,
+        "模16": 14
+      },
+      "matched": [
+        "最近邻&模16"
+      ],
+      "source": "Resume135.md"
+    },
+    {
+      "lines": {
+        "wick": 9,
+        "模": 3
+      },
+      "matched": [
+        "wick&模"
+      ],
+      "source": "Resume136.md"
+    },
+    {
+      "lines": {
+        "wick": 8,
+        "模": 3
+      },
+      "matched": [
+        "wick&模"
+      ],
+      "source": "Resume147.md"
+    },
+    {
+      "lines": {
+        "折叠": 14,
+        "最近邻": 3
+      },
+      "matched": [
+        "最近邻&折叠"
+      ],
+      "source": "Resume149.md"
+    },
+    {
+      "lines": {
+        "归一化": 3,
+        "高位": 22
+      },
+      "matched": [
+        "归一化&高位"
+      ],
+      "source": "Resume161.md"
+    },
+    {
+      "lines": {
+        "wick": 13,
+        "模": 3
+      },
+      "matched": [
+        "wick&模"
+      ],
+      "source": "Resume165.md"
+    },
+    {
+      "lines": {
+        "二进": 48,
+        "最近邻": 3
+      },
+      "matched": [
+        "最近邻&二进"
+      ],
+      "source": "Resume190.md"
+    },
+    {
+      "lines": {
+        "折叠": 15,
+        "最近邻": 3
+      },
+      "matched": [
+        "最近邻&折叠"
+      ],
+      "source": "Resume81.md"
+    },
+    {
+      "lines": {
+        "其余": 17,
+        "源": 3,
+        "避开": 19
+      },
+      "matched": [
+        "避开&其余&源"
+      ],
+      "source": "Resume82.md"
+    },
+    {
+      "lines": {
+        "其余": 7,
+        "源": 11,
+        "避开": 9
+      },
+      "matched": [
+        "避开&其余&源"
+      ],
+      "source": "Resume84.md"
+    },
+    {
+      "lines": {
+        "最近邻": 3,
+        "条件求和": 19
+      },
+      "matched": [
+        "最近邻&条件求和"
+      ],
+      "source": "Resume85.md"
+    },
+    {
+      "lines": {
+        "六邻居": 13,
+        "模": 15
+      },
+      "matched": [
+        "六邻居&模"
+      ],
+      "source": "Resume86.md"
+    },
+    {
+      "lines": {
+        "六邻居": 9,
+        "模": 3
+      },
+      "matched": [
+        "六邻居&模"
+      ],
+      "source": "Resume87.md"
+    },
+    {
+      "lines": {
+        "六邻居": 11,
+        "模": 25
+      },
+      "matched": [
+        "六邻居&模"
+      ],
+      "source": "Resume90.md"
+    },
+    {
+      "lines": {
+        "二进": 15,
+        "最近邻": 3
+      },
+      "matched": [
+        "最近邻&二进"
+      ],
+      "source": "Resume93.md"
+    },
+    {
+      "lines": {
+        "整除": 31,
+        "相关": 39,
+        "连通": 33
+      },
+      "matched": [
+        "连通&整除&相关"
+      ],
+      "source": "Resume97.md"
+    },
+    {
+      "lines": {
+        "cumulant": 13,
+        "divisible": 39
+      },
+      "matched": [
+        "cumulant&divisible"
+      ],
+      "source": "Saturated135.md"
+    },
+    {
+      "lines": {
+        "六邻居": 5,
+        "模": 3
+      },
+      "matched": [
+        "六邻居&模"
+      ],
+      "source": "Shell89.md"
+    },
+    {
+      "lines": {
+        "mod": 32,
+        "suzuki": 21
+      },
+      "matched": [
+        "suzuki&mod"
+      ],
+      "source": "SolutionHistory84.md"
+    },
+    {
+      "lines": {
+        "二进": 47,
+        "累积量": 20
+      },
+      "matched": [
+        "二进&累积量"
+      ],
+      "source": "Spokes193.md"
+    },
+    {
+      "lines": {
+        "wick": 11,
+        "模": 26
+      },
+      "matched": [
+        "wick&模"
+      ],
+      "source": "StringPort146.md"
+    },
+    {
+      "lines": {
+        "wick": 25,
+        "模": 21
+      },
+      "matched": [
+        "wick&模"
+      ],
+      "source": "StripPort144.md"
+    },
+    {
+      "lines": {
+        "mod": 13,
+        "suzuki": 121
+      },
+      "matched": [
+        "suzuki&mod"
+      ],
+      "source": "ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "modulo": 120
+      },
+      "matched": [
+        "green&modulo"
+      ],
+      "source": "TiltedCluster.lean"
+    },
+    {
+      "lines": {
+        "其余": 39,
+        "源": 8,
+        "避开": 35
+      },
+      "matched": [
+        "避开&其余&源"
+      ],
+      "source": "Transfer147.md"
+    },
+    {
+      "lines": {
+        "四点": 9,
+        "模二": 11
+      },
+      "matched": [
+        "四点&模二"
+      ],
+      "source": "Transport165.md"
+    },
+    {
+      "lines": {
+        "四点": 57,
+        "模二": 16
+      },
+      "matched": [
+        "四点&模二"
+      ],
+      "source": "Transport166.md"
+    },
+    {
+      "lines": {
+        "六邻居": 66,
+        "模": 56
+      },
+      "matched": [
+        "六邻居&模"
+      ],
+      "source": "Uniform193.md"
+    },
+    {
+      "lines": {
+        "最近邻": 9,
+        "条件求和": 9
+      },
+      "matched": [
+        "最近邻&条件求和"
+      ],
+      "source": "WallGas130.md"
+    },
+    {
+      "lines": {
+        "六邻居": 31,
+        "模": 13
+      },
+      "matched": [
+        "六邻居&模"
+      ],
+      "source": "Weight93.md"
+    },
+    {
+      "lines": {
+        "wick": 7,
+        "模": 13
+      },
+      "matched": [
+        "wick&模"
+      ],
+      "source": "Wick99.md"
+    },
+    {
+      "lines": {
+        "升位": 29,
+        "轴": 20
+      },
+      "matched": [
+        "升位&轴"
+      ],
+      "source": "Winding194.md"
+    },
+    {
+      "lines": {
+        "模幂": 92,
+        "轴": 91
+      },
+      "matched": [
+        "轴&模幂"
+      ],
+      "source": "checkpoints/github-failures-4ddaa4e/README.md"
+    },
+    {
+      "lines": {
+        "模幂": 90,
+        "轴": 89
+      },
+      "matched": [
+        "轴&模幂"
+      ],
+      "source": "checkpoints/github-readme-d9d92e7/README.md"
+    },
+    {
+      "lines": {
+        "模幂": 92,
+        "轴": 91
+      },
+      "matched": [
+        "轴&模幂"
+      ],
+      "source": "checkpoints/github-token-use-bc0a934/README.md"
+    },
+    {
+      "lines": {
+        "升位": 29,
+        "轴": 20
+      },
+      "matched": [
+        "升位&轴"
+      ],
+      "source": "checkpoints/review194-original/Winding194.md"
+    },
+    {
+      "lines": {
+        "六邻居": 20,
+        "模": 34
+      },
+      "matched": [
+        "六邻居&模"
+      ],
+      "source": "partition-trials.md"
+    },
+    {
+      "lines": {
+        "四点": 27,
+        "模二": 9
+      },
+      "matched": [
+        "四点&模二"
+      ],
+      "source": "research/README.md"
+    },
+    {
+      "lines": {
+        "归一化": 16,
+        "高位": 2
+      },
+      "matched": [
+        "归一化&高位"
+      ],
+      "source": "research/plans/208-saturation.plan.json"
+    },
+    {
+      "lines": {
+        "六邻居": 20,
+        "模": 33
+      },
+      "matched": [
+        "六邻居&模"
+      ],
+      "source": "checkpoints/ising3d-20261126T151006Z-4cc39d87.zip!partition-trials.md"
+    },
+    {
+      "lines": {
+        "六邻居": 20,
+        "模": 35
+      },
+      "matched": [
+        "六邻居&模"
+      ],
+      "source": "checkpoints/ising3d-20261126T151332Z-765fdaf1.zip!partition-trials.md"
+    },
+    {
+      "lines": {
+        "六邻居": 20,
+        "模": 34
+      },
+      "matched": [
+        "六邻居&模"
+      ],
+      "source": "checkpoints/ising3d-20261126T151701Z-82601d77.zip!partition-trials.md"
+    },
+    {
+      "lines": {
+        "二进": 9,
+        "最近邻": 3
+      },
+      "matched": [
+        "最近邻&二进"
+      ],
+      "source": "checkpoints/ising3d-20261126T155035Z-5adfbabb.zip!CausalPerron17.md"
+    },
+    {
+      "lines": {
+        "整除": 17,
+        "相关": 17,
+        "连通": 23
+      },
+      "matched": [
+        "连通&整除&相关"
+      ],
+      "source": "checkpoints/ising3d-20261127T074232Z-146bc4b1.zip!Resume101.md"
+    },
+    {
+      "lines": {
+        "整除": 17,
+        "相关": 17,
+        "连通": 23
+      },
+      "matched": [
+        "连通&整除&相关"
+      ],
+      "source": "checkpoints/ising3d-20261127T074357Z-bb894bae.zip!Resume101.md"
+    },
+    {
+      "lines": {
+        "二进": 25,
+        "最近邻": 3
+      },
+      "matched": [
+        "最近邻&二进"
+      ],
+      "source": "checkpoints/ising3d-20261127T182646Z-b12fb19b.zip!Resume130.md"
+    },
+    {
+      "lines": {
+        "二进": 25,
+        "最近邻": 3
+      },
+      "matched": [
+        "最近邻&二进"
+      ],
+      "source": "checkpoints/ising3d-20261127T183320Z-b5586c4f.zip!Resume130.md"
+    },
+    {
+      "lines": {
+        "二进": 31,
+        "最近邻": 3
+      },
+      "matched": [
+        "最近邻&二进"
+      ],
+      "source": "checkpoints/ising3d-20261127T184338Z-2daeece7.zip!Resume130.md"
+    },
+    {
+      "lines": {
+        "二进": 31,
+        "最近邻": 3
+      },
+      "matched": [
+        "最近邻&二进"
+      ],
+      "source": "checkpoints/ising3d-20261127T184454Z-49bec2bd.zip!Resume130.md"
+    },
+    {
+      "lines": {
+        "二进": 31,
+        "最近邻": 3
+      },
+      "matched": [
+        "最近邻&二进"
+      ],
+      "source": "checkpoints/ising3d-20261127T184640Z-8df58d43.zip!Resume130.md"
+    },
+    {
+      "lines": {
+        "二进": 11,
+        "最近邻": 3
+      },
+      "matched": [
+        "最近邻&二进"
+      ],
+      "source": "checkpoints/ising3d-20261127T194814Z-8c6f94a7.zip!Resume132.md"
+    },
+    {
+      "lines": {
+        "二进": 11,
+        "最近邻": 3
+      },
+      "matched": [
+        "最近邻&二进"
+      ],
+      "source": "checkpoints/ising3d-20261127T195114Z-04f6cce9.zip!Resume132.md"
+    },
+    {
+      "lines": {
+        "wick": 8,
+        "模": 3
+      },
+      "matched": [
+        "wick&模"
+      ],
+      "source": "checkpoints/ising3d-20261210T144352Z-ed63e519.zip!Resume147.md"
+    },
+    {
+      "lines": {
+        "wick": 8,
+        "模": 3
+      },
+      "matched": [
+        "wick&模"
+      ],
+      "source": "checkpoints/ising3d-20261210T144453Z-e2c1500b.zip!Resume147.md"
+    },
+    {
+      "lines": {
+        "折叠": 11,
+        "最近邻": 3
+      },
+      "matched": [
+        "最近邻&折叠"
+      ],
+      "source": "checkpoints/ising3d-20261212T095436Z-9d4d1dfa.zip!Resume149.md"
+    },
+    {
+      "lines": {
+        "折叠": 14,
+        "最近邻": 3
+      },
+      "matched": [
+        "最近邻&折叠"
+      ],
+      "source": "checkpoints/ising3d-20261212T101701Z-eab75ceb.zip!Resume149.md"
+    },
+    {
+      "lines": {
+        "四点": 57,
+        "模二": 16
+      },
+      "matched": [
+        "四点&模二"
+      ],
+      "source": "checkpoints/ising3d-20261212T132431Z-3b6cde87.zip!Transport166.md"
+    },
+    {
+      "lines": {
+        "升位": 29,
+        "轴": 20
+      },
+      "matched": [
+        "升位&轴"
+      ],
+      "source": "checkpoints/ising3d-20261216T015937Z-229cb168.zip!Winding194.md"
+    },
+    {
+      "lines": {
+        "四点": 27,
+        "模二": 9
+      },
+      "matched": [
+        "四点&模二"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/README.md"
+    },
+    {
+      "lines": {
+        "四点": 27,
+        "模二": 9
+      },
+      "matched": [
+        "四点&模二"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/README.md"
+    },
+    {
+      "lines": {
+        "green": 15,
+        "modulo": 41
+      },
+      "matched": [
+        "green&modulo"
+      ],
+      "source": "checkpoints/reciprocal135-physical-20261203T130216Z.zip!Reciprocal135.md"
+    },
+    {
+      "lines": {
+        "wick": 9,
+        "模": 3
+      },
+      "matched": [
+        "wick&模"
+      ],
+      "source": "checkpoints/round136-progress-20261203T134036Z.zip!Resume136.md"
+    },
+    {
+      "lines": {
+        "wick": 9,
+        "模": 3
+      },
+      "matched": [
+        "wick&模"
+      ],
+      "source": "checkpoints/round136-proof-sources-20261203T132303Z.zip!Resume136.md"
+    },
+    {
+      "lines": {
+        "六邻居": 64,
+        "模": 54
+      },
+      "matched": [
+        "六邻居&模"
+      ],
+      "source": "checkpoints/round193-uniform6.zip!Uniform193.md"
+    },
+    {
+      "lines": {
+        "升位": 29,
+        "轴": 20
+      },
+      "matched": [
+        "升位&轴"
+      ],
+      "source": "checkpoints/round194-wound.zip!Winding194.md"
+    }
+  ],
+  "id": "209-return",
+  "overlap": [],
+  "plan_state": "74f85dd8d22b95aa9b3f2fa4039b549443b36e0cdd9dfbf089b94b54eadb4885",
+  "spec": {
+    "formula": "E=zH/4, B=red₂((E²+E−z⁴/(1+z)^6)/2), C₃ mod 16, C2m via a₁,a₃,a₅, a₃∈2Z[[z]],a₅∈16Z[[z]]",
+    "inputs": "真实等耦合最近邻，105模八与106折叠，208首位与有限扩张判据，Suzuki/Perk六邻居响应",
+    "obstacle": "106的半空间仍三维。直走段任意长，分支及所有返回须精确保留。有限表不能定域。",
+    "question": "怎样用六邻居条件平均与晶格对称把最近邻能量第二个二进高位化成不含未知三维相关的返回和，并判定它是否仍在旧导数域",
+    "target": "全阶计算第二饱和位，排除新独立量或取得旧塔之外的元素",
+    "terms": "Callen&模|suzuki&mod|分叉&模16|分支&二进|Wick&模|二进&累积量|连通&整除&相关|cumulant&divisible|cumulant&2-adic|多点&模二|四点&模二|Green&modulo|格林&模16|调和&二进|最近邻&模16|最近邻&二进|升位&轴|三维&有限域&模幂|最近邻&折叠|最近邻&条件求和|避开&其余&源|mod 16&nearest|轴&模幂|归一化&高位|Artin&能量|6邻居&2进|六邻居&模|奇子集&模",
+    "via": "按支路携带的2因子截断分叉次数，线性段用避开其余源的格林函数成族消去，同步用晶格旋转、反射及多点配对对归一化能量消项"
+  },
+  "topics": [
+    "SATJET",
+    "BASIC",
+    "MOD"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "Chain199.lean",
+    "Good199.lean",
+    "Obstruction199.lean",
+    "Series199.lean",
+    "Star199.lean"
+  ],
+  "sources": {
+    "Series199.lean": {
+      "source": "107a4bc951924a8a3d58a4e65d54d4be16a97c2825aba2b98f39f1619fe2fd61",
+      "inputs": {},
+      "deps": {},
+      "object": "a5c93b6b9ff6b3c6be9b70247eb7061f410d60397e1fcdc9b39f15f334287686",
+      "log": "'Series199.mul' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Series199.pow' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Series199.divide' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Series199.divideX' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Good199.lean": {
+      "source": "41a09882baac678cc9217e9e30d0e7ad79abd264520d941de599dcd7522e8fb9",
+      "inputs": {},
+      "deps": {
+        "Series199.lean": "a5c93b6b9ff6b3c6be9b70247eb7061f410d60397e1fcdc9b39f15f334287686"
+      },
+      "object": "ac15efb6ed0398420cfacf4e8522a757c3acae7f288bcddef513ca69bee291d7",
+      "log": "'Series199.divideGood' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Series199.scaled' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Series199.glue' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Chain199.lean": {
+      "source": "b5163b6e6fa89b73703ec45b4eb2d6307e14250527e6b88d89b86f40dff5bd84",
+      "inputs": {},
+      "deps": {
+        "Good199.lean": "ac15efb6ed0398420cfacf4e8522a757c3acae7f288bcddef513ca69bee291d7"
+      },
+      "object": "a79fc38fd3747530f8ab8ae8564a7233cd661c03e93fe46f3948244cf06121fc",
+      "log": "'Series199.shift' depends on axioms: [propext, Quot.sound]\n'Series199.inject_field' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Series199.paired' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Series199.any_bond' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Obstruction199.lean": {
+      "source": "fea9ba88c0c2b6c5c0b56d4bd2d9abd4e444779d8444a375ae233f0b40903cb5",
+      "inputs": {},
+      "deps": {},
+      "object": "fa54149b4eec2973782515fae1ecb5a636eae9bbc4ca57b6a089d06999808262",
+      "log": "'Obstruction199.actual' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Obstruction199.split' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Obstruction199.signs' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Obstruction199.path_formula' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Obstruction199.intervals' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Star199.lean": {
+      "source": "3d58d975db36c7fa2f42bca09b0e180c3b3d21873f55d4b532c886d1208c3df5",
+      "inputs": {},
+      "deps": {
+        "Good199.lean": "ac15efb6ed0398420cfacf4e8522a757c3acae7f288bcddef513ca69bee291d7"
+      },
+      "object": "5f5f5b46f918ae42eb8650fe718b05fc70f9433bbab4064366153f453c526bf8",
+      "log": "'Series199.grow' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Series199.star' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Series199.central' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Series199.mirrorStar' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    }
+  }
+}

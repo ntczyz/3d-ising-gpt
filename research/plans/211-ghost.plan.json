@@ -1,0 +1,31 @@
+{
+  "delta": "从整格点返回 determinant 先开特征二平方，再在特征零对数求导。只用单个格林核计算所有 n 对应递增的模数，反向辨识完整模二数据，检测还能不能预测额外一位。",
+  "id": "211-ghost",
+  "kind": "extend",
+  "prior": {
+    "Coarse169.md": "5179a5874f2c4eacc4def4576ec55f40f44244803afc4a082be185386e2e1624",
+    "ModFourPairing.md": "3378d34ac2922d438a96cb4abcb3ba9581d1c195abd014e4bc2da68cd1034543",
+    "proof206/Cubic.md": "497d20acce79e3bd2c38bb9fc0143e59b162499640efeb6c46b15c917037f10b",
+    "proof209/Check209.py": "d827c5a3a809c47e81650723bf77ca5358e7adff21fc136a60ab879a8935bd43",
+    "proof209/Return.md": "589a9e36ae5a0215821b88abfacaf306cc4c57b3e1fce5dfc5851404fd6c5251",
+    "proof210/Contact.md": "5e8c4aa685c5e394d92f635e680e6b05c57d9808e398634b0286a0004f3d13ba"
+  },
+  "question": "由配分函数的特征二行列式，可否只用单粒子格林函数决定能量沿任意二幂倍数子列的递增精度，是否能可逆恢复其全部二进行列式资料或给出更高位",
+  "route": {
+    "baseline": "Li 等 (4.2) 只给 G² 在特征二的格点行列式。ModFourPairing 是有限图重排，169是空间粗化，105/110/132的对数项分别是距离、Pauli算子和低温树。209、210只给固定精度，210的核数随精度增长。通用Witt、Gauss同余视为旧工具。",
+    "checked_topics": [
+      "SATJET",
+      "CONTACTALL",
+      "LITERATURE",
+      "HALF",
+      "MOD"
+    ],
+    "screen": "research/routes/211-ghost.scan.json",
+    "sha256": "677145715656a7d8fed5e534ca32b83ad3b9d048af179d6778c2d61ca22b8286"
+  },
+  "scope": "保持 z=tanh K，考虑简单立方格真实等耦合 G、H 及 n=2^a m 的温度系数，比较独立高温表，区分相同首位的不同整提升。",
+  "stop": "若新模数不能随 a 提升则给首个反例，若再多一位失败则定位精确缺项。此类同余不能当成实数精确闭式。",
+  "topics": [
+    "SATJET"
+  ]
+}

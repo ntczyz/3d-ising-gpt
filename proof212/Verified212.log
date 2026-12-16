@@ -1,0 +1,68 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Euler211.lean exit=0
+'Ghost211.coeff_theta' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ghost211.theta_mul' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ghost211.ratio' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ghost211.lift_step' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Tower211.lean exit=0
+'Ghost211.tower' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ghost211.ghost_digit' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ghost211.ghost' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ghost211.transfer' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Contact210.lean exit=0
+'Contact210.contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contact210.even_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contact210.variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contact210.bulk' depends on axioms: [propext]
+
+Cartier210.lean exit=0
+'Contact210.fresh' depends on axioms: [propext]
+'Contact210.same_denominator' depends on axioms: [propext]
+'Contact210.active_step' depends on axioms: [propext]
+'Contact210.count_box' depends on axioms: [Classical.choice, propext, Quot.sound]
+'Contact210.exponent_match' depends on axioms: [Classical.choice, propext, Quot.sound]
+'Contact210.automaton_correct' does not depend on any axioms
+
+Bridge212.lean exit=0
+'Plane212.shifted_power' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Plane212.theta_Xsq' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Plane212.corrected' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Plane212.final_transfer' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Central212.lean exit=0
+'Plane212.odd_den' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Plane212.cb_factor' depends on axioms: [propext, Quot.sound]
+'Plane212.twice_factor' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Plane212.central_ratio' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Plane212.cb_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Cycles212.lean exit=0
+'Plane212.reverse_rotation' depends on axioms: [propext]
+'Plane212.flip_trivial' depends on axioms: [propext]
+'Plane212.short_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plane212.fixed_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Parity212.lean exit=0
+'Plane212.even_block' depends on axioms: [propext, Quot.sound]
+'Plane212.odd_pair' depends on axioms: [propext, Quot.sound]
+'Plane212.all_even' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Plane212.double_cycle' depends on axioms: [propext, Quot.sound]
+'Plane212.correction' depends on axioms: [propext, Quot.sound]
+'Plane212.odd_root' depends on axioms: [propext, Quot.sound]
+'Plane212.common_factor' depends on axioms: [propext, Quot.sound]
+
+Square212.lean exit=0
+'Plane212.shifted_product' depends on axioms: [propext, Quot.sound]
+'Plane212.cb_shift' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Plane212.log_even' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Plane212.plus_prefactor' depends on axioms: [propext, Quot.sound]
+'Plane212.three_base' depends on axioms: [propext, Quot.sound]
+
+Symmetry212.lean exit=0
+'Plane212.keep' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Plane212.keep_quarter' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Plane212.reduce' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Plane212.fixed_matching' does not depend on any axioms

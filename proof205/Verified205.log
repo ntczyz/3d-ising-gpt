@@ -1,0 +1,77 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Budget205.lean exit=0
+'Stack205.loss' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Stack205.stacked_weight' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Stack205.label_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stack205.ratio_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Charge205.lean exit=0
+'Stack205.charge_denominator' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Stack205.unit_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stack205.ultrametric_rim' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Escape205.lean exit=0
+'Stack205.poly_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MovingPole148.lean exit=0
+'MovingPole148.expand' depends on axioms: [propext, Quot.sound]
+'MovingPole148.gradient' depends on axioms: [propext, Quot.sound, Classical.choice]
+'MovingPole148.initial_product' depends on axioms: [propext, Quot.sound, Classical.choice]
+'MovingPole148.first_pole_equation' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Growth148.lean exit=0
+'Growth148.product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Growth148.too_fast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Growth148.remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Growth148.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Growth148.polynomial_lower' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Growth148.euler_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Shell186Valued.lean exit=0
+'Temp186.cut_coeff' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Temp186.remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Temp186.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Shell186Minimal.lean exit=0
+'Temp186.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Gauge204.lean exit=0
+'Rim204.gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rim204.degree_gauge' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.squareMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rim204.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Lower204.lean exit=0
+'Rim204.large_row' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Jet204.lean exit=0
+'Rim204.coeff_jet' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.jet_upper' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.rim_jet' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.read_product' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Separation204.lean exit=0
+'Rim204.packed_eval' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.packed_coeff' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.separate' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Rim204.nonrecurrence' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Peaks205.lean exit=0
+'Stack205.gaussianMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stack205.quadratic_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stack205.controlled_jets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ODE205.lean exit=0
+'Stack205.would_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stack205.no_ode' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Pool205.lean exit=0
+'Stack205.plane_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stack205.one_label' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Stack205.all_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Remainder205.lean exit=0
+'Stack205.geometric_multi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stack205.stack_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stack205.even_visible' depends on axioms: [propext, Classical.choice, Quot.sound]

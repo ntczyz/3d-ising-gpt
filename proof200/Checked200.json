@@ -1,0 +1,53 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "Cell200.lean",
+    "Rails200.lean",
+    "Site200.lean"
+  ],
+  "sources": {
+    "Series199.lean": {
+      "source": "107a4bc951924a8a3d58a4e65d54d4be16a97c2825aba2b98f39f1619fe2fd61",
+      "inputs": {},
+      "deps": {},
+      "object": "a5c93b6b9ff6b3c6be9b70247eb7061f410d60397e1fcdc9b39f15f334287686",
+      "log": "'Series199.mul' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Series199.pow' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Series199.divide' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Series199.divideX' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Good199.lean": {
+      "source": "41a09882baac678cc9217e9e30d0e7ad79abd264520d941de599dcd7522e8fb9",
+      "inputs": {},
+      "deps": {
+        "Series199.lean": "a5c93b6b9ff6b3c6be9b70247eb7061f410d60397e1fcdc9b39f15f334287686"
+      },
+      "object": "ac15efb6ed0398420cfacf4e8522a757c3acae7f288bcddef513ca69bee291d7",
+      "log": "'Series199.divideGood' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Series199.scaled' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Series199.glue' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Site200.lean": {
+      "source": "fe6ef5c103d157350b234eec4708df085a10aca1da4f3c403d9737f66c490595",
+      "inputs": {},
+      "deps": {
+        "Good199.lean": "ac15efb6ed0398420cfacf4e8522a757c3acae7f288bcddef513ca69bee291d7"
+      },
+      "object": "152b1194fb8e29d2663e3a562960d55686d9790a2438ff4a2de3e9300805684c",
+      "log": "'Site200.spectrum' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Site200.site' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Rails200.lean": {
+      "source": "369fdface33600f322086d239fdc44668a04ba16c09909faaf1299fa2125ad1b",
+      "inputs": {},
+      "deps": {
+        "Site200.lean": "152b1194fb8e29d2663e3a562960d55686d9790a2438ff4a2de3e9300805684c"
+      },
+      "object": "2f9b8a6e7b20acb9c3e689860754b51a81a76745194b8f5425266cbd4837fb9a",
+      "log": "'Rails200.point' depends on axioms: [propext, Quot.sound]\n'Rails200.old_pair' depends on axioms: [propext, Quot.sound]\n'Rails200.sequential' depends on axioms: [propext, Quot.sound]\n'Rails200.lift_good' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Rails200.all' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Cell200.lean": {
+      "source": "86e9079d53a08a6a57741c3463b42e5f1eb218683921d538705928d6e30ea6cf",
+      "inputs": {},
+      "deps": {
+        "Rails200.lean": "2f9b8a6e7b20acb9c3e689860754b51a81a76745194b8f5425266cbd4837fb9a"
+      },
+      "object": "c505ea562f821b5a5679cdbb9043986eb1d2dc05630985729f13ce372cdfbd64",
+      "log": "'Cell200.configurations' depends on axioms: [propext, Quot.sound]\n'Cell200.difference' depends on axioms: [propext, Quot.sound]\n'Cell200.stable_order' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    }
+  }
+}

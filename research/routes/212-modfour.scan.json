@@ -1,0 +1,2691 @@
+{
+  "audit_after_plan": false,
+  "coverage": {
+    "archive_unique": 4140,
+    "current_files": 3560,
+    "current_unique": 3413,
+    "entries": 863668,
+    "historical_only": 744,
+    "new_zips": 0,
+    "total_unique": 4157,
+    "zips": 790
+  },
+  "hits": [
+    {
+      "lines": {
+        "g2": 10,
+        "kac-ward": 18,
+        "mod4": 58,
+        "mod8": 24,
+        "pfaffian": 18,
+        "二进": 22,
+        "交叉": 18,
+        "偶图": 1,
+        "压强": 5,
+        "反射": 42,
+        "周期": 3,
+        "平移": 4,
+        "格林": 58,
+        "模": 1,
+        "模4": 58,
+        "相交": 19,
+        "符号": 41,
+        "缺陷": 18,
+        "配对": 11
+      },
+      "matched": [
+        "mod4&pfaffian",
+        "mod4&格林",
+        "偶图&符号&模",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "周期&反射&模4",
+        "相交&配对&符号",
+        "kac-ward&mod4",
+        "g2&mod8",
+        "模4&压强",
+        "pfaffian&二进"
+      ],
+      "source": "research/topics.tsv"
+    },
+    {
+      "lines": {
+        "g2": 10,
+        "kac-ward": 18,
+        "mod4": 58,
+        "mod8": 24,
+        "pfaffian": 18,
+        "二进": 22,
+        "交叉": 18,
+        "偶图": 1,
+        "压强": 5,
+        "反射": 42,
+        "周期": 3,
+        "平移": 4,
+        "格林": 58,
+        "模": 1,
+        "模4": 58,
+        "相交": 19,
+        "符号": 41,
+        "缺陷": 18,
+        "配对": 11
+      },
+      "matched": [
+        "mod4&pfaffian",
+        "mod4&格林",
+        "偶图&符号&模",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "周期&反射&模4",
+        "相交&配对&符号",
+        "kac-ward&mod4",
+        "g2&mod8",
+        "模4&压强",
+        "pfaffian&二进"
+      ],
+      "source": "checkpoints/ising3d-20261216T060238Z-b4112bb9.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "偶图": 38,
+        "偶度": 36,
+        "反射": 34,
+        "周期": 11,
+        "接触": 19,
+        "模": 3,
+        "模4": 17,
+        "相交": 42,
+        "符号": 34,
+        "翻转": 11,
+        "行列式": 32,
+        "配对": 24
+      },
+      "matched": [
+        "模4&行列式",
+        "偶图&符号&模",
+        "周期&反射&模4",
+        "相交&配对&符号",
+        "模4&翻转",
+        "反射&偶度&模",
+        "接触&行列式&模4"
+      ],
+      "source": "Resume98.md"
+    },
+    {
+      "lines": {
+        "modfour": 25,
+        "modfourpairing": 25,
+        "pfaffian": 25,
+        "二进": 9,
+        "平移": 11,
+        "模四": 25,
+        "符号": 25,
+        "行列式": 13,
+        "配分": 7
+      },
+      "matched": [
+        "modfour",
+        "模四&行列式",
+        "模四&配分",
+        "modfourpairing",
+        "平移&pfaffian&符号",
+        "pfaffian&二进"
+      ],
+      "source": "Resume133.md"
+    },
+    {
+      "lines": {
+        "g2": 10,
+        "mod8": 24,
+        "pfaffian": 18,
+        "二进": 22,
+        "交叉": 18,
+        "偶图": 1,
+        "反射": 42,
+        "平移": 4,
+        "模": 1,
+        "相交": 19,
+        "符号": 41,
+        "缺陷": 18,
+        "配对": 11
+      },
+      "matched": [
+        "偶图&符号&模",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "相交&配对&符号",
+        "g2&mod8",
+        "pfaffian&二进"
+      ],
+      "source": "research/versions/pre204-screen/topics.tsv"
+    },
+    {
+      "lines": {
+        "g2": 10,
+        "mod8": 24,
+        "pfaffian": 18,
+        "二进": 22,
+        "交叉": 18,
+        "偶图": 1,
+        "反射": 42,
+        "平移": 4,
+        "模": 1,
+        "相交": 19,
+        "符号": 41,
+        "缺陷": 18,
+        "配对": 11
+      },
+      "matched": [
+        "偶图&符号&模",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "相交&配对&符号",
+        "g2&mod8",
+        "pfaffian&二进"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "g2": 10,
+        "mod8": 24,
+        "pfaffian": 18,
+        "二进": 22,
+        "交叉": 18,
+        "偶图": 1,
+        "反射": 42,
+        "平移": 4,
+        "模": 1,
+        "相交": 19,
+        "符号": 41,
+        "缺陷": 18,
+        "配对": 11
+      },
+      "matched": [
+        "偶图&符号&模",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "相交&配对&符号",
+        "g2&mod8",
+        "pfaffian&二进"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "g2": 10,
+        "mod8": 24,
+        "pfaffian": 18,
+        "二进": 22,
+        "交叉": 18,
+        "偶图": 1,
+        "反射": 42,
+        "平移": 4,
+        "模": 1,
+        "相交": 19,
+        "符号": 41,
+        "缺陷": 18,
+        "配对": 11
+      },
+      "matched": [
+        "偶图&符号&模",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "相交&配对&符号",
+        "g2&mod8",
+        "pfaffian&二进"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "g2": 10,
+        "mod8": 24,
+        "pfaffian": 18,
+        "二进": 22,
+        "交叉": 18,
+        "偶图": 1,
+        "反射": 42,
+        "平移": 4,
+        "模": 1,
+        "相交": 19,
+        "符号": 41,
+        "缺陷": 18,
+        "配对": 11
+      },
+      "matched": [
+        "偶图&符号&模",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "相交&配对&符号",
+        "g2&mod8",
+        "pfaffian&二进"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "g2": 10,
+        "mod8": 24,
+        "pfaffian": 18,
+        "二进": 22,
+        "交叉": 18,
+        "偶图": 1,
+        "反射": 42,
+        "平移": 4,
+        "模": 1,
+        "相交": 19,
+        "符号": 41,
+        "缺陷": 18,
+        "配对": 11
+      },
+      "matched": [
+        "偶图&符号&模",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "相交&配对&符号",
+        "g2&mod8",
+        "pfaffian&二进"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "g2": 10,
+        "mod8": 24,
+        "pfaffian": 18,
+        "二进": 22,
+        "交叉": 18,
+        "偶图": 1,
+        "反射": 42,
+        "平移": 4,
+        "模": 1,
+        "相交": 19,
+        "符号": 41,
+        "缺陷": 18,
+        "配对": 11
+      },
+      "matched": [
+        "偶图&符号&模",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "相交&配对&符号",
+        "g2&mod8",
+        "pfaffian&二进"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "correction": 107,
+        "matching": 33,
+        "pfaffian": 23,
+        "signed": 105,
+        "交叉": 57,
+        "偶图": 53,
+        "偶子图": 53,
+        "反射": 97,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33,
+        "缺陷": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "signed&correction&matching",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "correction": 107,
+        "matching": 33,
+        "pfaffian": 23,
+        "signed": 105,
+        "交叉": 57,
+        "偶图": 53,
+        "偶子图": 53,
+        "反射": 97,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33,
+        "缺陷": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "signed&correction&matching",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261126T163224Z-d159a759.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "correction": 107,
+        "matching": 33,
+        "pfaffian": 23,
+        "signed": 105,
+        "交叉": 57,
+        "偶图": 53,
+        "偶子图": 53,
+        "反射": 97,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33,
+        "缺陷": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "signed&correction&matching",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261126T163750Z-c63c1580.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "correction": 107,
+        "matching": 33,
+        "pfaffian": 23,
+        "signed": 105,
+        "交叉": 57,
+        "偶图": 53,
+        "偶子图": 53,
+        "反射": 97,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33,
+        "缺陷": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "signed&correction&matching",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261126T164235Z-18d0cd22.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "correction": 107,
+        "matching": 33,
+        "pfaffian": 23,
+        "signed": 105,
+        "交叉": 57,
+        "偶图": 53,
+        "偶子图": 53,
+        "反射": 97,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33,
+        "缺陷": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "signed&correction&matching",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261126T164521Z-89c33645.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "correction": 107,
+        "matching": 33,
+        "pfaffian": 23,
+        "signed": 105,
+        "交叉": 57,
+        "偶图": 53,
+        "偶子图": 53,
+        "反射": 97,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33,
+        "缺陷": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "signed&correction&matching",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261126T165101Z-078d8715.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "correction": 107,
+        "matching": 33,
+        "pfaffian": 23,
+        "signed": 105,
+        "交叉": 57,
+        "偶图": 53,
+        "偶子图": 53,
+        "反射": 97,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33,
+        "缺陷": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "signed&correction&matching",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261126T165150Z-0c22f42a.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "correction": 107,
+        "matching": 33,
+        "pfaffian": 23,
+        "signed": 105,
+        "交叉": 57,
+        "偶图": 53,
+        "偶子图": 53,
+        "反射": 97,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33,
+        "缺陷": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "signed&correction&matching",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261126T165734Z-0f4d871f.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "correction": 107,
+        "matching": 33,
+        "pfaffian": 23,
+        "signed": 105,
+        "交叉": 57,
+        "偶图": 53,
+        "偶子图": 53,
+        "反射": 97,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33,
+        "缺陷": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "signed&correction&matching",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261126T165956Z-05a637b3.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "correction": 107,
+        "matching": 33,
+        "pfaffian": 23,
+        "signed": 105,
+        "交叉": 57,
+        "偶图": 53,
+        "偶子图": 53,
+        "反射": 97,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33,
+        "缺陷": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "signed&correction&matching",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261126T170008Z-028eebbd.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "correction": 107,
+        "matching": 33,
+        "pfaffian": 23,
+        "signed": 105,
+        "交叉": 57,
+        "偶图": 53,
+        "偶子图": 53,
+        "反射": 97,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33,
+        "缺陷": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "signed&correction&matching",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261126T170826Z-54638850.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "correction": 107,
+        "matching": 33,
+        "pfaffian": 23,
+        "signed": 105,
+        "交叉": 57,
+        "偶图": 53,
+        "偶子图": 53,
+        "反射": 97,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33,
+        "缺陷": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "signed&correction&matching",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261126T172043Z-dbc41daa.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "correction": 107,
+        "matching": 33,
+        "pfaffian": 23,
+        "signed": 105,
+        "交叉": 57,
+        "偶图": 53,
+        "偶子图": 53,
+        "反射": 97,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33,
+        "缺陷": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "signed&correction&matching",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261126T173132Z-c8b8832e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "correction": 107,
+        "matching": 33,
+        "pfaffian": 23,
+        "signed": 105,
+        "交叉": 57,
+        "偶图": 53,
+        "偶子图": 53,
+        "反射": 97,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33,
+        "缺陷": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "signed&correction&matching",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261126T173804Z-97e22560.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "correction": 107,
+        "matching": 33,
+        "pfaffian": 23,
+        "signed": 105,
+        "交叉": 57,
+        "偶图": 53,
+        "偶子图": 53,
+        "反射": 97,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33,
+        "缺陷": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "signed&correction&matching",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261126T174636Z-0af7b472.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "correction": 107,
+        "matching": 33,
+        "pfaffian": 23,
+        "signed": 105,
+        "交叉": 57,
+        "偶图": 53,
+        "偶子图": 53,
+        "反射": 97,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33,
+        "缺陷": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "signed&correction&matching",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261126T175638Z-011787d6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "correction": 107,
+        "matching": 33,
+        "pfaffian": 23,
+        "signed": 105,
+        "交叉": 57,
+        "偶图": 53,
+        "偶子图": 53,
+        "反射": 97,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33,
+        "缺陷": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "signed&correction&matching",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261126T180541Z-0ad49001.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "correction": 107,
+        "matching": 33,
+        "pfaffian": 23,
+        "signed": 105,
+        "交叉": 57,
+        "偶图": 53,
+        "偶子图": 53,
+        "反射": 97,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33,
+        "缺陷": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "signed&correction&matching",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261126T181430Z-6bdbd8b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "correction": 107,
+        "matching": 33,
+        "pfaffian": 23,
+        "signed": 105,
+        "交叉": 57,
+        "偶图": 53,
+        "偶子图": 53,
+        "反射": 97,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33,
+        "缺陷": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "signed&correction&matching",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261126T183300Z-4a570428.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "correction": 107,
+        "matching": 33,
+        "pfaffian": 23,
+        "signed": 105,
+        "交叉": 57,
+        "偶图": 53,
+        "偶子图": 53,
+        "反射": 97,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33,
+        "缺陷": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "signed&correction&matching",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261127T004804Z-fc2d25f6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "correction": 107,
+        "matching": 33,
+        "pfaffian": 23,
+        "signed": 105,
+        "交叉": 57,
+        "偶图": 53,
+        "偶子图": 53,
+        "反射": 97,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33,
+        "缺陷": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "signed&correction&matching",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261127T005647Z-fbb9d87e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "correction": 107,
+        "matching": 33,
+        "pfaffian": 23,
+        "signed": 105,
+        "交叉": 57,
+        "偶图": 53,
+        "偶子图": 53,
+        "反射": 97,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33,
+        "缺陷": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "signed&correction&matching",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261127T010528Z-5db3446f.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "correction": 107,
+        "matching": 33,
+        "pfaffian": 23,
+        "signed": 105,
+        "交叉": 57,
+        "偶图": 53,
+        "偶子图": 53,
+        "反射": 97,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33,
+        "缺陷": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "signed&correction&matching",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261127T011744Z-972d2bed.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "correction": 107,
+        "matching": 33,
+        "pfaffian": 23,
+        "signed": 105,
+        "交叉": 57,
+        "偶图": 53,
+        "偶子图": 53,
+        "反射": 97,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33,
+        "缺陷": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "signed&correction&matching",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261127T013357Z-f9e5a607.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "correction": 107,
+        "matching": 33,
+        "pfaffian": 23,
+        "signed": 105,
+        "交叉": 57,
+        "偶图": 53,
+        "偶子图": 53,
+        "反射": 97,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33,
+        "缺陷": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "signed&correction&matching",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261127T013936Z-aded21aa.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "correction": 107,
+        "matching": 33,
+        "pfaffian": 23,
+        "signed": 105,
+        "交叉": 57,
+        "偶图": 53,
+        "偶子图": 53,
+        "反射": 97,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33,
+        "缺陷": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "signed&correction&matching",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261127T014704Z-72e0c4d5.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "correction": 1,
+        "matching": 17,
+        "mod4": 40,
+        "modfour": 57,
+        "modfourpairing": 57,
+        "pfaffian": 1,
+        "signed": 8
+      },
+      "matched": [
+        "modfour",
+        "mod4&pfaffian",
+        "modfourpairing",
+        "signed&correction&matching"
+      ],
+      "source": "ModFourPairing.md"
+    },
+    {
+      "lines": {
+        "g": 6,
+        "g2": 45,
+        "mod8": 25,
+        "折叠": 14,
+        "模四": 117,
+        "返回": 14,
+        "配分": 8
+      },
+      "matched": [
+        "模四&配分",
+        "模四&折叠",
+        "g2&mod8",
+        "g&模四&返回"
+      ],
+      "source": "proof209/Return.md"
+    },
+    {
+      "lines": {
+        "pfaffian": 23,
+        "交叉": 57,
+        "偶图": 53,
+        "偶子图": 53,
+        "反射": 97,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33,
+        "缺陷": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261126T161125Z-c139a4b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "pfaffian": 23,
+        "交叉": 57,
+        "偶图": 53,
+        "偶子图": 53,
+        "反射": 97,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33,
+        "缺陷": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261126T161704Z-f7aa9666.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "pfaffian": 23,
+        "交叉": 57,
+        "偶图": 53,
+        "偶子图": 53,
+        "反射": 97,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33,
+        "缺陷": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261126T162415Z-c4269cf8.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "pfaffian": 23,
+        "交叉": 57,
+        "偶图": 53,
+        "偶子图": 53,
+        "反射": 97,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33,
+        "缺陷": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261126T162825Z-69768c8d.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "pfaffian": 23,
+        "交叉": 57,
+        "偶图": 53,
+        "偶子图": 53,
+        "反射": 97,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33,
+        "缺陷": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "交叉&反射&缺陷",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261126T163121Z-3e22d2b6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "g": 6,
+        "g2": 45,
+        "mod8": 25,
+        "折叠": 14,
+        "模四": 117,
+        "返回": 14,
+        "配分": 8
+      },
+      "matched": [
+        "模四&配分",
+        "模四&折叠",
+        "g2&mod8",
+        "g&模四&返回"
+      ],
+      "source": "checkpoints/ising3d-20261216T055250Z-478d5089.zip!proof209/Return.md"
+    },
+    {
+      "lines": {
+        "frobenius": 3,
+        "模四": 30,
+        "相交": 34,
+        "符号": 11,
+        "配分": 3,
+        "配对": 46
+      },
+      "matched": [
+        "模四&配分",
+        "相交&配对&符号",
+        "frobenius&模四"
+      ],
+      "source": "Lift94.md"
+    },
+    {
+      "lines": {
+        "mod4": 28,
+        "modfour": 6,
+        "modfourpairing": 6,
+        "pfaffian": 4
+      },
+      "matched": [
+        "modfour",
+        "mod4&pfaffian",
+        "modfourpairing"
+      ],
+      "source": "ModFourPairing.lean"
+    },
+    {
+      "lines": {
+        "pfaffian": 12,
+        "偶图": 15,
+        "平移": 25,
+        "模": 12,
+        "相交": 23,
+        "符号": 23,
+        "配对": 34
+      },
+      "matched": [
+        "偶图&符号&模",
+        "平移&pfaffian&符号",
+        "相交&配对&符号"
+      ],
+      "source": "Priority22.md"
+    },
+    {
+      "lines": {
+        "偶图": 139,
+        "偶度": 30,
+        "反射": 63,
+        "模": 143,
+        "相交": 18,
+        "符号": 106,
+        "配对": 69
+      },
+      "matched": [
+        "偶图&符号&模",
+        "相交&配对&符号",
+        "反射&偶度&模"
+      ],
+      "source": "Tropical149.md"
+    },
+    {
+      "lines": {
+        "modfour": 14,
+        "modfourpairing": 14,
+        "pfaffian": 14,
+        "二进": 13
+      },
+      "matched": [
+        "modfour",
+        "modfourpairing",
+        "pfaffian&二进"
+      ],
+      "source": "research/CONTINUE-207.md"
+    },
+    {
+      "lines": {
+        "pfaffian": 25,
+        "偶图": 33,
+        "偶子图": 33,
+        "平方": 59,
+        "平移": 37,
+        "提升": 23,
+        "模": 3,
+        "符号": 27
+      },
+      "matched": [
+        "偶图&符号&模",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261126T151332Z-765fdaf1.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "pfaffian": 27,
+        "偶图": 35,
+        "偶子图": 35,
+        "平方": 61,
+        "平移": 39,
+        "提升": 25,
+        "模": 3,
+        "符号": 29
+      },
+      "matched": [
+        "偶图&符号&模",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261126T151701Z-82601d77.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "pfaffian": 29,
+        "偶图": 37,
+        "偶子图": 37,
+        "平方": 63,
+        "平移": 41,
+        "提升": 27,
+        "模": 3,
+        "符号": 31
+      },
+      "matched": [
+        "偶图&符号&模",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261126T151731Z-e5e8ade4.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "pfaffian": 35,
+        "偶图": 43,
+        "偶子图": 43,
+        "平方": 69,
+        "平移": 21,
+        "提升": 33,
+        "模": 3,
+        "符号": 23
+      },
+      "matched": [
+        "偶图&符号&模",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261126T152430Z-e29fa295.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "pfaffian": 27,
+        "偶图": 51,
+        "偶子图": 51,
+        "平方": 77,
+        "平移": 23,
+        "提升": 41,
+        "模": 3,
+        "符号": 31
+      },
+      "matched": [
+        "偶图&符号&模",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261126T153220Z-07652916.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "pfaffian": 23,
+        "偶图": 53,
+        "偶子图": 53,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261126T153334Z-afb830b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "pfaffian": 23,
+        "偶图": 53,
+        "偶子图": 53,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261126T154344Z-c701e0ed.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "pfaffian": 23,
+        "偶图": 53,
+        "偶子图": 53,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261126T155130Z-8fc7d4b8.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "pfaffian": 23,
+        "偶图": 53,
+        "偶子图": 53,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261126T155655Z-654a335d.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "pfaffian": 23,
+        "偶图": 53,
+        "偶子图": 53,
+        "平方": 79,
+        "平移": 25,
+        "提升": 43,
+        "模": 3,
+        "符号": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "平移&pfaffian&符号",
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261126T160227Z-0e2362af.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "pfaffian": 12,
+        "偶图": 14,
+        "平移": 24,
+        "模": 12,
+        "相交": 22,
+        "符号": 22,
+        "配对": 33
+      },
+      "matched": [
+        "偶图&符号&模",
+        "平移&pfaffian&符号",
+        "相交&配对&符号"
+      ],
+      "source": "checkpoints/ising3d-20261126T162619Z-7cd95c05.zip!Priority22.md"
+    },
+    {
+      "lines": {
+        "偶图": 139,
+        "偶度": 30,
+        "反射": 63,
+        "模": 143,
+        "相交": 18,
+        "符号": 106,
+        "配对": 69
+      },
+      "matched": [
+        "偶图&符号&模",
+        "相交&配对&符号",
+        "反射&偶度&模"
+      ],
+      "source": "checkpoints/ising3d-20261212T095436Z-9d4d1dfa.zip!Tropical149.md"
+    },
+    {
+      "lines": {
+        "modfour": 14,
+        "modfourpairing": 14,
+        "pfaffian": 14,
+        "二进": 13
+      },
+      "matched": [
+        "modfour",
+        "modfourpairing",
+        "pfaffian&二进"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/CONTINUE-207.md"
+    },
+    {
+      "lines": {
+        "g2": 3,
+        "mod8": 5,
+        "反射": 7,
+        "周期": 3,
+        "模4": 7
+      },
+      "matched": [
+        "周期&反射&模4",
+        "g2&mod8"
+      ],
+      "source": "GlideTube10.md"
+    },
+    {
+      "lines": {
+        "偶图": 8,
+        "偶度": 14,
+        "反射": 12,
+        "模": 16,
+        "符号": 12
+      },
+      "matched": [
+        "偶图&符号&模",
+        "反射&偶度&模"
+      ],
+      "source": "LatticeShapeSurvey.md"
+    },
+    {
+      "lines": {
+        "pfaffian": 31,
+        "偶图": 27,
+        "平移": 27,
+        "模": 33,
+        "符号": 31
+      },
+      "matched": [
+        "偶图&符号&模",
+        "平移&pfaffian&符号"
+      ],
+      "source": "LiteratureAudit59.md"
+    },
+    {
+      "lines": {
+        "偶图": 64,
+        "模": 3,
+        "相交": 246,
+        "符号": 121,
+        "配对": 95
+      },
+      "matched": [
+        "偶图&符号&模",
+        "相交&配对&符号"
+      ],
+      "source": "Local187.md"
+    },
+    {
+      "lines": {
+        "反射": 25,
+        "周期": 20,
+        "模4": 12,
+        "翻转": 25
+      },
+      "matched": [
+        "周期&反射&模4",
+        "模4&翻转"
+      ],
+      "source": "Pair32.md"
+    },
+    {
+      "lines": {
+        "pfaffian": 18,
+        "偶图": 20,
+        "平移": 49,
+        "模": 1,
+        "符号": 49
+      },
+      "matched": [
+        "偶图&符号&模",
+        "平移&pfaffian&符号"
+      ],
+      "source": "PairFlight146.md"
+    },
+    {
+      "lines": {
+        "pfaffian": 32,
+        "平移": 8,
+        "相交": 24,
+        "符号": 9,
+        "配对": 44
+      },
+      "matched": [
+        "平移&pfaffian&符号",
+        "相交&配对&符号"
+      ],
+      "source": "PartitionClassification.md"
+    },
+    {
+      "lines": {
+        "pfaffian": 28,
+        "二进": 26,
+        "相交": 7,
+        "符号": 26,
+        "配对": 20
+      },
+      "matched": [
+        "相交&配对&符号",
+        "pfaffian&二进"
+      ],
+      "source": "PartitionDesign2.md"
+    },
+    {
+      "lines": {
+        "偶图": 24,
+        "模": 46,
+        "相交": 32,
+        "符号": 46,
+        "配对": 3
+      },
+      "matched": [
+        "偶图&符号&模",
+        "相交&配对&符号"
+      ],
+      "source": "Resume104.md"
+    },
+    {
+      "lines": {
+        "偶图": 60,
+        "偶子图": 47,
+        "平方": 62,
+        "提升": 60,
+        "模": 3,
+        "符号": 7
+      },
+      "matched": [
+        "偶图&符号&模",
+        "偶子图&平方&提升"
+      ],
+      "source": "Resume134.md"
+    },
+    {
+      "lines": {
+        "压强": 3,
+        "模4": 18,
+        "行列式": 7
+      },
+      "matched": [
+        "模4&行列式",
+        "模4&压强"
+      ],
+      "source": "Resume136.md"
+    },
+    {
+      "lines": {
+        "偶图": 35,
+        "偶度": 38,
+        "反射": 50,
+        "模": 3,
+        "符号": 50
+      },
+      "matched": [
+        "偶图&符号&模",
+        "反射&偶度&模"
+      ],
+      "source": "Resume184.md"
+    },
+    {
+      "lines": {
+        "偶图": 7,
+        "模": 3,
+        "相交": 93,
+        "符号": 39,
+        "配对": 80
+      },
+      "matched": [
+        "偶图&符号&模",
+        "相交&配对&符号"
+      ],
+      "source": "Resume185.md"
+    },
+    {
+      "lines": {
+        "pfaffian": 11,
+        "平移": 11,
+        "相交": 23,
+        "符号": 31,
+        "配对": 27
+      },
+      "matched": [
+        "平移&pfaffian&符号",
+        "相交&配对&符号"
+      ],
+      "source": "Resume75.md"
+    },
+    {
+      "lines": {
+        "偶图": 9,
+        "模": 3,
+        "相交": 29,
+        "符号": 23,
+        "配对": 42
+      },
+      "matched": [
+        "偶图&符号&模",
+        "相交&配对&符号"
+      ],
+      "source": "Resume99.md"
+    },
+    {
+      "lines": {
+        "determinant": 4,
+        "mod4": 21,
+        "mod8": 22
+      },
+      "matched": [
+        "mod4&determinant",
+        "mod8&determinant"
+      ],
+      "source": "TraceDigits136.md"
+    },
+    {
+      "lines": {
+        "pfaffian": 7,
+        "平移": 14,
+        "相交": 45,
+        "符号": 29,
+        "配对": 7
+      },
+      "matched": [
+        "平移&pfaffian&符号",
+        "相交&配对&符号"
+      ],
+      "source": "Train144.md"
+    },
+    {
+      "lines": {
+        "modfour": 16,
+        "modfourpairing": 16
+      },
+      "matched": [
+        "modfour",
+        "modfourpairing"
+      ],
+      "source": "Verify133.py"
+    },
+    {
+      "lines": {
+        "偶图": 24,
+        "模": 34,
+        "相交": 34,
+        "符号": 8,
+        "配对": 11
+      },
+      "matched": [
+        "偶图&符号&模",
+        "相交&配对&符号"
+      ],
+      "source": "partition-trials.md"
+    },
+    {
+      "lines": {
+        "modfour": 7,
+        "modfourpairing": 7
+      },
+      "matched": [
+        "modfour",
+        "modfourpairing"
+      ],
+      "source": "research/plans/211-ghost.plan.json"
+    },
+    {
+      "lines": {
+        "g2": 10,
+        "mod8": 24,
+        "pfaffian": 18,
+        "二进": 22
+      },
+      "matched": [
+        "g2&mod8",
+        "pfaffian&二进"
+      ],
+      "source": "research/versions/pre203-review/research/topics.tsv"
+    },
+    {
+      "lines": {
+        "pfaffian": 43,
+        "偶图": 29,
+        "平移": 33,
+        "模": 3,
+        "符号": 23
+      },
+      "matched": [
+        "偶图&符号&模",
+        "平移&pfaffian&符号"
+      ],
+      "source": "checkpoints/ising3d-20261126T151006Z-4cc39d87.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "偶图": 24,
+        "模": 34,
+        "相交": 34,
+        "符号": 8,
+        "配对": 11
+      },
+      "matched": [
+        "偶图&符号&模",
+        "相交&配对&符号"
+      ],
+      "source": "checkpoints/ising3d-20261126T151701Z-82601d77.zip!partition-trials.md"
+    },
+    {
+      "lines": {
+        "g2": 10,
+        "mod8": 24,
+        "pfaffian": 18,
+        "二进": 22
+      },
+      "matched": [
+        "g2&mod8",
+        "pfaffian&二进"
+      ],
+      "source": "checkpoints/ising3d-20261216T022427Z-2b674d0c.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "g2": 10,
+        "mod8": 24,
+        "pfaffian": 18,
+        "二进": 22
+      },
+      "matched": [
+        "g2&mod8",
+        "pfaffian&二进"
+      ],
+      "source": "checkpoints/ising3d-20261216T022736Z-5372ace2.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "压强": 3,
+        "模4": 18,
+        "行列式": 7
+      },
+      "matched": [
+        "模4&行列式",
+        "模4&压强"
+      ],
+      "source": "checkpoints/round136-progress-20261203T134036Z.zip!Resume136.md"
+    },
+    {
+      "lines": {
+        "pfaffian": 39,
+        "平移": 50,
+        "符号": 39
+      },
+      "matched": [
+        "平移&pfaffian&符号"
+      ],
+      "source": "CausalTriple19.md"
+    },
+    {
+      "lines": {
+        "相交": 15,
+        "符号": 21,
+        "配对": 1
+      },
+      "matched": [
+        "相交&配对&符号"
+      ],
+      "source": "Collective39.md"
+    },
+    {
+      "lines": {
+        "相交": 23,
+        "符号": 46,
+        "配对": 88
+      },
+      "matched": [
+        "相交&配对&符号"
+      ],
+      "source": "Contacts189.md"
+    },
+    {
+      "lines": {
+        "偶图": 37,
+        "模": 50,
+        "符号": 22
+      },
+      "matched": [
+        "偶图&符号&模"
+      ],
+      "source": "Continue191.md"
+    },
+    {
+      "lines": {
+        "pfaffian": 26,
+        "平移": 3,
+        "符号": 20
+      },
+      "matched": [
+        "平移&pfaffian&符号"
+      ],
+      "source": "Defect189.md"
+    },
+    {
+      "lines": {
+        "偶图": 48,
+        "模": 5,
+        "符号": 5
+      },
+      "matched": [
+        "偶图&符号&模"
+      ],
+      "source": "Dimension190.md"
+    },
+    {
+      "lines": {
+        "相交": 113,
+        "符号": 65,
+        "配对": 45
+      },
+      "matched": [
+        "相交&配对&符号"
+      ],
+      "source": "Distance188.md"
+    },
+    {
+      "lines": {
+        "相交": 15,
+        "符号": 45,
+        "配对": 9
+      },
+      "matched": [
+        "相交&配对&符号"
+      ],
+      "source": "FKPorts22.md"
+    },
+    {
+      "lines": {
+        "偶度": 73,
+        "反射": 58,
+        "模": 58
+      },
+      "matched": [
+        "反射&偶度&模"
+      ],
+      "source": "Feedback35.md"
+    },
+    {
+      "lines": {
+        "模4": 41,
+        "翻转": 5
+      },
+      "matched": [
+        "模4&翻转"
+      ],
+      "source": "Flip158.md"
+    },
+    {
+      "lines": {
+        "相交": 80,
+        "符号": 34,
+        "配对": 94
+      },
+      "matched": [
+        "相交&配对&符号"
+      ],
+      "source": "Fold150Overlap.md"
+    },
+    {
+      "lines": {
+        "偶图": 13,
+        "模": 27,
+        "符号": 23
+      },
+      "matched": [
+        "偶图&符号&模"
+      ],
+      "source": "FullFork144.md"
+    },
+    {
+      "lines": {
+        "pfaffian": 7,
+        "平移": 7,
+        "符号": 3
+      },
+      "matched": [
+        "平移&pfaffian&符号"
+      ],
+      "source": "GaussianTest147.md"
+    },
+    {
+      "lines": {
+        "相交": 28,
+        "符号": 10,
+        "配对": 28
+      },
+      "matched": [
+        "相交&配对&符号"
+      ],
+      "source": "HistoricalAudit74.md"
+    },
+    {
+      "lines": {
+        "pfaffian": 8,
+        "二进": 13
+      },
+      "matched": [
+        "pfaffian&二进"
+      ],
+      "source": "InverseCancellation.md"
+    },
+    {
+      "lines": {
+        "交叉": 13,
+        "反射": 22,
+        "缺陷": 46
+      },
+      "matched": [
+        "交叉&反射&缺陷"
+      ],
+      "source": "Jet37.md"
+    },
+    {
+      "lines": {
+        "相交": 17,
+        "符号": 9,
+        "配对": 9
+      },
+      "matched": [
+        "相交&配对&符号"
+      ],
+      "source": "LayerPower99.md"
+    },
+    {
+      "lines": {
+        "相交": 15,
+        "符号": 15,
+        "配对": 7
+      },
+      "matched": [
+        "相交&配对&符号"
+      ],
+      "source": "Obstruction40.md"
+    },
+    {
+      "lines": {
+        "相交": 37,
+        "符号": 15,
+        "配对": 37
+      },
+      "matched": [
+        "相交&配对&符号"
+      ],
+      "source": "Octets193.md"
+    },
+    {
+      "lines": {
+        "偶图": 29,
+        "模": 1,
+        "符号": 8
+      },
+      "matched": [
+        "偶图&符号&模"
+      ],
+      "source": "PairObstruction146.md"
+    },
+    {
+      "lines": {
+        "相交": 9,
+        "符号": 3,
+        "配对": 41
+      },
+      "matched": [
+        "相交&配对&符号"
+      ],
+      "source": "Port91.md"
+    },
+    {
+      "lines": {
+        "偶图": 3,
+        "模": 37,
+        "符号": 31
+      },
+      "matched": [
+        "偶图&符号&模"
+      ],
+      "source": "Profile139.md"
+    },
+    {
+      "lines": {
+        "偶图": 204,
+        "模": 37,
+        "符号": 58
+      },
+      "matched": [
+        "偶图&符号&模"
+      ],
+      "source": "ProofGapIndex39.md"
+    },
+    {
+      "lines": {
+        "偶图": 13,
+        "模": 1,
+        "符号": 13
+      },
+      "matched": [
+        "偶图&符号&模"
+      ],
+      "source": "Resume105.md"
+    },
+    {
+      "lines": {
+        "偶图": 3,
+        "模": 22,
+        "符号": 7
+      },
+      "matched": [
+        "偶图&符号&模"
+      ],
+      "source": "Resume106.md"
+    },
+    {
+      "lines": {
+        "模4": 23,
+        "翻转": 17
+      },
+      "matched": [
+        "模4&翻转"
+      ],
+      "source": "Resume108.md"
+    },
+    {
+      "lines": {
+        "偶图": 35,
+        "模": 1,
+        "符号": 35
+      },
+      "matched": [
+        "偶图&符号&模"
+      ],
+      "source": "Resume111.md"
+    },
+    {
+      "lines": {
+        "偶图": 12,
+        "模": 3,
+        "符号": 8
+      },
+      "matched": [
+        "偶图&符号&模"
+      ],
+      "source": "Resume117.md"
+    },
+    {
+      "lines": {
+        "相交": 19,
+        "符号": 13,
+        "配对": 17
+      },
+      "matched": [
+        "相交&配对&符号"
+      ],
+      "source": "Resume125.md"
+    },
+    {
+      "lines": {
+        "偶图": 3,
+        "模": 3,
+        "符号": 8
+      },
+      "matched": [
+        "偶图&符号&模"
+      ],
+      "source": "Resume139.md"
+    },
+    {
+      "lines": {
+        "偶图": 25,
+        "模": 1,
+        "符号": 3
+      },
+      "matched": [
+        "偶图&符号&模"
+      ],
+      "source": "Resume171.md"
+    },
+    {
+      "lines": {
+        "偶图": 39,
+        "模": 3,
+        "符号": 3
+      },
+      "matched": [
+        "偶图&符号&模"
+      ],
+      "source": "Resume178.md"
+    },
+    {
+      "lines": {
+        "偶图": 13,
+        "模": 87,
+        "符号": 57
+      },
+      "matched": [
+        "偶图&符号&模"
+      ],
+      "source": "Resume180.md"
+    },
+    {
+      "lines": {
+        "偶图": 13,
+        "模": 41,
+        "符号": 48
+      },
+      "matched": [
+        "偶图&符号&模"
+      ],
+      "source": "Resume181.md"
+    },
+    {
+      "lines": {
+        "偶图": 37,
+        "模": 139,
+        "符号": 20
+      },
+      "matched": [
+        "偶图&符号&模"
+      ],
+      "source": "Resume191.md"
+    },
+    {
+      "lines": {
+        "correction": 120,
+        "matching": 120,
+        "signed": 120
+      },
+      "matched": [
+        "signed&correction&matching"
+      ],
+      "source": "Resume65.md"
+    },
+    {
+      "lines": {
+        "相交": 46,
+        "符号": 36,
+        "配对": 32
+      },
+      "matched": [
+        "相交&配对&符号"
+      ],
+      "source": "Resume92.md"
+    },
+    {
+      "lines": {
+        "correction": 114,
+        "matching": 107,
+        "signed": 24
+      },
+      "matched": [
+        "signed&correction&matching"
+      ],
+      "source": "Saturated135.md"
+    },
+    {
+      "lines": {
+        "相交": 33,
+        "符号": 7,
+        "配对": 13
+      },
+      "matched": [
+        "相交&配对&符号"
+      ],
+      "source": "SixPorts41.md"
+    },
+    {
+      "lines": {
+        "偶图": 3,
+        "模": 29,
+        "符号": 29
+      },
+      "matched": [
+        "偶图&符号&模"
+      ],
+      "source": "Split136.md"
+    },
+    {
+      "lines": {
+        "相交": 44,
+        "符号": 11,
+        "配对": 59
+      },
+      "matched": [
+        "相交&配对&符号"
+      ],
+      "source": "StringPort146.md"
+    },
+    {
+      "lines": {
+        "偶图": 11,
+        "模": 7,
+        "符号": 13
+      },
+      "matched": [
+        "偶图&符号&模"
+      ],
+      "source": "Tensor26.md"
+    },
+    {
+      "lines": {
+        "modfour": 232
+      },
+      "matched": [
+        "modfour"
+      ],
+      "source": "TraceDigits136.lean"
+    },
+    {
+      "lines": {
+        "偶图": 31,
+        "模": 8,
+        "符号": 3
+      },
+      "matched": [
+        "偶图&符号&模"
+      ],
+      "source": "Transfer147.md"
+    },
+    {
+      "lines": {
+        "相交": 11,
+        "符号": 11,
+        "配对": 9
+      },
+      "matched": [
+        "相交&配对&符号"
+      ],
+      "source": "Transport165Axis.md"
+    },
+    {
+      "lines": {
+        "偶度": 24,
+        "反射": 5,
+        "模": 5
+      },
+      "matched": [
+        "反射&偶度&模"
+      ],
+      "source": "Transport166.md"
+    },
+    {
+      "lines": {
+        "偶图": 24,
+        "模": 3,
+        "符号": 7
+      },
+      "matched": [
+        "偶图&符号&模"
+      ],
+      "source": "Trial16Inverse.md"
+    },
+    {
+      "lines": {
+        "相交": 86,
+        "符号": 73,
+        "配对": 88
+      },
+      "matched": [
+        "相交&配对&符号"
+      ],
+      "source": "Uniform193.md"
+    },
+    {
+      "lines": {
+        "模4": 36,
+        "翻转": 11
+      },
+      "matched": [
+        "模4&翻转"
+      ],
+      "source": "Width33.md"
+    },
+    {
+      "lines": {
+        "correction": 7,
+        "matching": 95,
+        "signed": 160
+      },
+      "matched": [
+        "signed&correction&matching"
+      ],
+      "source": "checkpoints/github-failures-4ddaa4e/README.en.md"
+    },
+    {
+      "lines": {
+        "correction": 34,
+        "matching": 93,
+        "signed": 158
+      },
+      "matched": [
+        "signed&correction&matching"
+      ],
+      "source": "checkpoints/github-readme-d9d92e7/README.en.md"
+    },
+    {
+      "lines": {
+        "correction": 7,
+        "matching": 95,
+        "signed": 160
+      },
+      "matched": [
+        "signed&correction&matching"
+      ],
+      "source": "checkpoints/github-token-use-bc0a934/README.en.md"
+    },
+    {
+      "lines": {
+        "相交": 77,
+        "符号": 141,
+        "配对": 9
+      },
+      "matched": [
+        "相交&配对&符号"
+      ],
+      "source": "proof203/Quenched.md"
+    },
+    {
+      "lines": {
+        "压强": 3,
+        "模4": 58
+      },
+      "matched": [
+        "模4&压强"
+      ],
+      "source": "proof208/Saturation.md"
+    },
+    {
+      "lines": {
+        "交叉": 215,
+        "反射": 106,
+        "缺陷": 189
+      },
+      "matched": [
+        "交叉&反射&缺陷"
+      ],
+      "source": "research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "压强": 3,
+        "模4": 58
+      },
+      "matched": [
+        "模4&压强"
+      ],
+      "source": "research/versions/pin208-for209/Saturation.md"
+    },
+    {
+      "lines": {
+        "pfaffian": 7,
+        "平移": 28,
+        "符号": 22
+      },
+      "matched": [
+        "平移&pfaffian&符号"
+      ],
+      "source": "sector-elimination.md"
+    },
+    {
+      "lines": {
+        "偶子图": 7,
+        "平方": 35,
+        "提升": 5
+      },
+      "matched": [
+        "偶子图&平方&提升"
+      ],
+      "source": "winding-and-pei-audit.md"
+    },
+    {
+      "lines": {
+        "偶度": 73,
+        "反射": 58,
+        "模": 58
+      },
+      "matched": [
+        "反射&偶度&模"
+      ],
+      "source": "checkpoints/Feedback35.zip!Feedback35.md"
+    },
+    {
+      "lines": {
+        "偶子图": 7,
+        "平方": 33,
+        "提升": 5
+      },
+      "matched": [
+        "偶子图&平方&提升"
+      ],
+      "source": "checkpoints/ising3d-20261126T141323Z-b1417c6a.zip!winding-and-pei-audit.md"
+    },
+    {
+      "lines": {
+        "偶图": 24,
+        "模": 33,
+        "符号": 8
+      },
+      "matched": [
+        "偶图&符号&模"
+      ],
+      "source": "checkpoints/ising3d-20261126T151006Z-4cc39d87.zip!partition-trials.md"
+    },
+    {
+      "lines": {
+        "偶图": 24,
+        "模": 35,
+        "符号": 8
+      },
+      "matched": [
+        "偶图&符号&模"
+      ],
+      "source": "checkpoints/ising3d-20261126T151332Z-765fdaf1.zip!partition-trials.md"
+    },
+    {
+      "lines": {
+        "相交": 46,
+        "符号": 36,
+        "配对": 32
+      },
+      "matched": [
+        "相交&配对&符号"
+      ],
+      "source": "checkpoints/ising3d-20261127T054545Z-537deb8b.zip!Resume92.md"
+    },
+    {
+      "lines": {
+        "偶图": 29,
+        "模": 1,
+        "符号": 8
+      },
+      "matched": [
+        "偶图&符号&模"
+      ],
+      "source": "checkpoints/ising3d-20261210T142601Z-2769295f.zip!PairObstruction146.md"
+    },
+    {
+      "lines": {
+        "偶图": 29,
+        "模": 1,
+        "符号": 8
+      },
+      "matched": [
+        "偶图&符号&模"
+      ],
+      "source": "checkpoints/ising3d-20261210T142712Z-5c9f310e.zip!PairObstruction146.md"
+    },
+    {
+      "lines": {
+        "偶图": 29,
+        "模": 1,
+        "符号": 8
+      },
+      "matched": [
+        "偶图&符号&模"
+      ],
+      "source": "checkpoints/ising3d-20261210T142744Z-277d818a.zip!PairObstruction146.md"
+    },
+    {
+      "lines": {
+        "偶度": 24,
+        "反射": 5,
+        "模": 5
+      },
+      "matched": [
+        "反射&偶度&模"
+      ],
+      "source": "checkpoints/ising3d-20261212T132431Z-3b6cde87.zip!Transport166.md"
+    },
+    {
+      "lines": {
+        "pfaffian": 26,
+        "平移": 3,
+        "符号": 20
+      },
+      "matched": [
+        "平移&pfaffian&符号"
+      ],
+      "source": "checkpoints/ising3d-20261215T053614Z-aece4c35.zip!Defect189.md"
+    },
+    {
+      "lines": {
+        "偶图": 47,
+        "模": 5,
+        "符号": 5
+      },
+      "matched": [
+        "偶图&符号&模"
+      ],
+      "source": "checkpoints/ising3d-20261215T062723Z-18c7c786.zip!Dimension190.md"
+    },
+    {
+      "lines": {
+        "偶图": 37,
+        "模": 139,
+        "符号": 20
+      },
+      "matched": [
+        "偶图&符号&模"
+      ],
+      "source": "checkpoints/ising3d-20261215T074126Z-8a881924.zip!Resume191.md"
+    },
+    {
+      "lines": {
+        "交叉": 215,
+        "反射": 106,
+        "缺陷": 189
+      },
+      "matched": [
+        "交叉&反射&缺陷"
+      ],
+      "source": "checkpoints/ising3d-20261216T060238Z-b4112bb9.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "偶图": 3,
+        "模": 20,
+        "符号": 20
+      },
+      "matched": [
+        "偶图&符号&模"
+      ],
+      "source": "checkpoints/round136-proof-sources-20261203T132303Z.zip!Split136.md"
+    },
+    {
+      "lines": {
+        "偶图": 3,
+        "模": 3,
+        "符号": 8
+      },
+      "matched": [
+        "偶图&符号&模"
+      ],
+      "source": "checkpoints/round139-profiles-20261210T092542Z.zip!Resume139.md"
+    },
+    {
+      "lines": {
+        "相交": 113,
+        "符号": 65,
+        "配对": 45
+      },
+      "matched": [
+        "相交&配对&符号"
+      ],
+      "source": "checkpoints/round188-30-verified.zip!Distance188.md"
+    },
+    {
+      "lines": {
+        "相交": 113,
+        "符号": 65,
+        "配对": 45
+      },
+      "matched": [
+        "相交&配对&符号"
+      ],
+      "source": "checkpoints/round188-joint-intermediate.zip!Distance188.md"
+    },
+    {
+      "lines": {
+        "偶图": 48,
+        "模": 5,
+        "符号": 5
+      },
+      "matched": [
+        "偶图&符号&模"
+      ],
+      "source": "checkpoints/round190-rebuild-a.zip!Dimension190.md"
+    },
+    {
+      "lines": {
+        "相交": 84,
+        "符号": 71,
+        "配对": 86
+      },
+      "matched": [
+        "相交&配对&符号"
+      ],
+      "source": "checkpoints/round193-uniform6.zip!Uniform193.md"
+    },
+    {
+      "lines": {
+        "相交": 79,
+        "符号": 141,
+        "配对": 58
+      },
+      "matched": [
+        "相交&配对&符号"
+      ],
+      "source": "checkpoints/round194-audited.zip!ising3d/research/test_protocol.py"
+    },
+    {
+      "lines": {
+        "偶图": 3,
+        "模": 23,
+        "符号": 23
+      },
+      "matched": [
+        "偶图&符号&模"
+      ],
+      "source": "checkpoints/split136-with-c266-20261203T132649Z.zip!Split136.md"
+    }
+  ],
+  "id": "212-modfour",
+  "overlap": [],
+  "plan_state": "f8683cf501e5753d0144224869fd10fe4c4202223a8a6a01069c6c8ca636f81d",
+  "spec": {
+    "formula": "G(z)=(1+z²)/(1−z²)·(1+z)^3·Φ(√z/(1+z)) mod4; 2G≡2A; G²/A²≡1+4z²/(1−z⁴) mod8; z=tanh K; U≡z²/(1−z²) mod2",
+    "inputs": "Li(4.2)，211真实表46阶中第一缺位，有限图偶子图和、立方格反射与带符号配对",
+    "obstacle": "任意图的 Pfaffian 有交叉符号。直接特征二求导丢失信息。核对189局部缺陷、旧的模四票、跨维绕圈、有限盒及其极限。",
+    "question": "格林单核提升 A 能否用 (1+z²)/(1−z²) 一次修正得到全阶 G mod 4，从而再多预测一位真实温度能量",
+    "target": "证明全部温度阶的 G mod4 或给出首个反例，检验能量第a+2位，不将任意图反例当作立方格反例",
+    "terms": "modfour|mod4&pfaffian|模4&行列式|模四&行列式|模四&配分|mod 4&determinant|modulo 4&graph|modulo four&Ising|mod 8&determinant|mod4&格林|偶子图&模4|模四&折叠|偶图&符号&模|ModFourPairing|signed&correction&matching|交叉&反射&缺陷|平移&Pfaffian&符号|奇周期&行列式|周期&反射&模4|二进&行列式&升位|相交&配对&符号|四模&偶子图|Kac–Ward&mod4|偶子图&平方&提升|G²&mod8|G&模四&返回|模4&压强|模4&翻转|模四&旋转|非回溯&模4|Φ&单核|反射&偶度&模|Ihara&Ising|Pfaffian&二进|Frobenius&模四|接触&行列式&模4|modulo 4&Ising",
+    "via": "寻找有限图或奇周期盒的提升，检验反射或旋转对称消去交叉缺陷、平方差计数、二进系数配对。把行列式的闭步权直接与偶子图比较并检测统一修正"
+  },
+  "topics": [
+    "PF",
+    "WIND"
+  ]
+}

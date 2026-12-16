@@ -1,0 +1,18 @@
+{
+  "delta": "将算符按每个温度和层权单项式分组，用只由不同温度次数决定的多项式消掉有理首项。证明非零性，直接输出第194轮投影的原始输入",
+  "id": "195-euler",
+  "kind": "formalize",
+  "prior": {
+    "Direct194.md": "e50cf5631ad5423fe175b59076e7605eccf1a0c50488e200d8fd281316f8657b",
+    "TraceEquation136.lean": "f5196be2ef6a7808f7bd5b0d34abb488192d9b45bae2f5f2da3654591d70baaf",
+    "proof194/Apply194.lean": "f5c8c9fa7f01bd5409ac2caaba0052a59b6cf9ccaeabf26f50048deed4ea9a7f",
+    "proof194/Chart.md": "132e2f8cc2e1a3e9d5b2031f148a1605c187be445b58c31ce702bf313f451e28",
+    "proof194/Quotient194.lean": "6959ba61e78f6da3b6f6e4d676716fb0d3976b2d162b06b447dc720d4f9997ed"
+  },
+  "question": "体对角线结构因子的温度方程从 S 到 H 的封闭性",
+  "scope": "零场三维简单立方格，t=tanh K=xu，W=u^-3。对固定 W 用 Euler 温度导数，算符系数先清为多项式",
+  "stop": "从 S 的任意有限非零 Euler 方程及 PS=1 得到 R(x,0) 的非零方程即停，若消去会吞掉算符则给出最小反例",
+  "topics": [
+    "DIAGONAL"
+  ]
+}

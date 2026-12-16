@@ -1,8 +1,23 @@
 # 三维 Ising 模型的解析解研究
 
-**简体中文** · [English](README.en.md)　|　[英文预印本](paper/ising3d_distance_gf_zenodo.pdf) · [文献形式化审计](formal-audit/FORMALIZATION_SUMMARY.md) · [失败与修正](docs/FAILURES.md) · [节省推理 token](docs/TOKEN-USE.md) · [复验](#verify) · [逐轮索引](#round-index) · [研究计划](docs/next-187.md)
+**简体中文** · [English](README.en.md)　|　[英文预印本](paper/ising3d_distance_gf_zenodo.pdf) · [文献形式化审计](formal-audit/FORMALIZATION_SUMMARY.md) · [失败与修正](docs/FAILURES.md) · [节省推理 token](docs/TOKEN-USE.md) · [复验](#verify) · [逐轮索引](#round-index) · [最新导读](docs/2026-12-16.md)
 
-**截至 2026 年 12 月 13 日，研究记录更新至第 187 轮。** 本项目研究简单立方格上零场、均匀最近邻的铁磁 Ising 模型，目标是寻找全温区的解析解，同时检验哪些数学表示能够描述它。全温闭式仍未得到。现有的排除结果各有适用范围，无法据此断言所有解析解都不存在。
+**更新至第 212 轮，2026 年 12 月 16 日。** 本项目研究简单立方格上的零场、均匀最近邻铁磁 Ising 模型。目标是求出全温区解析解，或证明哪些表示形式行不通。全温闭式与等耦合压强的一般微分超越性问题仍然开放。
+
+## 本次进展
+
+[第 212 轮](proof212/Plane.md)把约化每点配分函数模 4 时剩余的单圈贡献降到二维方格。令 $z=\tanh K$，$G_3=\exp F_3$，其中 $F_3$ 是扣除 $\log 2+3\log\cosh K$ 的每点压强。研究稿得到高温原点的逐系数同余
+
+$$
+G_3(z)\equiv\frac{1+z^2}{1-z^2}(1+z)^3
+\Phi_3\!\left(\frac{\sqrt z}{1+z}\right)\pmod4 .
+$$
+
+$\Phi_3$ 只用立方格自由游走的返回数。该式确定每个温度阶的部分二进制位，直接改成模 8 会在三阶失败，首个偶数阶失败在四阶。格点对应和热力学极限仍有纸笔步骤。[Lean 证明的假设](proof212/Bridge212.lean)与[范围说明](proof212/Plane.md)应对照阅读。
+
+- [第 210 轮](proof210/Contact.md)给出有限自旋乘积的高温展开与显式尾界，保证范围为 $|z|\le 1/20$。
+- [第 209 轮](proof209/Return.md)与[第 212 轮](proof212/Plane.md)两条公式在共同精度下核对至 1024 阶。独立文献表只覆盖到 46 阶。[运行代码](proof212/Additional212.py) · [原始输出](docs/checks-209-212.log)
+- [第 188–212 轮导读](docs/2026-12-16.md) · [第 1–212 轮逐轮入口](research/ROUNDS.md) · [主题与已知障碍](research/TOPICS.md) · [重复方法复核](research/METHODS-203.md)
 
 **[第 1–187 轮失败与修正](docs/FAILURES.md)**　哪些猜想已有反例，哪些还缺证明？复盘追踪了小截面的四次方程、共享自旋导致的排序翻转、第 182 轮的分母遗漏，以及 Lean 反复报在第 11 行的原因。
 
@@ -14,30 +29,24 @@
 
 $$
 c_n(K)=\operatorname{Cov}_K(\varepsilon_0,\varepsilon_n),
-\qquad G(K,z)=\sum_{n\ge0}c_n(K)z^n .
+\qquad G(K,\xi)=\sum_{n\ge0}c_n(K)\,\xi^n .
 $$
 
-当 $z=0$ 时，只剩同一根键的方差。由 $\varepsilon_0^2=1$ 得 $G(K,0)=1-u(K)^2$，其中 $u(K)=\langle\varepsilon_0\rangle_K$ 是最近邻相关。若能求出这一项，就能在高温分支上确定 $u$，再求出压强 $p$，即每点对数配分函数。这里利用的是 $p'(K)=3u(K)$ 和 $p(0)=\log 2$。
+当 $\xi=0$ 时，只剩同一根键的方差。由 $\varepsilon_0^2=1$ 得 $G(K,0)=1-u(K)^2$，其中 $u(K)=\langle\varepsilon_0\rangle_K$ 是最近邻相关。若能求出这一项，就能在高温分支上确定 $u$，再求出压强 $p$，即每点对数配分函数。这里利用的是 $p'(K)=3u(K)$ 和 $p(0)=\log 2$。
 
 | 固定的量 | 研究的变量 | 已有结果与缺口 |
 | --- | --- | --- |
-| $0<K<\infty$ | 距离权重 $z$ | [第 148 轮预印本](paper/ising3d_distance_gf_zenodo.pdf)给出 $G$ 对 $z$ 微分超越的论证。[Lean 定理](DiffTransform148.lean)列出了所需的谱和路径假设。 |
-| 超越数 $0<z<1$ | 耦合 $K$ | [第 186 轮](Temperature186.md)在高温区靠近展开点处论证 $G$ 对 $K$ 微分超越。[关键形式步骤](Shell186Order.lean)已用 Lean 核验。 |
-| $z=0$ | 耦合 $K$ | [第 187 轮](Resume187.md)得到逐阶恢复公式。$G(K,0)$ 与 $p(K)$ 对 $K$ 是否微分超越仍未解决。 |
+| $0<K<\infty$ | 距离权重 $\xi$ | [第 148 轮预印本](paper/ising3d_distance_gf_zenodo.pdf)给出 $G$ 对 $\xi$ 微分超越的论证。[Lean 定理](DiffTransform148.lean)列出了所需的谱和路径假设。 |
+| 超越数 $0<\xi<1$ | 耦合 $K$ | [第 186 轮](Temperature186.md)在高温区靠近展开点处论证 $G$ 对 $K$ 微分超越。[关键形式步骤](Shell186Order.lean)已用 Lean 核验。 |
+| $\xi=0$ | 耦合 $K$ | [第 187 轮](Resume187.md)得到逐阶恢复公式。$G(K,0)$ 与 $p(K)$ 对 $K$ 是否微分超越仍未解决。 |
 
-这里的**微分超越**指函数与它的有限阶导数之间不存在系数属于指定基域的非零多项式关系。第 186 轮的论证依赖于超越数不会使有理系数非零多项式变为零。取 $z=0$ 时，所有含因子 $z$ 的项都会消失，原论证失效。
+这里的**微分超越**指函数与它的有限阶导数之间不存在系数属于指定基域的非零多项式关系。第 186 轮的论证依赖于超越数不会使有理系数非零多项式变为零。取 $\xi=0$ 时，所有含因子 $\xi$ 的项都会消失，原论证失效。
 
-### 下一项可以独立核对的计算
+### 第 187 轮提出的检验已完成
 
-令 $t=\tanh K$。[第 187 轮的八阶公式](Recover187.md)给出了零距离系数与九个正距离系数的关系。
+[第 188 轮](Resume188.md)按[第 187 轮的八阶公式](Recover187.md)所需，独立算出无限立方格的九个正距离系数。八阶的加权和为 $-1256$，加上四点谱带的修正 $24$ 得 $-1232$，与[直接圈枚举](Loop188.md)一致。十阶修正为 $Q_{2,1}(n)=168n^2+568n+776$，其中 $776$ 来自两个局部二点系数和真实格点几何。[距离差分表](Distance188.md) · [Lean 验证](One188.lean)
 
-$$
-[t^8]c_0=24+\sum_{j=1}^{9}(-1)^{j+1}\binom{9}{j}[t^{8+2j}]c_j .
-$$
-
-其中 24 来自四点谱带的六个末态，每个首振幅为 2。[有限管传递和立方格圈计数](TestTransfer187.log)给出两个不同的检验。横截面为 $4\times3$ 的无限长管满足该差分关系，左侧为 $-988$。无限立方格的独立圈计数给出 $-1232$，所以右侧九项的加权和应为 $-1256$。**下一步要从无限格直接计算这九项**，再到十阶检验新增的四点修正。
-
-[替代正谱的构造](Match187.md)说明，预先指定的有限阶展开和有限批局部检验仍可能与微分代数的零距离函数相容。该构造没有实现完整的无限格 Gibbs 态。[研究计划](docs/next-187.md)因此优先检验所有距离共同满足的局部条件与温度求导公式。
+[第 187 轮的替代正谱](Match187.md)仍限制着这条路线。有限阶匹配没有确定无限格 Gibbs 态。[当时的计划](docs/next-187.md)保留作历史对照。
 
 ## 从哪里读起
 
@@ -65,14 +74,17 @@ python verify_rounds.py
 | --- | --- |
 | [第 148 轮扩展包](verify_all.py) | [清单](CheckedAll148.json)和[日志](VerifiedAll148.log)覆盖 31 个模块。26 个未使用原生求值，5 个含 `Lean.ofReduceBool`。 |
 | [第 149–187 轮](verify_rounds.py) | 39 轮共 651 个目标，含依赖去重后为 663 个本地模块。[第 149–173 轮指南](docs/2026-12-12.md)列出两份涉及原生求值的文件。[第 174–187 轮指南](docs/2026-12-13.md)附[最近两轮重编记录](docs/replay-186-187.log)。 |
+| [第 188–212 轮](docs/2026-12-16.md) | 25 轮、26 套清单、298 个 Lean 目标，含依赖共 339 份不同源码。第 194 轮有[原包](Checked194.json)和[增补](proof194/Checked194.json)。[选定轮次重新编译记录](docs/replay-194-210-212.log) |
 
-要重新编译，请按 [Lean 工具链](lean-toolchain)和 [Mathlib 配置](lakefile.lean)使用 4.8.0。下面分别构建第 148 轮的[无原生求值子集](Ising148Pure.lean)，并在临时目录重编第 187 轮及其依赖。
+要重新编译，请按 [Lean 工具链](lean-toolchain)和 [Mathlib 配置](lakefile.lean)使用 4.8.0。以下示例构建[第 148 轮无原生求值子集](Ising148Pure.lean)，再将第 194 轮的两个包和第 210–212 轮连同依赖复制到临时目录重编。
 
 ~~~sh
 lake exe cache get
 lake build Ising148Pure
-lake env python verify_rounds.py --replay 187
+lake env python verify_rounds.py --replay 194 210 211 212
 ~~~
+
+可在 `verify_rounds.py` 后列出第 149–212 轮中的任意轮号。省略轮号会审计全部 64 轮，共 65 套清单、949 个目标和 998 份不同源码。`--replay` 不会修改归档记录。
 
 完整的[第 148 轮入口](Ising148All.lean)包含原生求值模块。执行 `python verify_all.py` 会重写该包的清单和日志。Lean 证明的范围以每条定理的假设和结论为准。谱表示、热力学极限和部分格点计数仍有书面推导，独立计算的作用是检验指定实例。
 
@@ -169,6 +181,56 @@ lake env python verify_rounds.py --replay 187
 | [第 185 轮](Resume185.md) | 多四条格边时的三次温度换元 | [Shell185Change](Shell185Change.lean) | [Verified185.log](Verified185.log) |
 | [第 186 轮](Resume186.md) | 固定超越距离权重时的温度微分超越论证 | [Shell186Order](Shell186Order.lean) | [Verified186.log](Verified186.log) |
 | [第 187 轮](Resume187.md) | 奇偶逆矩首项、替代正谱与零距离恢复 | [Shell187Recover](Shell187Recover.lean) | [Verified187.log](Verified187.log) |
+
+</details>
+
+<details>
+<summary>第 188–194 轮　四点修正、任意维和复温度</summary>
+
+| 轮次记录 | 研究内容 | Lean 源码 | 清单 | 日志 |
+| --- | --- | --- | --- | --- |
+| [第 188 轮](Resume188.md) | 九个正距离系数与四点带的十阶修正 776 | [One188](One188.lean) | [JSON](Checked188.json) | [日志](Verified188.log) |
+| [第 189 轮](Resume189.md) | 四点带的下一阶与平面缺陷核 | [Defect189](Defect189.lean) | [JSON](Checked189.json) | [日志](Verified189.log) |
+| [第 190 轮](Resume190.md) | 任意维的级数与三维特化 | [Dimension190](Dimension190.lean) | [JSON](Checked190.json) | [日志](Verified190.log) |
+| [第 191 轮](Resume191.md) | 同终点行走与修正项 | [Green191](Green191.lean) | [JSON](Checked191.json) | [日志](Verified191.log) |
+| [第 192 轮](Resume192.md) | 高场展开、占据率反演与零场极限 | [Bracket192](Bracket192.lean) | [JSON](Checked192.json) | [日志](Verified192.log) |
+| [第 193 轮](Resume193.md) | 算术张量、复温度与八阶系数 | [Scale193](Scale193.lean) | [JSON](Checked193.json) | [日志](Verified193.log) |
+| [第 194 轮](Resume194.md) | 数字递推、代数选根与体对角线结构因子 | [Wound194](Wound194.lean) | [JSON](Checked194.json) | [日志](Verified194.log) |
+| [第 194 轮增补](proof194/Chart.md) | 增补　投影中的非零温度算符 | [Apply194](proof194/Apply194.lean) | [JSON](proof194/Checked194.json) | [日志](proof194/Verified194.log) |
+
+</details>
+
+<details>
+<summary>第 195–205 轮　零场相关、显式误差和低温混合导数</summary>
+
+| 轮次记录 | 研究内容 | Lean 源码 | 清单 | 日志 |
+| --- | --- | --- | --- | --- |
+| [第 195 轮](proof195/Euler.md) | 欧拉方程的首项消去与投影 | [Assemble195](proof195/Assemble195.lean) | [JSON](proof195/Checked195.json) | [日志](proof195/Verified195.log) |
+| [第 196 轮](proof196/Sech.md) | 零场有限自旋相关的温度多项式 | [Abel196](proof196/Abel196.lean) | [JSON](proof196/Checked196.json) | [日志](proof196/Verified196.log) |
+| [第 197 轮](proof197/Log.md) | 对数换元下的绝对收敛与尾项 | [Tail197](proof197/Tail197.lean) | [JSON](proof197/Checked197.json) | [日志](proof197/Verified197.log) |
+| [第 198 轮](proof198/Lock.md) | 非均匀耦合、删键与锁键比较 | [Cut198](proof198/Cut198.lean) | [JSON](proof198/Checked198.json) | [日志](proof198/Verified198.log) |
+| [第 199 轮](proof199/Moments.md) | 留数判据的反例与链上的系数符号 | [Obstruction199](proof199/Obstruction199.lean) | [JSON](proof199/Checked199.json) | [日志](proof199/Verified199.log) |
+| [第 200 轮](proof200/Rails.md) | 带相关端点的多重回路传递 | [Rails200](proof200/Rails200.lean) | [JSON](proof200/Checked200.json) | [日志](proof200/Verified200.log) |
+| [第 201 轮](proof201/Modulus.md) | 零场局部联合分布的误差与温度连续性 | [Modulus201](proof201/Modulus201.lean) | [JSON](proof201/Checked201.json) | [日志](proof201/Verified201.log) |
+| [第 202 轮](proof202/Fejer.md) | 高场系数的 Fejér 求和与最近邻相关 | [Kernel202](proof202/Kernel202.lean) | [JSON](proof202/Checked202.json) | [日志](proof202/Verified202.log) |
+| [第 203 轮](proof203/Quenched.md) | 重叠图案与局部自旋相关的误差 | [Quenched203](proof203/Quenched203.lean) | [JSON](proof203/Checked203.json) | [日志](proof203/Verified203.log) |
+| [第 204 轮](proof204/Rim.md) | 低温双变量压强的混合导数 | [Mixed204](proof204/Mixed204.lean) | [JSON](proof204/Checked204.json) | [日志](proof204/Verified204.log) |
+
+</details>
+
+<details>
+<summary>第 206–212 轮　等耦合高温级数和算术降维</summary>
+
+| 轮次记录 | 研究内容 | Lean 源码 | 清单 | 日志 |
+| --- | --- | --- | --- | --- |
+| [第 205 轮](proof205/Stacks.md) | 固定纵向权重的多层余项 | [Remainder205](proof205/Remainder205.lean) | [JSON](proof205/Checked205.json) | [日志](proof205/Verified205.log) |
+| [第 206 轮](proof206/Cubic.md) | 等耦合高温模二导数空间的三次增长 | [Cost206](proof206/Cost206.lean) | [JSON](proof206/Checked206.json) | [日志](proof206/Verified206.log) |
+| [第 207 轮](proof207/Joint.md) | 配分函数、导数和压强的条件性代数独立 | [Five207](proof207/Five207.lean) | [JSON](proof207/Checked207.json) | [日志](proof207/Verified207.log) |
+| [第 208 轮](proof208/Saturation.md) | 能量高位与有限扩张判据 | [First208](proof208/First208.lean) | [JSON](proof208/Checked208.json) | [日志](proof208/Verified208.log) |
+| [第 209 轮](proof209/Return.md) | 最近邻相关模 16 与偏轴返回 | [Readout209](proof209/Readout209.lean) | [JSON](proof209/Checked209.json) | [日志](proof209/Verified209.log) |
+| [第 210 轮](proof210/Contact.md) | 有限自旋组的高温常数项展开与余项 | [History210](proof210/History210.lean) | [JSON](proof210/Checked210.json) | [日志](proof210/Verified210.log) |
+| [第 211 轮](proof211/Ghost.md) | 温度子列的精度与逆向恢复 | [Inverse211](proof211/Inverse211.lean) | [JSON](proof211/Checked211.json) | [日志](proof211/Verified211.log) |
+| [第 212 轮](proof212/Plane.md) | 单圈降维与三维配分函数模 4 | [Bridge212](proof212/Bridge212.lean) | [JSON](proof212/Checked212.json) | [日志](proof212/Verified212.log) |
 
 </details>
 

@@ -1,0 +1,185 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Pivot206.lean exit=0
+'Cubic206.shear' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cubic206.reduced_frame' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cubic206.Place.cap' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cubic206.Place.power' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Cost206.lean exit=0
+'Cubic206.Cost.power' depends on axioms: [propext]
+'Cubic206.split_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic206.digit_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic206.Place.fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Taylor206.lean exit=0
+'Cubic206.Cost.pow_coeff' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cubic206.Cost.pow_residual' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cubic206.Cost.seven_inverse' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Residues206.lean exit=0
+'Cubic206.Place.exact_pole' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Tower206.lean exit=0
+'Cubic206.Tower.small' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cubic206.Tower.realize' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cubic206.Tower.scale3' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cubic206.Tower.peak_index' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cubic206.Tower.cheap' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Link206.lean exit=0
+'Cubic206.Link.reverse' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cubic206.Link.forward' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cubic206.Link.backward' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Trace206.lean exit=0
+'Cubic206.Place.mul_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic206.Tower.split' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cubic206.Tower.seed' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cubic206.Tower.window' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Grid206.lean exit=0
+'Cubic206.grid_independent' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cubic206.frob_independent' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cubic206.Tower.grid_free' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cubic206.Tower.grid_mem' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cubic206.Tower.grid_card' depends on axioms: [propext, Quot.sound]
+
+Clear206.lean exit=0
+'Cubic206.Link.back_fits' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cubic206.Link.physical_grid' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cubic206.Link.lower' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Height206.lean exit=0
+'Cubic206.Link.jet_pole' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cubic206.Link.delta_z' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cubic206.Link.delta_frob' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cubic206.Link.delta_g' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cubic206.Link.common' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Monom206.lean exit=0
+'Cubic206.W_mul' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cubic206.binary_words' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Count206.lean exit=0
+'Cubic206.mul_ind' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cubic206.dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cubic206.Link.upper_level' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cubic206.Link.ceiling' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cubic206.Link.floor' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cubic206.Link.cubic' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Binary206.lean exit=0
+'Cubic206.binary' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cubic206.Tower.nonzero_sum' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cubic206.Tower.powers_free' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cubic206.sharp_binary' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Transfer194.lean exit=0
+'Transfer194.compress' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Transfer194.terminal' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Transfer194.power' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Transfer194.recurrent' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Transfer194.uniform' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Grade194.lean exit=0
+'Grade194.rows_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grade194.left_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grade194.newest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grade194.keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grade194.gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grade194.powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Reduce194.lean exit=0
+'Reduce194.reduce_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduce194.reduce_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduce194.rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Tower194.lean exit=0
+'Tower194.via' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tower194.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tower194.free_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tower194.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Output194.lean exit=0
+'Output194.rank_cap' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Output194.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Output194.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Output194.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Derivation207.lean exit=0
+'Joint207.Flow.d_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint207.Flow.test_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint207.Flow.test_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint207.Flow.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Equation207.lean exit=0
+'Joint207.Equation.gates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint207.Equation.plain_der' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint207.Equation.inverse_der' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint207.Equation.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint207.Equation.quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint207.Equation.jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Lift207.lean exit=0
+'Joint207.clear_rat' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Joint207.all_even' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Joint207.integral_lift' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Bridge207.lean exit=0
+'Joint207.Bridge.lift_words' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Joint207.Bridge.block_card' depends on axioms: [propext, Quot.sound]
+'Joint207.Bridge.block' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Relation207.lean exit=0
+'Joint207.Rel.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint207.Rel.separable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint207.Rel.gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint207.Flow.dpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint207.Rel.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LogBase207.lean exit=0
+'Joint207.Steps.chain_rule' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Joint207.Steps.closed' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Joint207.Steps.top' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Joint207.Steps.rigid' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Eliminate207.lean exit=0
+'Joint207.Steps.eliminate' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Joint207.Steps.free' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+NoEquation207.lean exit=0
+'Joint207.defeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint207.no_equation' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Rise207.lean exit=0
+'Joint207.rebox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint207.Rel.sep_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint207.Rel.drift_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint207.Dep.rise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint207.Germ.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Jets207.lean exit=0
+'Joint207.no_second' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Joint207.no_first' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Joint207.no_zero' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Joint207.coeff_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint207.independent_jets' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Powers207.lean exit=0
+'Joint207.Flow.prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint207.Primitives.degree_down' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Joint207.Primitives.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint207.Primitives.term' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Joint207.Primitives.independent' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Primitive207.lean exit=0
+'Joint207.rationalize' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Joint207.checked' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Joint207.primitive_independent' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Five207.lean exit=0
+'Joint207.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint207.Logs.free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint207.combine' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Joint207.joint_five' depends on axioms: [propext, Quot.sound, Classical.choice]

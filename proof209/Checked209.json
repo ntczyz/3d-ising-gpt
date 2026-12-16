@@ -1,0 +1,146 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "Assemble209.lean",
+    "Binom209.lean",
+    "Digits209.lean",
+    "Feedback209.lean",
+    "Green209.lean",
+    "Half209.lean",
+    "Readout209.lean",
+    "TowerMatch209.lean",
+    "Trace209.lean",
+    "Triples209.lean"
+  ],
+  "sources": {
+    "Orbit208.lean": {
+      "source": "ba7657523a7f1828131acbba351b021d6095834fe0b58cd882bd083cbc6d4790",
+      "inputs": {},
+      "deps": {},
+      "object": "ecdd5050ba04ae0133cf676ba7e4314f2dfaa744c667d7984763b598c962a6a3",
+      "log": "'Saturate208.double_power' depends on axioms: [propext, Quot.sound]\n'Saturate208.binary_sum' depends on axioms: [propext, Quot.sound]\n'Saturate208.primary_energy' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "First208.lean": {
+      "source": "2b229be574bf55d8985cae48b5c3b431ed631582e70da9e80c8b07abec67733b",
+      "inputs": {},
+      "deps": {
+        "Orbit208.lean": "ecdd5050ba04ae0133cf676ba7e4314f2dfaa744c667d7984763b598c962a6a3"
+      },
+      "object": "ecf2a7d606d9f93ab9ce88a2b4d5d37022f272d460e0116031859c886179c2c2",
+      "log": "'Saturate208.axial_bit' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Saturate208.orbit_rel' depends on axioms: [propext]\n'Saturate208.orbit_as' depends on axioms: [propext]\n'Saturate208.residue_AS' depends on axioms: [propext]\n'Saturate208.primary_tower' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Digits209.lean": {
+      "source": "7d6a45ba7f84773104084bdff85b0c60e3ae44c160e2f00b5c8acc783ea67792",
+      "inputs": {},
+      "deps": {
+        "First208.lean": "ecf2a7d606d9f93ab9ce88a2b4d5d37022f272d460e0116031859c886179c2c2"
+      },
+      "object": "9dede7a78202f51ab31709ce8eeaf43c2c8bbb89ead73129ae900d90e2b4b954",
+      "log": "'Return209.exact_carry' depends on axioms: [propext, Quot.sound]\n'Return209.pair_as' depends on axioms: [propext]\n'Return209.pair_closed' depends on axioms: [propext]\n'Return209.read_digit' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "Trace209.lean": {
+      "source": "fc1182c22b2e85d6bb2454c08a0ae60d72ea10d743244cd0ba28a2102fa98684",
+      "inputs": {},
+      "deps": {
+        "Digits209.lean": "9dede7a78202f51ab31709ce8eeaf43c2c8bbb89ead73129ae900d90e2b4b954"
+      },
+      "object": "a83339f190865159c6583cdae154445fd55a0fc5a84032ab72110ad035f3fe17",
+      "log": "'Return209.trace_pow' depends on axioms: [propext, Quot.sound]\n'Return209.trace_sum' depends on axioms: [propext, Quot.sound]\n'Return209.ladder' depends on axioms: [propext, Quot.sound]\n'Return209.ladder_sum' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "Assemble209.lean": {
+      "source": "a9fdeca001736e4a682bf85a26a0ffb3d07a3be21469d30b17035ff1c612a941",
+      "inputs": {},
+      "deps": {
+        "Trace209.lean": "a83339f190865159c6583cdae154445fd55a0fc5a84032ab72110ad035f3fe17"
+      },
+      "object": "3c91e40a9dc5988d20e2dcc6472aeadb4b0c013aa82a5f62d30d9fd1b0ac37f4",
+      "log": "'Return209.convert_energy' depends on axioms: [propext, Quot.sound]\n'Return209.divide_trace' depends on axioms: [propext, Quot.sound]\n'Return209.rational_shift' depends on axioms: [propext, Quot.sound]\n'Return209.D_cube' depends on axioms: [propext, Quot.sound]\n'Return209.D_pairs' depends on axioms: [propext, Quot.sound]\n'Return209.assemble' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "TraceThree136.lean": {
+      "source": "bf0f64f40c505df0c11c7289a8856662816ae8981428c4b2d13f8d03cf8e1c97",
+      "inputs": {},
+      "deps": {},
+      "object": "753d4fe801ea586b5d454c268ca6d535fd57588cd3afc78e3d53c483d74a220d",
+      "log": "'TraceThree136.trace_factor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TraceThree136.zero_exponents' depends on axioms: [Classical.choice, propext, Quot.sound]\n'TraceThree136.weyl_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TraceThree136.moment_formula' depends on axioms: [propext, Quot.sound, Classical.choice]\n'TraceThree136.moment_step' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TraceThree136.moment_zero' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "TraceDigits136.lean": {
+      "source": "d052e052ecd648fe3f59c14f94f12edddfd5bcbcf6e2b8c1534e338cd5d42f35",
+      "inputs": {},
+      "deps": {
+        "TraceThree136.lean": "753d4fe801ea586b5d454c268ca6d535fd57588cd3afc78e3d53c483d74a220d"
+      },
+      "object": "13911dc8b147b3906eb874bb8abcbd1f4f80336efec5e24af8074de8ac6b0ec8",
+      "log": "'TraceDigits136.valuation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TraceDigits136.mod_eight' depends on axioms: [propext, Quot.sound, Classical.choice]\n'TraceDigits136.support_powerTerm' depends on axioms: [propext, Quot.sound, Classical.choice]\n'TraceDigits136.mod_four' depends on axioms: [propext, Quot.sound, Classical.choice]\n'TraceDigits136.not_eventually_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TraceDigits136.series_over_rationals' depends on axioms: [propext, Quot.sound, Classical.choice]\n'TraceDigits136.reduced_four' depends on axioms: [propext, Quot.sound, Classical.choice]\n'TraceDigits136.reduced_eight' depends on axioms: [propext, Quot.sound, Classical.choice]\n'TraceDigits136.no_regular_quotient' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Center208.lean": {
+      "source": "51911aed8e0ca8d795a493fe40236f56186ced83b05534ed810a4bbe4da398c5",
+      "inputs": {},
+      "deps": {
+        "TraceDigits136.lean": "13911dc8b147b3906eb874bb8abcbd1f4f80336efec5e24af8074de8ac6b0ec8"
+      },
+      "object": "d2d0142e73f2e32a231848f1fdf5189a266887f1249f6580906d0c4ceace5086",
+      "log": "'Saturate208.Center.two_bits' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Saturate208.Center.first_bit' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Saturate208.Center.other' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Binom209.lean": {
+      "source": "0e083572fe2af13918b0e9aab1d498a2db5f905c1f4f2fbe9a7ee2bd45bbe1c0",
+      "inputs": {},
+      "deps": {
+        "Center208.lean": "d2d0142e73f2e32a231848f1fdf5189a266887f1249f6580906d0c4ceace5086"
+      },
+      "object": "49267cfcffb252320f39173f08b2381df57a5c72780adabc8106525ebc3beabd",
+      "log": "'Return209.off_middle' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Return209.dyadic_row' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Feedback209.lean": {
+      "source": "913daba1f664cac28dc541b68e7b6444c546e70e9e055e1af63202337999d414",
+      "inputs": {},
+      "deps": {
+        "Digits209.lean": "9dede7a78202f51ab31709ce8eeaf43c2c8bbb89ead73129ae900d90e2b4b954"
+      },
+      "object": "2da43a017f4a8cc1d9fa8e9300c8cce7e6717663dcb5d751460dbe4ba173c7fd",
+      "log": "'Return209.bare' depends on axioms: [propext, Quot.sound]\n'Return209.mixed' depends on axioms: [propext, Quot.sound]\n'Return209.root' depends on axioms: [propext, Quot.sound]\n'Return209.feedback' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "Half209.lean": {
+      "source": "0de714233d49e8ba2c4caf188296c1b6a8bbc71eba7b56d954602546e288e429",
+      "inputs": {},
+      "deps": {},
+      "object": "11a8f40846961661d5f2d85dd97e48793f86a6793214085f67485a1b70ffb748",
+      "log": "'Return209.boundary' depends on axioms: [propext]\n'Return209.adj' depends on axioms: [propext]\n'Return209.half_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Return209.paired_tail' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Triples209.lean": {
+      "source": "5d6dd7174fd1c27342a630739b66f280fefa5d8d786683aff13255a9cc4b7f2b",
+      "inputs": {},
+      "deps": {
+        "Half209.lean": "11a8f40846961661d5f2d85dd97e48793f86a6793214085f67485a1b70ffb748"
+      },
+      "object": "61d0bf0a9ffe529177dcca541508920deb0ca196bef14b059be0ef6bf5c3f62d",
+      "log": "'Return209.cover' depends on axioms: [propext, Quot.sound]\n'Return209.counts' does not depend on any axioms\n'Return209.sum_by_shape' depends on axioms: [propext, Quot.sound]\n'Return209.fold_triples' depends on axioms: [propext]\n'Return209.pair_wick' depends on axioms: [propext, Quot.sound]\n'Return209.crossed' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "Green209.lean": {
+      "source": "76d699820e62e4c9da7940dac838f1ef268be987716437e1c46726eccaa487d8",
+      "inputs": {},
+      "deps": {
+        "Triples209.lean": "61d0bf0a9ffe529177dcca541508920deb0ca196bef14b059be0ef6bf5c3f62d"
+      },
+      "object": "b5aecd1bec00dccaa3947b9e31b80995833dc09ce5e4512bb97de2d0b770b25f",
+      "log": "'Return209.linear_num' depends on axioms: [propext, Quot.sound]\n'Return209.cubic_num' depends on axioms: [propext, Quot.sound]\n'Return209.isotropic_return' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Return209.divide_center' depends on axioms: [propext, Quot.sound]\n'Return209.branch_cost' depends on axioms: [propext]\n'Return209.nearest16' depends on axioms: [propext, Quot.sound]\n'Return209.reciprocal32' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "TowerMatch209.lean": {
+      "source": "e5cad851d95160edf9c177d978223619ab59b55aa6da60b92cc74c0223564094",
+      "inputs": {},
+      "deps": {
+        "Digits209.lean": "9dede7a78202f51ab31709ce8eeaf43c2c8bbb89ead73129ae900d90e2b4b954"
+      },
+      "object": "26c79455ebbdae1d30c42a0ff7374d055f8db405959c6e5c8eca40742c293480",
+      "log": "'Return209.second_as' depends on axioms: [propext, Quot.sound]\n'Return209.quartic' depends on axioms: [propext, Quot.sound]\n'Return209.theta_match' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Return209.no_drop' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "Readout209.lean": {
+      "source": "35b371adc25b6520763c9f070bca39c6d9b87323960ed12baab154dc8487fd06",
+      "inputs": {},
+      "deps": {
+        "TowerMatch209.lean": "26c79455ebbdae1d30c42a0ff7374d055f8db405959c6e5c8eca40742c293480"
+      },
+      "object": "9951918fbac78391885efe5235efa69fc0b66493285e9f1d62bf742e77296f30",
+      "log": "'Return209.from_energy' depends on axioms: [propext, Quot.sound]\n'Return209.recover' depends on axioms: [propext]\n"
+    }
+  }
+}

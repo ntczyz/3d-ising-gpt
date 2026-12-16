@@ -1,0 +1,109 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "Assemble195.lean",
+    "Clean195.lean",
+    "Euler195.lean",
+    "Structure195.lean",
+    "Sweep195.lean"
+  ],
+  "sources": {
+    "PairMonodromy136.lean": {
+      "source": "ab10d212f25c3f1d60e24ac778861d3a07d291f6a030dc33983663a1d1246d5f",
+      "inputs": {},
+      "deps": {},
+      "object": "7de260f88287a6da2332fff6614162df1d4812f7883920e4bb06daf2981599dd",
+      "log": "'PairMonodromy136.separate_shifts' depends on axioms: [propext, Quot.sound, Classical.choice]\n'PairMonodromy136.map_deriv' depends on axioms: [propext, Quot.sound, Classical.choice]\n'PairMonodromy136.map_jet' depends on axioms: [propext, Quot.sound, Classical.choice]\n'PairMonodromy136.specialize_ode' depends on axioms: [propext, Quot.sound, Classical.choice]\n'PairMonodromy136.first_return' depends on axioms: [propext, Quot.sound]\n'PairMonodromy136.reciprocal_pf' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Quotient194.lean": {
+      "source": "6959ba61e78f6da3b6f6e4d676716fb0d3976b2d162b06b447dc720d4f9997ed",
+      "inputs": {},
+      "deps": {
+        "PairMonodromy136.lean": "7de260f88287a6da2332fff6614162df1d4812f7883920e4bb06daf2981599dd"
+      },
+      "object": "c83019ae6045f7905b6da0bf1d69ef1397213fd04e55aaefd203489d5542ab5f",
+      "log": "'PairMonodromy136.map_deriv' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Quotient194.commute' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Quotient194.leibniz' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Quotient194.clear' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Quotient194.push' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Quotient194.mapped' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Quotient194.inj_series' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Descend194.lean": {
+      "source": "1fc839c7b29aba12cc0ed3e9d9eec8a3d14ba34921961247dfb577087700da9c",
+      "inputs": {},
+      "deps": {
+        "Quotient194.lean": "c83019ae6045f7905b6da0bf1d69ef1397213fd04e55aaefd203489d5542ab5f"
+      },
+      "object": "2e840478daa5ce9195223e5ab5e60f752b1e75f6d2e2825356f72527fe873f14",
+      "log": "'Descend194.ode' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Descend194.evaluate' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Descend194.descent' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Floor194.lean": {
+      "source": "7211b80cce4dc4cab104684696d7e7e931955f053a7c43c022a1b52a18776c05",
+      "inputs": {},
+      "deps": {
+        "Descend194.lean": "2e840478daa5ce9195223e5ab5e60f752b1e75f6d2e2825356f72527fe873f14"
+      },
+      "object": "3395235a1d08c08674f36af501ded0100659cdf05493285b9e36ca387d06a20e",
+      "log": "'Floor194.polynomial' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Floor194.pivot' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Floor194.normalize' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Chart194.lean": {
+      "source": "74187ec8f57ad38656e2a49e93ccdf9fc371aaedadf7327d1e6ff2cb3f239726",
+      "inputs": {},
+      "deps": {
+        "Floor194.lean": "3395235a1d08c08674f36af501ded0100659cdf05493285b9e36ca387d06a20e"
+      },
+      "object": "9017d347e663eef1d9f1678114da346134e5e8aa71815e5c7e5535705c04f4e6",
+      "log": "'Chart194.specialize' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Chart194.cubic' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Apply194.lean": {
+      "source": "f5c8c9fa7f01bd5409ac2caaba0052a59b6cf9ccaeabf26f50048deed4ea9a7f",
+      "inputs": {},
+      "deps": {
+        "Chart194.lean": "9017d347e663eef1d9f1678114da346134e5e8aa71815e5c7e5535705c04f4e6"
+      },
+      "object": "5ca2f43fec915e0cfd62c9328a704a5fb72b1931b96369b8678be736ed8b81ec",
+      "log": "'Apply194.shift' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Apply194.u_ne' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Apply194.scale_row' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Apply194.factor' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Apply194.reciprocal' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Apply194.transfer' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Euler195.lean": {
+      "source": "155731f738f5303ff0b18980866d236f732a4454655325fe3417128b0caed51e",
+      "inputs": {},
+      "deps": {
+        "Apply194.lean": "5ca2f43fec915e0cfd62c9328a704a5fb72b1931b96369b8678be736ed8b81ec"
+      },
+      "object": "eedafeff28be0d5e81d525b2e859625624a20cf4233829649fc0b337d4673724",
+      "log": "'Euler195.at_n' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Euler195.iter_coeff' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Euler195.on_term' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Euler195.translate' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Euler195.eval_sum' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Euler195.act_sub' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Euler195.act_mul' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Euler195.promote' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Sweep195.lean": {
+      "source": "0413cd07e03a55b8fdf6e764058490cd76474108918552379c8ebeed0c29aacb",
+      "inputs": {},
+      "deps": {
+        "Euler195.lean": "eedafeff28be0d5e81d525b2e859625624a20cf4233829649fc0b337d4673724"
+      },
+      "object": "429b8f85b9886b5b034702432ca03bb3f3427f2ae300bf58c7bd4702088a263e",
+      "log": "'Sweep195.uncancel' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Sweep195.nonzero' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Sweep195.at_one' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Sweep195.order' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Clean195.lean": {
+      "source": "ca2c21d9fcb476881d48339008744a73a422fd1503be038c1f23cf2a7bfaef0c",
+      "inputs": {},
+      "deps": {
+        "Sweep195.lean": "429b8f85b9886b5b034702432ca03bb3f3427f2ae300bf58c7bd4702088a263e"
+      },
+      "object": "29a378104886c3bfa0574d697db9368fbb0a4eb450fa60b5cbcb816b807b81b6",
+      "log": "'Clean195.monomial' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Clean195.shifted' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Clean195.killed' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Clean195.total' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Clean195.clean_operator' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Assemble195.lean": {
+      "source": "47463f900f15190f0497c4065e8b0cc72b88db53578e6ca5253064c1783c447b",
+      "inputs": {},
+      "deps": {
+        "Clean195.lean": "29a378104886c3bfa0574d697db9368fbb0a4eb450fa60b5cbcb816b807b81b6"
+      },
+      "object": "1a6ff27651049d62ddbd21bb24794834d89907318fb92f9f3f1f29cc8153f9e1",
+      "log": "'Assemble195.visible' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Assemble195.one_row' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Assemble195.assemble' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Structure195.lean": {
+      "source": "50e83c9942bbd8d8cf755ec93eae6571cd777e79917a1138075f5be3b65c7219",
+      "inputs": {},
+      "deps": {
+        "Assemble195.lean": "1a6ff27651049d62ddbd21bb24794834d89907318fb92f9f3f1f29cc8153f9e1"
+      },
+      "object": "8b42b2c8be9bd3728389f66eb9a2d82bb7d576e2ddf8baa242e3c7dcd597eb01",
+      "log": "'Structure195.structure_descent' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Structure195.obstruction' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    }
+  }
+}

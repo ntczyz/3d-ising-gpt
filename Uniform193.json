@@ -1,0 +1,266 @@
+{
+ "sparse": [
+  {
+   "L": 4,
+   "rows": 32,
+   "rank": 16,
+   "triple_tests": 4495,
+   "weight6_through_origin": 6,
+   "weight6_one_side": 32,
+   "base_histogram": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    32,
+    0,
+    300,
+    0,
+    1952,
+    0,
+    6976,
+    0,
+    14400,
+    0,
+    18214,
+    0,
+    14400,
+    0,
+    6976,
+    0,
+    1952,
+    0,
+    300,
+    0,
+    32,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "L": 8,
+   "rows": 256,
+   "rank": 192,
+   "triple_tests": 2731135,
+   "weight6_through_origin": 12,
+   "weight6_one_side": 512,
+   "base_histogram": null
+  }
+ ],
+ "extension": [
+  {
+   "L": 4,
+   "volume": 64,
+   "cycles_per_site": [
+    "15/4",
+    "40"
+   ],
+   "stars": [
+    {
+     "radius": 1,
+     "raw_bonds": 46656,
+     "multiplicities": [
+      [
+       "one",
+       -1,
+       76
+      ],
+      [
+       "same",
+       -1,
+       36
+      ]
+     ]
+    }
+   ],
+   "z6_per_site": "-54",
+   "z6": "-3456"
+  },
+  {
+   "L": 8,
+   "volume": 512,
+   "cycles_per_site": [
+    "3",
+    "22"
+   ],
+   "stars": [
+    {
+     "radius": 1,
+     "raw_bonds": 46656,
+     "multiplicities": [
+      [
+       "one",
+       -1,
+       51
+      ],
+      [
+       "other",
+       -1,
+       1
+      ],
+      [
+       "same",
+       -1,
+       6
+      ]
+     ]
+    },
+    {
+     "radius": 2,
+     "raw_bonds": 46656,
+     "multiplicities": [
+      [
+       "other",
+       -1,
+       1
+      ],
+      [
+       "same",
+       -1,
+       6
+      ]
+     ]
+    }
+   ],
+   "z6_per_site": "-36",
+   "z6": "-18432"
+  },
+  {
+   "L": 16,
+   "volume": 4096,
+   "cycles_per_site": [
+    "3",
+    "22"
+   ],
+   "stars": [
+    {
+     "radius": 1,
+     "raw_bonds": 46656,
+     "multiplicities": [
+      [
+       "one",
+       -1,
+       51
+      ],
+      [
+       "other",
+       -1,
+       1
+      ],
+      [
+       "same",
+       -1,
+       6
+      ]
+     ]
+    },
+    {
+     "radius": 2,
+     "raw_bonds": 46656,
+     "multiplicities": [
+      [
+       "other",
+       -1,
+       1
+      ],
+      [
+       "same",
+       -1,
+       6
+      ]
+     ]
+    },
+    {
+     "radius": 4,
+     "raw_bonds": 46656,
+     "multiplicities": [
+      [
+       "same",
+       -1,
+       6
+      ]
+     ]
+    }
+   ],
+   "z6_per_site": "-39",
+   "z6": "-159744"
+  },
+  {
+   "L": 32,
+   "volume": 32768,
+   "cycles_per_site": [
+    "3",
+    "22"
+   ],
+   "stars": [
+    {
+     "radius": 1,
+     "raw_bonds": 46656,
+     "multiplicities": [
+      [
+       "one",
+       -1,
+       51
+      ],
+      [
+       "other",
+       -1,
+       1
+      ],
+      [
+       "same",
+       -1,
+       6
+      ]
+     ]
+    },
+    {
+     "radius": 2,
+     "raw_bonds": 46656,
+     "multiplicities": [
+      [
+       "other",
+       -1,
+       1
+      ],
+      [
+       "same",
+       -1,
+       6
+      ]
+     ]
+    },
+    {
+     "radius": 4,
+     "raw_bonds": 46656,
+     "multiplicities": [
+      [
+       "same",
+       -1,
+       6
+      ]
+     ]
+    },
+    {
+     "radius": 8,
+     "raw_bonds": 46656,
+     "multiplicities": [
+      [
+       "same",
+       -1,
+       6
+      ]
+     ]
+    }
+   ],
+   "z6_per_site": "-42",
+   "z6": "-1376256"
+  }
+ ]
+}

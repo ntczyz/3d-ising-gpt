@@ -1,0 +1,53 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "Jump197.lean",
+    "LogKernel197.lean",
+    "Mass197.lean",
+    "Power197.lean",
+    "Tail197.lean"
+  ],
+  "sources": {
+    "Jump197.lean": {
+      "source": "7cbb99e3b8f2ef926602d1b6fee524e92a8101c81c049548696d2433f7bcf2d0",
+      "inputs": {},
+      "deps": {},
+      "object": "7ad81d1d63a01255b06a5c49ee407b48736c7074942cb59acdbb3fb8c8e5782f",
+      "log": "'Jump197.diff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Jump197.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Jump197.geom_tail' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Jump197.jump' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "LogKernel197.lean": {
+      "source": "9678b42c0fe99087b48f2286b725a62cabbad0825e0861c83a5509da115791bc",
+      "inputs": {},
+      "deps": {},
+      "object": "dbc3f5268f08557519a4a1b56974dec5afd78ab5709f0e73d8285a68e2268c13",
+      "log": "'LogKernel197.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LogKernel197.positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LogKernel197.flow' depends on axioms: [propext, Quot.sound, Classical.choice]\n'LogKernel197.coefficient' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Mass197.lean": {
+      "source": "939de439608cd3dc3b22d316399e4c6e622510f3aaebb9a3e917b55b37206521",
+      "inputs": {},
+      "deps": {
+        "LogKernel197.lean": "dbc3f5268f08557519a4a1b56974dec5afd78ab5709f0e73d8285a68e2268c13"
+      },
+      "object": "3966c58cd2a16a037ab0b7b2b2ddf4de46139c307e515dd15ec1e313f3d194cd",
+      "log": "'Mass197.identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mass197.update' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mass197.mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Power197.lean": {
+      "source": "69ce2592d8134743063dd692c8e2918d5a35f909e5844fca0b5df36d85e55c3b",
+      "inputs": {},
+      "deps": {
+        "LogKernel197.lean": "dbc3f5268f08557519a4a1b56974dec5afd78ab5709f0e73d8285a68e2268c13"
+      },
+      "object": "e32ebf195bc04717bee50cea09215a0df6a6c1169007bc55a0d81ca3780fe02b",
+      "log": "'Power197.differentiated' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Power197.transform' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Tail197.lean": {
+      "source": "3812bac0c8a35cfb581c2fb2b76d9f84f8dff475546705966bdb331a95e3abcf",
+      "inputs": {},
+      "deps": {
+        "Jump197.lean": "7ad81d1d63a01255b06a5c49ee407b48736c7074942cb59acdbb3fb8c8e5782f"
+      },
+      "object": "6780af0b291b4a1ffdea22b7f29ec4f255ac11ff950a71d013264421e401c465",
+      "log": "'Tail197.absolute' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tail197.upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  }
+}

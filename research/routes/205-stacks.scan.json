@@ -1,0 +1,173 @@
+{
+  "audit_after_plan": false,
+  "coverage": {
+    "archive_unique": 4023,
+    "current_files": 3470,
+    "current_unique": 3323,
+    "entries": 806704,
+    "historical_only": 713,
+    "new_zips": 2,
+    "total_unique": 4036,
+    "zips": 773
+  },
+  "hits": [
+    {
+      "lines": {
+        "261108033": 62,
+        "亏损": 60,
+        "低温": 1,
+        "多层": 58,
+        "横向预算": 55,
+        "纵向": 3
+      },
+      "matched": [
+        "多层&亏损&低温",
+        "261108033",
+        "横向预算&纵向"
+      ],
+      "source": "proof204/Rim.md"
+    },
+    {
+      "lines": {
+        "261108033": 23,
+        "共轭": 23,
+        "近方形": 24
+      },
+      "matched": [
+        "近方形&共轭",
+        "261108033"
+      ],
+      "source": "research/ROUTES.md"
+    },
+    {
+      "lines": {
+        "galois": 72,
+        "ising": 3,
+        "plane": 64
+      },
+      "matched": [
+        "galois&plane&ising"
+      ],
+      "source": "Reciprocal135.md"
+    },
+    {
+      "lines": {
+        "固定q": 12,
+        "微分": 35
+      },
+      "matched": [
+        "固定q&微分"
+      ],
+      "source": "Resume175.md"
+    },
+    {
+      "lines": {
+        "galois": 1,
+        "ising": 14,
+        "plane": 3
+      },
+      "matched": [
+        "galois&plane&ising"
+      ],
+      "source": "Resume54.md"
+    },
+    {
+      "lines": {
+        "galois": 49,
+        "ising": 3,
+        "plane": 15
+      },
+      "matched": [
+        "galois&plane&ising"
+      ],
+      "source": "Ursell101.md"
+    },
+    {
+      "lines": {
+        "261108033": 12
+      },
+      "matched": [
+        "261108033"
+      ],
+      "source": "checkpoints/2612.02396v1-literature-tree-2026-12-03.md"
+    },
+    {
+      "lines": {
+        "261108033": 7
+      },
+      "matched": [
+        "261108033"
+      ],
+      "source": "research/CONTINUE-204.md"
+    },
+    {
+      "lines": {
+        "261108033": 48
+      },
+      "matched": [
+        "261108033"
+      ],
+      "source": "research/topics.tsv"
+    },
+    {
+      "lines": {
+        "galois": 28,
+        "ising": 3,
+        "plane": 15
+      },
+      "matched": [
+        "galois&plane&ising"
+      ],
+      "source": "checkpoints/ising3d-20261127T074232Z-146bc4b1.zip!Ursell101.md"
+    },
+    {
+      "lines": {
+        "galois": 40,
+        "ising": 3,
+        "plane": 15
+      },
+      "matched": [
+        "galois&plane&ising"
+      ],
+      "source": "checkpoints/ising3d-20261127T074357Z-bb894bae.zip!Ursell101.md"
+    },
+    {
+      "lines": {
+        "galois": 42,
+        "ising": 3,
+        "plane": 34
+      },
+      "matched": [
+        "galois&plane&ising"
+      ],
+      "source": "checkpoints/reciprocal135-20261203T125315Z.zip!Reciprocal135.md"
+    },
+    {
+      "lines": {
+        "galois": 60,
+        "ising": 3,
+        "plane": 52
+      },
+      "matched": [
+        "galois&plane&ising"
+      ],
+      "source": "checkpoints/reciprocal135-physical-20261203T130216Z.zip!Reciprocal135.md"
+    }
+  ],
+  "id": "205-stacks",
+  "overlap": [],
+  "plan_state": "0306c4566e62fb0f9f2a4a8d1b506449753819b0d7e99f5c88cdd3b35e7514fa",
+  "spec": {
+    "formula": "A_2r(β) β^(-r^2) vs planar theta, |β|>1, Q=e^(-4Kx), V=e^(-4Kperp), m=s+u",
+    "inputs": "正边界简单立方零场低温，固定Q为非零非单位根，取代数共轭或有限赋值。已知平面权重界及三维近方形前r项",
+    "obstacle": "204 只控制 k<r，固定代数Q后移位丢失，整段前缀仍可能被其余全阶系数抵消。非零外场固定与零场固定纵向耦合不同。",
+    "question": "三维零场固定纵向代数权重，横向低温压强能否用最大平面块以外的总预算控制多层余项并排除微分方程",
+    "target": "三维多层余项相对首个大平面片的衰减和固定纵向代数参数的横向微分超越",
+    "terms": "最大平面&预算|近方形&共轭|代数整数&翻转团|低温&代数参数|耦合层&代数|分拆&共轭&压强|低温&代数整数|纵向&几何级数&亏损|droplet&algebraic&layer|Galois&plane&Ising|多层&亏损&低温|2611.08033|固定Q&微分|横向预算&纵向",
+    "via": "按实际平面连通片选最大横向预算，所有其余片的边界编码与面积亏损成组估计"
+  },
+  "topics": [
+    "RIM",
+    "TEMP"
+  ]
+}

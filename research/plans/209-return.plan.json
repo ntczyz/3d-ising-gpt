@@ -1,0 +1,34 @@
+{
+  "delta": "按因子2的成本而非z次数组织Suzuki关系。将无限长单段合为命中核，对非线性源组用轴向稳定子、配对和重复接触降级，争取把模16第二位转成能辨识域的公式。",
+  "id": "209-return",
+  "kind": "extend",
+  "prior": {
+    "NoRange88.md": "727f5af58a961301d4ed6c272fea7d135f7de2174ba097f14c615b5cfdf38398",
+    "ResumStar105.lean": "5ece0394a26c915614b402d189897babf63667615ff8e4e9c90cd2ef4b25cf00",
+    "Resume105.md": "4eaa9e91ca4abc68aa61be1855a39c8506f796b110bd955a202da5f48b02084f",
+    "Resume106.md": "1928f2cb9e5f2adaf70cf07fb9e35097142295f98e03d0e44c68b4d014512577",
+    "Resume98.md": "49a81ad0b3c38cde249e2c3f6d5b1ff9042f2cb8c5656853b94819d13cd62ec8",
+    "Saturated135.md": "2a6f214c6c24497193a7290ea008d03b73aa181bd7601cf5973e26f5803e5d57",
+    "proof208/First208.lean": "2b229be574bf55d8985cae48b5c3b431ed631582e70da9e80c8b07abec67733b",
+    "proof208/Index208.lean": "6822f8749954d74c38ee8e6459475bd6e1c1d8995d719eed9a2481d1a1a19af6",
+    "research/versions/pin208-for209/Saturation.md": "57dd36ac5e34454c2f1a627d4872b46817355d73f7bb78d28f5533f066bb75a6"
+  },
+  "question": "怎样用六邻居条件平均与晶格对称把最近邻能量第二个二进高位化成不含未知三维相关的返回和，并判定它是否仍在旧导数域",
+  "route": {
+    "baseline": "BASIC 第85和98轮按阶更新六邻居，105的ResumStar给a1 a3 a5。MOD 105和106轴向到8和16但折叠仍有半空间。135只抑制局部6块。SATJET 208给第一能量位，尚无第二位。",
+    "checked_topics": [
+      "SATJET",
+      "BASIC",
+      "MOD"
+    ],
+    "screen": "research/routes/209-return.scan.json",
+    "sha256": "a1fe030e304a07cfbcc806d20ec865ca7fe699d0becb9b4e01f4b09538634a6a"
+  },
+  "scope": "对等耦合最近邻相关直接在模16按分支代价消去所有单步长返回，并测试第二饱和位。",
+  "stop": "若只得到有限个嵌套求和但不能定位域，明确剩下哪个核以及首个实际残量。不得以有限系数宣称全阶，也不得再做第98轮的13阶枚举。",
+  "topics": [
+    "SATJET",
+    "BASIC",
+    "MOD"
+  ]
+}

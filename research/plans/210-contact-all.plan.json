@@ -1,0 +1,34 @@
+{
+  "delta": "位置相等用非空碰撞标签子集容斥，非平凡局部方差和多方向分支必含2z²。合并单步后计数有限分支及自由格林核，表达每一精度为有限有理常数项。检验所有单余数是否因此在基域上代数。",
+  "id": "210-contact-all",
+  "kind": "extend",
+  "prior": {
+    "Digital194.md": "fc2a4787d2f098c3ffa01f9dd02f773237ab1bfa5b50815d9507a3e45e1c5711",
+    "ResumStar105.lean": "5ece0394a26c915614b402d189897babf63667615ff8e4e9c90cd2ef4b25cf00",
+    "Resume183.md": "3d261db8f8c5524f3a7288c34571be4efd5e06f8620206b76dcc83b47b1ea9e9",
+    "Resume184.md": "663fb51eb7af2a7b5b53ea95b2eec790589403d56cbb1dde2f41c8f08803dc06",
+    "Routes186.md": "d7a87b6d93d7005a5adcb6a097e9d04f879602bc1862ad322758ec93f25a9d5d",
+    "Temperature186.md": "639025a7d49d959822a8790f72f007b82f62be2e20041085f8a5868d77816cb6",
+    "ThinPaths105.md": "6ff72a06ba0886e3ebe6eb64c4376e59a38eab3fc87fb250bd61ebc9fd2de09a",
+    "proof196/Sech.md": "8b4e71af14a19612d33a761f713bb8c55add1322479d668d74cf496ebd599709",
+    "proof208/Saturation.md": "d8b10b9f7431e47559aa8caba8994922b192126062f0d840058c404ffe80a9b0",
+    "proof209/Return.md": "589a9e36ae5a0215821b88abfacaf306cc4c57b3e1fce5dfc5851404fd6c5251"
+  },
+  "question": "任意有限自旋相关能否沿无禁点格林核与偶数接触权分解，构造任意二进精度都有效的有理常数项表示和收敛的高温解析级数",
+  "route": {
+    "baseline": "第105轮的条件期望处理任意源，184的有理对角线是距离变量，186的温度导数依赖另加的超越权，194位算法针对特殊复温。196是高场变量求和。209得到真实模16，208的有限扩张判据尚可通过多种方式触发。",
+    "checked_topics": [
+      "RETURN16",
+      "LITERATURE",
+      "SUBSEQ",
+      "MOD"
+    ],
+    "screen": "research/routes/210-contact-all.scan.json",
+    "sha256": "cf34099e57b9c019736bcef96ffa15e6e8dc6d6fd1811808552cd9c53e432b3c"
+  },
+  "scope": "固定任意有限零场自旋源，温度z=tanh K为唯一变量。按模2^r统一保留所有温度阶，用含任意重复源的接触方差消掉所有禁点，核对模幂、实复收敛和元素域。",
+  "stop": "若有无2因子的升阶碰撞、约束不再线性或在任意小温度圆盘都不能求和，明确最小失效阶。各位自动性不能当成整个模型特征零代数，局部级数不等于全温闭式。",
+  "topics": [
+    "ZEROLOCAL"
+  ]
+}

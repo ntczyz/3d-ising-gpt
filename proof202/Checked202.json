@@ -1,0 +1,66 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "Bridge202.lean",
+    "Dirichlet202.lean",
+    "Kernel202.lean",
+    "Poisson202.lean",
+    "Secant202.lean",
+    "Tails202.lean"
+  ],
+  "sources": {
+    "Kernel202.lean": {
+      "source": "26e28fab7bc71a3aff97428ea7e0757ac04144713976365d82ca636fd42971de",
+      "inputs": {},
+      "deps": {},
+      "object": "984eafc327662faccb4a66f202ba5bf3e96b9446d039eb08a202662a84fa87d7",
+      "log": "'Kernel202.cascade' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Kernel202.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Kernel202.fall' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Kernel202.tail' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Kernel202.mass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Poisson202.lean": {
+      "source": "18794770cc9cb450a7d9b1986c42db3f17e9d0d25b011614bcd04aaa582efcb9",
+      "inputs": {},
+      "deps": {
+        "Kernel202.lean": "984eafc327662faccb4a66f202ba5bf3e96b9446d039eb08a202662a84fa87d7"
+      },
+      "object": "c8d40dd2ac797ed7d09d4425ce9ddda85b942b563ae003dc7c4bfe0e797b0142",
+      "log": "'Poisson202.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Poisson202.average' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Dirichlet202.lean": {
+      "source": "be130274fa93578092ee8382a33b060d8ef01c50bb5003bd01a418936f4f0baf",
+      "inputs": {},
+      "deps": {
+        "Poisson202.lean": "c8d40dd2ac797ed7d09d4425ce9ddda85b942b563ae003dc7c4bfe0e797b0142"
+      },
+      "object": "dafa3392f37bbbdd0236ef6250f5d4f2b2938d054a6f4c64013a6babdf0a2ff1",
+      "log": "'Dirichlet202.geom' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Dirichlet202.expand' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Dirichlet202.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Dirichlet202.poisson_re' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Dirichlet202.fejer_average' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Tails202.lean": {
+      "source": "f3f9402ca1480a86b76628852bc4646e535dc54d7b66d61141de3be40f98e5a3",
+      "inputs": {},
+      "deps": {
+        "Poisson202.lean": "c8d40dd2ac797ed7d09d4425ce9ddda85b942b563ae003dc7c4bfe0e797b0142"
+      },
+      "object": "72ae57f3a9a9f42174263529eb6c23308af69119ca6e027fe40945a82cedd06b",
+      "log": "'Tails202.finite' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tails202.bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Bridge202.lean": {
+      "source": "384fd140e22b377cf3b9f1cab4f7f173d4d471dc6feca745d840b92bb92e174b",
+      "inputs": {},
+      "deps": {
+        "Dirichlet202.lean": "dafa3392f37bbbdd0236ef6250f5d4f2b2938d054a6f4c64013a6babdf0a2ff1",
+        "Tails202.lean": "72ae57f3a9a9f42174263529eb6c23308af69119ca6e027fe40945a82cedd06b"
+      },
+      "object": "fcb5b7121c21d32150301b8cffb9773cf3abac2d402270b2f59bf40a5c5f6305",
+      "log": "'Bridge202.one_point' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bridge202.weighted_moment' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Bridge202.difference' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Bridge202.telescope' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Bridge202.error' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Secant202.lean": {
+      "source": "9d3ee30a6018085922ff3f0bb99a37ac6d8c03fff23c5965dad87c301c824c2e",
+      "inputs": {},
+      "deps": {
+        "Tails202.lean": "72ae57f3a9a9f42174263529eb6c23308af69119ca6e027fe40945a82cedd06b"
+      },
+      "object": "66960d485306fa9f0e353a375fafa468717a1819c085e4c0fdda0860234ac498",
+      "log": "'Secant202.step_size' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Secant202.amplification' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Secant202.total' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  }
+}

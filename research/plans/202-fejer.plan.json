@@ -1,0 +1,15 @@
+{
+  "delta": "Fejér 核按 1/(n²−1) 加权重构 1/k，泊松核由有限体磁化控制。接入第201轮温度模和单边割线，争取 N^(-1/3) 无对数误差，观察能否用于全部局部量",
+  "id": "202-fejer",
+  "kind": "construct",
+  "prior": {
+    "Bracket192.lean": "116d53c7d0a752ff4d4dd67477b838fd4ba94d77619fc32e4d975ba472126117",
+    "Field192.md": "af0e8ef9cf2948b4c567f43eeb1cadc22aebb265afa0305cbe0ceeddbe52f6d1",
+    "proof199/Moments.md": "766ccaad3ea6f518f3ef41b6fbe141dcaf7a77e3d4394c7ffb7065c6d395c848",
+    "proof201/Modulus201.lean": "52d969079b817ee2ed1bf03477f8ff0d424ec9eb526a6f6ebf512b25cf44b818"
+  },
+  "question": "从前 N 个真实高场系数推出零场最近邻相关的定量收敛温度多项式",
+  "scope": "均匀简单立方格 K≥0，压力仅作消去中间量，先求最近邻观测，临界点由左侧取值",
+  "stop": "给出具体阶数、系数和可核误差，或明确指出不可消除的积分或符号障碍。不能对收敛级数直接逐项求导。",
+  "topics": []
+}

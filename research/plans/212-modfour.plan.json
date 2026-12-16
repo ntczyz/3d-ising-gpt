@@ -1,0 +1,27 @@
+{
+  "delta": "用旋转反射、奇周期盒或局部行列式有限图提升控制热力学符号项，检验 G/A 的首高位是否恰为 z²/(1−z²)。",
+  "id": "212-modfour",
+  "kind": "extend",
+  "prior": {
+    "Defect189.md": "67b4d6458d216cc37fa877adaede923838425348dbf5c4c74cbf71c50a420767",
+    "ModFourPairing.md": "3378d34ac2922d438a96cb4abcb3ba9581d1c195abd014e4bc2da68cd1034543",
+    "Resume106.md": "1928f2cb9e5f2adaf70cf07fb9e35097142295f98e03d0e44c68b4d014512577",
+    "Resume133.md": "b1577a703edd39dda7116b6111a40d5e7716f0114058ce1ca63e686715c61554",
+    "Resume98.md": "49a81ad0b3c38cde249e2c3f6d5b1ff9042f2cb8c5656853b94819d13cd62ec8",
+    "proof211/Test211.py": "11f9ede06d753d7081ce18fd67b709f085e03a5422e9b069bdb5f4a06da8d47d",
+    "proof211/Tower211.lean": "ac10ac900a09369c078a3544367a067cec1c78dec4e8bec8c23fb5d9c13d4ae7"
+  },
+  "question": "格林单核提升 A 能否用 (1+z²)/(1−z²) 一次修正得到全阶 G mod 4，从而再多预测一位真实温度能量",
+  "route": {
+    "baseline": "211 已在至46阶的表中观察第一缺位只有2 mod4。ModFourPairing 有限图的符号改正一般不为零。第98、105、106是轴向二点函数固定轨道，189是平面缺陷。Li(4.2) 只给特征二。",
+    "checked_topics": [
+      "PF",
+      "WIND"
+    ],
+    "screen": "research/routes/212-modfour.scan.json",
+    "sha256": "9b43fde7ef369acf49c01dd0eac66afa5a2e7373a57fe242e1781ec5f04cda74"
+  },
+  "scope": "直接求 G 模4，核对 A=(1+z)^3 Φ(√z/(1+z))，只处理简单立方格等耦合。独立于已在写的211对数升位通用引理。",
+  "stop": "若简化项在一般图或奇周期盒失效，区分绕圈与体积并寻找立方格专用补偿。不以有限表作证明；若只能得到条件表达，标出缺失计数。",
+  "topics": []
+}
