@@ -1,0 +1,28 @@
+{
+  "delta": "用三维布线、等长分叉树、单个可调长路或梯形输入构造独立的连通量。尝试在 b,r 固定时给出随 N 增长的每阶精确比特量，并用延伸消元区分。区分完整均匀单图和同温子图。",
+  "id": "219-ports",
+  "kind": "extend",
+  "prior": {
+    "Resume58.md": "6646da4a7dc1dd82bd4f5df039761cb4b9ef9bd2fa6f7f5ea1ecc5d600367ef6",
+    "Resume59.md": "da43309d64714a6d1d76640de903c89709e04371923d2d16542d965e57844953",
+    "Transport166.md": "1bf24d4788fae862957c19f3a77c535f212aeb9bae39efed12dbeaf09407b4f2",
+    "Ursell101.md": "2a1d21474c40fd9e63392ce8c974cef0296e1629509a5ba874613fdbceb7fa32",
+    "Vacuum165Star.md": "334e93a371afafb7ae6605d34343643a0e32d82fb1178791f747cb89db5e9a9d",
+    "proof218/Close218.lean": "ab8e7c213a3664787ed3899c04cb29c9112334f9734324aff9c1a7c1949c5e6d",
+    "proof218/Cumulant.md": "7e55daf5c112174db3b96d1ff5816e8d28aa3d359ca713ef5733f86a59f9ef88",
+    "proof218/Series218.lean": "2f32e84673556ae9eb4768dc63b7af0ebdcbb27bb2c14bfda425245cd1a2a7c5"
+  },
+  "question": "检验第 218 轮的二进接缝截断在同一 K 的三维边子图是否最优，能否仅凭最终无源读数再压缩",
+  "route": {
+    "baseline": "第 58 轮已有隐藏树连通系数为各分叉累积量的乘积。165 的单图温度函数秩、101 的直线记忆、92 的特殊温度余核和 218 的单条锐度与逐边整除均未说明不同端口累积量能否在一个统一温度、任意合法继续拼接的算法中分别自由变化。",
+    "checked_topics": [
+      "CUMTRUNC",
+      "CHANGE"
+    ],
+    "screen": "research/routes/219-ports.scan.json",
+    "sha256": "5badee3a72e5a3835e262ff82ca3a44625e99d417534cc5280677ef20cf4b7b1"
+  },
+  "scope": "简单立方格有限零场边子图，b 个同色端口，t=tanh K 统一，模 2^r 到 t^(2N)，无源读出或归一延伸。另查固定实温的通用恒等式。",
+  "stop": "如混合树或梯形回流破坏同阶独立性，先找最早反例。状态代价若未排除阶数延迟，退回明确的有限区别数。既有同温结论覆盖则只引用。",
+  "topics": []
+}

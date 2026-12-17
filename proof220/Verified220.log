@@ -1,0 +1,56 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Balance220.lean exit=0
+'Lattice220.completion' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Lattice220.balanced' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Lattice220.exterior' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Lattice220.portEnergy' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+AdjacentStars135.lean exit=0
+'AdjacentStars135.ends' depends on axioms: [propext]
+'AdjacentStars135.vertical_pairs' depends on axioms: [propext]
+'AdjacentStars135.minimal_counts' depends on axioms: [propext]
+
+Cubic220.lean exit=0
+'Lattice220.reversed' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Lattice220.twoSteps' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Lattice220.cardOutside' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Separate220.lean exit=0
+'Lattice220.uniqueDiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lattice220.addOne' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Lattice220.partialSep' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Lattice220.supportSep' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Lattice220.costScale' depends on axioms: [propext, Quot.sound]
+'Lattice220.capMax' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Lattice220.labelled' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Weight220.lean exit=0
+'Lattice220.initMono' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Lattice220.monoLimit' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Lattice220.monoAsymptotic' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Principal220.lean exit=0
+'Lattice220.principal' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Lattice220.remainder_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Family220.lean exit=0
+'Lattice220.mapCost' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Lattice220.separating_family' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Lattice220.no_common_polynomial' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Germ220.lean exit=0
+'Lattice220.lowerScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lattice220.nonflat' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Pin220.lean exit=0
+'Lattice220.pinBridge' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Lattice220.oddCancel' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Lattice220.pinRead' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Lattice220.factorTwo' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Signs220.lean exit=0
+'Lattice220.alternate' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Lattice220.belongsShared' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Lattice220.sharedBy' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Lattice220.conditionAll' depends on axioms: [propext, Quot.sound, Classical.choice]

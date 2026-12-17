@@ -1,0 +1,823 @@
+{
+  "audit_after_plan": false,
+  "coverage": {
+    "archive_unique": 4437,
+    "current_files": 3582,
+    "current_unique": 3435,
+    "entries": 884266,
+    "historical_only": 1015,
+    "new_zips": 6,
+    "total_unique": 4450,
+    "zips": 796
+  },
+  "hits": [
+    {
+      "lines": {
+        "atg193": 24,
+        "fejermd": 43,
+        "sechmd": 39,
+        "分隔": 19,
+        "稀疏": 44,
+        "高场": 39
+      },
+      "matched": [
+        "稀疏&分隔&高场",
+        "atg193",
+        "fejermd",
+        "sechmd"
+      ],
+      "source": "research/topics.tsv"
+    },
+    {
+      "lines": {
+        "atg193": 24,
+        "fejermd": 43,
+        "sechmd": 39,
+        "分隔": 19,
+        "稀疏": 44,
+        "高场": 39
+      },
+      "matched": [
+        "稀疏&分隔&高场",
+        "atg193",
+        "fejermd",
+        "sechmd"
+      ],
+      "source": "research/versions/pre204-screen/topics.tsv"
+    },
+    {
+      "lines": {
+        "atg193": 24,
+        "fejermd": 43,
+        "sechmd": 39,
+        "分隔": 19,
+        "稀疏": 44,
+        "高场": 39
+      },
+      "matched": [
+        "稀疏&分隔&高场",
+        "atg193",
+        "fejermd",
+        "sechmd"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "atg193": 24,
+        "fejermd": 43,
+        "sechmd": 39,
+        "分隔": 19,
+        "稀疏": 44,
+        "高场": 39
+      },
+      "matched": [
+        "稀疏&分隔&高场",
+        "atg193",
+        "fejermd",
+        "sechmd"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "atg193": 24,
+        "fejermd": 43,
+        "sechmd": 39,
+        "分隔": 19,
+        "稀疏": 44,
+        "高场": 39
+      },
+      "matched": [
+        "稀疏&分隔&高场",
+        "atg193",
+        "fejermd",
+        "sechmd"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "atg193": 24,
+        "fejermd": 43,
+        "sechmd": 39,
+        "分隔": 19,
+        "稀疏": 44,
+        "高场": 39
+      },
+      "matched": [
+        "稀疏&分隔&高场",
+        "atg193",
+        "fejermd",
+        "sechmd"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "atg193": 24,
+        "fejermd": 43,
+        "sechmd": 39,
+        "分隔": 19,
+        "稀疏": 44,
+        "高场": 39
+      },
+      "matched": [
+        "稀疏&分隔&高场",
+        "atg193",
+        "fejermd",
+        "sechmd"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "atg193": 24,
+        "fejermd": 43,
+        "sechmd": 39,
+        "分隔": 19,
+        "稀疏": 44,
+        "高场": 39
+      },
+      "matched": [
+        "稀疏&分隔&高场",
+        "atg193",
+        "fejermd",
+        "sechmd"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "atg193": 24,
+        "fejermd": 43,
+        "sechmd": 39,
+        "分隔": 19,
+        "稀疏": 44,
+        "高场": 39
+      },
+      "matched": [
+        "稀疏&分隔&高场",
+        "atg193",
+        "fejermd",
+        "sechmd"
+      ],
+      "source": "checkpoints/ising3d-20261216T060238Z-b4112bb9.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "atg193": 24,
+        "fejermd": 43,
+        "sechmd": 39,
+        "分隔": 19,
+        "稀疏": 44,
+        "高场": 39
+      },
+      "matched": [
+        "稀疏&分隔&高场",
+        "atg193",
+        "fejermd",
+        "sechmd"
+      ],
+      "source": "checkpoints/ising3d-20261216T061627Z-2953b768.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "atg193": 24,
+        "fejermd": 43,
+        "sechmd": 39,
+        "分隔": 19,
+        "稀疏": 44,
+        "高场": 39
+      },
+      "matched": [
+        "稀疏&分隔&高场",
+        "atg193",
+        "fejermd",
+        "sechmd"
+      ],
+      "source": "checkpoints/ising3d-20261216T062517Z-9a059bef.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "fejermd": 215,
+        "sechmd": 209,
+        "占据率": 196,
+        "截面": 22
+      },
+      "matched": [
+        "fejermd",
+        "sechmd",
+        "占据率&截面"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/README.md"
+    },
+    {
+      "lines": {
+        "fejermd": 48,
+        "sechmd": 43,
+        "复杂度": 70,
+        "层数": 104,
+        "平面": 9,
+        "转移": 105
+      },
+      "matched": [
+        "fejermd",
+        "sechmd",
+        "平面&转移&层数&复杂度"
+      ],
+      "source": "research/METHODS-203.md"
+    },
+    {
+      "lines": {
+        "fejermd": 215,
+        "sechmd": 209
+      },
+      "matched": [
+        "fejermd",
+        "sechmd"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/README.en.md"
+    },
+    {
+      "lines": {
+        "fejermd": 13,
+        "sechmd": 13
+      },
+      "matched": [
+        "fejermd",
+        "sechmd"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/docs/2026-12-16.en.md"
+    },
+    {
+      "lines": {
+        "fejermd": 13,
+        "sechmd": 13
+      },
+      "matched": [
+        "fejermd",
+        "sechmd"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/docs/2026-12-16.md"
+    },
+    {
+      "lines": {
+        "fejermd": 14,
+        "sechmd": 8
+      },
+      "matched": [
+        "fejermd",
+        "sechmd"
+      ],
+      "source": "research/PROGRESS-202.md"
+    },
+    {
+      "lines": {
+        "fejermd": 26,
+        "sechmd": 11
+      },
+      "matched": [
+        "fejermd",
+        "sechmd"
+      ],
+      "source": "research/REVIEW-203.md"
+    },
+    {
+      "lines": {
+        "fejermd": 202,
+        "sechmd": 196
+      },
+      "matched": [
+        "fejermd",
+        "sechmd"
+      ],
+      "source": "research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "fejermd": 14,
+        "sechmd": 8
+      },
+      "matched": [
+        "fejermd",
+        "sechmd"
+      ],
+      "source": "research/versions/pre203-review/research/PROGRESS-202.md"
+    },
+    {
+      "lines": {
+        "fejermd": 202,
+        "sechmd": 196
+      },
+      "matched": [
+        "fejermd",
+        "sechmd"
+      ],
+      "source": "research/versions/pre204-screen/rounds.tsv"
+    },
+    {
+      "lines": {
+        "fejermd": 26,
+        "sechmd": 11
+      },
+      "matched": [
+        "fejermd",
+        "sechmd"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!research/REVIEW-203.md"
+    },
+    {
+      "lines": {
+        "fejermd": 14,
+        "sechmd": 8
+      },
+      "matched": [
+        "fejermd",
+        "sechmd"
+      ],
+      "source": "checkpoints/ising3d-20261216T034119Z-c4dafe88.zip!research/PROGRESS-202.md"
+    },
+    {
+      "lines": {
+        "fejermd": 202,
+        "sechmd": 196
+      },
+      "matched": [
+        "fejermd",
+        "sechmd"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "fejermd": 202,
+        "sechmd": 196
+      },
+      "matched": [
+        "fejermd",
+        "sechmd"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "fejermd": 202,
+        "sechmd": 196
+      },
+      "matched": [
+        "fejermd",
+        "sechmd"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "fejermd": 202,
+        "sechmd": 196
+      },
+      "matched": [
+        "fejermd",
+        "sechmd"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "fejermd": 202,
+        "sechmd": 196
+      },
+      "matched": [
+        "fejermd",
+        "sechmd"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "fejermd": 202,
+        "sechmd": 196
+      },
+      "matched": [
+        "fejermd",
+        "sechmd"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "fejermd": 202,
+        "sechmd": 196
+      },
+      "matched": [
+        "fejermd",
+        "sechmd"
+      ],
+      "source": "checkpoints/ising3d-20261216T060238Z-b4112bb9.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "fejermd": 202,
+        "sechmd": 196
+      },
+      "matched": [
+        "fejermd",
+        "sechmd"
+      ],
+      "source": "checkpoints/ising3d-20261216T061627Z-2953b768.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "fejermd": 202,
+        "sechmd": 196
+      },
+      "matched": [
+        "fejermd",
+        "sechmd"
+      ],
+      "source": "checkpoints/ising3d-20261216T062517Z-9a059bef.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "共享": 17,
+        "切秩": 34
+      },
+      "matched": [
+        "共享&切秩"
+      ],
+      "source": "ATG193.md"
+    },
+    {
+      "lines": {
+        "atg193": 3
+      },
+      "matched": [
+        "atg193"
+      ],
+      "source": "Dyadic193.md"
+    },
+    {
+      "lines": {
+        "余数": 92,
+        "小盒": 101
+      },
+      "matched": [
+        "小盒&余数"
+      ],
+      "source": "Eighth193.md"
+    },
+    {
+      "lines": {
+        "格点": 14,
+        "次指数": 65
+      },
+      "matched": [
+        "格点&次指数"
+      ],
+      "source": "Flight100.md"
+    },
+    {
+      "lines": {
+        "占据率": 282,
+        "截面": 227
+      },
+      "matched": [
+        "占据率&截面"
+      ],
+      "source": "LowerDimensional.lean"
+    },
+    {
+      "lines": {
+        "atg193": 11
+      },
+      "matched": [
+        "atg193"
+      ],
+      "source": "Pack194.py"
+    },
+    {
+      "lines": {
+        "smith": 12,
+        "权": 49
+      },
+      "matched": [
+        "smith&权"
+      ],
+      "source": "PartitionClassification.md"
+    },
+    {
+      "lines": {
+        "atg193": 5
+      },
+      "matched": [
+        "atg193"
+      ],
+      "source": "Resume193.md"
+    },
+    {
+      "lines": {
+        "atg193": 3
+      },
+      "matched": [
+        "atg193"
+      ],
+      "source": "Spokes193.md"
+    },
+    {
+      "lines": {
+        "atg193": 8
+      },
+      "matched": [
+        "atg193"
+      ],
+      "source": "Uniform193.md"
+    },
+    {
+      "lines": {
+        "sechmd": 3
+      },
+      "matched": [
+        "sechmd"
+      ],
+      "source": "proof197/Log.md"
+    },
+    {
+      "lines": {
+        "sechmd": 3
+      },
+      "matched": [
+        "sechmd"
+      ],
+      "source": "proof198/Lock.md"
+    },
+    {
+      "lines": {
+        "sechmd": 3
+      },
+      "matched": [
+        "sechmd"
+      ],
+      "source": "proof199/Moments.md"
+    },
+    {
+      "lines": {
+        "sechmd": 44
+      },
+      "matched": [
+        "sechmd"
+      ],
+      "source": "proof200/Rails.md"
+    },
+    {
+      "lines": {
+        "sechmd": 12
+      },
+      "matched": [
+        "sechmd"
+      ],
+      "source": "proof202/Fejer.md"
+    },
+    {
+      "lines": {
+        "fejermd": 5
+      },
+      "matched": [
+        "fejermd"
+      ],
+      "source": "proof203/Quenched.md"
+    },
+    {
+      "lines": {
+        "sechmd": 2
+      },
+      "matched": [
+        "sechmd"
+      ],
+      "source": "research/plans/196-sech.result.json"
+    },
+    {
+      "lines": {
+        "sechmd": 8
+      },
+      "matched": [
+        "sechmd"
+      ],
+      "source": "research/plans/197-log.plan.json"
+    },
+    {
+      "lines": {
+        "sechmd": 9
+      },
+      "matched": [
+        "sechmd"
+      ],
+      "source": "research/plans/198-lock.plan.json"
+    },
+    {
+      "lines": {
+        "sechmd": 8
+      },
+      "matched": [
+        "sechmd"
+      ],
+      "source": "research/plans/199-moments.plan.json"
+    },
+    {
+      "lines": {
+        "sechmd": 7
+      },
+      "matched": [
+        "sechmd"
+      ],
+      "source": "research/plans/200-rails.plan.json"
+    },
+    {
+      "lines": {
+        "fejermd": 9
+      },
+      "matched": [
+        "fejermd"
+      ],
+      "source": "research/plans/202-fejer.result.json"
+    },
+    {
+      "lines": {
+        "fejermd": 8
+      },
+      "matched": [
+        "fejermd"
+      ],
+      "source": "research/plans/203-quenched.plan.json"
+    },
+    {
+      "lines": {
+        "sechmd": 13
+      },
+      "matched": [
+        "sechmd"
+      ],
+      "source": "research/plans/210-contact-all.plan.json"
+    },
+    {
+      "lines": {
+        "atg193": 24
+      },
+      "matched": [
+        "atg193"
+      ],
+      "source": "research/versions/pre203-review/research/topics.tsv"
+    },
+    {
+      "lines": {
+        "atg193": 5
+      },
+      "matched": [
+        "atg193"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!Resume193.md"
+    },
+    {
+      "lines": {
+        "atg193": 3
+      },
+      "matched": [
+        "atg193"
+      ],
+      "source": "checkpoints/ising3d-20261215T104518Z-30d587f0.zip!Dyadic193.md"
+    },
+    {
+      "lines": {
+        "atg193": 5
+      },
+      "matched": [
+        "atg193"
+      ],
+      "source": "checkpoints/ising3d-20261215T104518Z-30d587f0.zip!Resume193.md"
+    },
+    {
+      "lines": {
+        "atg193": 24
+      },
+      "matched": [
+        "atg193"
+      ],
+      "source": "checkpoints/ising3d-20261216T022427Z-2b674d0c.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "atg193": 24
+      },
+      "matched": [
+        "atg193"
+      ],
+      "source": "checkpoints/ising3d-20261216T022736Z-5372ace2.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "sechmd": 3
+      },
+      "matched": [
+        "sechmd"
+      ],
+      "source": "checkpoints/ising3d-20261216T030250Z-b60caa5b.zip!proof197/Log.md"
+    },
+    {
+      "lines": {
+        "sechmd": 3
+      },
+      "matched": [
+        "sechmd"
+      ],
+      "source": "checkpoints/ising3d-20261216T030403Z-b546f9f6.zip!proof198/Lock.md"
+    },
+    {
+      "lines": {
+        "sechmd": 12
+      },
+      "matched": [
+        "sechmd"
+      ],
+      "source": "checkpoints/ising3d-20261216T033930Z-f3dc1fb0.zip!proof202/Fejer.md"
+    },
+    {
+      "lines": {
+        "fejermd": 8
+      },
+      "matched": [
+        "fejermd"
+      ],
+      "source": "checkpoints/ising3d-20261216T035310Z-e860e4c6.zip!research/plans/203-quenched.plan.json"
+    },
+    {
+      "lines": {
+        "atg193": 5
+      },
+      "matched": [
+        "atg193"
+      ],
+      "source": "checkpoints/round193-octets.zip!Resume193.md"
+    },
+    {
+      "lines": {
+        "atg193": 3
+      },
+      "matched": [
+        "atg193"
+      ],
+      "source": "checkpoints/round193-uniform6.zip!Dyadic193.md"
+    },
+    {
+      "lines": {
+        "atg193": 5
+      },
+      "matched": [
+        "atg193"
+      ],
+      "source": "checkpoints/round193-uniform6.zip!Resume193.md"
+    },
+    {
+      "lines": {
+        "atg193": 8
+      },
+      "matched": [
+        "atg193"
+      ],
+      "source": "checkpoints/round193-uniform6.zip!Uniform193.md"
+    },
+    {
+      "lines": {
+        "atg193": 243
+      },
+      "matched": [
+        "atg193"
+      ],
+      "source": "checkpoints/round194-audited.zip!ising3d/research/TOPICS.md"
+    },
+    {
+      "lines": {
+        "atg193": 43
+      },
+      "matched": [
+        "atg193"
+      ],
+      "source": "checkpoints/round194-audited.zip!ising3d/research/archives.py"
+    }
+  ],
+  "id": "213-sparse",
+  "overlap": [],
+  "plan_state": "d418e5e5ed14084f8152b721fa96dfc34d79af87c9237d8812be04676fdc6f9f",
+  "spec": {
+    "formula": "Z(y,x)=sum_D y^{|D|} x^{3|D|-e(D)}, v_p, Smith, n^(2/3)",
+    "inputs": "均匀零场目标，高场活动度次数 N，边长大于2N的周期格，温度 K 保留",
+    "obstacle": "第193轮普通谱不见 K，标量代价隐藏能量表。202 的连通形状直接枚举及 201 的全截面随阶数指数增长。选择切面可能过计数。",
+    "question": "局部素数赋值与稀疏分隔共同生成三维高场多项式，压低全温解的计算代价",
+    "target": "精确稳定高场系数与零场解析级数，按截断阶数证明确定性次指数比特代价，明确与已有 O(1/N) 误差结合",
+    "terms": "稀疏&分隔&高场|次指数&高场|最轻&切面|Smith&权|按余数&集合|格点&次指数|最小占用|separator&activity|ATG193|Fejer.md|Sech.md|共享&切秩|平面&转移&层数&复杂度|小盒&余数|占据率&截面|N^{2/3}&形状",
+    "via": "素数赋值记录阶数与几何能量，按各轴模 b 的负点分布选最轻的三组分隔平面，只显式保留其占用位置，累乘小盒张量"
+  },
+  "topics": [
+    "CHANGE",
+    "ZEROLOCAL",
+    "FEJER"
+  ]
+}

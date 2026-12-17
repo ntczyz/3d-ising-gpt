@@ -2,9 +2,23 @@
 
 [简体中文](README.md) · **English**　|　[Preprint](paper/ising3d_distance_gf_zenodo.pdf) · [Literature formal audit](formal-audit/FORMALIZATION_SUMMARY.md) · [Failed approaches](docs/FAILURES.en.md) · [Reasoning token guide](docs/TOKEN-USE.en.md) · [Verification](#verify) · [Round index](#round-index) · [Latest guide](docs/2026-12-16.en.md)
 
-**Updated through round 212 on 16 December 2026.** This project studies the zero-field ferromagnetic Ising model on the simple cubic lattice with uniform nearest-neighbor coupling. We seek an exact all-temperature solution and test which classes of representations are possible. An all-temperature closed form and the general differential-transcendence question for the isotropic pressure remain open.
+**Updated through round 227 on 17 December 2026.** This project studies the zero-field ferromagnetic Ising model on the simple cubic lattice with uniform nearest-neighbor coupling. We seek an exact all-temperature solution and test which classes of representations are possible. An all-temperature closed form and the general differential-transcendence question for the isotropic pressure remain open.
 
 ## Recent results
+
+[Guide to rounds 213–227](docs/2026-12-17.en.md) · [Audit](docs/checks-2026-12-17/rounds-213-227.log) · [Round 227 in Lean](proof227/Endpoint227.lean) · [Axiom reports](proof227/Verified227.log)
+
+**A series in the temperature variable.** [Round 213](proof213/Sparse.md) encodes minus-spin and boundary-bond counts in separately recoverable digits and uses sparse cuts to generate high-field coefficients in $x=e^{-4K}$. [Round 214](proof214/Boundary.md) extracts spontaneous magnetization from the leading pressure error. [Round 225](proof225/Certificate.md) recovers the nearest-neighbor correlation from the same table, with an absolutely convergent series and a test for truncation over the full temperature range. More general conditional laws require additional coefficients. The example ships with eight orders of input.
+
+**A Lean theorem from the lattice bonds.** [Round 223](proof223/Field.md) compares variances in every real direction. [Round 226](proof226/Mass.md) and [round 227](proof227/Bound.md) prove the following bound on every three-dimensional torus of even side length for $K,h>0$, $L_Ku=Kq\,u$ and $0\le q\le4$.
+
+$$
+ q\,\operatorname{Var}_{K,h}\!\left(\sum_i u_i\sigma_i\right)\le 5\sum_i u_i^2.
+$$
+
+The [infinite-volume field-removal argument](proof226/Capacity.md) still uses written steps for the thermodynamic limit and spectral integration. It improves the constant in round 224 from 243 to 5. A [small-torus counterexample](proof226/Check226.log) illustrates the difference in scope. These results leave critical exponents and an all-temperature closed form open.
+
+### Previous results on arithmetic reduction at high temperature
 
 [Round 212](proof212/Plane.md) reduces the surviving single-cycle contribution modulo four to the square lattice. Let $z=\tanh K$ and $G_3=\exp F_3$, where $F_3$ is the pressure per site after subtracting $\log 2+3\log\cosh K$. The research note derives the following coefficientwise congruence at the high-temperature origin.
 
@@ -17,7 +31,7 @@ $\Phi_3$ uses only return counts of unrestricted walks on the cubic lattice. The
 
 - [Round 210](proof210/Contact.md) gives a high-temperature expansion for finite spin products with an explicit tail bound on $|z|\le 1/20$.
 - The formulas in [rounds 209](proof209/Return.md) and [212](proof212/Plane.md) agree on their shared binary digits through order 1024. The independent published series ends at order 46. [Code](proof212/Additional212.py) · [Output](docs/checks-209-212.log)
-- [Guide to rounds 188–212](docs/2026-12-16.en.md) · [Index of all 212 rounds](research/ROUNDS.md) · [Topics and obstructions](research/TOPICS.md) · [Review of repeated methods](research/METHODS-203.md)
+- [Guide to rounds 188–212](docs/2026-12-16.en.md) · [Index of all 227 rounds](research/ROUNDS.md) · [Topics and obstructions](research/TOPICS.md) · [Review of repeated methods](research/METHODS-203.md)
 
 **[Failed approaches and corrections, rounds 1–187](docs/FAILURES.en.md)**　Which conjectures have counterexamples, and which still lack a proof? The review covers the small-section quartic, a ranking reversal caused by shared spins, a missing denominator term in round 182 and the recurring line 11 diagnostic in Lean runs.
 
@@ -75,16 +89,17 @@ python verify_rounds.py
 | [Extended round 148 package](verify_all.py) | The [manifest](CheckedAll148.json) and [log](VerifiedAll148.log) cover 31 modules. Of these, 26 avoid native evaluation and 5 report `Lean.ofReduceBool`. |
 | [Rounds 149–187](verify_rounds.py) | 651 targets across 39 rounds, or 663 distinct local modules including dependencies. The [rounds 149–173 guide](docs/2026-12-12.md) identifies the two files using native evaluation. The [rounds 174–187 guide](docs/2026-12-13.md) includes a [fresh build log for rounds 186–187](docs/replay-186-187.log). |
 | [Rounds 188–212](docs/2026-12-16.en.md) | 25 rounds, 26 manifests, 298 Lean targets and 339 distinct local sources with dependencies. Round 194 has an [original bundle](Checked194.json) and a [supplement](proof194/Checked194.json). [Selected rebuild log](docs/replay-194-210-212.log) |
+| [Rounds 213–227](docs/2026-12-17.en.md) | 15 rounds, 15 manifests, 174 targets and 210 distinct local Lean sources with dependencies. [Audit](docs/checks-2026-12-17/rounds-213-227.log) · [Round 227 rebuild](docs/checks-2026-12-17/replay-227.log) |
 
-For a fresh build, use [Lean 4.8.0](lean-toolchain) and [Mathlib 4.8.0](lakefile.lean). The example builds the [round 148 subset without native evaluation](Ising148Pure.lean), then recompiles both round 194 bundles and rounds 210–212 with their dependencies in a temporary directory.
+For a fresh build, use [Lean 4.8.0](lean-toolchain) and [Mathlib 4.8.0](lakefile.lean). The example builds the [round 148 subset without native evaluation](Ising148Pure.lean), then recompiles both round 194 bundles and rounds 210–212 and 227 with their dependencies in a temporary directory.
 
 ~~~sh
 lake exe cache get
 lake build Ising148Pure
-lake env python verify_rounds.py --replay 194 210 211 212
+lake env python verify_rounds.py --replay 194 210 211 212 227
 ~~~
 
-Pass any selection of rounds 149–212 to `verify_rounds.py`. With no round arguments it audits all 64 rounds, covering 65 manifests, 949 targets and 998 distinct local sources. `--replay` leaves archived records unchanged.
+Pass any selection of rounds 149–227 to `verify_rounds.py`. With no round arguments it audits all 79 rounds, covering 80 manifests, 1123 targets and 1173 distinct local sources. `--replay` leaves archived records unchanged.
 
 The [full round 148 build](Ising148All.lean) includes modules that use native evaluation. Running `python verify_all.py` rewrites that package’s manifest and log. Each Lean result is only as broad as its stated hypotheses and conclusion. Parts of the spectral representation, thermodynamic limits and lattice counting arguments still rely on written proofs. Independent computations test specific instances.
 
@@ -231,6 +246,37 @@ Expand any group for the research notes, a representative Lean source and a veri
 | [210](proof210/Contact.md) | Constant-term expansion and bounds for finite spin products | [History210](proof210/History210.lean) | [JSON](proof210/Checked210.json) | [Log](proof210/Verified210.log) |
 | [211](proof211/Ghost.md) | Increasing precision along subsequences and the converse | [Inverse211](proof211/Inverse211.lean) | [JSON](proof211/Checked211.json) | [Log](proof211/Verified211.log) |
 | [212](proof212/Plane.md) | Reduction to planar cycles and the partition function modulo four | [Bridge212](proof212/Bridge212.lean) | [JSON](proof212/Checked212.json) | [Log](proof212/Verified212.log) |
+
+</details>
+
+<details>
+<summary>Rounds 213–222 · Series, cumulants and conditional data</summary>
+
+| Round | Result | Lean source | Manifest | Log |
+| --- | --- | --- | --- | --- |
+| [213](proof213/Sparse.md) | Weighted diagonal values, exact digit recovery and sparse cuts | [Carry213](proof213/Carry213.lean) | [JSON](proof213/Checked213.json) | [Log](proof213/Verified213.log) |
+| [214](proof214/Boundary.md) | Spontaneous magnetization from the leading pressure error | [Result214](proof214/Result214.lean) | [JSON](proof214/Checked214.json) | [Log](proof214/Verified214.log) |
+| [215](proof215/Pinned.md) | Uniform recovery with positive pins and the effect of turns | [Condition215](proof215/Condition215.lean) | [JSON](proof215/Checked215.json) | [Log](proof215/Verified215.log) |
+| [216](proof216/Orders.md) | Spin products of arbitrary order and their leading geometry correction | [Dimer216](proof216/Dimer216.lean) | [JSON](proof216/Checked216.json) | [Log](proof216/Verified216.log) |
+| [217](proof217/Squeeze.md) | Free-box bounds and all-temperature rational series | [Certificate217](proof217/Certificate217.lean) | [JSON](proof217/Checked217.json) | [Log](proof217/Verified217.log) |
+| [218](proof218/Cumulant.md) | Divisibility of zero-field cumulants and seams modulo powers of two | [Close218](proof218/Close218.lean) | [JSON](proof218/Checked218.json) | [Log](proof218/Verified218.log) |
+| [219](proof219/Ports.md) | Information carried by subgraphs with equal couplings | [Capacity219](proof219/Capacity219.lean) | [JSON](proof219/Checked219.json) | [Log](proof219/Verified219.log) |
+| [220](proof220/Conditional.md) | Analytic uniqueness for conditional moments on the full lattice | [Germ220](proof220/Germ220.lean) | [JSON](proof220/Checked220.json) | [Log](proof220/Verified220.log) |
+| [221](proof221/Interior.md) | Interior of the conditional moment closure and the cost of precision | [Packing221](proof221/Packing221.lean) | [JSON](proof221/Checked221.json) | [Log](proof221/Verified221.log) |
+| [222](proof222/Rays.md) | Two conditioned chains fill gaps left by a single chain | [Bridge222](proof222/Bridge222.lean) | [JSON](proof222/Checked222.json) | [Log](proof222/Verified222.log) |
+
+</details>
+
+<details>
+<summary>Rounds 223–227 · Fields, coefficient recurrences and variance bounds in 3D</summary>
+
+| Round | Result | Lean source | Manifest | Log |
+| --- | --- | --- | --- | --- |
+| [223](proof223/Field.md) | Covariance matrix order under external fields | [Fields223](proof223/Fields223.lean) | [JSON](proof223/Checked223.json) | [Log](proof223/Verified223.log) |
+| [224](proof224/Bridge.md) | From a single bond to a sixth-moment bound for field removal | [Power224](proof224/Power224.lean) | [JSON](proof224/Checked224.json) | [Log](proof224/Verified224.log) |
+| [225](proof225/Certificate.md) | A single coefficient table, a neighbor recurrence and an absolute tail bound | [Stop225](proof225/Stop225.lean) | [JSON](proof225/Checked225.json) | [Log](proof225/Verified225.log) |
+| [226](proof226/Capacity.md) | A massive variance bound in 3D and the infinite-volume constant 5 | [Torus226](proof226/Torus226.lean) | [JSON](proof226/Checked226.json) | [Log](proof226/Verified226.log) |
+| [227](proof227/Bound.md) | From bond deletion to low-frequency variance on even 3D tori | [Endpoint227](proof227/Endpoint227.lean) | [JSON](proof227/Checked227.json) | [Log](proof227/Verified227.log) |
 
 </details>
 

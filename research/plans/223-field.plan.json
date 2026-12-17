@@ -1,0 +1,26 @@
+{
+  "delta": "把支持与顶点双重归纳落实为 Lean。条件方差之差中保留全部均值交叉项，用非负二次式的判据传播。随后在上级题中代回三维格。",
+  "id": "223-field",
+  "kind": "extend",
+  "prior": {
+    "Cut43.md": "b246b4323d74fb3cbbd3b8d6a7d7f0ac1b916b0faddb8d351704d3bea9542309",
+    "Fold152.md": "5a555d27260c45a82915045dca283a30e17c51cf8cf966d5cb7c066b5df44f98",
+    "ThinPaths105.md": "6ff72a06ba0886e3ebe6eb64c4376e59a38eab3fc87fb250bd61ebc9fd2de09a",
+    "proof215/Condition215.lean": "1adf011fb0e3fa1d50c29a7d84043f9eed1288494d41a990eb4cf3536dd49cb2",
+    "proof217/Squeeze.md": "7af830ad89e4c128f0d2b79104ef8ab3cd6fed92cbbb93cf8bb17e9863ec379a"
+  },
+  "question": "证明任意有限铁磁 Ising 图的带符号场方差比较，并接到 223 的撤场目标。",
+  "route": {
+    "baseline": "已验证的 215 逐项 GHS 接口、152 的颜色分解和 105 的 Hankel 正性都不给两个场之间的任意符号测试方差比较。223-release 尚未证明热增益的空间上界。",
+    "checked_topics": [
+      "POSITIVITY",
+      "RETURN",
+      "ZEROLOCAL"
+    ],
+    "screen": "research/routes/223-field.scan.json",
+    "sha256": "cbd12679c41aed06f3d03a66844d0c373ae97f098f7a186ea2d03b2771801236"
+  },
+  "scope": "有限图全部铁磁实非负同一键。用 h_i≥|g_i| 比较场，包括异号 g。对每个实线性自旋和，同时保留配分函数比较。",
+  "stop": "若归纳在任意顶点顺序或异号条件下失效，给出确切反例并保留成立的物理子类。不用逐项界冒充二次型。",
+  "topics": []
+}

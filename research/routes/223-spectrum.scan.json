@@ -1,0 +1,69 @@
+{
+  "audit_after_plan": false,
+  "coverage": {
+    "archive_unique": 4644,
+    "current_files": 3830,
+    "current_unique": 3667,
+    "entries": 950715,
+    "historical_only": 1015,
+    "new_zips": 0,
+    "total_unique": 4682,
+    "zips": 815
+  },
+  "hits": [
+    {
+      "lines": {
+        "loewner": 44,
+        "磁化": 13
+      },
+      "matched": [
+        "loewner&磁化"
+      ],
+      "source": "Cut43.md"
+    },
+    {
+      "lines": {
+        "b0": 62,
+        "泡图": 20
+      },
+      "matched": [
+        "b0&泡图"
+      ],
+      "source": "Fold154.md"
+    },
+    {
+      "lines": {
+        "ghs": 20,
+        "positivesemidefinite": 16
+      },
+      "matched": [
+        "positivesemidefinite&ghs"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!formal-audit/lean/hep-th_0105147/Audit.lean"
+    }
+  ],
+  "id": "223-spectrum",
+  "overlap": [
+    {
+      "id": "223-release",
+      "same": [
+        "inputs"
+      ]
+    }
+  ],
+  "plan_state": "1ef5473dff46b059e9c638420883a70fdf12a9a96fb57bfab85b335a0eba5faa",
+  "spec": {
+    "formula": "C0−Ch ⪰0, -∂h C_h, D_R≤R²D_1, G_h(i,j)-G_0(i,j), ∂K M ≥ M χ / B; B=Σ G^T(x)^2, Jacobi / spectral positivity in p",
+    "inputs": "任意均匀实 K≥0、零场正相及均匀正场 h>0 的完整三维 Ising 模型。217 块红外尾项和 215 的局部高场系数，已证明的相关不等式，无未知零场量作为外部输入。",
+    "obstacle": "GHS 通常是逐项的，非 Loewner 序。旧泡图符号可能包含零场的非截断二点。",
+    "question": "全温撤场中最近邻增量的空间扩张与截断泡图。核查矩阵序、图示导数下界及临界两侧的适用范围。",
+    "target": "在 223-release 的实际假设下得到显式 K 积分误差。热导数界和 Loewner 序若只在更强条件下成立，记录具体量词和检验结果。",
+    "terms": "Loewner&磁化|半正定&外场&磁化|GHS&半正定|GHS&矩阵序|半负定&三阶&磁化|负定&外场&临界|负定&撤场|截断泡图|泡图&外场&导数|泡图&热导数|泡图&温度积分|Mχ&泡图|B0&泡图|C0-Ch|GHS&Loewner|bubble&susceptibility&field|positive semidefinite&GHS|conditional negative&field|χ&热导数&磁化",
+    "via": "检验撤场引起的连通协方差之差是否为半正定形式或具可比较的空间距离。若失败，转向温度导数下界中的截断泡图和随机流切换。"
+  },
+  "topics": [
+    "ZEROLOCAL",
+    "CHANGE",
+    "FEJER"
+  ]
+}

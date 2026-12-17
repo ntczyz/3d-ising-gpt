@@ -1,0 +1,8 @@
+w,z 2 2 M 0.9650540635 gains 0.0654110465 0.0853195373 0.0954564943 zero-field V2 0.891496463 wrong finite ratio 0.10164417
+w,z 3 2 M 0.9903713815 gains 0.00413405924 0.00495175894 0.00532458101 zero-field V2 0.993026871 wrong finite ratio 1.8786052
+w,z 5 3 M 0.9996501605 gains 0.000195681795 0.000210541937 0.000216315239 zero-field V2 0.999743 wrong finite ratio 41.972181
+No substitution of zero finite magnetization for infinite spontaneous magnetization.
+integer optimization, 1000 tests, largest 2D^3/d from selected n 242.99999700000
+illustration |x| 2 ratio 1.0000000000
+illustration |x| 12 ratio 0.9999999988
+illustration |x| 128 ratio 0.9999998635

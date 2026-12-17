@@ -1,0 +1,112 @@
+{
+  "audit_after_plan": false,
+  "coverage": {
+    "archive_unique": 4663,
+    "current_files": 3857,
+    "current_unique": 3693,
+    "entries": 957904,
+    "historical_only": 1015,
+    "new_zips": 0,
+    "total_unique": 4708,
+    "zips": 817
+  },
+  "hits": [
+    {
+      "lines": {
+        "l6": 284,
+        "磁化": 28
+      },
+      "matched": [
+        "l6&磁化"
+      ],
+      "source": "ProofGapIndex39.md"
+    },
+    {
+      "lines": {
+        "loglesubone": 144,
+        "partition": 8
+      },
+      "matched": [
+        "loglesubone&partition"
+      ],
+      "source": "SectorFold.lean"
+    },
+    {
+      "lines": {
+        "loglesubone": 25,
+        "partition": 74
+      },
+      "matched": [
+        "loglesubone&partition"
+      ],
+      "source": "WindingHazard.lean"
+    },
+    {
+      "lines": {
+        "l6": 36,
+        "磁化": 33
+      },
+      "matched": [
+        "l6&磁化"
+      ],
+      "source": "proof201/Modulus.md"
+    },
+    {
+      "lines": {
+        "loglesubone": 16,
+        "secant": 4
+      },
+      "matched": [
+        "loglesubone&secant"
+      ],
+      "source": "proof202/Secant202.lean"
+    },
+    {
+      "lines": {
+        "l6": 36,
+        "磁化": 33
+      },
+      "matched": [
+        "l6&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T033930Z-f3dc1fb0.zip!proof201/Modulus.md"
+    },
+    {
+      "lines": {
+        "loglesubone": 16,
+        "secant": 4
+      },
+      "matched": [
+        "loglesubone&secant"
+      ],
+      "source": "checkpoints/ising3d-20261216T034333Z-e5957b82.zip!proof202/Secant202.lean"
+    },
+    {
+      "lines": {
+        "loglesubone": 16,
+        "secant": 4
+      },
+      "matched": [
+        "loglesubone&secant"
+      ],
+      "source": "checkpoints/ising3d-20261216T034406Z-356fa3d4.zip!proof202/Secant202.lean"
+    }
+  ],
+  "id": "224-mesh",
+  "overlap": [],
+  "plan_state": "5491b2899e3272560a5489fa9304b6c5ebe6bc9f55503c7b9042e1cebaae3ff0",
+  "spec": {
+    "formula": "∫(M(K,h)-m(K))^6 dK, Σ ΔK (U_i(h)−U_i(0))≤h/3+mesh, Σ p_i log(q_i/p_i)≤0,  log Z_l/Z_k≥(l-k)∑e G_e",
+    "inputs": "有限均匀铁磁盒的场 h 和零场配分函数、沿 K 的单键均值，热力学极限，已证 224 磁化差幂律。",
+    "obstacle": "不可重复 192 的单个相邻割线或 198 的锁定系数。若切线已在其他文件覆盖只引用。",
+    "question": "223-release 所需有限温度网格积分预算，检查从有限 Gibbs 归一化到压强切线的现存证明。",
+    "target": "已开 223-release 的网格求和与几乎处处收敛定量，从任意网格获取无未知速率的约束。",
+    "terms": "Jensen&割线|KL&压强&切线|对数切线&配分函数|权重&相对熵&凸性|相对熵&磁化&割线|log_le_sub_one&secant|log_le_sub_one&partition|log_le_sub_one&gibbs|温度网格&撤场|h/3&温度积分|积分预算&磁化|磁化差&六次方|L^6&磁化|磁化误差&温度积分|单键&切线&压强|熵&切线&磁化",
+    "via": "复用或补证有限概率表的对数切线，按温度网格上、下求和先消，再提取无限模型的 K 方向 L^6 估计。"
+  },
+  "topics": [
+    "BESSEL",
+    "HARDLOCK",
+    "ZEROLOCAL"
+  ]
+}

@@ -1,0 +1,9674 @@
+{
+  "audit_after_plan": false,
+  "coverage": {
+    "archive_unique": 4681,
+    "current_files": 3872,
+    "current_unique": 3707,
+    "entries": 965134,
+    "historical_only": 1015,
+    "new_zips": 2,
+    "total_unique": 4722,
+    "zips": 819
+  },
+  "hits": [
+    {
+      "lines": {
+        "jn": 27,
+        "m": 6,
+        "u": 7,
+        "下界": 151,
+        "多项式": 1,
+        "尾": 159,
+        "整系数": 23,
+        "有序相": 12,
+        "正场": 62,
+        "正相": 151,
+        "磁化": 1,
+        "绝对": 49,
+        "自发": 1,
+        "自发磁化": 1,
+        "误差": 12,
+        "输入": 49,
+        "零场": 1,
+        "高场": 12
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "jn&自发&尾",
+        "自发磁化&绝对&误差",
+        "零场&输入&磁化&多项式",
+        "正场&下界&有序相",
+        "m&jn&u",
+        "整系数&正相&误差"
+      ],
+      "source": "proof214/Boundary.md"
+    },
+    {
+      "lines": {
+        "jn": 24,
+        "m": 5,
+        "u": 5,
+        "下界": 97,
+        "多项式": 16,
+        "整系数": 20,
+        "有序相": 5,
+        "正场": 81,
+        "正相": 3,
+        "磁化": 1,
+        "误差": 51,
+        "输入": 35,
+        "零场": 51,
+        "高场": 20
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "零场&输入&磁化&多项式",
+        "正场&下界&有序相",
+        "m&jn&u",
+        "整系数&正相&误差"
+      ],
+      "source": "proof215/Pinned.md"
+    },
+    {
+      "lines": {
+        "dyadic": 22,
+        "下界": 5,
+        "多项式": 11,
+        "极点": 14,
+        "磁化": 43,
+        "绝对": 39,
+        "自发磁化": 68,
+        "误差": 8,
+        "输入": 7,
+        "零场": 35,
+        "高场": 39
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差",
+        "极点&dyadic&磁化",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/pre-215-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "dyadic": 22,
+        "下界": 5,
+        "多项式": 11,
+        "极点": 14,
+        "磁化": 43,
+        "绝对": 39,
+        "自发磁化": 68,
+        "误差": 8,
+        "输入": 7,
+        "零场": 35,
+        "高场": 39
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差",
+        "极点&dyadic&磁化",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/pre-216-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "dyadic": 22,
+        "下界": 5,
+        "多项式": 11,
+        "极点": 14,
+        "磁化": 43,
+        "绝对": 39,
+        "自发磁化": 68,
+        "误差": 8,
+        "输入": 7,
+        "零场": 35,
+        "高场": 39
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差",
+        "极点&dyadic&磁化",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/pre-217-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "dyadic": 22,
+        "下界": 5,
+        "多项式": 11,
+        "极点": 14,
+        "磁化": 43,
+        "绝对": 39,
+        "自发磁化": 68,
+        "误差": 8,
+        "输入": 7,
+        "零场": 35,
+        "高场": 39
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差",
+        "极点&dyadic&磁化",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/pre-218-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "dyadic": 22,
+        "下界": 5,
+        "多项式": 11,
+        "极点": 14,
+        "磁化": 43,
+        "绝对": 39,
+        "自发磁化": 68,
+        "误差": 8,
+        "输入": 7,
+        "零场": 35,
+        "高场": 39
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差",
+        "极点&dyadic&磁化",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/pre-219-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "dyadic": 22,
+        "下界": 5,
+        "多项式": 11,
+        "极点": 14,
+        "磁化": 43,
+        "绝对": 39,
+        "自发磁化": 68,
+        "误差": 8,
+        "输入": 7,
+        "零场": 35,
+        "高场": 39
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差",
+        "极点&dyadic&磁化",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/pre-220-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "dyadic": 22,
+        "下界": 5,
+        "多项式": 11,
+        "极点": 14,
+        "磁化": 43,
+        "绝对": 39,
+        "自发磁化": 68,
+        "误差": 8,
+        "输入": 7,
+        "零场": 35,
+        "高场": 39
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差",
+        "极点&dyadic&磁化",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/pre-221-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "dyadic": 22,
+        "下界": 5,
+        "多项式": 11,
+        "极点": 14,
+        "磁化": 43,
+        "绝对": 39,
+        "自发磁化": 68,
+        "误差": 8,
+        "输入": 7,
+        "零场": 35,
+        "高场": 39
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差",
+        "极点&dyadic&磁化",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/pre-222-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "dyadic": 22,
+        "下界": 5,
+        "多项式": 11,
+        "极点": 14,
+        "磁化": 43,
+        "绝对": 39,
+        "自发磁化": 68,
+        "误差": 8,
+        "输入": 7,
+        "零场": 35,
+        "高场": 39
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差",
+        "极点&dyadic&磁化",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/pre-223-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "dyadic": 22,
+        "下界": 5,
+        "多项式": 11,
+        "极点": 14,
+        "磁化": 43,
+        "绝对": 39,
+        "自发磁化": 68,
+        "误差": 8,
+        "输入": 7,
+        "零场": 35,
+        "高场": 39
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差",
+        "极点&dyadic&磁化",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/pre-224-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "dyadic": 22,
+        "下界": 5,
+        "多项式": 11,
+        "极点": 14,
+        "磁化": 43,
+        "绝对": 39,
+        "自发磁化": 68,
+        "误差": 8,
+        "输入": 7,
+        "零场": 35,
+        "高场": 39
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差",
+        "极点&dyadic&磁化",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "research/topics.tsv"
+    },
+    {
+      "lines": {
+        "field": 97,
+        "jn": 39,
+        "m": 9,
+        "magnetization": 113,
+        "tail": 79,
+        "u": 14,
+        "多项式": 49,
+        "磁化": 95,
+        "输入": 55,
+        "零场": 9
+      },
+      "matched": [
+        "field&magnetization&tail",
+        "零场&输入&磁化&多项式",
+        "m&jn&u"
+      ],
+      "source": "RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "dyadic": 22,
+        "下界": 5,
+        "多项式": 11,
+        "极点": 14,
+        "磁化": 43,
+        "输入": 7,
+        "零场": 35,
+        "高场": 39
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "极点&dyadic&磁化",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/pre-213-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "dyadic": 22,
+        "下界": 5,
+        "多项式": 11,
+        "极点": 14,
+        "磁化": 43,
+        "输入": 7,
+        "零场": 35,
+        "高场": 39
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "极点&dyadic&磁化",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/pre-214-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "多项式": 549,
+        "磁化": 557,
+        "绝对": 379,
+        "自发磁化": 557,
+        "误差": 79,
+        "输入": 69,
+        "零场": 377,
+        "高场": 417
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/pre-215-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "多项式": 549,
+        "磁化": 557,
+        "绝对": 379,
+        "自发磁化": 557,
+        "误差": 79,
+        "输入": 69,
+        "零场": 377,
+        "高场": 417
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/pre-216-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "多项式": 549,
+        "磁化": 557,
+        "绝对": 379,
+        "自发磁化": 557,
+        "误差": 79,
+        "输入": 69,
+        "零场": 377,
+        "高场": 417
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/pre-217-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "多项式": 549,
+        "磁化": 557,
+        "绝对": 379,
+        "自发磁化": 557,
+        "误差": 79,
+        "输入": 69,
+        "零场": 377,
+        "高场": 417
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/pre-218-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "多项式": 549,
+        "磁化": 557,
+        "绝对": 379,
+        "自发磁化": 557,
+        "误差": 79,
+        "输入": 69,
+        "零场": 377,
+        "高场": 417
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/pre-219-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "多项式": 549,
+        "磁化": 557,
+        "绝对": 379,
+        "自发磁化": 557,
+        "误差": 79,
+        "输入": 69,
+        "零场": 377,
+        "高场": 417
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/pre-220-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "多项式": 549,
+        "磁化": 557,
+        "绝对": 379,
+        "自发磁化": 557,
+        "误差": 79,
+        "输入": 69,
+        "零场": 377,
+        "高场": 417
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/pre-221-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "多项式": 549,
+        "磁化": 557,
+        "绝对": 379,
+        "自发磁化": 557,
+        "误差": 79,
+        "输入": 69,
+        "零场": 377,
+        "高场": 417
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/pre-222-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "多项式": 549,
+        "磁化": 557,
+        "绝对": 379,
+        "自发磁化": 557,
+        "误差": 79,
+        "输入": 69,
+        "零场": 377,
+        "高场": 417
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/pre-223-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "多项式": 549,
+        "磁化": 557,
+        "绝对": 379,
+        "自发磁化": 557,
+        "误差": 79,
+        "输入": 69,
+        "零场": 377,
+        "高场": 417
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/pre-224-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "jn": 5,
+        "m": 3,
+        "u": 3,
+        "尾": 7,
+        "绝对": 7,
+        "自发": 5,
+        "自发磁化": 5,
+        "误差": 5
+      },
+      "matched": [
+        "jn&自发&尾",
+        "自发磁化&绝对&误差",
+        "m&jn&u"
+      ],
+      "source": "research/CONTINUE-214.md"
+    },
+    {
+      "lines": {
+        "dyadic": 22,
+        "下界": 5,
+        "多项式": 11,
+        "极点": 14,
+        "磁化": 43,
+        "输入": 7,
+        "零场": 35,
+        "高场": 39
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "极点&dyadic&磁化",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "research/versions/pre204-screen/topics.tsv"
+    },
+    {
+      "lines": {
+        "field": 97,
+        "jn": 39,
+        "m": 9,
+        "magnetization": 113,
+        "tail": 79,
+        "u": 14,
+        "多项式": 49,
+        "磁化": 95,
+        "输入": 55,
+        "零场": 9
+      },
+      "matched": [
+        "field&magnetization&tail",
+        "零场&输入&磁化&多项式",
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T164521Z-89c33645.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "field": 97,
+        "jn": 39,
+        "m": 9,
+        "magnetization": 113,
+        "tail": 79,
+        "u": 14,
+        "多项式": 49,
+        "磁化": 95,
+        "输入": 55,
+        "零场": 9
+      },
+      "matched": [
+        "field&magnetization&tail",
+        "零场&输入&磁化&多项式",
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T165101Z-078d8715.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "field": 97,
+        "jn": 39,
+        "m": 9,
+        "magnetization": 113,
+        "tail": 79,
+        "u": 14,
+        "多项式": 49,
+        "磁化": 95,
+        "输入": 55,
+        "零场": 9
+      },
+      "matched": [
+        "field&magnetization&tail",
+        "零场&输入&磁化&多项式",
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T165150Z-0c22f42a.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "field": 97,
+        "jn": 39,
+        "m": 9,
+        "magnetization": 113,
+        "tail": 79,
+        "u": 14,
+        "多项式": 49,
+        "磁化": 95,
+        "输入": 55,
+        "零场": 9
+      },
+      "matched": [
+        "field&magnetization&tail",
+        "零场&输入&磁化&多项式",
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T165734Z-0f4d871f.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "field": 97,
+        "jn": 39,
+        "m": 9,
+        "magnetization": 113,
+        "tail": 79,
+        "u": 14,
+        "多项式": 49,
+        "磁化": 95,
+        "输入": 55,
+        "零场": 9
+      },
+      "matched": [
+        "field&magnetization&tail",
+        "零场&输入&磁化&多项式",
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T165956Z-05a637b3.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "field": 97,
+        "jn": 39,
+        "m": 9,
+        "magnetization": 113,
+        "tail": 79,
+        "u": 14,
+        "多项式": 49,
+        "磁化": 95,
+        "输入": 55,
+        "零场": 9
+      },
+      "matched": [
+        "field&magnetization&tail",
+        "零场&输入&磁化&多项式",
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T170008Z-028eebbd.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "field": 97,
+        "jn": 39,
+        "m": 9,
+        "magnetization": 113,
+        "tail": 79,
+        "u": 14,
+        "多项式": 49,
+        "磁化": 95,
+        "输入": 55,
+        "零场": 9
+      },
+      "matched": [
+        "field&magnetization&tail",
+        "零场&输入&磁化&多项式",
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T170826Z-54638850.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "field": 97,
+        "jn": 39,
+        "m": 9,
+        "magnetization": 113,
+        "tail": 79,
+        "u": 14,
+        "多项式": 49,
+        "磁化": 95,
+        "输入": 55,
+        "零场": 9
+      },
+      "matched": [
+        "field&magnetization&tail",
+        "零场&输入&磁化&多项式",
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T172043Z-dbc41daa.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "field": 97,
+        "jn": 39,
+        "m": 9,
+        "magnetization": 113,
+        "tail": 79,
+        "u": 14,
+        "多项式": 49,
+        "磁化": 95,
+        "输入": 55,
+        "零场": 9
+      },
+      "matched": [
+        "field&magnetization&tail",
+        "零场&输入&磁化&多项式",
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T173132Z-c8b8832e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "field": 97,
+        "jn": 39,
+        "m": 9,
+        "magnetization": 113,
+        "tail": 79,
+        "u": 14,
+        "多项式": 49,
+        "磁化": 95,
+        "输入": 55,
+        "零场": 9
+      },
+      "matched": [
+        "field&magnetization&tail",
+        "零场&输入&磁化&多项式",
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T173804Z-97e22560.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "field": 97,
+        "jn": 39,
+        "m": 9,
+        "magnetization": 113,
+        "tail": 79,
+        "u": 14,
+        "多项式": 49,
+        "磁化": 95,
+        "输入": 55,
+        "零场": 9
+      },
+      "matched": [
+        "field&magnetization&tail",
+        "零场&输入&磁化&多项式",
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T174636Z-0af7b472.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "field": 97,
+        "jn": 39,
+        "m": 9,
+        "magnetization": 113,
+        "tail": 79,
+        "u": 14,
+        "多项式": 49,
+        "磁化": 95,
+        "输入": 55,
+        "零场": 9
+      },
+      "matched": [
+        "field&magnetization&tail",
+        "零场&输入&磁化&多项式",
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T175638Z-011787d6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "field": 97,
+        "jn": 39,
+        "m": 9,
+        "magnetization": 113,
+        "tail": 79,
+        "u": 14,
+        "多项式": 49,
+        "磁化": 95,
+        "输入": 55,
+        "零场": 9
+      },
+      "matched": [
+        "field&magnetization&tail",
+        "零场&输入&磁化&多项式",
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T180541Z-0ad49001.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "field": 97,
+        "jn": 39,
+        "m": 9,
+        "magnetization": 113,
+        "tail": 79,
+        "u": 14,
+        "多项式": 49,
+        "磁化": 95,
+        "输入": 55,
+        "零场": 9
+      },
+      "matched": [
+        "field&magnetization&tail",
+        "零场&输入&磁化&多项式",
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T181430Z-6bdbd8b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "field": 97,
+        "jn": 39,
+        "m": 9,
+        "magnetization": 113,
+        "tail": 79,
+        "u": 14,
+        "多项式": 49,
+        "磁化": 95,
+        "输入": 55,
+        "零场": 9
+      },
+      "matched": [
+        "field&magnetization&tail",
+        "零场&输入&磁化&多项式",
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T183300Z-4a570428.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "field": 97,
+        "jn": 39,
+        "m": 9,
+        "magnetization": 113,
+        "tail": 79,
+        "u": 14,
+        "多项式": 49,
+        "磁化": 95,
+        "输入": 55,
+        "零场": 9
+      },
+      "matched": [
+        "field&magnetization&tail",
+        "零场&输入&磁化&多项式",
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T004804Z-fc2d25f6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "field": 97,
+        "jn": 39,
+        "m": 9,
+        "magnetization": 113,
+        "tail": 79,
+        "u": 14,
+        "多项式": 49,
+        "磁化": 95,
+        "输入": 55,
+        "零场": 9
+      },
+      "matched": [
+        "field&magnetization&tail",
+        "零场&输入&磁化&多项式",
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T005647Z-fbb9d87e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "field": 97,
+        "jn": 39,
+        "m": 9,
+        "magnetization": 113,
+        "tail": 79,
+        "u": 14,
+        "多项式": 49,
+        "磁化": 95,
+        "输入": 55,
+        "零场": 9
+      },
+      "matched": [
+        "field&magnetization&tail",
+        "零场&输入&磁化&多项式",
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T010528Z-5db3446f.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "field": 97,
+        "jn": 39,
+        "m": 9,
+        "magnetization": 113,
+        "tail": 79,
+        "u": 14,
+        "多项式": 49,
+        "磁化": 95,
+        "输入": 55,
+        "零场": 9
+      },
+      "matched": [
+        "field&magnetization&tail",
+        "零场&输入&磁化&多项式",
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T011744Z-972d2bed.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "field": 97,
+        "jn": 39,
+        "m": 9,
+        "magnetization": 113,
+        "tail": 79,
+        "u": 14,
+        "多项式": 49,
+        "磁化": 95,
+        "输入": 55,
+        "零场": 9
+      },
+      "matched": [
+        "field&magnetization&tail",
+        "零场&输入&磁化&多项式",
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T013357Z-f9e5a607.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "field": 97,
+        "jn": 39,
+        "m": 9,
+        "magnetization": 113,
+        "tail": 79,
+        "u": 14,
+        "多项式": 49,
+        "磁化": 95,
+        "输入": 55,
+        "零场": 9
+      },
+      "matched": [
+        "field&magnetization&tail",
+        "零场&输入&磁化&多项式",
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T013936Z-aded21aa.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "field": 97,
+        "jn": 39,
+        "m": 9,
+        "magnetization": 113,
+        "tail": 79,
+        "u": 14,
+        "多项式": 49,
+        "磁化": 95,
+        "输入": 55,
+        "零场": 9
+      },
+      "matched": [
+        "field&magnetization&tail",
+        "零场&输入&磁化&多项式",
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T014704Z-72e0c4d5.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "dyadic": 22,
+        "下界": 5,
+        "多项式": 11,
+        "极点": 14,
+        "磁化": 43,
+        "输入": 7,
+        "零场": 35,
+        "高场": 39
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "极点&dyadic&磁化",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "dyadic": 22,
+        "下界": 5,
+        "多项式": 11,
+        "极点": 14,
+        "磁化": 43,
+        "输入": 7,
+        "零场": 35,
+        "高场": 39
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "极点&dyadic&磁化",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "dyadic": 22,
+        "下界": 5,
+        "多项式": 11,
+        "极点": 14,
+        "磁化": 43,
+        "输入": 7,
+        "零场": 35,
+        "高场": 39
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "极点&dyadic&磁化",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "dyadic": 22,
+        "下界": 5,
+        "多项式": 11,
+        "极点": 14,
+        "磁化": 43,
+        "输入": 7,
+        "零场": 35,
+        "高场": 39
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "极点&dyadic&磁化",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "dyadic": 22,
+        "下界": 5,
+        "多项式": 11,
+        "极点": 14,
+        "磁化": 43,
+        "输入": 7,
+        "零场": 35,
+        "高场": 39
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "极点&dyadic&磁化",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "dyadic": 22,
+        "下界": 5,
+        "多项式": 11,
+        "极点": 14,
+        "磁化": 43,
+        "输入": 7,
+        "零场": 35,
+        "高场": 39
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "极点&dyadic&磁化",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "dyadic": 22,
+        "下界": 5,
+        "多项式": 11,
+        "极点": 14,
+        "磁化": 43,
+        "输入": 7,
+        "零场": 35,
+        "高场": 39
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "极点&dyadic&磁化",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/ising3d-20261216T060238Z-b4112bb9.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "dyadic": 22,
+        "下界": 5,
+        "多项式": 11,
+        "极点": 14,
+        "磁化": 43,
+        "输入": 7,
+        "零场": 35,
+        "高场": 39
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "极点&dyadic&磁化",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/ising3d-20261216T061627Z-2953b768.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "dyadic": 22,
+        "下界": 5,
+        "多项式": 11,
+        "极点": 14,
+        "磁化": 43,
+        "输入": 7,
+        "零场": 35,
+        "高场": 39
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "极点&dyadic&磁化",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/ising3d-20261216T062517Z-9a059bef.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "jn": 66,
+        "m": 7,
+        "u": 3,
+        "多项式": 91,
+        "磁化": 87,
+        "输入": 46,
+        "零场": 3
+      },
+      "matched": [
+        "零场&输入&磁化&多项式",
+        "m&jn&u"
+      ],
+      "source": "MixedSeam135.md"
+    },
+    {
+      "lines": {
+        "field": 62,
+        "jn": 28,
+        "m": 1,
+        "magnetization": 101,
+        "tail": 26,
+        "u": 1
+      },
+      "matched": [
+        "field&magnetization&tail",
+        "m&jn&u"
+      ],
+      "source": "TiltedSeamRate.lean"
+    },
+    {
+      "lines": {
+        "下界": 162,
+        "磁化": 130,
+        "绝对": 205,
+        "自发磁化": 222,
+        "误差": 129,
+        "高场": 210
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差"
+      ],
+      "source": "checkpoints/pre-215-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "磁化": 122,
+        "绝对": 197,
+        "自发磁化": 225,
+        "误差": 121,
+        "高场": 202
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差"
+      ],
+      "source": "checkpoints/pre-215-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 162,
+        "磁化": 130,
+        "绝对": 205,
+        "自发磁化": 222,
+        "误差": 129,
+        "高场": 210
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差"
+      ],
+      "source": "checkpoints/pre-216-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "磁化": 122,
+        "绝对": 197,
+        "自发磁化": 225,
+        "误差": 121,
+        "高场": 202
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差"
+      ],
+      "source": "checkpoints/pre-216-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 162,
+        "磁化": 130,
+        "绝对": 205,
+        "自发磁化": 222,
+        "误差": 129,
+        "高场": 210
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差"
+      ],
+      "source": "checkpoints/pre-217-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "磁化": 122,
+        "绝对": 197,
+        "自发磁化": 225,
+        "误差": 121,
+        "高场": 202
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差"
+      ],
+      "source": "checkpoints/pre-217-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 9,
+        "多项式": 17,
+        "磁化": 9,
+        "输入": 15,
+        "零场": 3,
+        "高场": 17
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/pre-218-catalog/README.md"
+    },
+    {
+      "lines": {
+        "下界": 162,
+        "磁化": 130,
+        "绝对": 205,
+        "自发磁化": 222,
+        "误差": 129,
+        "高场": 210
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差"
+      ],
+      "source": "checkpoints/pre-218-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "磁化": 122,
+        "绝对": 197,
+        "自发磁化": 225,
+        "误差": 121,
+        "高场": 202
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差"
+      ],
+      "source": "checkpoints/pre-218-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 11,
+        "多项式": 19,
+        "磁化": 11,
+        "输入": 17,
+        "零场": 3,
+        "高场": 19
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/pre-219-catalog/README.md"
+    },
+    {
+      "lines": {
+        "下界": 162,
+        "磁化": 130,
+        "绝对": 205,
+        "自发磁化": 222,
+        "误差": 129,
+        "高场": 210
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差"
+      ],
+      "source": "checkpoints/pre-219-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "磁化": 122,
+        "绝对": 197,
+        "自发磁化": 225,
+        "误差": 121,
+        "高场": 202
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差"
+      ],
+      "source": "checkpoints/pre-219-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 13,
+        "多项式": 21,
+        "磁化": 13,
+        "输入": 19,
+        "零场": 3,
+        "高场": 21
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/pre-220-catalog/README.md"
+    },
+    {
+      "lines": {
+        "下界": 162,
+        "磁化": 130,
+        "绝对": 205,
+        "自发磁化": 222,
+        "误差": 129,
+        "高场": 210
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差"
+      ],
+      "source": "checkpoints/pre-220-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "磁化": 122,
+        "绝对": 197,
+        "自发磁化": 225,
+        "误差": 121,
+        "高场": 202
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差"
+      ],
+      "source": "checkpoints/pre-220-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 15,
+        "多项式": 23,
+        "磁化": 15,
+        "输入": 21,
+        "零场": 3,
+        "高场": 23
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/pre-221-catalog/README.md"
+    },
+    {
+      "lines": {
+        "下界": 162,
+        "磁化": 130,
+        "绝对": 205,
+        "自发磁化": 222,
+        "误差": 129,
+        "高场": 210
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差"
+      ],
+      "source": "checkpoints/pre-221-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "磁化": 122,
+        "绝对": 197,
+        "自发磁化": 225,
+        "误差": 121,
+        "高场": 202
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差"
+      ],
+      "source": "checkpoints/pre-221-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 17,
+        "多项式": 25,
+        "磁化": 17,
+        "输入": 23,
+        "零场": 3,
+        "高场": 25
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/pre-222-catalog/README.md"
+    },
+    {
+      "lines": {
+        "下界": 162,
+        "磁化": 130,
+        "绝对": 205,
+        "自发磁化": 222,
+        "误差": 129,
+        "高场": 210
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差"
+      ],
+      "source": "checkpoints/pre-222-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "磁化": 122,
+        "绝对": 197,
+        "自发磁化": 225,
+        "误差": 121,
+        "高场": 202
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差"
+      ],
+      "source": "checkpoints/pre-222-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 19,
+        "多项式": 27,
+        "磁化": 19,
+        "输入": 25,
+        "零场": 3,
+        "高场": 27
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/pre-223-catalog/README.md"
+    },
+    {
+      "lines": {
+        "下界": 162,
+        "磁化": 130,
+        "绝对": 205,
+        "自发磁化": 222,
+        "误差": 129,
+        "高场": 210
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差"
+      ],
+      "source": "checkpoints/pre-223-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "磁化": 122,
+        "绝对": 197,
+        "自发磁化": 225,
+        "误差": 121,
+        "高场": 202
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差"
+      ],
+      "source": "checkpoints/pre-223-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 21,
+        "多项式": 29,
+        "磁化": 21,
+        "输入": 27,
+        "零场": 3,
+        "高场": 29
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/pre-224-catalog/README.md"
+    },
+    {
+      "lines": {
+        "下界": 162,
+        "磁化": 130,
+        "绝对": 205,
+        "自发磁化": 222,
+        "误差": 129,
+        "高场": 210
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差"
+      ],
+      "source": "checkpoints/pre-224-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "磁化": 122,
+        "绝对": 197,
+        "自发磁化": 225,
+        "误差": 121,
+        "高场": 202
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差"
+      ],
+      "source": "checkpoints/pre-224-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 51,
+        "多项式": 1,
+        "磁化": 28,
+        "输入": 84,
+        "零场": 1,
+        "高场": 12
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "proof196/Sech.md"
+    },
+    {
+      "lines": {
+        "下界": 108,
+        "多项式": 17,
+        "磁化": 23,
+        "输入": 156,
+        "零场": 3,
+        "高场": 5
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "proof203/Quenched.md"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "多项式": 93,
+        "有序相": 5,
+        "正场": 60,
+        "磁化": 1,
+        "输入": 1,
+        "零场": 3
+      },
+      "matched": [
+        "零场&输入&磁化&多项式",
+        "正场&下界&有序相"
+      ],
+      "source": "proof217/Squeeze.md"
+    },
+    {
+      "lines": {
+        "下界": 23,
+        "多项式": 31,
+        "磁化": 23,
+        "输入": 29,
+        "零场": 3,
+        "高场": 31
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "research/README.md"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "磁化": 122,
+        "绝对": 197,
+        "自发磁化": 225,
+        "误差": 121,
+        "高场": 202
+      },
+      "matched": [
+        "磁化&下界&高场",
+        "自发磁化&绝对&误差"
+      ],
+      "source": "research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "jn": 39,
+        "m": 9,
+        "u": 14,
+        "多项式": 49,
+        "磁化": 95,
+        "输入": 55,
+        "零场": 9
+      },
+      "matched": [
+        "零场&输入&磁化&多项式",
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T160227Z-0e2362af.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "jn": 39,
+        "m": 9,
+        "u": 14,
+        "多项式": 49,
+        "磁化": 95,
+        "输入": 55,
+        "零场": 9
+      },
+      "matched": [
+        "零场&输入&磁化&多项式",
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T161125Z-c139a4b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "jn": 39,
+        "m": 9,
+        "u": 14,
+        "多项式": 49,
+        "磁化": 95,
+        "输入": 55,
+        "零场": 9
+      },
+      "matched": [
+        "零场&输入&磁化&多项式",
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T161704Z-f7aa9666.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "jn": 39,
+        "m": 9,
+        "u": 14,
+        "多项式": 49,
+        "磁化": 95,
+        "输入": 55,
+        "零场": 9
+      },
+      "matched": [
+        "零场&输入&磁化&多项式",
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T162415Z-c4269cf8.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "jn": 39,
+        "m": 9,
+        "u": 14,
+        "多项式": 49,
+        "磁化": 95,
+        "输入": 55,
+        "零场": 9
+      },
+      "matched": [
+        "零场&输入&磁化&多项式",
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T162825Z-69768c8d.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "jn": 39,
+        "m": 9,
+        "u": 14,
+        "多项式": 49,
+        "磁化": 95,
+        "输入": 55,
+        "零场": 9
+      },
+      "matched": [
+        "零场&输入&磁化&多项式",
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T163121Z-3e22d2b6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "jn": 39,
+        "m": 9,
+        "u": 14,
+        "多项式": 49,
+        "磁化": 95,
+        "输入": 55,
+        "零场": 9
+      },
+      "matched": [
+        "零场&输入&磁化&多项式",
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T163224Z-d159a759.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "jn": 39,
+        "m": 9,
+        "u": 14,
+        "多项式": 49,
+        "磁化": 95,
+        "输入": 55,
+        "零场": 9
+      },
+      "matched": [
+        "零场&输入&磁化&多项式",
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T163750Z-c63c1580.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "jn": 39,
+        "m": 9,
+        "u": 14,
+        "多项式": 49,
+        "磁化": 95,
+        "输入": 55,
+        "零场": 9
+      },
+      "matched": [
+        "零场&输入&磁化&多项式",
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T164235Z-18d0cd22.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "jn": 66,
+        "m": 7,
+        "u": 3,
+        "多项式": 91,
+        "磁化": 87,
+        "输入": 46,
+        "零场": 3
+      },
+      "matched": [
+        "零场&输入&磁化&多项式",
+        "m&jn&u"
+      ],
+      "source": "checkpoints/mixed-seam135-20261203T125118Z.zip!MixedSeam135.md"
+    },
+    {
+      "lines": {
+        "jn": 59,
+        "m": 3,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "ATG193.md"
+    },
+    {
+      "lines": {
+        "jn": 10,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Accuracy153.lean"
+    },
+    {
+      "lines": {
+        "jn": 9,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "AlgebraLT130.lean"
+    },
+    {
+      "lines": {
+        "jn": 18,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "AlgebraicDistance105.lean"
+    },
+    {
+      "lines": {
+        "jn": 24,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "AllPaths132.lean"
+    },
+    {
+      "lines": {
+        "jn": 22,
+        "m": 1,
+        "u": 6
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "AllSeams139.lean"
+    },
+    {
+      "lines": {
+        "jn": 18,
+        "m": 5,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Angle189.py"
+    },
+    {
+      "lines": {
+        "jn": 39,
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Animals44.lean"
+    },
+    {
+      "lines": {
+        "jn": 30,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "AperiodicDiamonds11.py"
+    },
+    {
+      "lines": {
+        "jn": 26,
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Apex102.lean"
+    },
+    {
+      "lines": {
+        "jn": 101,
+        "m": 1,
+        "u": 6
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit147.lean"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit148.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit149.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit150.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit151.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit152.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit153.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit154.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit155.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit156.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit157.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit158.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit159.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit160.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit161.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit162.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit163.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit164.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit165.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit166.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit167.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit168.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit169.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit170.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit171.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit172.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit173.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit174.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit175.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit176.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit177.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit178.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit179.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit180.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit181.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit182.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit183.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit184.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit185.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit186.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit187.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit188.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit189.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit190.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit191.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit192.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit193.py"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Audit194.py"
+    },
+    {
+      "lines": {
+        "jn": 14,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Axes190.lean"
+    },
+    {
+      "lines": {
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Balance153.lean"
+    },
+    {
+      "lines": {
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Bands190.lean"
+    },
+    {
+      "lines": {
+        "jn": 11,
+        "m": 1,
+        "u": 10
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Basis41.lean"
+    },
+    {
+      "lines": {
+        "jn": 12,
+        "m": 1,
+        "u": 7
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "BesselRank104.lean"
+    },
+    {
+      "lines": {
+        "jn": 10,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "BesselSample104.lean"
+    },
+    {
+      "lines": {
+        "jn": 39,
+        "m": 1,
+        "u": 9
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "BinaryBand148.lean"
+    },
+    {
+      "lines": {
+        "jn": 9,
+        "m": 3,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "BinaryBand148.md"
+    },
+    {
+      "lines": {
+        "jn": 45,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Block153.lean"
+    },
+    {
+      "lines": {
+        "jn": 14,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Blocks194.lean"
+    },
+    {
+      "lines": {
+        "jn": 54,
+        "m": 1,
+        "u": 8
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "BoundaryJet148.lean"
+    },
+    {
+      "lines": {
+        "jn": 19,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Bracket189.lean"
+    },
+    {
+      "lines": {
+        "jn": 35,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Bracket192.lean"
+    },
+    {
+      "lines": {
+        "jn": 20,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Branch192.py"
+    },
+    {
+      "lines": {
+        "jn": 32,
+        "m": 7,
+        "u": 27
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "BranchApprox144.md"
+    },
+    {
+      "lines": {
+        "jn": 18,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "BranchClosed132.lean"
+    },
+    {
+      "lines": {
+        "jn": 71,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "BranchPort132.lean"
+    },
+    {
+      "lines": {
+        "jn": 29,
+        "m": 1,
+        "u": 7
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "BranchSectors132.lean"
+    },
+    {
+      "lines": {
+        "jn": 9,
+        "m": 9,
+        "u": 9
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "BranchTrain144.md"
+    },
+    {
+      "lines": {
+        "jn": 95,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Bridge151.lean"
+    },
+    {
+      "lines": {
+        "jn": 82,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Bridge151Color.lean"
+    },
+    {
+      "lines": {
+        "jn": 27,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Bridge153Order.lean"
+    },
+    {
+      "lines": {
+        "jn": 30,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Bridge153Read.lean"
+    },
+    {
+      "lines": {
+        "jn": 95,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Bridge153Words.lean"
+    },
+    {
+      "lines": {
+        "jn": 111,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Bridge154.lean"
+    },
+    {
+      "lines": {
+        "jn": 40,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Bridge154Cut.lean"
+    },
+    {
+      "lines": {
+        "jn": 11,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Bridge154Estimate.lean"
+    },
+    {
+      "lines": {
+        "jn": 81,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Bridge154Moment.lean"
+    },
+    {
+      "lines": {
+        "jn": 92,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Bridge154Retreat.lean"
+    },
+    {
+      "lines": {
+        "jn": 65,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Bridge154Series.lean"
+    },
+    {
+      "lines": {
+        "jn": 104,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Bridge155Check.py"
+    },
+    {
+      "lines": {
+        "jn": 10,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Bridge157Trace.lean"
+    },
+    {
+      "lines": {
+        "jn": 51,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Bridge159Common.py"
+    },
+    {
+      "lines": {
+        "jn": 40,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Bridge159Fast.py"
+    },
+    {
+      "lines": {
+        "jn": 11,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Bridge160.lean"
+    },
+    {
+      "lines": {
+        "jn": 122,
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "BridgeJets143.lean"
+    },
+    {
+      "lines": {
+        "jn": 77,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "BudgetLink130.lean"
+    },
+    {
+      "lines": {
+        "jn": 9,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Bulk4.lean"
+    },
+    {
+      "lines": {
+        "jn": 17,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "BulkBit106.py"
+    },
+    {
+      "lines": {
+        "jn": 52,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "BulkOdd143.lean"
+    },
+    {
+      "lines": {
+        "jn": 145,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "BulkOdd143.py"
+    },
+    {
+      "lines": {
+        "jn": 63,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "BulkParity131.lean"
+    },
+    {
+      "lines": {
+        "jn": 9,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "BundledBlocks16.md"
+    },
+    {
+      "lines": {
+        "jn": 11,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Cancel153.lean"
+    },
+    {
+      "lines": {
+        "jn": 77,
+        "m": 1,
+        "u": 7
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Cancel190.lean"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "CausalResidual20.lean"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "CausalTriple19.lean"
+    },
+    {
+      "lines": {
+        "jn": 24,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "CausalWidth21.lean"
+    },
+    {
+      "lines": {
+        "jn": 34,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Cavity192.py"
+    },
+    {
+      "lines": {
+        "jn": 15,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Certificate188.lean"
+    },
+    {
+      "lines": {
+        "jn": 10,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Channel154.lean"
+    },
+    {
+      "lines": {
+        "jn": 43,
+        "m": 5,
+        "u": 7
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Channel154.md"
+    },
+    {
+      "lines": {
+        "jn": 44,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Channel154Failure.lean"
+    },
+    {
+      "lines": {
+        "jn": 25,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Channel154Half.lean"
+    },
+    {
+      "lines": {
+        "jn": 58,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Channel154Multi.lean"
+    },
+    {
+      "lines": {
+        "jn": 55,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Channel154Net.lean"
+    },
+    {
+      "lines": {
+        "jn": 76,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Channel154Physical.lean"
+    },
+    {
+      "lines": {
+        "jn": 54,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Channel154Residue.lean"
+    },
+    {
+      "lines": {
+        "jn": 30,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Channel154Step.lean"
+    },
+    {
+      "lines": {
+        "jn": 31,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Channel154Vector.lean"
+    },
+    {
+      "lines": {
+        "jn": 69,
+        "m": 1,
+        "u": 11
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "ChargeScan144Iso.lean"
+    },
+    {
+      "lines": {
+        "jn": 100,
+        "m": 1,
+        "u": 7
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "CliffordFrontier.lean"
+    },
+    {
+      "lines": {
+        "jn": 74,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "CliffordGramBound.lean"
+    },
+    {
+      "lines": {
+        "jn": 122,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Closure188.lean"
+    },
+    {
+      "lines": {
+        "jn": 6,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "ClusterBasis41.lean"
+    },
+    {
+      "lines": {
+        "jn": 86,
+        "m": 1,
+        "u": 10
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "CofinalBox130.lean"
+    },
+    {
+      "lines": {
+        "jn": 9,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Collective39.py"
+    },
+    {
+      "lines": {
+        "jn": 55,
+        "m": 1,
+        "u": 6
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Column189.lean"
+    },
+    {
+      "lines": {
+        "jn": 50,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Column37.py"
+    },
+    {
+      "lines": {
+        "jn": 30,
+        "m": 1,
+        "u": 9
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Condition103.lean"
+    },
+    {
+      "lines": {
+        "jn": 9,
+        "m": 3,
+        "u": 7
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "ContactGas5.md"
+    },
+    {
+      "lines": {
+        "jn": 40,
+        "m": 1,
+        "u": 7
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "ContactGas5.py"
+    },
+    {
+      "lines": {
+        "jn": 46,
+        "m": 1,
+        "u": 6
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "ContactGram137.lean"
+    },
+    {
+      "lines": {
+        "jn": 20,
+        "m": 14,
+        "u": 14
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "ContinuousMode147.md"
+    },
+    {
+      "lines": {
+        "jn": 110,
+        "m": 1,
+        "u": 13
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "CoreGeometry105.lean"
+    },
+    {
+      "lines": {
+        "jn": 53,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Corner155Defect.lean"
+    },
+    {
+      "lines": {
+        "jn": 13,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Corner155Net.lean"
+    },
+    {
+      "lines": {
+        "jn": 30,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Corner155Strong.lean"
+    },
+    {
+      "lines": {
+        "jn": 9,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Corner158Largest.lean"
+    },
+    {
+      "lines": {
+        "jn": 24,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Corner158Perron.lean"
+    },
+    {
+      "lines": {
+        "jn": 35,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "CornerDet126.py"
+    },
+    {
+      "lines": {
+        "jn": 21,
+        "m": 9,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Corridor143.md"
+    },
+    {
+      "lines": {
+        "jn": 25,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Count59.py"
+    },
+    {
+      "lines": {
+        "jn": 47,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "CoverEvents132.lean"
+    },
+    {
+      "lines": {
+        "jn": 33,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "CoveredSources132.lean"
+    },
+    {
+      "lines": {
+        "jn": 11,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Cross188.lean"
+    },
+    {
+      "lines": {
+        "jn": 52,
+        "m": 3,
+        "u": 8
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Cross188.md"
+    },
+    {
+      "lines": {
+        "jn": 7,
+        "m": 3,
+        "u": 6
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Cross92.md"
+    },
+    {
+      "lines": {
+        "jn": 127,
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "CrossPort146.lean"
+    },
+    {
+      "lines": {
+        "jn": 7,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "CubeLT130.lean"
+    },
+    {
+      "lines": {
+        "jn": 19,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "CubeLTBounds130.py"
+    },
+    {
+      "lines": {
+        "jn": 20,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "CubeLTInverse130.py"
+    },
+    {
+      "lines": {
+        "jn": 33,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "CubicBracket132.lean"
+    },
+    {
+      "lines": {
+        "jn": 39,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "CubicFirst130.lean"
+    },
+    {
+      "lines": {
+        "jn": 29,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "CycleArc132.lean"
+    },
+    {
+      "lines": {
+        "jn": 62,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "CycleEnergyBound132.lean"
+    },
+    {
+      "lines": {
+        "jn": 46,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "CycleLog132.lean"
+    },
+    {
+      "lines": {
+        "jn": 37,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "CycleMobius132.lean"
+    },
+    {
+      "lines": {
+        "jn": 9,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "CycleSum132.lean"
+    },
+    {
+      "lines": {
+        "jn": 22,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Cycles193.lean"
+    },
+    {
+      "lines": {
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "CyclotomicJet134.py"
+    },
+    {
+      "lines": {
+        "jn": 20,
+        "m": 7,
+        "u": 12
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Cylinder189.md"
+    },
+    {
+      "lines": {
+        "jn": 50,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Cylinder189.py"
+    },
+    {
+      "lines": {
+        "jn": 165,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Defect144.py"
+    },
+    {
+      "lines": {
+        "jn": 5,
+        "m": 1,
+        "u": 11
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "DefectCheck119.lean"
+    },
+    {
+      "lines": {
+        "jn": 64,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "DefectTransfer139.lean"
+    },
+    {
+      "lines": {
+        "jn": 38,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Deform37.py"
+    },
+    {
+      "lines": {
+        "jn": 12,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Density43.lean"
+    },
+    {
+      "lines": {
+        "jn": 10,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Depth127.lean"
+    },
+    {
+      "lines": {
+        "jn": 26,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Depth127.py"
+    },
+    {
+      "lines": {
+        "jn": 7,
+        "m": 3,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "DipoleCheck146.md"
+    },
+    {
+      "lines": {
+        "jn": 61,
+        "m": 1,
+        "u": 9
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Dirichlet147.lean"
+    },
+    {
+      "lines": {
+        "jn": 29,
+        "m": 8,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Dirichlet147.md"
+    },
+    {
+      "lines": {
+        "jn": 18,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "DomainWall22.lean"
+    },
+    {
+      "lines": {
+        "多项式": 49,
+        "磁化": 28,
+        "输入": 26,
+        "零场": 35
+      },
+      "matched": [
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "DoubleBridge136.md"
+    },
+    {
+      "lines": {
+        "jn": 73,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "DoubleStar143.lean"
+    },
+    {
+      "lines": {
+        "jn": 18,
+        "m": 3,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "EdgeMass147.md"
+    },
+    {
+      "lines": {
+        "jn": 157,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "EigenJet99.lean"
+    },
+    {
+      "lines": {
+        "jn": 38,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Envelope63.lean"
+    },
+    {
+      "lines": {
+        "jn": 57,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "ExactRows37.py"
+    },
+    {
+      "lines": {
+        "jn": 50,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "FK26Growth.lean"
+    },
+    {
+      "lines": {
+        "jn": 56,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "FKPorts22.lean"
+    },
+    {
+      "lines": {
+        "jn": 58,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "FKPorts22.py"
+    },
+    {
+      "lines": {
+        "jn": 41,
+        "m": 1,
+        "u": 8
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "FaceProjection.lean"
+    },
+    {
+      "lines": {
+        "jn": 9,
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Factor37.lean"
+    },
+    {
+      "lines": {
+        "jn": 65,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Factorial194.lean"
+    },
+    {
+      "lines": {
+        "jn": 70,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Fan190.lean"
+    },
+    {
+      "lines": {
+        "jn": 95,
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "FanBox190.lean"
+    },
+    {
+      "lines": {
+        "jn": 68,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Feedback35.lean"
+    },
+    {
+      "lines": {
+        "jn": 24,
+        "m": 2,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Fiber136orbit.py"
+    },
+    {
+      "lines": {
+        "jn": 9,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "FilmBulk144.lean"
+    },
+    {
+      "lines": {
+        "jn": 12,
+        "m": 1,
+        "u": 9
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "FilmLimit144.lean"
+    },
+    {
+      "lines": {
+        "jn": 32,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "FilmValue144.lean"
+    },
+    {
+      "lines": {
+        "jn": 23,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "FirstJet130.lean"
+    },
+    {
+      "lines": {
+        "jn": 24,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Flip156Match.lean"
+    },
+    {
+      "lines": {
+        "jn": 29,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Flip156Strict.lean"
+    },
+    {
+      "lines": {
+        "m": 1,
+        "u": 6
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Fold149Orbit.lean"
+    },
+    {
+      "lines": {
+        "jn": 89,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Fold151.lean"
+    },
+    {
+      "lines": {
+        "jn": 56,
+        "m": 3,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Fold151Rank.md"
+    },
+    {
+      "lines": {
+        "jn": 85,
+        "m": 3,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Fold152.md"
+    },
+    {
+      "lines": {
+        "jn": 68,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Fold152Lattice.lean"
+    },
+    {
+      "lines": {
+        "多项式": 20,
+        "磁化": 1,
+        "输入": 81,
+        "零场": 5
+      },
+      "matched": [
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "Fold154.md"
+    },
+    {
+      "lines": {
+        "jn": 9,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Fold161Parity.lean"
+    },
+    {
+      "lines": {
+        "jn": 71,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Fold162Dual.lean"
+    },
+    {
+      "lines": {
+        "jn": 113,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Fold164Gray.lean"
+    },
+    {
+      "lines": {
+        "jn": 34,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Fold164GrayField.lean"
+    },
+    {
+      "lines": {
+        "jn": 68,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Fold164Ledger.lean"
+    },
+    {
+      "lines": {
+        "jn": 51,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Fold164Lower.lean"
+    },
+    {
+      "lines": {
+        "jn": 3,
+        "m": 13,
+        "u": 15
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "ForkNorm143.md"
+    },
+    {
+      "lines": {
+        "jn": 41,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "FormalDistance105.lean"
+    },
+    {
+      "lines": {
+        "jn": 107,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "FourFunctions102.lean"
+    },
+    {
+      "lines": {
+        "jn": 11,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Frontier188.lean"
+    },
+    {
+      "lines": {
+        "jn": 93,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Gauss92.lean"
+    },
+    {
+      "lines": {
+        "jn": 42,
+        "m": 1,
+        "u": 6
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Geo29Buckets.lean"
+    },
+    {
+      "lines": {
+        "jn": 96,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Geom188Cuts.lean"
+    },
+    {
+      "lines": {
+        "jn": 74,
+        "m": 1,
+        "u": 26
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Geom188Line.lean"
+    },
+    {
+      "lines": {
+        "jn": 38,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "GermPoly130.lean"
+    },
+    {
+      "lines": {
+        "jn": 25,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Grid193.lean"
+    },
+    {
+      "lines": {
+        "jn": 13,
+        "m": 7,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Grouped21.md"
+    },
+    {
+      "lines": {
+        "jn": 294,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Growth148.lean"
+    },
+    {
+      "lines": {
+        "jn": 12,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "HankelTail105.lean"
+    },
+    {
+      "lines": {
+        "jn": 14,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "HardCoreFront133.lean"
+    },
+    {
+      "lines": {
+        "jn": 46,
+        "m": 1,
+        "u": 6
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "HeightDifference139.lean"
+    },
+    {
+      "lines": {
+        "jn": 31,
+        "m": 3,
+        "u": 9
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Hex168Geometry.md"
+    },
+    {
+      "lines": {
+        "jn": 22,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Hidden31.py"
+    },
+    {
+      "lines": {
+        "jn": 12,
+        "m": 1,
+        "u": 6
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Hidden42.lean"
+    },
+    {
+      "lines": {
+        "jn": 20,
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "HistoryRank33.lean"
+    },
+    {
+      "lines": {
+        "jn": 34,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Improved40.lean"
+    },
+    {
+      "lines": {
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Interference109.py"
+    },
+    {
+      "lines": {
+        "jn": 96,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "InteriorBulk131.lean"
+    },
+    {
+      "lines": {
+        "jn": 9,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Jets39.lean"
+    },
+    {
+      "lines": {
+        "jn": 89,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Joint36.lean"
+    },
+    {
+      "lines": {
+        "jn": 140,
+        "m": 1,
+        "u": 17
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Joint36Mirror.lean"
+    },
+    {
+      "lines": {
+        "jn": 6,
+        "m": 1,
+        "u": 9
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Joint36Prefix.lean"
+    },
+    {
+      "lines": {
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Joint36Search.py"
+    },
+    {
+      "lines": {
+        "jn": 6,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Junction45.lean"
+    },
+    {
+      "lines": {
+        "jn": 15,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "LadderBands34.lean"
+    },
+    {
+      "lines": {
+        "jn": 7,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Lattice.lean"
+    },
+    {
+      "lines": {
+        "jn": 27,
+        "m": 1,
+        "u": 7
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "LatticeCode112.lean"
+    },
+    {
+      "lines": {
+        "jn": 41,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Layer68.lean"
+    },
+    {
+      "lines": {
+        "jn": 98,
+        "m": 3,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Legendre192.md"
+    },
+    {
+      "lines": {
+        "jn": 55,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Legendre192.py"
+    },
+    {
+      "lines": {
+        "jn": 16,
+        "m": 1,
+        "u": 6
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "LexOrder130.lean"
+    },
+    {
+      "lines": {
+        "jn": 15,
+        "m": 1,
+        "u": 9
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "LexThermo130.lean"
+    },
+    {
+      "lines": {
+        "jn": 44,
+        "m": 1,
+        "u": 7
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Lift189.lean"
+    },
+    {
+      "lines": {
+        "jn": 8,
+        "m": 1,
+        "u": 7
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "LineCheck44.lean"
+    },
+    {
+      "lines": {
+        "jn": 108,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "LineLimit104.lean"
+    },
+    {
+      "lines": {
+        "多项式": 31,
+        "磁化": 36,
+        "输入": 37,
+        "零场": 3
+      },
+      "matched": [
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "LiteratureAudit59.md"
+    },
+    {
+      "lines": {
+        "jn": 30,
+        "m": 1,
+        "u": 14
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Local167Coords.lean"
+    },
+    {
+      "lines": {
+        "jn": 6,
+        "m": 1,
+        "u": 7
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Local167Dual.lean"
+    },
+    {
+      "lines": {
+        "jn": 12,
+        "m": 1,
+        "u": 17
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Local167Scan.lean"
+    },
+    {
+      "lines": {
+        "jn": 31,
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Local46.lean"
+    },
+    {
+      "lines": {
+        "jn": 47,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "LocalBridge121.lean"
+    },
+    {
+      "lines": {
+        "jn": 104,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "LocalMask132.lean"
+    },
+    {
+      "lines": {
+        "jn": 7,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "LogAlgebraic105.lean"
+    },
+    {
+      "lines": {
+        "jn": 19,
+        "m": 1,
+        "u": 9
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "LogMoment147.lean"
+    },
+    {
+      "lines": {
+        "jn": 201,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "LowerDimensional.lean"
+    },
+    {
+      "lines": {
+        "jn": 12,
+        "m": 8,
+        "u": 7
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Match187.md"
+    },
+    {
+      "lines": {
+        "jn": 58,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Mean153.lean"
+    },
+    {
+      "lines": {
+        "jn": 10,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Meet190.lean"
+    },
+    {
+      "lines": {
+        "jn": 49,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Memory76.py"
+    },
+    {
+      "lines": {
+        "jn": 118,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "MinCut130.lean"
+    },
+    {
+      "lines": {
+        "jn": 16,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Minors194.lean"
+    },
+    {
+      "lines": {
+        "jn": 64,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Mirror149Path.lean"
+    },
+    {
+      "lines": {
+        "jn": 66,
+        "m": 3,
+        "u": 11
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Mirror150Anchor.md"
+    },
+    {
+      "lines": {
+        "jn": 9,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Mirror150Gap.lean"
+    },
+    {
+      "lines": {
+        "jn": 14,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Mirror150Renew.lean"
+    },
+    {
+      "lines": {
+        "jn": 15,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Mirror150Support.lean"
+    },
+    {
+      "lines": {
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Mirror150Trunc.lean"
+    },
+    {
+      "lines": {
+        "jn": 37,
+        "m": 1,
+        "u": 8
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Mirror37.lean"
+    },
+    {
+      "lines": {
+        "jn": 23,
+        "m": 1,
+        "u": 8
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Mirror37Reach.lean"
+    },
+    {
+      "lines": {
+        "jn": 17,
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Mixed179Bundle.lean"
+    },
+    {
+      "lines": {
+        "jn": 18,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "MixedPaths101.lean"
+    },
+    {
+      "lines": {
+        "jn": 56,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "ModFourPairing.lean"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "ModeJet100.lean"
+    },
+    {
+      "lines": {
+        "jn": 30,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "ModeJet100.py"
+    },
+    {
+      "lines": {
+        "jn": 59,
+        "m": 1,
+        "u": 6
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Modes30.lean"
+    },
+    {
+      "lines": {
+        "jn": 96,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Momentum148.py"
+    },
+    {
+      "lines": {
+        "jn": 73,
+        "m": 1,
+        "u": 10
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Newton190.lean"
+    },
+    {
+      "lines": {
+        "jn": 15,
+        "m": 1,
+        "u": 6
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Next188.lean"
+    },
+    {
+      "lines": {
+        "jn": 95,
+        "m": 1,
+        "u": 9
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Nodes190.lean"
+    },
+    {
+      "lines": {
+        "jn": 17,
+        "m": 3,
+        "u": 7
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Octa25.md"
+    },
+    {
+      "lines": {
+        "jn": 95,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Octa28.lean"
+    },
+    {
+      "lines": {
+        "jn": 42,
+        "m": 1,
+        "u": 6
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Octets193.py"
+    },
+    {
+      "lines": {
+        "jn": 13,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Old37.lean"
+    },
+    {
+      "lines": {
+        "jn": 78,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "OrbitGas192.py"
+    },
+    {
+      "lines": {
+        "jn": 56,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "OrbitMix149.lean"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Pack188.lean"
+    },
+    {
+      "lines": {
+        "jn": 25,
+        "m": 10,
+        "u": 29
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "PairObstruction146.md"
+    },
+    {
+      "lines": {
+        "jn": 60,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "PairPrime136.lean"
+    },
+    {
+      "lines": {
+        "jn": 152,
+        "m": 1,
+        "u": 9
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "PairRank136.lean"
+    },
+    {
+      "lines": {
+        "jn": 10,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "PairRank136.py"
+    },
+    {
+      "lines": {
+        "jn": 15,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "PartitionDesign14.py"
+    },
+    {
+      "lines": {
+        "jn": 12,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "PartitionDesign16.lean"
+    },
+    {
+      "lines": {
+        "jn": 39,
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Patch44.lean"
+    },
+    {
+      "lines": {
+        "jn": 14,
+        "m": 1,
+        "u": 13
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Paths32.lean"
+    },
+    {
+      "lines": {
+        "jn": 9,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Paths39.lean"
+    },
+    {
+      "lines": {
+        "jn": 31,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "PeiCurrents.lean"
+    },
+    {
+      "lines": {
+        "jn": 33,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Perron172.lean"
+    },
+    {
+      "lines": {
+        "jn": 36,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Perron41.lean"
+    },
+    {
+      "lines": {
+        "jn": 90,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "PerronSeam.lean"
+    },
+    {
+      "lines": {
+        "jn": 26,
+        "m": 2,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Phase167.py"
+    },
+    {
+      "lines": {
+        "jn": 13,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Physical97.lean"
+    },
+    {
+      "lines": {
+        "jn": 7,
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "PhysicalLog105.lean"
+    },
+    {
+      "lines": {
+        "jn": 7,
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "PlanarCheck99.lean"
+    },
+    {
+      "lines": {
+        "jn": 44,
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "PlanarJet100.lean"
+    },
+    {
+      "lines": {
+        "jn": 3,
+        "m": 3,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "PlanarTrial37.md"
+    },
+    {
+      "lines": {
+        "jn": 40,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Plane107.lean"
+    },
+    {
+      "lines": {
+        "jn": 11,
+        "m": 1,
+        "u": 13
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Plane147.lean"
+    },
+    {
+      "lines": {
+        "jn": 39,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "PlaneElim144.py"
+    },
+    {
+      "lines": {
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "PlaneField111.py"
+    },
+    {
+      "lines": {
+        "多项式": 63,
+        "磁化": 27,
+        "输入": 63,
+        "零场": 3
+      },
+      "matched": [
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "PlaneFourth146.md"
+    },
+    {
+      "lines": {
+        "jn": 70,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "PlaneShell135.py"
+    },
+    {
+      "lines": {
+        "jn": 13,
+        "m": 17,
+        "u": 17
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "PolygonGas4.md"
+    },
+    {
+      "lines": {
+        "jn": 10,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "PortDefect145.lean"
+    },
+    {
+      "lines": {
+        "jn": 72,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "PortLead146.lean"
+    },
+    {
+      "lines": {
+        "jn": 55,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Ports35.lean"
+    },
+    {
+      "lines": {
+        "jn": 25,
+        "m": 5,
+        "u": 13
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Prefix151.md"
+    },
+    {
+      "lines": {
+        "jn": 24,
+        "m": 3,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Prefix152.md"
+    },
+    {
+      "lines": {
+        "jn": 11,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "PrefixBracket152.lean"
+    },
+    {
+      "lines": {
+        "jn": 13,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "PrefixOrder152.lean"
+    },
+    {
+      "lines": {
+        "jn": 82,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "PrefixRoot152.lean"
+    },
+    {
+      "lines": {
+        "jn": 11,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "PrefixSeries152.lean"
+    },
+    {
+      "lines": {
+        "jn": 23,
+        "m": 1,
+        "u": 6
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Pressure131.lean"
+    },
+    {
+      "lines": {
+        "jn": 8,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "PrincipalXY144.lean"
+    },
+    {
+      "lines": {
+        "jn": 10,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "PrincipalXYGraph144.lean"
+    },
+    {
+      "lines": {
+        "jn": 5,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "PrincipalXYPoly144.lean"
+    },
+    {
+      "lines": {
+        "jn": 150,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Project189.py"
+    },
+    {
+      "lines": {
+        "jn": 6,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Quintic53.lean"
+    },
+    {
+      "lines": {
+        "jn": 19,
+        "m": 3,
+        "u": 15
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "RG28Square.md"
+    },
+    {
+      "lines": {
+        "jn": 34,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Radial105.lean"
+    },
+    {
+      "lines": {
+        "多项式": 27,
+        "磁化": 5,
+        "输入": 1,
+        "零场": 3
+      },
+      "matched": [
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "RadiusCheck19.md"
+    },
+    {
+      "lines": {
+        "jn": 21,
+        "m": 1,
+        "u": 8
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Ramify130.lean"
+    },
+    {
+      "lines": {
+        "m": 1,
+        "u": 9
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Range191.lean"
+    },
+    {
+      "lines": {
+        "jn": 14,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Ratio173Vector.lean"
+    },
+    {
+      "lines": {
+        "jn": 32,
+        "m": 1,
+        "u": 8
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Ray172.lean"
+    },
+    {
+      "lines": {
+        "jn": 65,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Rayleigh150.lean"
+    },
+    {
+      "lines": {
+        "jn": 10,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Read153.lean"
+    },
+    {
+      "lines": {
+        "jn": 53,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "RealGram104.lean"
+    },
+    {
+      "lines": {
+        "jn": 7,
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "RecipTest105.lean"
+    },
+    {
+      "lines": {
+        "jn": 100,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Reciprocal135.lean"
+    },
+    {
+      "lines": {
+        "jn": 17,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Recover176Bounds.lean"
+    },
+    {
+      "lines": {
+        "jn": 30,
+        "m": 1,
+        "u": 6
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Recover176Difference.lean"
+    },
+    {
+      "lines": {
+        "jn": 27,
+        "m": 1,
+        "u": 6
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Recover176Exact.lean"
+    },
+    {
+      "lines": {
+        "jn": 21,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Recover176Interval.lean"
+    },
+    {
+      "lines": {
+        "jn": 43,
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Recover176Tail.lean"
+    },
+    {
+      "lines": {
+        "jn": 9,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Reindex105.lean"
+    },
+    {
+      "lines": {
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Renew180.py"
+    },
+    {
+      "lines": {
+        "jn": 22,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Repeat190.lean"
+    },
+    {
+      "lines": {
+        "jn": 51,
+        "m": 1,
+        "u": 7
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "ResidueGrowth143.lean"
+    },
+    {
+      "lines": {
+        "jn": 159,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Response185.py"
+    },
+    {
+      "lines": {
+        "jn": 39,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Restart151.lean"
+    },
+    {
+      "lines": {
+        "jn": 16,
+        "m": 8,
+        "u": 12
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Resume123.md"
+    },
+    {
+      "lines": {
+        "jn": 25,
+        "m": 7,
+        "u": 12
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Resume148.md"
+    },
+    {
+      "lines": {
+        "jn": 38,
+        "m": 3,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Resume176.md"
+    },
+    {
+      "lines": {
+        "jn": 148,
+        "m": 3,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Resume184.md"
+    },
+    {
+      "lines": {
+        "多项式": 10,
+        "磁化": 16,
+        "输入": 48,
+        "零场": 3
+      },
+      "matched": [
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "Resume190.md"
+    },
+    {
+      "lines": {
+        "jn": 15,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Resume46.md"
+    },
+    {
+      "lines": {
+        "field": 16,
+        "magnetization": 5,
+        "tail": 5
+      },
+      "matched": [
+        "field&magnetization&tail"
+      ],
+      "source": "Resume51.md"
+    },
+    {
+      "lines": {
+        "jn": 3,
+        "m": 3,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Resume54.md"
+    },
+    {
+      "lines": {
+        "m": 5,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Resume65.md"
+    },
+    {
+      "lines": {
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Resume68.md"
+    },
+    {
+      "lines": {
+        "jn": 19,
+        "m": 3,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Resume93.md"
+    },
+    {
+      "lines": {
+        "jn": 33,
+        "m": 13,
+        "u": 25
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Resume95.md"
+    },
+    {
+      "lines": {
+        "jn": 87,
+        "m": 1,
+        "u": 7
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Return100.lean"
+    },
+    {
+      "lines": {
+        "jn": 21,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Return33.lean"
+    },
+    {
+      "lines": {
+        "jn": 6,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Return34Diagonal.lean"
+    },
+    {
+      "lines": {
+        "jn": 76,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "ReturnRoot150.lean"
+    },
+    {
+      "lines": {
+        "jn": 2,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Ring130.md"
+    },
+    {
+      "lines": {
+        "jn": 105,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "RingGerm132.lean"
+    },
+    {
+      "lines": {
+        "jn": 76,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "RingValue132.lean"
+    },
+    {
+      "lines": {
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Root191.lean"
+    },
+    {
+      "lines": {
+        "jn": 51,
+        "m": 3,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Routes186.md"
+    },
+    {
+      "lines": {
+        "jn": 57,
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Rows188.lean"
+    },
+    {
+      "lines": {
+        "jn": 52,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Saturated135.lean"
+    },
+    {
+      "lines": {
+        "jn": 109,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "SaturatedReflection135.lean"
+    },
+    {
+      "lines": {
+        "jn": 7,
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Scale177Exclude.lean"
+    },
+    {
+      "lines": {
+        "jn": 31,
+        "m": 1,
+        "u": 6
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Scale177Moment.lean"
+    },
+    {
+      "lines": {
+        "jn": 7,
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Scale177Unique.lean"
+    },
+    {
+      "lines": {
+        "jn": 27,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Scale192.lean"
+    },
+    {
+      "lines": {
+        "jn": 84,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Score108.lean"
+    },
+    {
+      "lines": {
+        "jn": 18,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Screw27.py"
+    },
+    {
+      "lines": {
+        "jn": 14,
+        "m": 1,
+        "u": 7
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Seam66.lean"
+    },
+    {
+      "lines": {
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "SeamTail134.lean"
+    },
+    {
+      "lines": {
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "SeamTube26.py"
+    },
+    {
+      "lines": {
+        "jn": 9,
+        "m": 5,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "ShapeGain11.md"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Sharp192.lean"
+    },
+    {
+      "lines": {
+        "jn": 40,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Sheet168Fourier.lean"
+    },
+    {
+      "lines": {
+        "jn": 6,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Shell183Bridge.lean"
+    },
+    {
+      "lines": {
+        "jn": 94,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Shell183Count.lean"
+    },
+    {
+      "lines": {
+        "jn": 38,
+        "m": 1,
+        "u": 6
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Shell183Exclude.lean"
+    },
+    {
+      "lines": {
+        "jn": 61,
+        "m": 1,
+        "u": 9
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Shell183Rank.lean"
+    },
+    {
+      "lines": {
+        "jn": 53,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Shell183Return.lean"
+    },
+    {
+      "lines": {
+        "jn": 35,
+        "m": 1,
+        "u": 6
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Shell186Indicial.lean"
+    },
+    {
+      "lines": {
+        "jn": 29,
+        "m": 5,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Shell188.md"
+    },
+    {
+      "lines": {
+        "jn": 59,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Shell81.lean"
+    },
+    {
+      "lines": {
+        "jn": 22,
+        "m": 7,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "SideAudit136.md"
+    },
+    {
+      "lines": {
+        "多项式": 34,
+        "磁化": 38,
+        "输入": 34,
+        "零场": 3
+      },
+      "matched": [
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "SideDefect136.md"
+    },
+    {
+      "lines": {
+        "jn": 72,
+        "m": 1,
+        "u": 7
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "SignedTrain144.lean"
+    },
+    {
+      "lines": {
+        "jn": 39,
+        "m": 6,
+        "u": 12
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "SignedTrain144.md"
+    },
+    {
+      "lines": {
+        "jn": 79,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "SignedTrain144.py"
+    },
+    {
+      "lines": {
+        "多项式": 12,
+        "磁化": 6,
+        "输入": 20,
+        "零场": 3
+      },
+      "matched": [
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "Simulation40.md"
+    },
+    {
+      "lines": {
+        "jn": 6,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Single154Schur.lean"
+    },
+    {
+      "lines": {
+        "jn": 7,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Single154Solve.lean"
+    },
+    {
+      "lines": {
+        "jn": 13,
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Six41.lean"
+    },
+    {
+      "lines": {
+        "jn": 41,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "SizeFlow.lean"
+    },
+    {
+      "lines": {
+        "jn": 22,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Slope43.lean"
+    },
+    {
+      "lines": {
+        "jn": 10,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Solution153.lean"
+    },
+    {
+      "lines": {
+        "jn": 10,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Solve153.lean"
+    },
+    {
+      "lines": {
+        "jn": 29,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "SourceKW99.lean"
+    },
+    {
+      "lines": {
+        "jn": 25,
+        "m": 2,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Sparse168Full.py"
+    },
+    {
+      "lines": {
+        "jn": 11,
+        "m": 1,
+        "u": 7
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "SpatialCheck55.lean"
+    },
+    {
+      "lines": {
+        "jn": 29,
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Speed178Cubic.lean"
+    },
+    {
+      "lines": {
+        "jn": 22,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Split136Orbit.py"
+    },
+    {
+      "lines": {
+        "jn": 103,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "SquareParity.lean"
+    },
+    {
+      "lines": {
+        "jn": 43,
+        "m": 1,
+        "u": 7
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "StarOrbit142.lean"
+    },
+    {
+      "lines": {
+        "jn": 80,
+        "m": 1,
+        "u": 20
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "StarPair126.lean"
+    },
+    {
+      "lines": {
+        "jn": 136,
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Stride174Complex.lean"
+    },
+    {
+      "lines": {
+        "jn": 9,
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Stride174Separate.lean"
+    },
+    {
+      "lines": {
+        "jn": 116,
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Stride191.lean"
+    },
+    {
+      "lines": {
+        "jn": 29,
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "StringPort146.lean"
+    },
+    {
+      "lines": {
+        "jn": 20,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Strip103.py"
+    },
+    {
+      "lines": {
+        "jn": 4,
+        "m": 1,
+        "u": 16
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "StripPhysical118.lean"
+    },
+    {
+      "lines": {
+        "jn": 16,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Structure129.lean"
+    },
+    {
+      "lines": {
+        "jn": 45,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Suffix191.lean"
+    },
+    {
+      "lines": {
+        "jn": 21,
+        "m": 3,
+        "u": 13
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Surface19.md"
+    },
+    {
+      "lines": {
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Sweep190.py"
+    },
+    {
+      "lines": {
+        "jn": 21,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Tail191.lean"
+    },
+    {
+      "lines": {
+        "jn": 48,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "TailRec105.lean"
+    },
+    {
+      "lines": {
+        "jn": 21,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Temperature74.py"
+    },
+    {
+      "lines": {
+        "jn": 10,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Tensor25.py"
+    },
+    {
+      "lines": {
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Tiles189.py"
+    },
+    {
+      "lines": {
+        "jn": 72,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Tilt153.lean"
+    },
+    {
+      "lines": {
+        "jn": 18,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Tilt191.lean"
+    },
+    {
+      "lines": {
+        "jn": 32,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "TiltedConnected.lean"
+    },
+    {
+      "lines": {
+        "jn": 136,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "TiltedCover.lean"
+    },
+    {
+      "lines": {
+        "jn": 55,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "TiltedVariational.lean"
+    },
+    {
+      "lines": {
+        "jn": 14,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "TiltedVector.lean"
+    },
+    {
+      "lines": {
+        "jn": 44,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "ToeplitzCT136.lean"
+    },
+    {
+      "lines": {
+        "jn": 61,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Torus89.lean"
+    },
+    {
+      "lines": {
+        "jn": 16,
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Trace189.lean"
+    },
+    {
+      "lines": {
+        "jn": 91,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "TraceDigits136.lean"
+    },
+    {
+      "lines": {
+        "jn": 18,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "TraceMetric129.lean"
+    },
+    {
+      "lines": {
+        "jn": 31,
+        "m": 1,
+        "u": 6
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "TraceThree136.lean"
+    },
+    {
+      "lines": {
+        "jn": 99,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Transfer190.py"
+    },
+    {
+      "lines": {
+        "jn": 39,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Transfer192.py"
+    },
+    {
+      "lines": {
+        "jn": 80,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Translate105.lean"
+    },
+    {
+      "lines": {
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Transport165.py"
+    },
+    {
+      "lines": {
+        "jn": 33,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Trial30.lean"
+    },
+    {
+      "lines": {
+        "jn": 35,
+        "m": 1,
+        "u": 9
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Triangle126.lean"
+    },
+    {
+      "lines": {
+        "jn": 89,
+        "m": 3,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Tropical149.md"
+    },
+    {
+      "lines": {
+        "jn": 50,
+        "m": 1,
+        "u": 6
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Tropical149Barrier.lean"
+    },
+    {
+      "lines": {
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Tropical150Audit.py"
+    },
+    {
+      "lines": {
+        "jn": 71,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "TubeField20.lean"
+    },
+    {
+      "lines": {
+        "jn": 11,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Uniform153.lean"
+    },
+    {
+      "lines": {
+        "jn": 26,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Uniform193.py"
+    },
+    {
+      "lines": {
+        "jn": 34,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "UnionJet131.lean"
+    },
+    {
+      "lines": {
+        "jn": 19,
+        "m": 3,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Ursell101.md"
+    },
+    {
+      "lines": {
+        "jn": 18,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Vacuum165Star.py"
+    },
+    {
+      "lines": {
+        "jn": 8,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Vacuum166Reduce.lean"
+    },
+    {
+      "lines": {
+        "jn": 5,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Vacuum166Rep.lean"
+    },
+    {
+      "lines": {
+        "jn": 36,
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "WalkConvergence131.lean"
+    },
+    {
+      "lines": {
+        "jn": 11,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "WalkConvergence131.md"
+    },
+    {
+      "lines": {
+        "jn": 91,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "WalkEnergy131.lean"
+    },
+    {
+      "lines": {
+        "jn": 8,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "WalkProduct131.lean"
+    },
+    {
+      "lines": {
+        "jn": 7,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "WalkSum105.lean"
+    },
+    {
+      "lines": {
+        "jn": 26,
+        "m": 4,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "WalkWindow100.py"
+    },
+    {
+      "lines": {
+        "jn": 10,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "WallCount131.lean"
+    },
+    {
+      "lines": {
+        "jn": 15,
+        "m": 1,
+        "u": 7
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "WallNorm130.lean"
+    },
+    {
+      "lines": {
+        "jn": 89,
+        "m": 3,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Walsh187.md"
+    },
+    {
+      "lines": {
+        "jn": 69,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "WalshGibbs105.lean"
+    },
+    {
+      "lines": {
+        "jn": 32,
+        "m": 1,
+        "u": 7
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "WedgeFeedback123.lean"
+    },
+    {
+      "lines": {
+        "jn": 27,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Weight164.py"
+    },
+    {
+      "lines": {
+        "jn": 37,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Weight93.lean"
+    },
+    {
+      "lines": {
+        "jn": 44,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Wide188.py"
+    },
+    {
+      "lines": {
+        "jn": 23,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Width191.lean"
+    },
+    {
+      "lines": {
+        "jn": 72,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Width192.lean"
+    },
+    {
+      "lines": {
+        "jn": 30,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Width34.py"
+    },
+    {
+      "lines": {
+        "jn": 15,
+        "m": 1,
+        "u": 12
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Width34Galois.lean"
+    },
+    {
+      "lines": {
+        "jn": 35,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "WindingSeries.lean"
+    },
+    {
+      "lines": {
+        "jn": 83,
+        "m": 3,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "WindingSeries.py"
+    },
+    {
+      "lines": {
+        "jn": 57,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "WingPack16.py"
+    },
+    {
+      "lines": {
+        "jn": 118,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "WordCount105.lean"
+    },
+    {
+      "lines": {
+        "jn": 57,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "WordRibbon12b.lean"
+    },
+    {
+      "lines": {
+        "jn": 277,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Words151.lean"
+    },
+    {
+      "lines": {
+        "jn": 188,
+        "m": 1,
+        "u": 7
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Words151Rank.lean"
+    },
+    {
+      "lines": {
+        "jn": 182,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Words152.lean"
+    },
+    {
+      "lines": {
+        "jn": 78,
+        "m": 5,
+        "u": 7
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Words152.md"
+    },
+    {
+      "lines": {
+        "jn": 11,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Words153Trace.lean"
+    },
+    {
+      "lines": {
+        "jn": 36,
+        "m": 1,
+        "u": 6
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Words154.lean"
+    },
+    {
+      "lines": {
+        "jn": 30,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Words155Invariant.lean"
+    },
+    {
+      "lines": {
+        "jn": 78,
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Words155Strip.lean"
+    },
+    {
+      "lines": {
+        "jn": 57,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Words156.lean"
+    },
+    {
+      "lines": {
+        "jn": 45,
+        "m": 3,
+        "u": 8
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Words159.md"
+    },
+    {
+      "lines": {
+        "jn": 11,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Wound194.lean"
+    },
+    {
+      "lines": {
+        "jn": 9,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "Zero188.lean"
+    },
+    {
+      "lines": {
+        "jn": 22,
+        "m": 1,
+        "u": 9
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/213-before-lint/Carry213.lean"
+    },
+    {
+      "lines": {
+        "jn": 14,
+        "m": 1,
+        "u": 12
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/213-before-lint/Marked213.lean"
+    },
+    {
+      "lines": {
+        "jn": 8,
+        "m": 1,
+        "u": 7
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/213-before-lint/Price213.lean"
+    },
+    {
+      "lines": {
+        "jn": 11,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/213-before-lint/Thermal213.lean"
+    },
+    {
+      "lines": {
+        "下界": 162,
+        "磁化": 130,
+        "高场": 210
+      },
+      "matched": [
+        "磁化&下界&高场"
+      ],
+      "source": "checkpoints/pre-213-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "磁化": 122,
+        "高场": 202
+      },
+      "matched": [
+        "磁化&下界&高场"
+      ],
+      "source": "checkpoints/pre-213-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 162,
+        "磁化": 130,
+        "高场": 210
+      },
+      "matched": [
+        "磁化&下界&高场"
+      ],
+      "source": "checkpoints/pre-214-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "磁化": 122,
+        "高场": 202
+      },
+      "matched": [
+        "磁化&下界&高场"
+      ],
+      "source": "checkpoints/pre-214-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "多项式": 11,
+        "磁化": 9,
+        "输入": 9,
+        "零场": 3
+      },
+      "matched": [
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/pre-215-catalog/README.md"
+    },
+    {
+      "lines": {
+        "多项式": 13,
+        "磁化": 9,
+        "输入": 11,
+        "零场": 3
+      },
+      "matched": [
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/pre-216-catalog/README.md"
+    },
+    {
+      "lines": {
+        "多项式": 15,
+        "磁化": 11,
+        "输入": 13,
+        "零场": 3
+      },
+      "matched": [
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/pre-217-catalog/README.md"
+    },
+    {
+      "lines": {
+        "jn": 56,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/review194-original/Direct194.py"
+    },
+    {
+      "lines": {
+        "绝对": 29,
+        "自发磁化": 29,
+        "误差": 1
+      },
+      "matched": [
+        "自发磁化&绝对&误差"
+      ],
+      "source": "connected-seam.md"
+    },
+    {
+      "lines": {
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "local_response.py"
+    },
+    {
+      "lines": {
+        "jn": 17,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof194/Apply194.lean"
+    },
+    {
+      "lines": {
+        "jn": 22,
+        "m": 3,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof194/Chart.md"
+    },
+    {
+      "lines": {
+        "jn": 17,
+        "m": 3,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof195/Euler.md"
+    },
+    {
+      "lines": {
+        "jn": 33,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof196/Kernel196.lean"
+    },
+    {
+      "lines": {
+        "jn": 75,
+        "m": 3,
+        "u": 7
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof197/Log.md"
+    },
+    {
+      "lines": {
+        "多项式": 9,
+        "磁化": 11,
+        "输入": 5,
+        "零场": 9
+      },
+      "matched": [
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "proof199/Moments.md"
+    },
+    {
+      "lines": {
+        "jn": 25,
+        "m": 1,
+        "u": 6
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof199/Star199.lean"
+    },
+    {
+      "lines": {
+        "jn": 29,
+        "m": 3,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof200/Rails.md"
+    },
+    {
+      "lines": {
+        "jn": 68,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof201/Join201.lean"
+    },
+    {
+      "lines": {
+        "jn": 67,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof201/Mirror201.lean"
+    },
+    {
+      "lines": {
+        "绝对": 5,
+        "自发磁化": 33,
+        "误差": 1
+      },
+      "matched": [
+        "自发磁化&绝对&误差"
+      ],
+      "source": "proof201/Modulus.md"
+    },
+    {
+      "lines": {
+        "jn": 30,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof202/Dirichlet202.lean"
+    },
+    {
+      "lines": {
+        "多项式": 5,
+        "磁化": 12,
+        "输入": 90,
+        "零场": 1
+      },
+      "matched": [
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "proof202/Fejer.md"
+    },
+    {
+      "lines": {
+        "jn": 8,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof202/Tails202.lean"
+    },
+    {
+      "lines": {
+        "jn": 12,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof204/Corners204.lean"
+    },
+    {
+      "lines": {
+        "jn": 50,
+        "m": 1,
+        "u": 6
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof204/Jet204.lean"
+    },
+    {
+      "lines": {
+        "jn": 35,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof204/Pressure204.lean"
+    },
+    {
+      "lines": {
+        "jn": 145,
+        "m": 17,
+        "u": 6
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof204/Rim.md"
+    },
+    {
+      "lines": {
+        "jn": 27,
+        "m": 1,
+        "u": 6
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof204/Separation204.lean"
+    },
+    {
+      "lines": {
+        "jn": 23,
+        "m": 1,
+        "u": 6
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof204/Single204.lean"
+    },
+    {
+      "lines": {
+        "jn": 63,
+        "m": 1,
+        "u": 7
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof205/Peaks205.lean"
+    },
+    {
+      "lines": {
+        "jn": 56,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof205/Pool205.lean"
+    },
+    {
+      "lines": {
+        "jn": 62,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof206/Binary206.lean"
+    },
+    {
+      "lines": {
+        "jn": 104,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof206/Clear206.lean"
+    },
+    {
+      "lines": {
+        "jn": 19,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof206/Cost206.lean"
+    },
+    {
+      "lines": {
+        "jn": 73,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof206/Count206.lean"
+    },
+    {
+      "lines": {
+        "jn": 61,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof206/Grid206.lean"
+    },
+    {
+      "lines": {
+        "jn": 18,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof206/Height206.lean"
+    },
+    {
+      "lines": {
+        "jn": 68,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof206/Link206.lean"
+    },
+    {
+      "lines": {
+        "jn": 13,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof206/Monom206.lean"
+    },
+    {
+      "lines": {
+        "jn": 13,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof206/Taylor206.lean"
+    },
+    {
+      "lines": {
+        "jn": 53,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof206/Tower206.lean"
+    },
+    {
+      "lines": {
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof207/Eliminate207.lean"
+    },
+    {
+      "lines": {
+        "jn": 66,
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof207/Five207.lean"
+    },
+    {
+      "lines": {
+        "jn": 91,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof207/Jets207.lean"
+    },
+    {
+      "lines": {
+        "jn": 29,
+        "m": 1,
+        "u": 6
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof207/LogBase207.lean"
+    },
+    {
+      "lines": {
+        "jn": 7,
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof207/Powers207.lean"
+    },
+    {
+      "lines": {
+        "jn": 101,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof207/Rise207.lean"
+    },
+    {
+      "lines": {
+        "jn": 48,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof208/Center208.lean"
+    },
+    {
+      "lines": {
+        "多项式": 22,
+        "磁化": 58,
+        "输入": 5,
+        "零场": 3
+      },
+      "matched": [
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "proof208/Saturation.md"
+    },
+    {
+      "lines": {
+        "jn": 11,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof209/Binom209.lean"
+    },
+    {
+      "lines": {
+        "jn": 54,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof209/Half209.lean"
+    },
+    {
+      "lines": {
+        "jn": 60,
+        "m": 5,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof212/Plane.md"
+    },
+    {
+      "lines": {
+        "jn": 14,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof212/Test212.py"
+    },
+    {
+      "lines": {
+        "jn": 22,
+        "m": 1,
+        "u": 9
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof213/Carry213.lean"
+    },
+    {
+      "lines": {
+        "jn": 37,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof214/Bounds214.lean"
+    },
+    {
+      "lines": {
+        "jn": 70,
+        "m": 3,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof214/Checks214.py"
+    },
+    {
+      "lines": {
+        "jn": 72,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof214/Circle214.lean"
+    },
+    {
+      "lines": {
+        "jn": 7,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof214/Expand214.lean"
+    },
+    {
+      "lines": {
+        "jn": 91,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof214/Focus214.lean"
+    },
+    {
+      "lines": {
+        "jn": 5,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof214/Probe214.lean"
+    },
+    {
+      "lines": {
+        "jn": 8,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof214/Tail214.lean"
+    },
+    {
+      "lines": {
+        "jn": 12,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof214/Through214.lean"
+    },
+    {
+      "lines": {
+        "jn": 102,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof215/Disagree215.py"
+    },
+    {
+      "lines": {
+        "jn": 8,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof215/Distance215.lean"
+    },
+    {
+      "lines": {
+        "jn": 65,
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof215/Pair215.lean"
+    },
+    {
+      "lines": {
+        "jn": 31,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof215/Sharp215.lean"
+    },
+    {
+      "lines": {
+        "jn": 59,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof215/Support215.py"
+    },
+    {
+      "lines": {
+        "jn": 37,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof216/Cut216.lean"
+    },
+    {
+      "lines": {
+        "jn": 52,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof217/Grid217.lean"
+    },
+    {
+      "lines": {
+        "后向": 46,
+        "磁化": 1
+      },
+      "matched": [
+        "磁化&后向"
+      ],
+      "source": "proof217/Link.md"
+    },
+    {
+      "lines": {
+        "jn": 50,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof217/Witness217.py"
+    },
+    {
+      "lines": {
+        "jn": 39,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof219/Arms219.lean"
+    },
+    {
+      "lines": {
+        "jn": 26,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof219/Exact219.lean"
+    },
+    {
+      "lines": {
+        "jn": 6,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof221/Packing221.lean"
+    },
+    {
+      "lines": {
+        "jn": 46,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof221/Switch221.lean"
+    },
+    {
+      "lines": {
+        "jn": 15,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof222/Bridge222.lean"
+    },
+    {
+      "lines": {
+        "jn": 63,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof222/Physical222.lean"
+    },
+    {
+      "lines": {
+        "jn": 23,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "proof222/Thick222.lean"
+    },
+    {
+      "lines": {
+        "撤场": 1,
+        "有序相": 61
+      },
+      "matched": [
+        "撤场&有序相"
+      ],
+      "source": "proof224/Bridge.md"
+    },
+    {
+      "lines": {
+        "jn": 40,
+        "m": 3,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "research/METHODS-203.md"
+    },
+    {
+      "lines": {
+        "多项式": 11,
+        "磁化": 11,
+        "输入": 12,
+        "零场": 3
+      },
+      "matched": [
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "research/REVIEW-203.md"
+    },
+    {
+      "lines": {
+        "多项式": 2,
+        "磁化": 2,
+        "输入": 2,
+        "零场": 2
+      },
+      "matched": [
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "research/plans/214-boundary.result.json"
+    },
+    {
+      "lines": {
+        "下界": 2,
+        "磁化": 13,
+        "高场": 2
+      },
+      "matched": [
+        "磁化&下界&高场"
+      ],
+      "source": "research/plans/217-squeeze.plan.json"
+    },
+    {
+      "lines": {
+        "多项式": 22,
+        "磁化": 58,
+        "输入": 5,
+        "零场": 3
+      },
+      "matched": [
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "research/versions/pin208-for209/Saturation.md"
+    },
+    {
+      "lines": {
+        "多项式": 8,
+        "磁化": 25,
+        "输入": 3,
+        "零场": 3
+      },
+      "matched": [
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "research/versions/pre203-review/research/PROGRESS-202.md"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "磁化": 122,
+        "高场": 202
+      },
+      "matched": [
+        "磁化&下界&高场"
+      ],
+      "source": "research/versions/pre204-screen/rounds.tsv"
+    },
+    {
+      "lines": {
+        "jn": 67,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "turn_quartet_check.py"
+    },
+    {
+      "lines": {
+        "多项式": 9,
+        "磁化": 25,
+        "输入": 27,
+        "零场": 19
+      },
+      "matched": [
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "winding-and-pei-audit.md"
+    },
+    {
+      "lines": {
+        "jn": 138,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!DiffTransform148.lean"
+    },
+    {
+      "lines": {
+        "jn": 25,
+        "m": 7,
+        "u": 12
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!Resume148.md"
+    },
+    {
+      "lines": {
+        "绝对": 61,
+        "自发磁化": 79,
+        "误差": 20
+      },
+      "matched": [
+        "自发磁化&绝对&误差"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!formal-audit/FORMALIZATION_SUMMARY.md"
+    },
+    {
+      "lines": {
+        "jn": 42,
+        "m": 2,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!formal-audit/lean/2611.37518/Audit.lean"
+    },
+    {
+      "lines": {
+        "jn": 10,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!formal-audit/lean/2611.37518/README.md"
+    },
+    {
+      "lines": {
+        "jn": 15,
+        "m": 2,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!formal-audit/lean/cond-mat_0009338/Audit.lean"
+    },
+    {
+      "lines": {
+        "jn": 343,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!paper/ising3d_distance_gf_paper.tex"
+    },
+    {
+      "lines": {
+        "jn": 341,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!paper/ising3d_distance_gf_zenodo.tex"
+    },
+    {
+      "lines": {
+        "jn": 323,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!paper/round148_paper_en.md"
+    },
+    {
+      "lines": {
+        "jn": 402,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!paper/round148_paper_en.tex"
+    },
+    {
+      "lines": {
+        "多项式": 11,
+        "磁化": 11,
+        "输入": 12,
+        "零场": 3
+      },
+      "matched": [
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!research/REVIEW-203.md"
+    },
+    {
+      "lines": {
+        "jn": 136,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!verify_rounds.py"
+    },
+    {
+      "lines": {
+        "jn": 14,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T141323Z-b1417c6a.zip!WindingSeries.lean"
+    },
+    {
+      "lines": {
+        "jn": 82,
+        "m": 3,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T141323Z-b1417c6a.zip!WindingSeries.py"
+    },
+    {
+      "lines": {
+        "多项式": 9,
+        "磁化": 23,
+        "输入": 25,
+        "零场": 19
+      },
+      "matched": [
+        "零场&输入&磁化&多项式"
+      ],
+      "source": "checkpoints/ising3d-20261126T141323Z-b1417c6a.zip!winding-and-pei-audit.md"
+    },
+    {
+      "lines": {
+        "jn": 35,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T141612Z-3a13ff09.zip!WindingSeries.lean"
+    },
+    {
+      "lines": {
+        "jn": 83,
+        "m": 3,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T142529Z-3716e3b8.zip!WindingSeries.py"
+    },
+    {
+      "lines": {
+        "jn": 23,
+        "m": 9,
+        "u": 14
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T151731Z-e5e8ade4.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "jn": 29,
+        "m": 9,
+        "u": 14
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T152430Z-e29fa295.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "jn": 57,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T153013Z-7930ae06.zip!WordRibbon12b.lean"
+    },
+    {
+      "lines": {
+        "jn": 7,
+        "m": 3,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T153039Z-86115e3c.zip!ShapeGain11.md"
+    },
+    {
+      "lines": {
+        "jn": 37,
+        "m": 9,
+        "u": 14
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T153220Z-07652916.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "jn": 39,
+        "m": 9,
+        "u": 14
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T153334Z-afb830b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "jn": 9,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T154344Z-c701e0ed.zip!BundledBlocks16.md"
+    },
+    {
+      "lines": {
+        "jn": 39,
+        "m": 9,
+        "u": 14
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T154344Z-c701e0ed.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "jn": 39,
+        "m": 9,
+        "u": 14
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T155130Z-8fc7d4b8.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "jn": 39,
+        "m": 9,
+        "u": 14
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T155655Z-654a335d.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T160012Z-da701bfa.zip!CausalTriple19.lean"
+    },
+    {
+      "lines": {
+        "jn": 26,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T160530Z-71dd8bca.zip!CausalResidual20.lean"
+    },
+    {
+      "lines": {
+        "jn": 24,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T161504Z-7f2bd81f.zip!CausalWidth21.lean"
+    },
+    {
+      "lines": {
+        "jn": 56,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T162025Z-0762d398.zip!FKPorts22.lean"
+    },
+    {
+      "lines": {
+        "jn": 18,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T165722Z-4773a4a0.zip!Screw27.py"
+    },
+    {
+      "lines": {
+        "jn": 95,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T170337Z-18100ca1.zip!Octa28.lean"
+    },
+    {
+      "lines": {
+        "jn": 43,
+        "m": 1,
+        "u": 6
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T171449Z-a0e60871.zip!Geo29Buckets.lean"
+    },
+    {
+      "lines": {
+        "jn": 33,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T172918Z-5b44a3c2.zip!Trial30.lean"
+    },
+    {
+      "lines": {
+        "jn": 30,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T175903Z-0879439d.zip!Width34.py"
+    },
+    {
+      "lines": {
+        "jn": 6,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T180444Z-d54df13d.zip!Return34Diagonal.lean"
+    },
+    {
+      "lines": {
+        "jn": 89,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261126T182619Z-25934d26.zip!Joint36.lean"
+    },
+    {
+      "lines": {
+        "jn": 36,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T012732Z-4af5f565.zip!Perron41.lean"
+    },
+    {
+      "lines": {
+        "jn": 7,
+        "m": 3,
+        "u": 6
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T054152Z-a4989ccc.zip!Cross92.md"
+    },
+    {
+      "lines": {
+        "jn": 93,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T054545Z-537deb8b.zip!Gauss92.lean"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T074148Z-5b4772a3.zip!ModeJet100.lean"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T074148Z-5b4772a3.zip!ModeJet100.py"
+    },
+    {
+      "lines": {
+        "jn": 19,
+        "m": 3,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T074232Z-146bc4b1.zip!Ursell101.md"
+    },
+    {
+      "lines": {
+        "jn": 19,
+        "m": 3,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T074357Z-bb894bae.zip!Ursell101.md"
+    },
+    {
+      "lines": {
+        "jn": 26,
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T074803Z-80d7bdcd.zip!Apex102.lean"
+    },
+    {
+      "lines": {
+        "jn": 20,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T075431Z-b108ba94.zip!Strip103.py"
+    },
+    {
+      "lines": {
+        "jn": 40,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T081549Z-549117a8.zip!Plane107.lean"
+    },
+    {
+      "lines": {
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T084205Z-6e17d9c1.zip!PlaneField111.py"
+    },
+    {
+      "lines": {
+        "jn": 12,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T090513Z-ec0ccc85.zip!HankelTail105.lean"
+    },
+    {
+      "lines": {
+        "jn": 41,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T092222Z-cb5f3045.zip!FormalDistance105.lean"
+    },
+    {
+      "lines": {
+        "jn": 34,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T092222Z-cb5f3045.zip!Radial105.lean"
+    },
+    {
+      "lines": {
+        "jn": 7,
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T092735Z-ffc76645.zip!RecipTest105.lean"
+    },
+    {
+      "lines": {
+        "jn": 7,
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T092933Z-6f27633e.zip!PhysicalLog105.lean"
+    },
+    {
+      "lines": {
+        "jn": 35,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T095735Z-5b91d9d7.zip!CornerDet126.py"
+    },
+    {
+      "lines": {
+        "jn": 10,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T175555Z-7e9752ec.zip!Depth127.lean"
+    },
+    {
+      "lines": {
+        "jn": 19,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T181505Z-baf667bb.zip!CubeLTBounds130.py"
+    },
+    {
+      "lines": {
+        "jn": 2,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T181505Z-baf667bb.zip!Ring130.md"
+    },
+    {
+      "lines": {
+        "jn": 9,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T182030Z-107891ec.zip!AlgebraLT130.lean"
+    },
+    {
+      "lines": {
+        "jn": 15,
+        "m": 1,
+        "u": 7
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T182030Z-107891ec.zip!WallNorm130.lean"
+    },
+    {
+      "lines": {
+        "jn": 9,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T182151Z-864560b4.zip!AlgebraLT130.lean"
+    },
+    {
+      "lines": {
+        "jn": 15,
+        "m": 1,
+        "u": 7
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T182151Z-864560b4.zip!WallNorm130.lean"
+    },
+    {
+      "lines": {
+        "jn": 12,
+        "m": 1,
+        "u": 6
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T183443Z-5a1f3b94.zip!LexOrder130.lean"
+    },
+    {
+      "lines": {
+        "jn": 116,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T184338Z-2daeece7.zip!MinCut130.lean"
+    },
+    {
+      "lines": {
+        "jn": 20,
+        "m": 1,
+        "u": 7
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T184338Z-2daeece7.zip!Ramify130.lean"
+    },
+    {
+      "lines": {
+        "jn": 91,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T192919Z-de88d4b7.zip!WalkEnergy131.lean"
+    },
+    {
+      "lines": {
+        "jn": 29,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261127T195211Z-a8ed6b89.zip!CycleArc132.lean"
+    },
+    {
+      "lines": {
+        "jn": 25,
+        "m": 10,
+        "u": 29
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261210T142601Z-2769295f.zip!PairObstruction146.md"
+    },
+    {
+      "lines": {
+        "jn": 25,
+        "m": 10,
+        "u": 29
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261210T142712Z-5c9f310e.zip!PairObstruction146.md"
+    },
+    {
+      "lines": {
+        "jn": 25,
+        "m": 10,
+        "u": 29
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261210T142744Z-277d818a.zip!PairObstruction146.md"
+    },
+    {
+      "lines": {
+        "jn": 73,
+        "m": 1,
+        "u": 9
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261210T143912Z-096a4509.zip!Dirichlet147.lean"
+    },
+    {
+      "lines": {
+        "jn": 29,
+        "m": 8,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261210T143912Z-096a4509.zip!Dirichlet147.md"
+    },
+    {
+      "lines": {
+        "jn": 18,
+        "m": 1,
+        "u": 8
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261210T143912Z-096a4509.zip!LogMoment147.lean"
+    },
+    {
+      "lines": {
+        "jn": 20,
+        "m": 14,
+        "u": 14
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261210T144453Z-e2c1500b.zip!ContinuousMode147.md"
+    },
+    {
+      "lines": {
+        "jn": 20,
+        "m": 14,
+        "u": 14
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261210T144541Z-615b80d8.zip!ContinuousMode147.md"
+    },
+    {
+      "lines": {
+        "jn": 5,
+        "m": 3,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261212T091450Z-4807b0ce.zip!Resume148.md"
+    },
+    {
+      "lines": {
+        "jn": 9,
+        "m": 3,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261212T092020Z-8b2411d8.zip!BinaryBand148.md"
+    },
+    {
+      "lines": {
+        "jn": 5,
+        "m": 3,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261212T092020Z-8b2411d8.zip!Resume148.md"
+    },
+    {
+      "lines": {
+        "jn": 5,
+        "m": 3,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261212T092614Z-650afb16.zip!Resume148.md"
+    },
+    {
+      "lines": {
+        "jn": 5,
+        "m": 3,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261212T093141Z-f748c79c.zip!Resume148.md"
+    },
+    {
+      "lines": {
+        "jn": 89,
+        "m": 3,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261212T095436Z-9d4d1dfa.zip!Tropical149.md"
+    },
+    {
+      "lines": {
+        "jn": 89,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261212T102802Z-94b40259.zip!Fold151.lean"
+    },
+    {
+      "lines": {
+        "jn": 25,
+        "m": 5,
+        "u": 13
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261212T103912Z-58c86518.zip!Prefix151.md"
+    },
+    {
+      "lines": {
+        "jn": 182,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261212T104704Z-e3eef596.zip!Words152.lean"
+    },
+    {
+      "lines": {
+        "jn": 11,
+        "m": 1,
+        "u": 4
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261212T110256Z-f603cab4.zip!Words153Trace.lean"
+    },
+    {
+      "lines": {
+        "jn": 57,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261212T114256Z-7356d012.zip!Words156.lean"
+    },
+    {
+      "lines": {
+        "jn": 42,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261212T115601Z-30acdb70.zip!Flip158Search.py"
+    },
+    {
+      "lines": {
+        "jn": 27,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261212T124942Z-782d4f58.zip!Weight164.py"
+    },
+    {
+      "lines": {
+        "jn": 18,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261212T131345Z-79c19084.zip!Vacuum165Star.py"
+    },
+    {
+      "lines": {
+        "jn": 18,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261212T131633Z-f16b3b50.zip!Vacuum165Star.py"
+    },
+    {
+      "lines": {
+        "jn": 27,
+        "m": 2,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261212T133514Z-1c9890c0.zip!Phase167.py"
+    },
+    {
+      "lines": {
+        "jn": 20,
+        "m": 7,
+        "u": 12
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261215T053614Z-aece4c35.zip!Cylinder189.md"
+    },
+    {
+      "lines": {
+        "jn": 77,
+        "m": 1,
+        "u": 7
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261215T063036Z-d733153b.zip!Cancel190.lean"
+    },
+    {
+      "lines": {
+        "jn": 36,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261215T080844Z-ac4bec2b.zip!Bracket192.lean"
+    },
+    {
+      "lines": {
+        "jn": 22,
+        "m": 3,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261216T023023Z-6b0f3fa6.zip!proof194/Chart.md"
+    },
+    {
+      "lines": {
+        "jn": 22,
+        "m": 3,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261216T023141Z-a2b12f91.zip!proof194/Chart.md"
+    },
+    {
+      "lines": {
+        "绝对": 5,
+        "自发磁化": 33,
+        "误差": 1
+      },
+      "matched": [
+        "自发磁化&绝对&误差"
+      ],
+      "source": "checkpoints/ising3d-20261216T033930Z-f3dc1fb0.zip!proof201/Modulus.md"
+    },
+    {
+      "lines": {
+        "jn": 8,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/ising3d-20261216T034333Z-e5957b82.zip!proof202/Tails202.lean"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "磁化": 122,
+        "高场": 202
+      },
+      "matched": [
+        "磁化&下界&高场"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "磁化": 122,
+        "高场": 202
+      },
+      "matched": [
+        "磁化&下界&高场"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "磁化": 122,
+        "高场": 202
+      },
+      "matched": [
+        "磁化&下界&高场"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "磁化": 122,
+        "高场": 202
+      },
+      "matched": [
+        "磁化&下界&高场"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "磁化": 122,
+        "高场": 202
+      },
+      "matched": [
+        "磁化&下界&高场"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "磁化": 122,
+        "高场": 202
+      },
+      "matched": [
+        "磁化&下界&高场"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "磁化": 122,
+        "高场": 202
+      },
+      "matched": [
+        "磁化&下界&高场"
+      ],
+      "source": "checkpoints/ising3d-20261216T060238Z-b4112bb9.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "磁化": 122,
+        "高场": 202
+      },
+      "matched": [
+        "磁化&下界&高场"
+      ],
+      "source": "checkpoints/ising3d-20261216T061627Z-2953b768.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "磁化": 122,
+        "高场": 202
+      },
+      "matched": [
+        "磁化&下界&高场"
+      ],
+      "source": "checkpoints/ising3d-20261216T062517Z-9a059bef.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "jn": 96,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/reciprocal135-20261203T125315Z.zip!Reciprocal135.lean"
+    },
+    {
+      "lines": {
+        "jn": 91,
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/round136-proof-sources-20261203T132303Z.zip!TraceDigits136.lean"
+    },
+    {
+      "lines": {
+        "jn": 28,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/round188-30-verified.zip!Audit188.py"
+    },
+    {
+      "lines": {
+        "jn": 52,
+        "m": 3,
+        "u": 8
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/round188-30-verified.zip!Cross188.md"
+    },
+    {
+      "lines": {
+        "jn": 29,
+        "m": 5,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/round188-30-verified.zip!Shell188.md"
+    },
+    {
+      "lines": {
+        "jn": 52,
+        "m": 3,
+        "u": 8
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/round188-outer-formula.zip!Cross188.md"
+    },
+    {
+      "lines": {
+        "m": 1,
+        "u": 2
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/round190-axes.zip!Sweep190.py"
+    },
+    {
+      "lines": {
+        "jn": 23,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/round191-continuation.zip!Width191.lean"
+    },
+    {
+      "lines": {
+        "jn": 38,
+        "m": 1,
+        "u": 5
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/round191-full-vector.zip!Stride191.lean"
+    },
+    {
+      "lines": {
+        "jn": 98,
+        "m": 3,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/round192-cleaner.zip!Legendre192.md"
+    },
+    {
+      "lines": {
+        "jn": 98,
+        "m": 3,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/round192-first.zip!Legendre192.md"
+    },
+    {
+      "lines": {
+        "jn": 109,
+        "m": 2,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/round194-audited.zip!ising3d/research/registry.py"
+    },
+    {
+      "lines": {
+        "jn": 109,
+        "m": 1,
+        "u": 1
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/round194-audited.zip!ising3d/research/test_protocol.py"
+    },
+    {
+      "lines": {
+        "jn": 107,
+        "m": 1,
+        "u": 3
+      },
+      "matched": [
+        "m&jn&u"
+      ],
+      "source": "checkpoints/saturated-reflection135-20261203T125933Z.zip!SaturatedReflection135.lean"
+    }
+  ],
+  "id": "225-zerocert",
+  "overlap": [],
+  "plan_state": "a5eaddcf8f5222857177ef0c5a624e42ab656d74e6f8048604b77a7a68f2ee3e",
+  "spec": {
+    "formula": "J_n(r), a=r^n, Δ³≤243d/2, U_h=(1+M_h)M_{e|0+}−M_h, d≤U_h(K)−U_h(K−ρ)+h/(3ρ)",
+    "inputs": "215 的有钉点高场矩、224 的场差三次界，禁止外加自发磁化下界或自由盒",
+    "obstacle": "有序相的 m 下界旧需自由边界或未知函数，临界右侧模量未知，不重复仅收敛",
+    "question": "只以高场整系数多项式，在全部 K 由正场最近邻锁定有序相，给无零场输入的绝对尾与积分幂次。",
+    "target": "条件磁化和有限图案正相，普通温度多项式分组，零场全 K 的可执行证书。考察消去 log n 的可能。",
+    "terms": "磁化&下界&高场|J_n&自发&尾|自发磁化&绝对&误差|磁化&后向|极点&dyadic&磁化|field&magnetization&tail|零场&输入&磁化&多项式|正场&下界&有序相|m_*&J_n&U|磁化&割线&证书|整系数&正相&误差|撤场&有序相",
+    "via": "用正场单键后向温差和有理费用把 224 的 d 上界全写成同一批矩，控制 dyadic 绝对尾及积分"
+  },
+  "topics": [
+    "FIELDCOST",
+    "ZEROLOCAL",
+    "SQUEEZE",
+    "CHANGE",
+    "FEJER"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "delta": "通过有偶度保护的长路诱导嵌入、外边界赋号和真实 Gibbs 条件，得到逐个端口的首项可分离性。看固定实温下的所有解析关系，既包括偶矩，也尝试全部非空矩。区分对特定均匀无条件物理量的限制。",
+  "id": "220-conditional",
+  "kind": "extend",
+  "prior": {
+    "Condition103.lean": "48e94506159efeaacadb62a630e6ad68a034fd9a3a56e24b9aa222bd0e318795",
+    "LineMemory101.md": "ed1296dd80c420df49541035d3b3cf41228f8fec1f8ac3aa3b3291c641a2c379",
+    "Obstruction40.md": "568b633c4e7d368daed214728561c4fa638bb21b88b59043991959b22c50ea18",
+    "PortObstruction.md": "cb8d6f902636ff3cbd44cd91b287633b620e09b15294d96380afd999b12cf722",
+    "Resume58.md": "6646da4a7dc1dd82bd4f5df039761cb4b9ef9bd2fa6f7f5ea1ecc5d600367ef6",
+    "SixPorts41.md": "7f989f26afa4a4b9c135eafd58bddb65ec4f94ea33b047b89030e420d995ef1e",
+    "proof219/Check219.py": "02c1dbd535e80e59bc26baf024f4cf61cf7cb7956dda0025f8d41519d9b105f9",
+    "proof219/Ports.md": "d07c570c0a74a2aa29fd7cecccaa65df2d69b5f3ebaa2be64e4208509b142c3a",
+    "proof219/Wire219.lean": "13621adcbac4dc2629cb0945e401203f4a4997cd84babd80b66cf3531a189ad3"
+  },
+  "question": "完整均匀三维格上固定实 K 与固定观测端口，比较不同有限自旋条件后的矩，能否排除其通用解析关系",
+  "route": {
+    "baseline": "第 103 轮分离了外部能量和诱导场，第 40/41 轮排除特定的平面 Pfaffian，第 58 轮给隐藏树因子，PortObstruction 需独立边强。219 确立有删边形式级数的逐位通用下界。这些均不含不改动 K、固定端口、无删边条件下所有非空自旋矩的解析唯一集。",
+    "checked_topics": [
+      "CUMTRUNC",
+      "PORTBITS"
+    ],
+    "screen": "research/routes/220-conditional.scan.json",
+    "sha256": "417b2ffe008b6ec9fa2d43f49dd43c9643465fc2286bce9050a921651c4534ec"
+  },
+  "scope": "任意实 0<K<∞，同一简单立方格、同一 Gibbs 态，在固定 b 个稀疏格点测量，条件为有限组外围自旋的正负取值，可另固定一个参照点。",
+  "stop": "若外围符号无法相容或奇度补路改变同阶首项，则记录真实几何的首个反例。只证明普适边界法的结论，不将它当作统一无条件解不存在。",
+  "topics": []
+}

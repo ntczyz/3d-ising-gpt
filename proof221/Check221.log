@@ -1,0 +1,5 @@
+11:7 exact integer weights, all endpoints and both opposite-field settings passed
+induced embedding: levels 2 rungs 2 sites 15064 bonds 15120 pins 59740 private controls 36 outside counts [((2, 0), 56), ((4, 0), 14424), ((4, 1), 360), ((4, 2), 224)]
+decimal check t=.95 levels 6 digits 730 width 3.28854E-3124 max relative gap 1.371742E-3
+63 targets, depth 24 all endpoint tests absolute 2.791672E-9 bound 2.791672E-9 cap relative worst 1.010010E-8
+reference K 0.221654626 t 0.218094552282 c 2.6200953e-11 sufficient levels 40 leaves 12157665459056928801

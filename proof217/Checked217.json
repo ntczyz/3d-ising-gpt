@@ -1,0 +1,131 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "Certificate217.lean",
+    "Cheap217.lean",
+    "Couple217.lean",
+    "Displaced217.lean",
+    "Distance217.lean",
+    "Grid217.lean",
+    "Positive217.lean",
+    "Series217.lean"
+  ],
+  "sources": {
+    "Modulus201.lean": {
+      "source": "52d969079b817ee2ed1bf03477f8ff0d424ec9eb526a6f6ebf512b25cf44b818",
+      "inputs": {},
+      "deps": {},
+      "object": "a26409f8fb8be98bd10e8f6abf344c3c338da6bac734ac76e9cc4475b30f3fcc",
+      "log": "'Modulus201.fourier_split' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Modulus201.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Modulus201.gap_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Modulus201.explicit' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Displaced217.lean": {
+      "source": "f49d7aae919bd102f3f683964f1bc5cada2a78c19e800c58b98210415403b7b8",
+      "inputs": {},
+      "deps": {
+        "Modulus201.lean": "a26409f8fb8be98bd10e8f6abf344c3c338da6bac734ac76e9cc4475b30f3fcc"
+      },
+      "object": "e4e58045667c9a9644caafbf89ad4f6a406a273933e20e2d89d3d560f540d336",
+      "log": "'Squeeze217.displaced' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Squeeze217.allK' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Squeeze217.lowerBlock' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Squeeze217.upperSqueeze' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Kernel202.lean": {
+      "source": "26e28fab7bc71a3aff97428ea7e0757ac04144713976365d82ca636fd42971de",
+      "inputs": {},
+      "deps": {},
+      "object": "984eafc327662faccb4a66f202ba5bf3e96b9446d039eb08a202662a84fa87d7",
+      "log": "'Kernel202.cascade' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Kernel202.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Kernel202.fall' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Kernel202.tail' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Kernel202.mass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Grid217.lean": {
+      "source": "8c278e0ca952d9d9d329dbe2e8e3610125d49189206ba942ce3879c5487bfd6d",
+      "inputs": {},
+      "deps": {
+        "Kernel202.lean": "984eafc327662faccb4a66f202ba5bf3e96b9446d039eb08a202662a84fa87d7"
+      },
+      "object": "a08e6a0eb6ea46c1f64ddef63de5c68f8728be103380c23faeb8a54f0bf3f026",
+      "log": "'Squeeze217.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Squeeze217.marks' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Squeeze217.verified' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Squeeze217.testGap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Squeeze217.gridLimit' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Couple217.lean": {
+      "source": "c50d2f9e3530d07f4391698cbf32214380a77563e5afcb7093ab92b0fbae22b0",
+      "inputs": {},
+      "deps": {
+        "Kernel202.lean": "984eafc327662faccb4a66f202ba5bf3e96b9446d039eb08a202662a84fa87d7"
+      },
+      "object": "0121327b2cebb772b326972d1f10fd350aa85b22ce0c1e31555d7d595af9cf34",
+      "log": "'Squeeze217.scaledProduct' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Squeeze217.productLip' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Squeeze217.cylinderLip' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Squeeze217.finiteCouple' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Squeeze217.noClip' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Squeeze217.sameBlock' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Width215.lean": {
+      "source": "890eeb451a9f7e336bff6159e7fe9c4d3f05e566896a6159c6952e5347fa925c",
+      "inputs": {},
+      "deps": {
+        "Kernel202.lean": "984eafc327662faccb4a66f202ba5bf3e96b9446d039eb08a202662a84fa87d7"
+      },
+      "object": "d5aa7a691f209d63a82cb75dc2cef321c8f91ff368391576d0d1ff307396a56f",
+      "log": "'Pinned215.interval' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Pinned215.width' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Certificate217.lean": {
+      "source": "c986b1e60425ad60d3d06ebc14b63da400b81525e7e351f07ecb4feaf0bcd2bf",
+      "inputs": {},
+      "deps": {
+        "Displaced217.lean": "e4e58045667c9a9644caafbf89ad4f6a406a273933e20e2d89d3d560f540d336",
+        "Grid217.lean": "a08e6a0eb6ea46c1f64ddef63de5c68f8728be103380c23faeb8a54f0bf3f026",
+        "Couple217.lean": "0121327b2cebb772b326972d1f10fd350aa85b22ce0c1e31555d7d595af9cf34",
+        "Width215.lean": "d5aa7a691f209d63a82cb75dc2cef321c8f91ff368391576d0d1ff307396a56f"
+      },
+      "object": "402d508bae2f4b115586ad7bef8d38cdafa2805edd320456ece879d49c6ec93b",
+      "log": "'Squeeze217.terminate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Squeeze217.certified' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Squeeze217.allOutput' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Squeeze217.momentWidth' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Cheap217.lean": {
+      "source": "e3ba69899da8f76ca1f9fb85bd4cf25ae896f4a4454d29a91983aac8d8f0d405",
+      "inputs": {},
+      "deps": {
+        "Kernel202.lean": "984eafc327662faccb4a66f202ba5bf3e96b9446d039eb08a202662a84fa87d7"
+      },
+      "object": "e8d338dc226c1be1088924c45b4d924e1e28c0183848356e5dfdc7432475ebe5",
+      "log": "'Squeeze217.vpin' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Squeeze217.lossAlong' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Squeeze217.chainGKS' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Squeeze217.rankOne3' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Squeeze217.cheapBlock' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Squeeze217.discreteOpt' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Distance217.lean": {
+      "source": "258bdc4ba0f326917fbb9741acf38f86f22927dfcb1ea039c59c84e4c95f3159",
+      "inputs": {},
+      "deps": {
+        "Cheap217.lean": "e8d338dc226c1be1088924c45b4d924e1e28c0183848356e5dfdc7432475ebe5"
+      },
+      "object": "fba4dd2a45688a7d7fc57029d5f3e747b3952fcd0c3c54945c9f226959f3ca68",
+      "log": "'Squeeze217.distanceSum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Squeeze217.threeDist' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Squeeze217.manhattan' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Squeeze217.blockPairs' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Squeeze217.link' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Damp216.lean": {
+      "source": "cccb837086da4ab6343ebd3b65c2c276b9f75910fe5b0bda085d0535cf9b5381",
+      "inputs": {},
+      "deps": {
+        "Kernel202.lean": "984eafc327662faccb4a66f202ba5bf3e96b9446d039eb08a202662a84fa87d7"
+      },
+      "object": "f9b04470847910a2ddeb174c7dbc24e31d6912d4078534b508c95b85097d7063",
+      "log": "'AllOrders216.up_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.minFault_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.checkerSize' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.damp' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.local_damp' depends on axioms: [propext, Quot.sound, Classical.choice]\n'AllOrders216.product_replace' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Atom216.lean": {
+      "source": "f5a93dd10706723def6925b8e761d59e166f4e6c858b40ce11ddf765dacc558e",
+      "inputs": {},
+      "deps": {
+        "Damp216.lean": "f9b04470847910a2ddeb174c7dbc24e31d6912d4078534b508c95b85097d7063"
+      },
+      "object": "33fd05521d8bc6684dff22ec9a4edaf243a8fddd1f4b45ec885c95f382487570",
+      "log": "'AllOrders216.clipping' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.positiveRelative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.perPin' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.gradAtom' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.signedAtom' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Positive217.lean": {
+      "source": "86ab8babcee209354f8c93ec7a464489f08f7ad865389daded82f82e0588c6fa",
+      "inputs": {},
+      "deps": {
+        "Atom216.lean": "33fd05521d8bc6684dff22ec9a4edaf243a8fddd1f4b45ec885c95f382487570"
+      },
+      "object": "94bfd9353d40aba48d8e18b086440247798a62ded94cb3adc8c8cbd94ab90f17",
+      "log": "'Squeeze217.conditionalGap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Squeeze217.uniformBox' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Squeeze217.plusProduct' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Series217.lean": {
+      "source": "8e81dba8efe51b85a70c8f9a915c558356ae3a27a7a059b2a289eb16ba87e941",
+      "inputs": {},
+      "deps": {
+        "Kernel202.lean": "984eafc327662faccb4a66f202ba5bf3e96b9446d039eb08a202662a84fa87d7"
+      },
+      "object": "95ec133b9738f1a17d8ab6525f83bd6a79ed841032185979c1c69ebbee062a2b",
+      "log": "'Squeeze217.geometric' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  }
+}

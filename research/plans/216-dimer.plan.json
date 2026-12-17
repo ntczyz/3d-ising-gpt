@@ -1,0 +1,26 @@
+{
+  "delta": "从一个负邻点的局部条件缺陷恢复边界大小，严格扣掉内部键重复项，检验 k 增长时能否达到 O(1/k) 及精确最坏常数。",
+  "id": "216-dimer",
+  "kind": "extend",
+  "prior": {
+    "Words154.md": "6ce13ac4dfa94ba7ab1c4029c494a796d175d754895e6f5cf5ab9a0a7ca651a7",
+    "proof198/Lock.md": "a9975d8c04091826c28ab22c58e35d9a378fa724dd78f270169d48cbf9ca22dd",
+    "proof201/Modulus.md": "3db080ec1f8c4ed8c7f59a8c701f178ae900124d1ce6065c04427340344c7024",
+    "proof215/Paths.md": "d953babc81efe4ac1eca81e426a1e5c6e778555a709732bade591947bd2ce9ec",
+    "proof215/Pinned.md": "087b1dc9110cce45db2931c0b48664b9eec22fe4e60398ecd8074305d22a62d1",
+    "research/CONTINUE-215.md": "78e6db946cafddd2eda3578d104d247a992383ed719a10bd3934db4c228d0e37"
+  },
+  "question": "在任意阶一致界内保留最近邻负点对，试求首个几何系数、锐常数和修正后的收敛阶",
+  "route": {
+    "baseline": "先前低温串和圈与局部代数只给固定图案，198 明确依赖连接长度。216-allorders 候选给出大阶幂界，未预测相同 k 的形状如何分裂，也未控制扣掉双点后的余项。",
+    "checked_topics": [
+      "DECIMATE",
+      "LOW"
+    ],
+    "screen": "research/routes/216-dimer.scan.json",
+    "sha256": "9111113f02591f8de1ef1fedcf293b37e6546c95ef04d343a26995654c6ab884"
+  },
+  "scope": "无限立方正相所有 k 点集合与 K≥0 共同取遍。保留集合本身切出的边界大小并与独立自旋比较。",
+  "stop": "若连续两阶缺陷余项不能被统一控制或固定有限阶式在点数同时变化时有反例，保留可证范围。",
+  "topics": []
+}

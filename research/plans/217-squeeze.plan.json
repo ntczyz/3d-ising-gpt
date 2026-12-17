@@ -1,0 +1,27 @@
+{
+  "delta": "提取低温零模的平方并用自由块提下界。用高场矩或正边界盒给上界，构造无未知极限的温度一维有理验算与任意精度必停止规则。",
+  "id": "217-squeeze",
+  "kind": "extend",
+  "prior": {
+    "proof201/Modulus.md": "3db080ec1f8c4ed8c7f59a8c701f178ae900124d1ce6065c04427340344c7024",
+    "proof201/Modulus201.lean": "52d969079b817ee2ed1bf03477f8ff0d424ec9eb526a6f6ebf512b25cf44b818",
+    "proof214/Boundary.md": "8007552265d367eee9bea99beed51c034cd33ebe479da55dc98a8c5f7ffda8dd",
+    "proof215/Pinned.md": "087b1dc9110cce45db2931c0b48664b9eec22fe4e60398ecd8074305d22a62d1",
+    "proof215/Width215.lean": "890eeb451a9f7e336bff6159e7fe9c4d3f05e566896a6159c6952e5347fa925c",
+    "proof216/Orders.md": "e65cc92829cbd292d35fb4582cd6702c03c5ddd107149afb013a0e992dffc6de"
+  },
+  "question": "从有限自由边界块总磁化的二阶矩和红外界构造自发磁化下界，给正相任意阶解析求值全温可核实的误差",
+  "route": {
+    "baseline": "201 的均值零测试及 L^5 积分估计已在临界给出点态界，交叉项按自发磁化为零处理。214–216 有全温一致极限和只在给定 Z≤m_* 时才有效的下界。旧材料没有从有限自由盒生成 Z 并在低温也保证有限证书任意精度。",
+    "checked_topics": [
+      "ZEROLOCAL",
+      "ABELLIMIT",
+      "LOW"
+    ],
+    "screen": "research/routes/217-squeeze.scan.json",
+    "sha256": "2a174db78ab02c77aede7a507d4bd4cac0c00ecceda9b68e17cb1db668f607db"
+  },
+  "scope": "三维最近邻铁磁零场正相，全 K 全点集。有限盒块二阶矩和单点条件矩接到同一个可核验证书。",
+  "stop": "若低温交叉项或有限量的单调下界不成立则停止并保留可证温区。若旧稿已等价处理此问题不另计成果。",
+  "topics": []
+}

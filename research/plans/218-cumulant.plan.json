@@ -1,0 +1,28 @@
+{
+  "delta": "通过奇块配对和计数阶乘下界保住二进精度，证明 v₂ κ_{2m} ≥ m−1 或首反例。给出直接有限接缝算法并核对全图。只引用 101 的锐度。",
+  "id": "218-cumulant",
+  "kind": "extend",
+  "prior": {
+    "ModFourPairing.md": "3378d34ac2922d438a96cb4abcb3ba9581d1c195abd014e4bc2da68cd1034543",
+    "Saturated135.md": "2a6f214c6c24497193a7290ea008d03b73aa181bd7601cf5973e26f5803e5d57",
+    "Ursell101.lean": "b9659a5ccc7135d9ce00861557b7faf44ce91fcf2a1bc865a70fea763d65d892",
+    "Ursell101.md": "2a1d21474c40fd9e63392ce8c974cef0296e1629509a5ba874613fdbceb7fa32",
+    "proof210/Contact.md": "5e8c4aa685c5e394d92f635e680e6b05c57d9808e398634b0286a0004f3d13ba",
+    "proof210/History210.lean": "b3c56719aa187ce1ffb40b7a6b0f63075b54e4842cb48d9b7c24a57bbf50ef53",
+    "proof213/Sparse.md": "5d38e98dbd9ae7faec3d7d1797c0ce0969f760d5cc35e94e34d418fd50ea44f5",
+    "proof217/Squeeze.md": "7af830ad89e4c128f0d2b79104ef8ab3cd6fed92cbbb93cf8bb17e9863ec379a"
+  },
+  "question": "从普通自旋联合累积量的二进整除率直接压缩任意接缝，检验每次插键后仍能闭合的最小关联阶",
+  "route": {
+    "baseline": "Ursell101 已严格给出均匀无限立方轴上 2m 个连续不同格点的首项 (−2)^(m−1)t^(3m−2)，不能再算同一首项。135 局部自旋截断、ModFourPairing 的交叉投影和 210 的接触历史没有给出任意边界多点普通累积量的所有系数整除下界与插键只用 2r 点的闭合证明。",
+    "checked_topics": [
+      "PF",
+      "MODFOUR"
+    ],
+    "screen": "research/routes/218-cumulant.scan.json",
+    "sha256": "5302054855dba9511853ddaa7cdaefec3c4ef7a023ef18b44d2f9758c4cca774"
+  },
+  "scope": "任意有限图、零场、形式独立边变量、重复标记和统一温度，固定 2^r 精度。对应三维无限格高温芽，另查实温恢复需要的精度。",
+  "stop": "如任意插键在已知精度下不保留截断、奇块计数有反例或旧工作已覆盖同等结论则停止。不能把固定模数当成特征零全温解。",
+  "topics": []
+}

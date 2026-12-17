@@ -1,0 +1,723 @@
+{
+  "audit_after_plan": false,
+  "coverage": {
+    "archive_unique": 4694,
+    "current_files": 3886,
+    "current_unique": 3721,
+    "entries": 968763,
+    "historical_only": 1015,
+    "new_zips": 0,
+    "total_unique": 4736,
+    "zips": 820
+  },
+  "hits": [
+    {
+      "lines": {
+        "conditional": 80,
+        "h/m": 44,
+        "infrared": 8,
+        "sech": 39,
+        "variance": 19,
+        "下界": 5,
+        "反射": 42,
+        "场": 1,
+        "条件方差": 85,
+        "残差": 18,
+        "磁化": 43,
+        "红外": 42,
+        "谱": 11,
+        "高斯": 22
+      },
+      "matched": [
+        "h/m&高斯",
+        "红外&场&下界&残差",
+        "sech&条件方差&谱",
+        "conditional&variance&infrared",
+        "反射&高斯&磁化"
+      ],
+      "source": "checkpoints/pre-224-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "conditional": 80,
+        "h/m": 44,
+        "infrared": 8,
+        "sech": 39,
+        "variance": 19,
+        "下界": 5,
+        "反射": 42,
+        "场": 1,
+        "条件方差": 85,
+        "残差": 18,
+        "磁化": 43,
+        "红外": 42,
+        "谱": 11,
+        "高斯": 22
+      },
+      "matched": [
+        "h/m&高斯",
+        "红外&场&下界&残差",
+        "sech&条件方差&谱",
+        "conditional&variance&infrared",
+        "反射&高斯&磁化"
+      ],
+      "source": "research/topics.tsv"
+    },
+    {
+      "lines": {
+        "conditional": 80,
+        "h/m": 44,
+        "infrared": 8,
+        "variance": 19,
+        "下界": 5,
+        "反射": 42,
+        "场": 1,
+        "残差": 18,
+        "磁化": 43,
+        "红外": 42,
+        "高斯": 22
+      },
+      "matched": [
+        "h/m&高斯",
+        "红外&场&下界&残差",
+        "conditional&variance&infrared",
+        "反射&高斯&磁化"
+      ],
+      "source": "checkpoints/pre-221-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "conditional": 80,
+        "h/m": 44,
+        "infrared": 8,
+        "variance": 19,
+        "下界": 5,
+        "反射": 42,
+        "场": 1,
+        "残差": 18,
+        "磁化": 43,
+        "红外": 42,
+        "高斯": 22
+      },
+      "matched": [
+        "h/m&高斯",
+        "红外&场&下界&残差",
+        "conditional&variance&infrared",
+        "反射&高斯&磁化"
+      ],
+      "source": "checkpoints/pre-222-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "conditional": 80,
+        "h/m": 44,
+        "infrared": 8,
+        "variance": 19,
+        "下界": 5,
+        "反射": 42,
+        "场": 1,
+        "残差": 18,
+        "磁化": 43,
+        "红外": 42,
+        "高斯": 22
+      },
+      "matched": [
+        "h/m&高斯",
+        "红外&场&下界&残差",
+        "conditional&variance&infrared",
+        "反射&高斯&磁化"
+      ],
+      "source": "checkpoints/pre-223-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "h/m": 44,
+        "下界": 5,
+        "反射": 42,
+        "场": 1,
+        "残差": 18,
+        "磁化": 43,
+        "红外": 42,
+        "高斯": 22
+      },
+      "matched": [
+        "h/m&高斯",
+        "红外&场&下界&残差",
+        "反射&高斯&磁化"
+      ],
+      "source": "checkpoints/pre-213-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "h/m": 44,
+        "下界": 5,
+        "反射": 42,
+        "场": 1,
+        "残差": 18,
+        "磁化": 43,
+        "红外": 42,
+        "高斯": 22
+      },
+      "matched": [
+        "h/m&高斯",
+        "红外&场&下界&残差",
+        "反射&高斯&磁化"
+      ],
+      "source": "checkpoints/pre-214-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "h/m": 44,
+        "下界": 5,
+        "反射": 42,
+        "场": 1,
+        "残差": 18,
+        "磁化": 43,
+        "红外": 42,
+        "高斯": 22
+      },
+      "matched": [
+        "h/m&高斯",
+        "红外&场&下界&残差",
+        "反射&高斯&磁化"
+      ],
+      "source": "checkpoints/pre-215-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "h/m": 44,
+        "下界": 5,
+        "反射": 42,
+        "场": 1,
+        "残差": 18,
+        "磁化": 43,
+        "红外": 42,
+        "高斯": 22
+      },
+      "matched": [
+        "h/m&高斯",
+        "红外&场&下界&残差",
+        "反射&高斯&磁化"
+      ],
+      "source": "checkpoints/pre-216-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "h/m": 44,
+        "下界": 5,
+        "反射": 42,
+        "场": 1,
+        "残差": 18,
+        "磁化": 43,
+        "红外": 42,
+        "高斯": 22
+      },
+      "matched": [
+        "h/m&高斯",
+        "红外&场&下界&残差",
+        "反射&高斯&磁化"
+      ],
+      "source": "checkpoints/pre-217-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "h/m": 44,
+        "下界": 5,
+        "反射": 42,
+        "场": 1,
+        "残差": 18,
+        "磁化": 43,
+        "红外": 42,
+        "高斯": 22
+      },
+      "matched": [
+        "h/m&高斯",
+        "红外&场&下界&残差",
+        "反射&高斯&磁化"
+      ],
+      "source": "checkpoints/pre-218-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "h/m": 44,
+        "下界": 5,
+        "反射": 42,
+        "场": 1,
+        "残差": 18,
+        "磁化": 43,
+        "红外": 42,
+        "高斯": 22
+      },
+      "matched": [
+        "h/m&高斯",
+        "红外&场&下界&残差",
+        "反射&高斯&磁化"
+      ],
+      "source": "checkpoints/pre-219-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "h/m": 44,
+        "下界": 5,
+        "反射": 42,
+        "场": 1,
+        "残差": 18,
+        "磁化": 43,
+        "红外": 42,
+        "高斯": 22
+      },
+      "matched": [
+        "h/m&高斯",
+        "红外&场&下界&残差",
+        "反射&高斯&磁化"
+      ],
+      "source": "checkpoints/pre-220-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "反射": 49,
+        "场": 1,
+        "均匀": 5,
+        "磁化": 33,
+        "高斯": 29,
+        "高斯支配": 29
+      },
+      "matched": [
+        "高斯支配&场",
+        "反射&高斯&磁化",
+        "高斯支配&均匀"
+      ],
+      "source": "proof201/Modulus.md"
+    },
+    {
+      "lines": {
+        "h/m": 44,
+        "下界": 5,
+        "反射": 42,
+        "场": 1,
+        "残差": 18,
+        "磁化": 43,
+        "红外": 42,
+        "高斯": 22
+      },
+      "matched": [
+        "h/m&高斯",
+        "红外&场&下界&残差",
+        "反射&高斯&磁化"
+      ],
+      "source": "research/versions/pre204-screen/topics.tsv"
+    },
+    {
+      "lines": {
+        "反射": 49,
+        "场": 1,
+        "均匀": 5,
+        "磁化": 33,
+        "高斯": 29,
+        "高斯支配": 29
+      },
+      "matched": [
+        "高斯支配&场",
+        "反射&高斯&磁化",
+        "高斯支配&均匀"
+      ],
+      "source": "checkpoints/ising3d-20261216T033930Z-f3dc1fb0.zip!proof201/Modulus.md"
+    },
+    {
+      "lines": {
+        "h/m": 44,
+        "下界": 5,
+        "反射": 42,
+        "场": 1,
+        "残差": 18,
+        "磁化": 43,
+        "红外": 42,
+        "高斯": 22
+      },
+      "matched": [
+        "h/m&高斯",
+        "红外&场&下界&残差",
+        "反射&高斯&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "h/m": 44,
+        "下界": 5,
+        "反射": 42,
+        "场": 1,
+        "残差": 18,
+        "磁化": 43,
+        "红外": 42,
+        "高斯": 22
+      },
+      "matched": [
+        "h/m&高斯",
+        "红外&场&下界&残差",
+        "反射&高斯&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "h/m": 44,
+        "下界": 5,
+        "反射": 42,
+        "场": 1,
+        "残差": 18,
+        "磁化": 43,
+        "红外": 42,
+        "高斯": 22
+      },
+      "matched": [
+        "h/m&高斯",
+        "红外&场&下界&残差",
+        "反射&高斯&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "h/m": 44,
+        "下界": 5,
+        "反射": 42,
+        "场": 1,
+        "残差": 18,
+        "磁化": 43,
+        "红外": 42,
+        "高斯": 22
+      },
+      "matched": [
+        "h/m&高斯",
+        "红外&场&下界&残差",
+        "反射&高斯&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "h/m": 44,
+        "下界": 5,
+        "反射": 42,
+        "场": 1,
+        "残差": 18,
+        "磁化": 43,
+        "红外": 42,
+        "高斯": 22
+      },
+      "matched": [
+        "h/m&高斯",
+        "红外&场&下界&残差",
+        "反射&高斯&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "h/m": 44,
+        "下界": 5,
+        "反射": 42,
+        "场": 1,
+        "残差": 18,
+        "磁化": 43,
+        "红外": 42,
+        "高斯": 22
+      },
+      "matched": [
+        "h/m&高斯",
+        "红外&场&下界&残差",
+        "反射&高斯&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T060238Z-b4112bb9.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "h/m": 44,
+        "下界": 5,
+        "反射": 42,
+        "场": 1,
+        "残差": 18,
+        "磁化": 43,
+        "红外": 42,
+        "高斯": 22
+      },
+      "matched": [
+        "h/m&高斯",
+        "红外&场&下界&残差",
+        "反射&高斯&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T061627Z-2953b768.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "h/m": 44,
+        "下界": 5,
+        "反射": 42,
+        "场": 1,
+        "残差": 18,
+        "磁化": 43,
+        "红外": 42,
+        "高斯": 22
+      },
+      "matched": [
+        "h/m&高斯",
+        "红外&场&下界&残差",
+        "反射&高斯&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T062517Z-9a059bef.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "反射": 42,
+        "场": 1,
+        "残差": 18,
+        "磁化": 43,
+        "红外": 42,
+        "高斯": 22
+      },
+      "matched": [
+        "红外&场&下界&残差",
+        "反射&高斯&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "协方差": 38,
+        "条件残差": 19
+      },
+      "matched": [
+        "协方差&条件残差"
+      ],
+      "source": "Fold151Bulk.md"
+    },
+    {
+      "lines": {
+        "协方差": 56,
+        "条件残差": 58
+      },
+      "matched": [
+        "协方差&条件残差"
+      ],
+      "source": "Resume92.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "场": 7,
+        "残差": 179,
+        "红外": 411
+      },
+      "matched": [
+        "红外&场&下界&残差"
+      ],
+      "source": "checkpoints/pre-213-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "场": 7,
+        "残差": 179,
+        "红外": 411
+      },
+      "matched": [
+        "红外&场&下界&残差"
+      ],
+      "source": "checkpoints/pre-214-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "场": 7,
+        "残差": 179,
+        "红外": 411
+      },
+      "matched": [
+        "红外&场&下界&残差"
+      ],
+      "source": "checkpoints/pre-215-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "场": 7,
+        "残差": 179,
+        "红外": 411
+      },
+      "matched": [
+        "红外&场&下界&残差"
+      ],
+      "source": "checkpoints/pre-216-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "场": 7,
+        "残差": 179,
+        "红外": 411
+      },
+      "matched": [
+        "红外&场&下界&残差"
+      ],
+      "source": "checkpoints/pre-217-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "场": 7,
+        "残差": 179,
+        "红外": 411
+      },
+      "matched": [
+        "红外&场&下界&残差"
+      ],
+      "source": "checkpoints/pre-218-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "场": 7,
+        "残差": 179,
+        "红外": 411
+      },
+      "matched": [
+        "红外&场&下界&残差"
+      ],
+      "source": "checkpoints/pre-219-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "场": 7,
+        "残差": 179,
+        "红外": 411
+      },
+      "matched": [
+        "红外&场&下界&残差"
+      ],
+      "source": "checkpoints/pre-220-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "场": 7,
+        "残差": 179,
+        "红外": 411
+      },
+      "matched": [
+        "红外&场&下界&残差"
+      ],
+      "source": "checkpoints/pre-221-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "场": 7,
+        "残差": 179,
+        "红外": 411
+      },
+      "matched": [
+        "红外&场&下界&残差"
+      ],
+      "source": "checkpoints/pre-222-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "场": 7,
+        "残差": 179,
+        "红外": 411
+      },
+      "matched": [
+        "红外&场&下界&残差"
+      ],
+      "source": "checkpoints/pre-223-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "场": 7,
+        "残差": 179,
+        "红外": 411
+      },
+      "matched": [
+        "红外&场&下界&残差"
+      ],
+      "source": "checkpoints/pre-224-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "反射": 49,
+        "磁化": 63,
+        "高斯": 57
+      },
+      "matched": [
+        "反射&高斯&磁化"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!formal-audit/FORMALIZATION_SUMMARY.md"
+    },
+    {
+      "lines": {
+        "conditional": 67,
+        "infrared": 534,
+        "variance": 63
+      },
+      "matched": [
+        "conditional&variance&infrared"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!paper/ising3d_distance_gf_paper.tex"
+    },
+    {
+      "lines": {
+        "conditional": 65,
+        "infrared": 539,
+        "variance": 61
+      },
+      "matched": [
+        "conditional&variance&infrared"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!paper/ising3d_distance_gf_zenodo.tex"
+    },
+    {
+      "lines": {
+        "协方差": 42,
+        "条件残差": 44
+      },
+      "matched": [
+        "协方差&条件残差"
+      ],
+      "source": "checkpoints/ising3d-20261127T054152Z-a4989ccc.zip!Resume92.md"
+    },
+    {
+      "lines": {
+        "协方差": 56,
+        "条件残差": 58
+      },
+      "matched": [
+        "协方差&条件残差"
+      ],
+      "source": "checkpoints/ising3d-20261127T054545Z-537deb8b.zip!Resume92.md"
+    }
+  ],
+  "id": "226-mass",
+  "overlap": [],
+  "plan_state": "c153615534d7763e63165981f8a6fc4103a7466fc354bb8e4264cf558a7d23fb",
+  "spec": {
+    "formula": "C_h(p)≤1/(K λ(p)+h/M_h); F_i=σ_i−tanh(h+K S_i), SFF=a−2b Σcos, C_h≥a²/SFF; Cov_h≥Cov_pinned",
+    "inputs": "223 有限矩阵序，GHS，反射正性，真实单自旋条件分布",
+    "obstacle": "不能把真协方差逆假定为最近邻支撑，不要重做已知逆二点核。保持自发磁化，在 K=0 检查。",
+    "question": "为 226-infra 对正场截断谱提供可验证的上、下输入。利用反射和磁化的割线得到正场质量，或用格点条件投影得到廉价的非零谱下界。",
+    "target": "可用于一般正场和撤场差的频率输入，核对正向无向边 K 的系数。",
+    "terms": "磁化&有质量&红外|h/M&高斯|红外&场&下界&残差|sech&条件方差&谱|conditional&variance&infrared|高斯支配&场|协方差&条件残差|反射&高斯&磁化|协方差&谱下界&条件|反射&红外&质量|高斯支配&均匀",
+    "via": "先将外场的割线成本加入反射可分离的变形配分函数，再对比以条件残差和钉正子集为源的下界。"
+  },
+  "topics": [
+    "COVORDER",
+    "SQUEEZE",
+    "FIELDCOST",
+    "ZEROLOCAL",
+    "INVERSE"
+  ]
+}

@@ -1,0 +1,83 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Modulus201.lean exit=0
+'Modulus201.fourier_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Modulus201.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Modulus201.gap_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Modulus201.explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Displaced217.lean exit=0
+'Squeeze217.displaced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Squeeze217.allK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Squeeze217.lowerBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Squeeze217.upperSqueeze' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Kernel202.lean exit=0
+'Kernel202.cascade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kernel202.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kernel202.fall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kernel202.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kernel202.mass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Grid217.lean exit=0
+'Squeeze217.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Squeeze217.marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Squeeze217.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Squeeze217.testGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Squeeze217.gridLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Couple217.lean exit=0
+'Squeeze217.scaledProduct' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Squeeze217.productLip' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Squeeze217.cylinderLip' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Squeeze217.finiteCouple' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Squeeze217.noClip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Squeeze217.sameBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Width215.lean exit=0
+'Pinned215.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinned215.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Certificate217.lean exit=0
+'Squeeze217.terminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Squeeze217.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Squeeze217.allOutput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Squeeze217.momentWidth' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Cheap217.lean exit=0
+'Squeeze217.vpin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Squeeze217.lossAlong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Squeeze217.chainGKS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Squeeze217.rankOne3' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Squeeze217.cheapBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Squeeze217.discreteOpt' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Distance217.lean exit=0
+'Squeeze217.distanceSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Squeeze217.threeDist' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Squeeze217.manhattan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Squeeze217.blockPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Squeeze217.link' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Damp216.lean exit=0
+'AllOrders216.up_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.minFault_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.checkerSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.damp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.local_damp' depends on axioms: [propext, Quot.sound, Classical.choice]
+'AllOrders216.product_replace' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Atom216.lean exit=0
+'AllOrders216.clipping' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.positiveRelative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.perPin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.gradAtom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.signedAtom' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Positive217.lean exit=0
+'Squeeze217.conditionalGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Squeeze217.uniformBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Squeeze217.plusProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Series217.lean exit=0
+'Squeeze217.geometric' depends on axioms: [propext, Classical.choice, Quot.sound]

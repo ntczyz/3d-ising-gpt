@@ -1,0 +1,14 @@
+(2, 1, 1) old () added [(1, 0, 0)] d 1 paths 1 twice alternate squares 0 all positive terms 1
+(3, 1, 1) old () added [(2, 0, 0)] d 2 paths 1 twice alternate squares 0 all positive terms 1
+(4, 1, 1) old () added [(3, 0, 0)] d 3 paths 1 twice alternate squares 0 all positive terms 1
+(5, 1, 1) old () added [(4, 0, 0)] d 4 paths 1 twice alternate squares 0 all positive terms 1
+(8, 1, 1) old () added [(7, 0, 0)] d 7 paths 1 twice alternate squares 0 all positive terms head only
+(12, 1, 1) old () added [(11, 0, 0)] d 11 paths 1 twice alternate squares 0 all positive terms head only
+(2, 2, 1) old () added [(1, 1, 0)] d 2 paths 2 twice alternate squares 2 all positive terms 11
+(2, 2, 2) old () added [(1, 1, 1)] d 3 paths 6 twice alternate squares 12 all positive terms 6672
+(2, 2, 2) old [(0, 1, 0)] added [(1, 1, 1)] d 3 paths 4 twice alternate squares 6 all positive terms 611
+(2, 2, 2) old () added [(1, 1, 0), (1, 0, 1)] d 2 paths 4 twice alternate squares 0 all positive terms 10477
+(3, 2, 1) old [(1, 0, 0)] added [(2, 0, 0)] d 4 paths 1 twice alternate squares 0 all positive terms 1
+(3, 2, 1) separated, numerator zero
+(3, 2, 2) old () added [(2, 1, 1)] d 4 paths 12 twice alternate squares 30 all positive terms head only
+All requested bivariate coefficient equalities verified.

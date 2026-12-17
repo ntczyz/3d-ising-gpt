@@ -1,0 +1,748 @@
+{
+  "audit_after_plan": false,
+  "coverage": {
+    "archive_unique": 4694,
+    "current_files": 3885,
+    "current_unique": 3720,
+    "entries": 968763,
+    "historical_only": 1015,
+    "new_zips": 1,
+    "total_unique": 4735,
+    "zips": 820
+  },
+  "hits": [
+    {
+      "lines": {
+        "半正定": 85,
+        "截断": 45,
+        "正谱": 28,
+        "磁化": 43,
+        "红外": 42,
+        "谱": 11,
+        "零模": 74
+      },
+      "matched": [
+        "红外&正谱&磁化",
+        "红外&零模&截断",
+        "红外&半正定&谱"
+      ],
+      "source": "checkpoints/pre-224-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "半正定": 85,
+        "截断": 45,
+        "正谱": 28,
+        "磁化": 43,
+        "红外": 42,
+        "谱": 11,
+        "零模": 74
+      },
+      "matched": [
+        "红外&正谱&磁化",
+        "红外&零模&截断",
+        "红外&半正定&谱"
+      ],
+      "source": "research/topics.tsv"
+    },
+    {
+      "lines": {
+        "fourier": 24,
+        "三维": 142,
+        "扣除": 258,
+        "磁化": 28,
+        "红外": 137
+      },
+      "matched": [
+        "红外&扣除&磁化",
+        "fourier&红外&三维"
+      ],
+      "source": "ProofGapIndex39.md"
+    },
+    {
+      "lines": {
+        "截断": 45,
+        "正谱": 28,
+        "磁化": 43,
+        "红外": 42,
+        "零模": 74
+      },
+      "matched": [
+        "红外&正谱&磁化",
+        "红外&零模&截断"
+      ],
+      "source": "checkpoints/pre-218-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "截断": 45,
+        "正谱": 28,
+        "磁化": 43,
+        "红外": 42,
+        "零模": 74
+      },
+      "matched": [
+        "红外&正谱&磁化",
+        "红外&零模&截断"
+      ],
+      "source": "checkpoints/pre-219-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "截断": 45,
+        "正谱": 28,
+        "磁化": 43,
+        "红外": 42,
+        "零模": 74
+      },
+      "matched": [
+        "红外&正谱&磁化",
+        "红外&零模&截断"
+      ],
+      "source": "checkpoints/pre-220-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "截断": 45,
+        "正谱": 28,
+        "磁化": 43,
+        "红外": 42,
+        "零模": 74
+      },
+      "matched": [
+        "红外&正谱&磁化",
+        "红外&零模&截断"
+      ],
+      "source": "checkpoints/pre-221-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "截断": 45,
+        "正谱": 28,
+        "磁化": 43,
+        "红外": 42,
+        "零模": 74
+      },
+      "matched": [
+        "红外&正谱&磁化",
+        "红外&零模&截断"
+      ],
+      "source": "checkpoints/pre-222-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "截断": 45,
+        "正谱": 28,
+        "磁化": 43,
+        "红外": 42,
+        "零模": 74
+      },
+      "matched": [
+        "红外&正谱&磁化",
+        "红外&零模&截断"
+      ],
+      "source": "checkpoints/pre-223-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "三维": 1,
+        "红外": 79
+      },
+      "matched": [
+        "fourier&红外&三维"
+      ],
+      "source": "RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "正谱": 28,
+        "磁化": 43,
+        "红外": 42
+      },
+      "matched": [
+        "红外&正谱&磁化"
+      ],
+      "source": "checkpoints/pre-213-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "正谱": 28,
+        "磁化": 43,
+        "红外": 42
+      },
+      "matched": [
+        "红外&正谱&磁化"
+      ],
+      "source": "checkpoints/pre-214-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "正谱": 28,
+        "磁化": 43,
+        "红外": 42
+      },
+      "matched": [
+        "红外&正谱&磁化"
+      ],
+      "source": "checkpoints/pre-215-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "正谱": 28,
+        "磁化": 43,
+        "红外": 42
+      },
+      "matched": [
+        "红外&正谱&磁化"
+      ],
+      "source": "checkpoints/pre-216-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "正谱": 28,
+        "磁化": 43,
+        "红外": 42
+      },
+      "matched": [
+        "红外&正谱&磁化"
+      ],
+      "source": "checkpoints/pre-217-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "半正定": 9,
+        "红外": 21,
+        "谱": 48
+      },
+      "matched": [
+        "红外&半正定&谱"
+      ],
+      "source": "checkpoints/pre-224-catalog/README.md"
+    },
+    {
+      "lines": {
+        "半正定": 649,
+        "红外": 411,
+        "谱": 127
+      },
+      "matched": [
+        "红外&半正定&谱"
+      ],
+      "source": "checkpoints/pre-224-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "截断": 22,
+        "红外": 15,
+        "零模": 15
+      },
+      "matched": [
+        "红外&零模&截断"
+      ],
+      "source": "proof217/Squeeze.md"
+    },
+    {
+      "lines": {
+        "场差": 5,
+        "常数": 89,
+        "红外": 123
+      },
+      "matched": [
+        "红外&场差&常数"
+      ],
+      "source": "proof225/Certificate.md"
+    },
+    {
+      "lines": {
+        "场差": 9,
+        "常数": 10,
+        "红外": 13
+      },
+      "matched": [
+        "红外&场差&常数"
+      ],
+      "source": "research/PROGRESS-202.md"
+    },
+    {
+      "lines": {
+        "半正定": 11,
+        "红外": 23,
+        "谱": 50
+      },
+      "matched": [
+        "红外&半正定&谱"
+      ],
+      "source": "research/README.md"
+    },
+    {
+      "lines": {
+        "扣除": 2,
+        "磁化": 2,
+        "红外": 19
+      },
+      "matched": [
+        "红外&扣除&磁化"
+      ],
+      "source": "research/plans/217-squeeze.result.json"
+    },
+    {
+      "lines": {
+        "场差": 9,
+        "常数": 10,
+        "红外": 13
+      },
+      "matched": [
+        "红外&场差&常数"
+      ],
+      "source": "research/versions/pre203-review/research/PROGRESS-202.md"
+    },
+    {
+      "lines": {
+        "正谱": 28,
+        "磁化": 43,
+        "红外": 42
+      },
+      "matched": [
+        "红外&正谱&磁化"
+      ],
+      "source": "research/versions/pre204-screen/topics.tsv"
+    },
+    {
+      "lines": {
+        "covariance": 63,
+        "infrared": 534,
+        "spectral": 51
+      },
+      "matched": [
+        "infrared&spectral&covariance"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!paper/ising3d_distance_gf_paper.tex"
+    },
+    {
+      "lines": {
+        "covariance": 61,
+        "infrared": 539,
+        "spectral": 51
+      },
+      "matched": [
+        "infrared&spectral&covariance"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!paper/ising3d_distance_gf_zenodo.tex"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "三维": 1,
+        "红外": 79
+      },
+      "matched": [
+        "fourier&红外&三维"
+      ],
+      "source": "checkpoints/ising3d-20261126T163121Z-3e22d2b6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "三维": 1,
+        "红外": 79
+      },
+      "matched": [
+        "fourier&红外&三维"
+      ],
+      "source": "checkpoints/ising3d-20261126T163224Z-d159a759.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "三维": 1,
+        "红外": 79
+      },
+      "matched": [
+        "fourier&红外&三维"
+      ],
+      "source": "checkpoints/ising3d-20261126T163750Z-c63c1580.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "三维": 1,
+        "红外": 79
+      },
+      "matched": [
+        "fourier&红外&三维"
+      ],
+      "source": "checkpoints/ising3d-20261126T164235Z-18d0cd22.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "三维": 1,
+        "红外": 79
+      },
+      "matched": [
+        "fourier&红外&三维"
+      ],
+      "source": "checkpoints/ising3d-20261126T164521Z-89c33645.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "三维": 1,
+        "红外": 79
+      },
+      "matched": [
+        "fourier&红外&三维"
+      ],
+      "source": "checkpoints/ising3d-20261126T165101Z-078d8715.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "三维": 1,
+        "红外": 79
+      },
+      "matched": [
+        "fourier&红外&三维"
+      ],
+      "source": "checkpoints/ising3d-20261126T165150Z-0c22f42a.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "三维": 1,
+        "红外": 79
+      },
+      "matched": [
+        "fourier&红外&三维"
+      ],
+      "source": "checkpoints/ising3d-20261126T165734Z-0f4d871f.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "三维": 1,
+        "红外": 79
+      },
+      "matched": [
+        "fourier&红外&三维"
+      ],
+      "source": "checkpoints/ising3d-20261126T165956Z-05a637b3.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "三维": 1,
+        "红外": 79
+      },
+      "matched": [
+        "fourier&红外&三维"
+      ],
+      "source": "checkpoints/ising3d-20261126T170008Z-028eebbd.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "三维": 1,
+        "红外": 79
+      },
+      "matched": [
+        "fourier&红外&三维"
+      ],
+      "source": "checkpoints/ising3d-20261126T170826Z-54638850.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "三维": 1,
+        "红外": 79
+      },
+      "matched": [
+        "fourier&红外&三维"
+      ],
+      "source": "checkpoints/ising3d-20261126T172043Z-dbc41daa.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "三维": 1,
+        "红外": 79
+      },
+      "matched": [
+        "fourier&红外&三维"
+      ],
+      "source": "checkpoints/ising3d-20261126T173132Z-c8b8832e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "三维": 1,
+        "红外": 79
+      },
+      "matched": [
+        "fourier&红外&三维"
+      ],
+      "source": "checkpoints/ising3d-20261126T173804Z-97e22560.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "三维": 1,
+        "红外": 79
+      },
+      "matched": [
+        "fourier&红外&三维"
+      ],
+      "source": "checkpoints/ising3d-20261126T174636Z-0af7b472.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "三维": 1,
+        "红外": 79
+      },
+      "matched": [
+        "fourier&红外&三维"
+      ],
+      "source": "checkpoints/ising3d-20261126T175638Z-011787d6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "三维": 1,
+        "红外": 79
+      },
+      "matched": [
+        "fourier&红外&三维"
+      ],
+      "source": "checkpoints/ising3d-20261126T180541Z-0ad49001.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "三维": 1,
+        "红外": 79
+      },
+      "matched": [
+        "fourier&红外&三维"
+      ],
+      "source": "checkpoints/ising3d-20261126T181430Z-6bdbd8b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "三维": 1,
+        "红外": 79
+      },
+      "matched": [
+        "fourier&红外&三维"
+      ],
+      "source": "checkpoints/ising3d-20261126T183300Z-4a570428.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "三维": 1,
+        "红外": 79
+      },
+      "matched": [
+        "fourier&红外&三维"
+      ],
+      "source": "checkpoints/ising3d-20261127T004804Z-fc2d25f6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "三维": 1,
+        "红外": 79
+      },
+      "matched": [
+        "fourier&红外&三维"
+      ],
+      "source": "checkpoints/ising3d-20261127T005647Z-fbb9d87e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "三维": 1,
+        "红外": 79
+      },
+      "matched": [
+        "fourier&红外&三维"
+      ],
+      "source": "checkpoints/ising3d-20261127T010528Z-5db3446f.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "三维": 1,
+        "红外": 79
+      },
+      "matched": [
+        "fourier&红外&三维"
+      ],
+      "source": "checkpoints/ising3d-20261127T011744Z-972d2bed.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "三维": 1,
+        "红外": 79
+      },
+      "matched": [
+        "fourier&红外&三维"
+      ],
+      "source": "checkpoints/ising3d-20261127T013357Z-f9e5a607.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "三维": 1,
+        "红外": 79
+      },
+      "matched": [
+        "fourier&红外&三维"
+      ],
+      "source": "checkpoints/ising3d-20261127T013936Z-aded21aa.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "三维": 1,
+        "红外": 79
+      },
+      "matched": [
+        "fourier&红外&三维"
+      ],
+      "source": "checkpoints/ising3d-20261127T014704Z-72e0c4d5.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "场差": 9,
+        "常数": 10,
+        "红外": 13
+      },
+      "matched": [
+        "红外&场差&常数"
+      ],
+      "source": "checkpoints/ising3d-20261216T034119Z-c4dafe88.zip!research/PROGRESS-202.md"
+    },
+    {
+      "lines": {
+        "正谱": 28,
+        "磁化": 43,
+        "红外": 42
+      },
+      "matched": [
+        "红外&正谱&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "正谱": 28,
+        "磁化": 43,
+        "红外": 42
+      },
+      "matched": [
+        "红外&正谱&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "正谱": 28,
+        "磁化": 43,
+        "红外": 42
+      },
+      "matched": [
+        "红外&正谱&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "正谱": 28,
+        "磁化": 43,
+        "红外": 42
+      },
+      "matched": [
+        "红外&正谱&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "正谱": 28,
+        "磁化": 43,
+        "红外": 42
+      },
+      "matched": [
+        "红外&正谱&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "正谱": 28,
+        "磁化": 43,
+        "红外": 42
+      },
+      "matched": [
+        "红外&正谱&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "正谱": 28,
+        "磁化": 43,
+        "红外": 42
+      },
+      "matched": [
+        "红外&正谱&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T060238Z-b4112bb9.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "正谱": 28,
+        "磁化": 43,
+        "红外": 42
+      },
+      "matched": [
+        "红外&正谱&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T061627Z-2953b768.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "正谱": 28,
+        "磁化": 43,
+        "红外": 42
+      },
+      "matched": [
+        "红外&正谱&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T062517Z-9a059bef.zip!research/topics.tsv"
+    }
+  ],
+  "id": "226-infra",
+  "overlap": [],
+  "plan_state": "0bc329946e1e4cafa2ab37e6d5ae6dbe313f28daa32c4f507b05db86922c2b4a",
+  "spec": {
+    "formula": "L(q)=Σ(1−cos q_j); μ=C_+−C_h≥0, ∫μ=Δ, ∫Lμ=3d, C_h+μ≤1/(2K L), Δ≤3d/s+∫(1−L/s)_+(1/(2KL)−C_h)",
+    "inputs": "224 的 PSD 差、217 零模红外估计、225 的同一温度表及已有短距离不等式",
+    "obstacle": "错误地把无序相结论用于有序，或更换测试函数而未改善可验证常数。保证热力学相选择、红外归一化不误。",
+    "question": "把矩阵序得到的撤场正谱从晶格红外上界中逐频扣除，求最近邻输运常数及高场数据能检验的有限谱不等式。",
+    "target": "体磁化及所有二点撤场误差的显式温度依赖，检验能否优于块 243 及直接红外界，结合 225 的可执行检验。",
+    "terms": "红外&正谱&磁化|红外&扣除&磁化|低频&磁化&最近邻|红外&零模&截断|Fourier&红外&三维|Watson&磁化|正场&谱密度&协方差|红外&场差&常数|bathtub&Ising|infrared&spectral&covariance|1/(2K&红外|红外&半正定&谱|红外&低频&负",
+    "via": "在动量空间截断低频并扣掉已知正场谱，保留零模及单键矩。寻找能由一张系数表实现的谱锥对偶优化。"
+  },
+  "topics": [
+    "FIELDCOST",
+    "COVORDER",
+    "CHANGE",
+    "FEJER"
+  ]
+}

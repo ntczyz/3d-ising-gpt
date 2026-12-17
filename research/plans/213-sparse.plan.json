@@ -1,0 +1,28 @@
+{
+  "delta": "给出完整的活跃层稀疏切割重组与截断规则，证明生成至 N 阶的确定性比特代价为 exp(o(N))，与旧压强误差结合，核对 local value 何处保持 K。",
+  "id": "213-sparse",
+  "kind": "construct",
+  "prior": {
+    "ATG193.md": "ed4cd48e4675305639f791f62a84ae4411a1f98116fa8cff504367f53cd1eefd",
+    "proof196/Sech.md": "8b4e71af14a19612d33a761f713bb8c55add1322479d668d74cf496ebd599709",
+    "proof201/Modulus.md": "3db080ec1f8c4ed8c7f59a8c701f178ae900124d1ce6065c04427340344c7024",
+    "proof202/Fejer.md": "90eb34ab84c8953e0417b8f10c8df49b9979adb8aa3bd97deecb8ac899b51a2b",
+    "proof203/Quenched.md": "67ffde804e6a19f6686b60189c0b1851a39f1c1baf51ca57dd98c234ceb335fd"
+  },
+  "question": "局部素数赋值与稀疏分隔共同生成三维高场多项式，压低全温解的计算代价",
+  "route": {
+    "baseline": "193 按能量层读取有效维数，仍需完整直方图。196、202 给定精确高场系数可表示有限源与零场压强，203 的代价复核只覆盖逐形状和稠密截面。没有在保持 K 的同时将活动位按疏切精确去重。",
+    "checked_topics": [
+      "CHANGE",
+      "ZEROLOCAL",
+      "FEJER"
+    ],
+    "screen": "research/routes/213-sparse.scan.json",
+    "sha256": "aa44bd43f31f2a92586c37e9491feb141efc6771fcdc914f4f9b00c48991b8b6"
+  },
+  "scope": "均匀简单立方格，活动度阶 N，有限源和零场体压强的温度多项式，实铁磁全温及临界点",
+  "stop": "若同一配置跨切面被多次计算、截断降低合法高阶项或信息容量仍需指数于 N 的标签，停止该缩减，保留最小证据。",
+  "topics": [
+    "ZEROLOCAL"
+  ]
+}

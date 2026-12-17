@@ -1,0 +1,32 @@
+{
+  "delta": "所有零场值从证书中消失，按高场阶数给双侧可执行全温证书、绝对级数和温度平均速率。",
+  "id": "225-zerocert",
+  "kind": "extend",
+  "prior": {
+    "proof198/Lock.md": "a9975d8c04091826c28ab22c58e35d9a378fa724dd78f270169d48cbf9ca22dd",
+    "proof214/Boundary.md": "8007552265d367eee9bea99beed51c034cd33ebe479da55dc98a8c5f7ffda8dd",
+    "proof215/Pinned.md": "087b1dc9110cce45db2931c0b48664b9eec22fe4e60398ecd8074305d22a62d1",
+    "proof217/Squeeze.md": "7af830ad89e4c128f0d2b79104ef8ab3cd6fed92cbbb93cf8bb17e9863ec379a",
+    "proof224/Bridge.md": "ae477d424b3ddc47335d1b5b110fb531d7b5058f1b00b58d088dc510f0418a7d",
+    "proof224/Integrated.md": "915ded44100ae3ee551d81c77f66536454d1ede2b0c3979160b5194e7717546b"
+  },
+  "question": "只以高场整系数多项式，在全部 K 由正场最近邻锁定有序相，给无零场输入的绝对尾与积分幂次。",
+  "route": {
+    "baseline": "215 的 J_n 全温收敛但证书在有序相要 m 下界，217 用自由盒和正边界有理函数补，198 只接偶矩，214 的单边是压强。224 的单键三次界才允许由同一批正场矩求含奇矩的零场绝对误差。",
+    "checked_topics": [
+      "FIELDCOST",
+      "ZEROLOCAL",
+      "SQUEEZE",
+      "CHANGE",
+      "FEJER"
+    ],
+    "screen": "research/routes/225-zerocert.scan.json",
+    "sha256": "85c3bcfd15ff5fb500adf3e0f3c4fd684c3856dd3babb6d927818893ae6d4de8"
+  },
+  "scope": "3D 铁磁最近邻正相 K≥0，含任意有限正钉点的单点磁化、任一固定窗口。",
+  "stop": "若仍需零场未知量或重复自由盒就不算新解。计入所有正场计算和量词，不把全温一致收敛当作已知临界幂次。",
+  "topics": [
+    "FEJER",
+    "ZEROLOCAL"
+  ]
+}

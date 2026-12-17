@@ -541,3 +541,153 @@ G₃≡(1+z²)/(1−z²)·(1+z)³Φ₃(√z/(1+z)) mod4。逐边平方部分是�
 直接多升一位首错n=3；首个偶项n=4。再求模八须管理顶点、多圈、删圈子式与奇根的额外位。不能重复未修正的猜测。
 
 [proof212/Plane.md](../proof212/Plane.md) · [proof212/Parity212.lean](../proof212/Parity212.lean) · [proof212/Cycles212.lean](../proof212/Cycles212.lean) · [proof212/Symmetry212.lean](../proof212/Symmetry212.lean) · [proof212/Central212.lean](../proof212/Central212.lean) · [proof212/Square212.lean](../proof212/Square212.lean) · [proof212/Bridge212.lean](../proof212/Bridge212.lean) · [proof212/Test212.py](../proof212/Test212.py)
+
+## SPARSETRACE
+
+**算术张量局部值与三维稀疏切面的次指数生成**　相关轮次 193,196,202-203,213
+
+按负点数和出边数赋二进权。可逆无进位解码与分层最轻切面给出完整稳定高场多项式，确定性比特代价 exp(O(N^(2/3)))。沿用第 202 轮全温压强 O(1/N)。
+
+精确级数仍需随 N 增长的状态。只换基数、给定整张能量表或重复同一稀疏层处理没有增量。
+
+[proof213/Sparse.md](../proof213/Sparse.md) · [proof213/Sparse213.py](../proof213/Sparse213.py) · [proof213/Edge213.lean](../proof213/Edge213.lean) · [proof213/Light213.lean](../proof213/Light213.lean) · [proof213/Boxes213.lean](../proof213/Boxes213.lean) · [proof213/Carry213.lean](../proof213/Carry213.lean) · [proof213/Marked213.lean](../proof213/Marked213.lean) · [proof213/Thermal213.lean](../proof213/Thermal213.lean) · [proof213/Entropy213.lean](../proof213/Entropy213.lean) · [proof213/Price213.lean](../proof213/Price213.lean)
+
+## ABELLIMIT
+
+**从稳定场系数提取自发磁化并消去零场压强一阶误差**　相关轮次 202,213-214
+
+从 $U_N-U_{2N}$ 的正权块恢复自发磁化，用同一批系数得全温一致 $o(1/N)$ 零场压强误差。18 个 Lean 目标已独立复验，物理输入见文稿。
+
+误差的一阶消去不能代替临界闭式。固定间距和有限温度不自动给全温一致性。附一维反例，Pei 指数另列条件。
+
+[proof214/Boundary.md](../proof214/Boundary.md) · [proof214/Checks214.py](../proof214/Checks214.py) · [proof214/Abel214.lean](../proof214/Abel214.lean) · [proof214/Bounds214.lean](../proof214/Bounds214.lean) · [proof214/Cap214.lean](../proof214/Cap214.lean) · [proof214/Circle214.lean](../proof214/Circle214.lean) · [proof214/Couple214.lean](../proof214/Couple214.lean) · [proof214/Dual214.lean](../proof214/Dual214.lean) · [proof214/Expand214.lean](../proof214/Expand214.lean) · [proof214/Focus214.lean](../proof214/Focus214.lean) · [proof214/Gap214.lean](../proof214/Gap214.lean) · [proof214/Leak214.lean](../proof214/Leak214.lean) · [proof214/Mass214.lean](../proof214/Mass214.lean) · [proof214/Osc214.lean](../proof214/Osc214.lean) · [proof214/Probe214.lean](../proof214/Probe214.lean) · [proof214/Radial214.lean](../proof214/Radial214.lean) · [proof214/Result214.lean](../proof214/Result214.lean) · [proof214/Roots214.lean](../proof214/Roots214.lean) · [proof214/Tail214.lean](../proof214/Tail214.lean) · [proof214/Through214.lean](../proof214/Through214.lean)
+
+## PINUNIFORM
+
+**任意正钉点的一致单点磁化、异号区的精确消项和首个转弯反馈**　相关轮次 192,196,214-215
+
+在全部 K、正钉点数和位置上一致恢复单点磁化。保留双分母后有正开键展开，[任意距离的首项和转弯修正](../proof215/Paths.md)在有限图和无限格得到独立核对。
+
+不涵盖任意混合钉色的一致单点控制。未去掉联合反演随点数的放大。外部 GHS 和热力学指认未形式化。
+
+[proof215/Pinned.md](../proof215/Pinned.md) · [proof215/Condition215.lean](../proof215/Condition215.lean) · [proof215/Joint215.lean](../proof215/Joint215.lean) · [proof215/Match215.lean](../proof215/Match215.lean) · [proof215/Sharp215.lean](../proof215/Sharp215.lean) · [proof215/Width215.lean](../proof215/Width215.lean) · [proof215/Paths.md](../proof215/Paths.md) · [proof215/Disagree215.py](../proof215/Disagree215.py) · [proof215/Support215.py](../proof215/Support215.py) · [proof215/Bend215.lean](../proof215/Bend215.lean) · [proof215/Bond215.lean](../proof215/Bond215.lean) · [proof215/Color215.lean](../proof215/Color215.lean) · [proof215/Distance215.lean](../proof215/Distance215.lean) · [proof215/Pair215.lean](../proof215/Pair215.lean) · [proof215/Path215.lean](../proof215/Path215.lean)
+
+## ALLORDERS
+
+**全温正相任意点数的一致求值与高阶自旋乘积的锐几何项**　相关轮次 154,159,196,201,203,214-216
+
+把温度、位置和点数全放进同一个上确界，逐个近似指定构型概率与自旋乘积。
+
+无限格局部识别仍有书面步骤，固定小点数无有限闭式，不据此推出总变差一致。
+
+[proof216/Orders.md](../proof216/Orders.md) · [proof216/Damp216.lean](../proof216/Damp216.lean) · [proof216/Cut216.lean](../proof216/Cut216.lean) · [proof216/Projection216.lean](../proof216/Projection216.lean) · [proof216/Atom216.lean](../proof216/Atom216.lean) · [proof216/All216.lean](../proof216/All216.lean) · [proof216/Dimer.md](../proof216/Dimer.md) · [proof216/Fault216.lean](../proof216/Fault216.lean) · [proof216/Remove216.lean](../proof216/Remove216.lean) · [proof216/Step216.lean](../proof216/Step216.lean) · [proof216/Uniform216.lean](../proof216/Uniform216.lean) · [proof216/Exponential216.lean](../proof216/Exponential216.lean) · [proof216/Opt216.lean](../proof216/Opt216.lean) · [proof216/Dimer216.lean](../proof216/Dimer216.lean) · [proof216/Box216.py](../proof216/Box216.py)
+
+## SQUEEZE
+
+**全温正相有理级数的有效选阶与自由盒磁化下界**　相关轮次 201,215-217
+
+以自由盒块磁化的二阶矩及红外余项给出全温自发磁化下界，有理网格可验且必停。由此得到对所有有限自旋乘积和指定构型一致的精度索引级数。
+
+未证明从精度到盒长的显式上界。固定小盒不能任意逼近。外部物理输入见主稿。
+
+[proof217/Squeeze.md](../proof217/Squeeze.md) · [proof217/Solver217.py](../proof217/Solver217.py) · [proof217/Check217.py](../proof217/Check217.py) · [proof217/Certificate217.lean](../proof217/Certificate217.lean) · [proof217/Couple217.lean](../proof217/Couple217.lean) · [proof217/Displaced217.lean](../proof217/Displaced217.lean) · [proof217/Grid217.lean](../proof217/Grid217.lean) · [proof217/Positive217.lean](../proof217/Positive217.lean) · [proof217/Series217.lean](../proof217/Series217.lean) · [proof217/Link.md](../proof217/Link.md) · [proof217/Cheap217.lean](../proof217/Cheap217.lean) · [proof217/Distance217.lean](../proof217/Distance217.lean) · [proof217/Witness217.py](../proof217/Witness217.py)
+
+## CUMTRUNC
+
+**任意插键的普通累积量整除与模幂接缝闭合**　相关轮次 101,135,210,218
+
+证明零场 2m 点累积量的每个高温系数都被 2^(m−1) 整除。模 2^r 时任意接缝只存至 2r 点普通矩及无源值。14 个 Lean 模块已双重放。
+
+直接舍普通六点矩模 4 漏 2t^6。回实温要控制总进位，循环秩位数未给出实温固定阶闭合。只在新位数界或实温收缩输入下接续。
+
+[proof218/Cumulant.md](../proof218/Cumulant.md) · [proof218/Jet218.lean](../proof218/Jet218.lean) · [proof218/Grade218.lean](../proof218/Grade218.lean) · [proof218/Parity218.lean](../proof218/Parity218.lean) · [proof218/Probe218.lean](../proof218/Probe218.lean) · [proof218/Move218.lean](../proof218/Move218.lean) · [proof218/Free218.lean](../proof218/Free218.lean) · [proof218/Content218.lean](../proof218/Content218.lean) · [proof218/Graph218.lean](../proof218/Graph218.lean) · [proof218/Restore218.lean](../proof218/Restore218.lean) · [proof218/Close218.lean](../proof218/Close218.lean) · [proof218/Unit218.lean](../proof218/Unit218.lean) · [proof218/Series218.lean](../proof218/Series218.lean) · [proof218/Ising218.lean](../proof218/Ising218.lean) · [proof218/Real218.lean](../proof218/Real218.lean) · [proof218/Check218.py](../proof218/Check218.py)
+
+## PORTBITS
+
+**同温三维边子图的端口容量与无源续接判别**　相关轮次 58,101,165,218-219
+
+给出同温三维边子图的端口容量。模 2^r 每个偶次系数可独立携带 Σ(r−m+1)C(b,2m) 位，允许任意归一无源续接。10 个 Lean 目标，真实布局的 8192 个首项全部可区分。
+
+只对边子图和任意续接。固定 b,r 后取阶数极限。一般几何与连通证明含纸笔。不得排除某个指定完整均匀盒或主增长率的特殊恒等式。
+
+[proof219/Ports.md](../proof219/Ports.md) · [proof219/Arms219.lean](../proof219/Arms219.lean) · [proof219/Bank219.lean](../proof219/Bank219.lean) · [proof219/Bits219.lean](../proof219/Bits219.lean) · [proof219/Capacity219.lean](../proof219/Capacity219.lean) · [proof219/Exact219.lean](../proof219/Exact219.lean) · [proof219/Ladder219.lean](../proof219/Ladder219.lean) · [proof219/Leading219.lean](../proof219/Leading219.lean) · [proof219/Rate219.lean](../proof219/Rate219.lean) · [proof219/Read219.lean](../proof219/Read219.lean) · [proof219/Wire219.lean](../proof219/Wire219.lean) · [proof219/Check219.py](../proof219/Check219.py)
+
+## PINCLOUD
+
+**完整均匀立方格上实际条件矩的解析唯一性**　相关轮次 40,58,103,219-220
+
+固定实温、同一完整 Gibbs 态和 b 个分开的端口，仅改变有限正负条件，即得独立点附近的解析唯一集。光滑恒等式必须在原点平坦。
+
+只对依条件变化的全部读数，不排除无条件解；组合几何与 DLR 接口为纸笔。若继续检验更强的开集或统一误差下界，先控制可取实数范围。
+
+[proof220/Conditional.md](../proof220/Conditional.md) · [proof220/Balance220.lean](../proof220/Balance220.lean) · [proof220/Cubic220.lean](../proof220/Cubic220.lean) · [proof220/Family220.lean](../proof220/Family220.lean) · [proof220/Germ220.lean](../proof220/Germ220.lean) · [proof220/Pin220.lean](../proof220/Pin220.lean) · [proof220/Principal220.lean](../proof220/Principal220.lean) · [proof220/Separate220.lean](../proof220/Separate220.lean) · [proof220/Signs220.lean](../proof220/Signs220.lean) · [proof220/Weight220.lean](../proof220/Weight220.lean) · [proof220/Check220.py](../proof220/Check220.py)
+
+## REALPINS
+
+**完整晶格条件矩闭包的全维内点与精度代价**　相关轮次 200,219-221
+
+构造完整晶格上条件矩读数的全维开集逼近，误差 ε 使用 O_{b,K}(log(1/ε)) 个预设条件点。14 个新 Lean 模块已双重放。
+
+任意有限正负条件的闭包，不是无条件解；常数巨大，临界示例的充分构造每档有 3^40 个末端。实温控制若继续，优先查少支路替代或无条件目标。
+
+[proof221/Interior.md](../proof221/Interior.md) · [proof221/Cover221.lean](../proof221/Cover221.lean) · [proof221/Cube221.lean](../proof221/Cube221.lean) · [proof221/Feedback221.lean](../proof221/Feedback221.lean) · [proof221/Finite221.lean](../proof221/Finite221.lean) · [proof221/Gain221.lean](../proof221/Gain221.lean) · [proof221/Grid221.lean](../proof221/Grid221.lean) · [proof221/Header221.lean](../proof221/Header221.lean) · [proof221/Instrument221.lean](../proof221/Instrument221.lean) · [proof221/Maps221.lean](../proof221/Maps221.lean) · [proof221/Packing221.lean](../proof221/Packing221.lean) · [proof221/Parallel221.lean](../proof221/Parallel221.lean) · [proof221/Sweep221.lean](../proof221/Sweep221.lean) · [proof221/Switch221.lean](../proof221/Switch221.lean) · [proof221/Triple221.lean](../proof221/Triple221.lean) · [proof221/Check221.py](../proof221/Check221.py)
+
+## RAYPAIR
+
+**两条直链覆盖全部五档端点之间的空隙**　相关轮次 56,79,220-222
+
+用每个中点两条直链替代上轮整套横档。1/7≤t=tanh K<1 时任意长度 n 双链对数读数误差 ≤2t^n(r⁻²−1)，单链有严格空隙。
+
+只涵盖固定符号条件。全维联立的信号仍很小，直接枚举档序成本指数。真实构型核对四个长度，任意尺寸布线有纸笔接口。
+
+[proof222/Rays.md](../proof222/Rays.md) · [proof222/Thick222.lean](../proof222/Thick222.lean) · [proof222/Merge222.lean](../proof222/Merge222.lean) · [proof222/Window222.lean](../proof222/Window222.lean) · [proof222/Mob222.lean](../proof222/Mob222.lean) · [proof222/Bridge222.lean](../proof222/Bridge222.lean) · [proof222/Rung222.lean](../proof222/Rung222.lean) · [proof222/Chain222.lean](../proof222/Chain222.lean) · [proof222/Mesh222.lean](../proof222/Mesh222.lean) · [proof222/Narrow222.lean](../proof222/Narrow222.lean) · [proof222/Single222.lean](../proof222/Single222.lean) · [proof222/Output222.lean](../proof222/Output222.lean) · [proof222/Physical222.lean](../proof222/Physical222.lean) · [proof222/Check222.py](../proof222/Check222.py)
+
+## COVORDER
+
+**任意实向量下的外场协方差矩阵序**　相关轮次 105,152,215,223
+
+对任意有限铁磁 Ising 图和 h≥|g|，证明 Z(h)≥Z(g) 且 Cov_g−Cov_h 为半正定。任意实线性自旋和均适用，直接从有限权重在 Lean 中双重归纳。
+
+两点反例排除仅两边取绝对值和非线性指示函数。微分推论和无限体另证。
+
+[proof223/Field.md](../proof223/Field.md) · [proof223/Quad223.lean](../proof223/Quad223.lean) · [proof223/Gibbs223.lean](../proof223/Gibbs223.lean) · [proof223/Pin223.lean](../proof223/Pin223.lean) · [proof223/Fold223.lean](../proof223/Fold223.lean) · [proof223/Odds223.lean](../proof223/Odds223.lean) · [proof223/Shift223.lean](../proof223/Shift223.lean) · [proof223/Mix223.lean](../proof223/Mix223.lean) · [proof223/Reset223.lean](../proof223/Reset223.lean) · [proof223/Transport223.lean](../proof223/Transport223.lean) · [proof223/Fields223.lean](../proof223/Fields223.lean) · [proof223/Check223.py](../proof223/Check223.py)
+
+## FIELDCOST
+
+**撤场的平方距离与磁化的全温积分幂律**　相关轮次 198,201,217,223-224
+
+对二点场增量得到 |x|₂²d，d 是单键增量。2(M²−m²)³≤243d，∫(M−m)^6 dK≤81h/2。
+
+未得指定临界点幂次。不可把有限环面零场均值作自发磁化。只对场变化。
+
+[proof224/Bridge.md](../proof224/Bridge.md) · [proof224/Corner224.lean](../proof224/Corner224.lean) · [proof224/Cube224.lean](../proof224/Cube224.lean) · [proof224/Power224.lean](../proof224/Power224.lean) · [proof224/Square224.lean](../proof224/Square224.lean) · [proof224/Order224.lean](../proof224/Order224.lean) · [proof224/Check224.py](../proof224/Check224.py) · [proof224/Integrated.md](../proof224/Integrated.md) · [proof224/Mesh224.lean](../proof224/Mesh224.lean) · [proof224/Tangent224.lean](../proof224/Tangent224.lean) · [proof224/Band224.lean](../proof224/Band224.lean) · [proof224/Limit224.lean](../proof224/Limit224.lean)
+
+## ZEROCERT
+
+**高场单表的全温定阶证书、条件磁化与绝对尾**　相关轮次 192,198,213-215,217,224-225
+
+用同一张无钉点高场表给全温的自发磁化区间与绝对尾证书。任意正钉点共享误差，绝对尾六次方积分为 O(log n/n)。
+
+实际多点值另需带钉点表，尚无指定临界点幂次，低阶证书偏松。
+
+[proof225/Certificate.md](../proof225/Certificate.md) · [proof225/Group225.lean](../proof225/Group225.lean) · [proof225/Sample225.lean](../proof225/Sample225.lean) · [proof225/Stop225.lean](../proof225/Stop225.lean) · [proof225/Energy225.lean](../proof225/Energy225.lean) · [proof225/Mean225.lean](../proof225/Mean225.lean) · [proof225/Pull225.lean](../proof225/Pull225.lean) · [proof225/Cost225.lean](../proof225/Cost225.lean) · [proof225/Scale225.lean](../proof225/Scale225.lean) · [proof225/Tail225.lean](../proof225/Tail225.lean) · [proof225/Series225.py](../proof225/Series225.py) · [proof225/Check225.py](../proof225/Check225.py)
+
+## MASSBOUND
+
+**三维周期格的有质量红外界与撤场系数 5**　相关轮次 198,201,217,223-226
+
+在任意偶周期三维格从真实权重给带质量的方差界。用差谱容量把撤场界的 243 降为 5。
+
+格点谱传到连续频率、低频积分有书面步骤。不可把积分用于小周期格。
+
+[proof226/Capacity.md](../proof226/Capacity.md) · [proof226/Cut226.lean](../proof226/Cut226.lean) · [proof226/Check226.py](../proof226/Check226.py) · [proof226/Mass.md](../proof226/Mass.md) · [proof226/Torus226.lean](../proof226/Torus226.lean) · [proof226/Action226.lean](../proof226/Action226.lean) · [proof226/Arc226.lean](../proof226/Arc226.lean) · [proof226/Board226.lean](../proof226/Board226.lean) · [proof226/Cycle226.lean](../proof226/Cycle226.lean) · [proof226/Defect226.lean](../proof226/Defect226.lean) · [proof226/Euler226.lean](../proof226/Euler226.lean) · [proof226/Even226.lean](../proof226/Even226.lean) · [proof226/Full226.lean](../proof226/Full226.lean) · [proof226/Gram226.lean](../proof226/Gram226.lean) · [proof226/Heat226.lean](../proof226/Heat226.lean) · [proof226/Mirror226.lean](../proof226/Mirror226.lean) · [proof226/Moment226.lean](../proof226/Moment226.lean) · [proof226/Plane226.lean](../proof226/Plane226.lean) · [proof226/Product226.lean](../proof226/Product226.lean) · [proof226/Ray226.lean](../proof226/Ray226.lean) · [proof226/Reflect226.lean](../proof226/Reflect226.lean) · [proof226/Sew226.lean](../proof226/Sew226.lean) · [proof226/Spectrum226.lean](../proof226/Spectrum226.lean) · [proof226/Tilt226.lean](../proof226/Tilt226.lean) · [proof226/Uniform226.lean](../proof226/Uniform226.lean)
+
+## TORUSCAP
+
+**三维偶周期格的实际删键与低频方差**　相关轮次 105,198,223,226-227
+
+从实际格边删键归纳推出有限体磁化为正和 h/m≥4(1/5−K)，在任意三维偶周期格 K,h>0 上得到 q Var(Sᵤ)≤5‖u‖²，实本征方向 L_Ku=Kqu、0≤q≤4。
+
+补形式化。三维傅里叶代入、正相热力学极限和低频积分仍属书面证明。小格直接代入无限体撤场式的反例见 226。
+
+[proof227/Bound.md](../proof227/Bound.md) · [proof227/Endpoint227.lean](../proof227/Endpoint227.lean) · [proof227/Axis227.lean](../proof227/Axis227.lean) · [proof227/Bond227.lean](../proof227/Bond227.lean) · [proof227/Cubic227.lean](../proof227/Cubic227.lean) · [proof227/Degree227.lean](../proof227/Degree227.lean) · [proof227/Isolated227.lean](../proof227/Isolated227.lean) · [proof227/Temp227.lean](../proof227/Temp227.lean) · [proof227/Total227.lean](../proof227/Total227.lean)

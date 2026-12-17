@@ -1,0 +1,100 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "Arms219.lean",
+    "Bank219.lean",
+    "Bits219.lean",
+    "Capacity219.lean",
+    "Exact219.lean",
+    "Ladder219.lean",
+    "Leading219.lean",
+    "Rate219.lean",
+    "Read219.lean",
+    "Wire219.lean"
+  ],
+  "sources": {
+    "Arms219.lean": {
+      "source": "1b558beeab82aa04800917ac1ff4bf53a5062d1d6ed35afda2fee4f94d816bc9",
+      "inputs": {},
+      "deps": {},
+      "object": "d4a0de2afd2427ff7e84c9e25d7e37efdc3eeae1ae19a5e92c4e83aa8ba47326",
+      "log": "'Port219.countLegs' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Port219.mixLate' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Port219.minimum' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Port219.budget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Port219.mixedCost' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Port219.larger' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Wire219.lean": {
+      "source": "13621adcbac4dc2629cb0945e401203f4a4997cd84babd80b66cf3531a189ad3",
+      "inputs": {},
+      "deps": {},
+      "object": "6f4a48f70e465afa3eb670fd4368e0a2cd9efbd98c0286a6fbd69e49a42e5b0e",
+      "log": "'Port219.seriesPair' depends on axioms: [propext, Quot.sound]\n'Port219.parallelPair' depends on axioms: [propext, Quot.sound]\n'Port219.doubleChange' depends on axioms: [propext, Quot.sound]\n'Port219.starInput' depends on axioms: [propext, Quot.sound]\n'Port219.starTerm' depends on axioms: [propext, Quot.sound]\n'Port219.starGap' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "Leading219.lean": {
+      "source": "fff35bf76c48a57e1633427fb71ad39375d14246316e630898cc346777094f62",
+      "inputs": {},
+      "deps": {
+        "Wire219.lean": "6f4a48f70e465afa3eb670fd4368e0a2cd9efbd98c0286a6fbd69e49a42e5b0e"
+      },
+      "object": "e38f5a5d1227044ea3589e2b42a8bb107b146f3ea102f70c2ce379ef8c6e35bb",
+      "log": "'Port219.lead_zero' depends on axioms: [propext, Quot.sound]\n'Port219.lead_edge' depends on axioms: [propext, Quot.sound]\n'Port219.leadDelay' depends on axioms: [propext]\n'Port219.leadUnit' depends on axioms: [propext]\n'Port219.leadAdd' depends on axioms: [propext, Quot.sound]\n'Port219.leadInverse' depends on axioms: [propext, Quot.sound]\n'Port219.leadMinus' depends on axioms: [propext, Quot.sound]\n'Port219.leadParallel' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "Ladder219.lean": {
+      "source": "d48fc1751877830eb9bd29629b4b7af25d55fff10dca8c3a643bfcdc04a27ee4",
+      "inputs": {},
+      "deps": {
+        "Leading219.lean": "e38f5a5d1227044ea3589e2b42a8bb107b146f3ea102f70c2ce379ef8c6e35bb"
+      },
+      "object": "b8cd653efbede09b57b3daeca5b3d76747d3a496552cf42d4aab1ef4d241df60",
+      "log": "'Port219.rungFactor' depends on axioms: [propext]\n'Port219.mergeLead' depends on axioms: [propext, Quot.sound]\n'Port219.rungLead' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Bank219.lean": {
+      "source": "9dec204aea71f4785c278de69d31b3045dcb2901b930a0146b0219954d70a065",
+      "inputs": {},
+      "deps": {
+        "Ladder219.lean": "b8cd653efbede09b57b3daeca5b3d76747d3a496552cf42d4aab1ef4d241df60"
+      },
+      "object": "a8bbe6970d03b08b493e16803fbec9e6238b21efc3ffcb9db0dfa3af7a57ec58",
+      "log": "'Port219.bankLead' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "Bits219.lean": {
+      "source": "dc5d38810765761c694cea592bc38d3b4a33242802e49329756c6fac0642fcef",
+      "inputs": {},
+      "deps": {},
+      "object": "0b003805fe218a7d0a434751a5f9a02be817624c52e4bb82d08302a81211fd41",
+      "log": "'Port219.dyadicCancellation' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Port219.extractDigit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Port219.extractShifted' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Port219.rows' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Port219.countLower' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Port219.countUpper' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Exact219.lean": {
+      "source": "5df4ef5acaccf5b1b34f2893045cb27025cae5a9958fef0d0130feab347ed02f",
+      "inputs": {},
+      "deps": {
+        "Bank219.lean": "a8bbe6970d03b08b493e16803fbec9e6238b21efc3ffcb9db0dfa3af7a57ec58"
+      },
+      "object": "e8180b2d84b9c1cfddcce42128267291c04296a5f7f07cfcb047a8825f463bfa",
+      "log": "'Port219.liftUnit' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Port219.firstCoeff' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Port219.allEarlier' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Port219.exactBank' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Rate219.lean": {
+      "source": "acd9e03ab19e7cb36376c4c017730409f0d84347dfaf19a22c4fcac6ef152549",
+      "inputs": {},
+      "deps": {
+        "Bits219.lean": "0b003805fe218a7d0a434751a5f9a02be817624c52e4bb82d08302a81211fd41"
+      },
+      "object": "296241d1063d5b926eabc5d14bbc5fa848fdbb003d883ab26cbba491214a3851",
+      "log": "'Port219.independent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Port219.invert' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Port219.triangularLower' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Port219.groupBits' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Capacity219.lean": {
+      "source": "a90a3d78c19efc8517cc9a906f96cfcd4bbc5216215b57d503190e0bf8b5537a",
+      "inputs": {},
+      "deps": {
+        "Exact219.lean": "e8180b2d84b9c1cfddcce42128267291c04296a5f7f07cfcb047a8825f463bfa",
+        "Rate219.lean": "296241d1063d5b926eabc5d14bbc5fa848fdbb003d883ab26cbba491214a3851"
+      },
+      "object": "b5eda40a058f54a2efefcd6a4114258f59d3e858c09b47fb6d68f47ae9a59884",
+      "log": "'Port219.leadCongr' does not depend on any axioms\n'Port219.productCongr' depends on axioms: [propext, Quot.sound]\n'Port219.withFeedback' depends on axioms: [propext, Quot.sound]\n'Port219.scaledEntry' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Port219.seriesCapacity' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Read219.lean": {
+      "source": "5b40ccc81b38a25dddaf345377f02c6352d3c0a97e91ee163aaff6bc1983faa3",
+      "inputs": {},
+      "deps": {},
+      "object": "f2caf2db5f31ef905a860a0639ec45532b05933fb337df2702bf6d811a48f222",
+      "log": "'Port219.topMatch' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Port219.readCoeff' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    }
+  }
+}

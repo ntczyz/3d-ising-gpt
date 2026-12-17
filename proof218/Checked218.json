@@ -1,0 +1,147 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "Close218.lean",
+    "Content218.lean",
+    "Free218.lean",
+    "Grade218.lean",
+    "Graph218.lean",
+    "Ising218.lean",
+    "Jet218.lean",
+    "Move218.lean",
+    "Parity218.lean",
+    "Probe218.lean",
+    "Real218.lean",
+    "Restore218.lean",
+    "Series218.lean",
+    "Unit218.lean"
+  ],
+  "sources": {
+    "Jet218.lean": {
+      "source": "1fd9a5b7417c1a2838a441c6d76c1b33a105ee2d2befca304a8964cbdfc7ae1f",
+      "inputs": {},
+      "deps": {},
+      "object": "43e72aa1608a6155a74ee2e8524c775bdd3702f7e6712ed8594297e298bbda33",
+      "log": "'Cumulant218.jetRing' depends on axioms: [propext]\n'Cumulant218.lift_unit' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "Grade218.lean": {
+      "source": "3a4c46f5c098dc17386b8b3902c302e2bc3ab9baa99fe8f0aa7cdba9f1eb7873",
+      "inputs": {},
+      "deps": {
+        "Jet218.lean": "43e72aa1608a6155a74ee2e8524c775bdd3702f7e6712ed8594297e298bbda33"
+      },
+      "object": "57a58c9710e58d8aaed3efd8f0fba14cdbd2968aea6b99de8603d0b75767fd22",
+      "log": "'Cumulant218.Grade.plain' depends on axioms: [propext]\n'Cumulant218.Grade.prolong' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "Parity218.lean": {
+      "source": "cee1987d67c43a2216464a950178fe832122d62d2703dfcd0f84784fb650df09",
+      "inputs": {},
+      "deps": {
+        "Grade218.lean": "57a58c9710e58d8aaed3efd8f0fba14cdbd2968aea6b99de8603d0b75767fd22"
+      },
+      "object": "f010bdd9d35c6dc21852f1cbc5c8619d7d85d51beadb33db11562e720b582861",
+      "log": "'Cumulant218.parityStep' depends on axioms: [propext, Quot.sound]\n'Cumulant218.gradeStep' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "Probe218.lean": {
+      "source": "aa605effed050f729f938aff88cadebfe444b91d4588b3717921152758586c3f",
+      "inputs": {},
+      "deps": {
+        "Parity218.lean": "f010bdd9d35c6dc21852f1cbc5c8619d7d85d51beadb33db11562e720b582861"
+      },
+      "object": "f7078121273c387bf73015dfbabee8c50614b3bff54c895f3872625652b780d0",
+      "log": "'Cumulant218.unitAux' depends on axioms: [propext, Quot.sound]\n'Cumulant218.probe_tilt' depends on axioms: [propext, Quot.sound]\n'Cumulant218.extra' depends on axioms: [propext, Quot.sound]\n'Cumulant218.twoSource' depends on axioms: [propext, Quot.sound]\n'Cumulant218.threeSource' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "Free218.lean": {
+      "source": "0e41e01e385f04a628b7c0280a4c7c2bb76f7eb04b2ca1d3adc30557bc344639",
+      "inputs": {},
+      "deps": {
+        "Probe218.lean": "f7078121273c387bf73015dfbabee8c50614b3bff54c895f3872625652b780d0"
+      },
+      "object": "1d627b69cf814478186964cacae6dd672481f98e517327982bb0918bb3313b79",
+      "log": "'Cumulant218.initialInd' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cumulant218.keepIndependent' depends on axioms: [propext, Quot.sound]\n'Cumulant218.observeIndependent' depends on axioms: [propext, Quot.sound]\n'Cumulant218.initialMeasured' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Move218.lean": {
+      "source": "7d890035c51cc2d4f57e347123f2f7082143c09628b670e7993f5ff267f491a8",
+      "inputs": {},
+      "deps": {
+        "Probe218.lean": "f7078121273c387bf73015dfbabee8c50614b3bff54c895f3872625652b780d0"
+      },
+      "object": "aed70de41b447d872108bc943d7733613622bdea8cbe2e5a323bbd4bc3f99743",
+      "log": "'Cumulant218.singleEdge' depends on axioms: [propext, Quot.sound]\n'Cumulant218.moveEdge' depends on axioms: [propext, Quot.sound]\n'Cumulant218.marked' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "Content218.lean": {
+      "source": "fcd05a487e78fb36af14c23625035fdac8e7c2045cab25ca1b73d9f53405b817",
+      "inputs": {},
+      "deps": {
+        "Probe218.lean": "f7078121273c387bf73015dfbabee8c50614b3bff54c895f3872625652b780d0"
+      },
+      "object": "3f0358b0fdf76a707ff48eed401170eea7289f966b144c29aff1184ff58baa9c",
+      "log": "'Cumulant218.jetScale' depends on axioms: [propext]\n'Cumulant218.content' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Cumulant218.baseParity' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Cumulant218.oddZero' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Graph218.lean": {
+      "source": "3b912e588e8ce3ae9c5ef85e6bf156a7c3181771105f0acb6374d15776c10d09",
+      "inputs": {},
+      "deps": {
+        "Free218.lean": "1d627b69cf814478186964cacae6dd672481f98e517327982bb0918bb3313b79",
+        "Move218.lean": "aed70de41b447d872108bc943d7733613622bdea8cbe2e5a323bbd4bc3f99743",
+        "Content218.lean": "3f0358b0fdf76a707ff48eed401170eea7289f966b144c29aff1184ff58baa9c"
+      },
+      "object": "7a24eeaeec780c170ba162398f60bf264ec2c30251c9322316e4df11c8900c44",
+      "log": "'Cumulant218.insert_normalized' depends on axioms: [Classical.choice, propext, Quot.sound]\n'Cumulant218.measuredGraph' depends on axioms: [Classical.choice, propext, Quot.sound]\n'Cumulant218.exactDiv' depends on axioms: [Classical.choice, propext, Quot.sound]\n'Cumulant218.cutoff' depends on axioms: [Classical.choice, propext, Quot.sound]\n"
+    },
+    "Restore218.lean": {
+      "source": "66fce522404c167ca8e998bfab5ae065e37627ab20e5cf2f183bfa0713ed358b",
+      "inputs": {},
+      "deps": {
+        "Graph218.lean": "7a24eeaeec780c170ba162398f60bf264ec2c30251c9322316e4df11c8900c44"
+      },
+      "object": "43b8037eafba6e1453956f173c9ab4c31c06496473982e839a0e70d279541511",
+      "log": "'Cumulant218.cumulant_gap' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Cumulant218.recover' depends on axioms: [Classical.choice, propext, Quot.sound]\n'Cumulant218.repeated' depends on axioms: [Classical.choice, propext, Quot.sound]\n"
+    },
+    "Close218.lean": {
+      "source": "ab8e7c213a3664787ed3899c04cb29c9112334f9734324aff9c1a7c1949c5e6d",
+      "inputs": {},
+      "deps": {
+        "Restore218.lean": "43b8037eafba6e1453956f173c9ab4c31c06496473982e839a0e70d279541511"
+      },
+      "object": "c85a70b95a60e193e09f51b1a69ec8745ec6ef364b0209d2c906365fb0040a39",
+      "log": "'Cumulant218.nextTotal' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Cumulant218.totalSource' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Cumulant218.oddTable' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Cumulant218.masked' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Cumulant218.first_level' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Cumulant218.closure' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Cumulant218.unitRead' depends on axioms: [Classical.choice, propext, Quot.sound]\n"
+    },
+    "Ising218.lean": {
+      "source": "12c9ea7ee98cd77591317b8ad1d493fdb5c4738667a73fb97847061a7e67f838",
+      "inputs": {},
+      "deps": {
+        "Graph218.lean": "7a24eeaeec780c170ba162398f60bf264ec2c30251c9322316e4df11c8900c44"
+      },
+      "object": "0d886935b884ef8ae612510887dd17c39d176f5a31cdeb20b0489aa97ccdaa80",
+      "log": "'Cumulant218.vacuum' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Cumulant218.endpoint_pair' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Cumulant218.isingIdentity' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Real218.lean": {
+      "source": "476438f4cedd8174ace57e38159bee510590ba18b6a7c1fd31e4ad8074d70b46",
+      "inputs": {},
+      "deps": {
+        "Ising218.lean": "0d886935b884ef8ae612510887dd17c39d176f5a31cdeb20b0489aa97ccdaa80"
+      },
+      "object": "6e2687d256b22a821274eb75d86aacce26f0151fea3511db1242090daa1d79c2",
+      "log": "'Cumulant218.factors' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cumulant218.scalePositive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cumulant218.trueK' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Cumulant218.exactReal' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Unit218.lean": {
+      "source": "3a9160027c1a41c6b6d0688c69732f72d46d6e7e2ce839c378be7e7d2b0fe1ed",
+      "inputs": {},
+      "deps": {
+        "Close218.lean": "c85a70b95a60e193e09f51b1a69ec8745ec6ef364b0209d2c906365fb0040a39"
+      },
+      "object": "ba29594de4733796b84b1a0c2a8b25d89f7cbd8f2c7ee70b0a3fe18d29d2baf6",
+      "log": "'Cumulant218.zeroBase' depends on axioms: [Classical.choice, propext, Quot.sound]\n'Cumulant218.regularBase' depends on axioms: [Classical.choice, propext, Quot.sound]\n'Cumulant218.universal' depends on axioms: [Classical.choice, propext, Quot.sound]\n"
+    },
+    "Series218.lean": {
+      "source": "2f32e84673556ae9eb4768dc63b7af0ebdcbb27bb2c14bfda425245cd1a2a7c5",
+      "inputs": {},
+      "deps": {
+        "Unit218.lean": "ba29594de4733796b84b1a0c2a8b25d89f7cbd8f2c7ee70b0a3fe18d29d2baf6"
+      },
+      "object": "6ba8d50a20dce61984e13460dbbb9d8d512f320e1ce05623da5e407135ccff6e",
+      "log": "'Cumulant218.inverse_series' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Cumulant218.coeffDiv' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Cumulant218.equalTemp' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Cumulant218.twoPower' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Cumulant218.sufficient' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Cumulant218.power_series_closure' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    }
+  }
+}

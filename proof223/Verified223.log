@@ -1,0 +1,60 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Quad223.lean exit=0
+'Field223.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.carry' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Gibbs223.lean exit=0
+'Field223.spinSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.linearAgree' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.weightAgree' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.partitionPos' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.lawAgree' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.weightedOne' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.weightedShift' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.weightedSquare' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Pin223.lean exit=0
+'Field223.spinSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.vanishSwap' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.fixedEnergy' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.fixedTerm' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Fold223.lean exit=0
+'Field223.pairFold' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Odds223.lean exit=0
+'Field223.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.positiveOdds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Shift223.lean exit=0
+'Field223.rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.scaledOdds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.growZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Mix223.lean exit=0
+'Field223.divideMix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.secondLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.partitionStep' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.mixRead' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.mixVariance' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Reset223.lean exit=0
+'Field223.reflexive' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.localPin' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.zeroFieldPart' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.zeroFieldVar' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Transport223.lean exit=0
+'Field223.inheritPin' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.transport' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Fields223.lean exit=0
+'Field223.weaksupport' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.fields' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.signedField' depends on axioms: [propext, Quot.sound, Classical.choice]

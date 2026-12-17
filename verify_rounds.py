@@ -1,4 +1,4 @@
-"""Audit Lean rounds 149–212 offline. Optionally replay in a temporary directory."""
+"""Audit Lean rounds 149–227 offline. Optionally replay in a temporary directory."""
 import argparse
 from hashlib import sha256
 import importlib
@@ -11,7 +11,7 @@ import subprocess
 import tempfile
 
 ROOT = Path(__file__).resolve().parent
-ROUNDS = range(149, 213)
+ROUNDS = range(149, 228)
 NATIVE = {"Tropical149Next.lean", "Mirror150Gap.lean"}
 STANDARD = {"Classical.choice", "Quot.sound", "propext"}
 
@@ -149,11 +149,11 @@ def compile_sources(sources):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("rounds", type=int, nargs="*", metavar="ROUND",
-                        help="one or more rounds in 149–212, default all")
+                        help="one or more rounds in 149–227, default all")
     parser.add_argument("--replay", action="store_true", help="also recompile via Lean 4.8.0")
     args = parser.parse_args()
     if any(n not in ROUNDS for n in args.rounds):
-        parser.error("expected a round between 149 and 212")
+        parser.error("expected a round between 149 and 227")
     modules = audit(sorted(set(args.rounds)) or ROUNDS)
     if args.replay:
         compile_sources(modules)

@@ -1,0 +1,31 @@
+{
+  "delta": "尝试把正场的可见量与零场能量响应、截断相关及常数模相联。寻找逐点显式界或 K 积分显式幂次，标明适用的变量及条件。",
+  "id": "223-release",
+  "kind": "extend",
+  "prior": {
+    "Crossover99.md": "8485bff31868fc0040708b9840b71388248b2b0af45a3452e1c4010d567af62f",
+    "LayerPower99.md": "e2d8ac9527798c8d01a935f99b719ee145ed2f7355489ae7fe29c47ab8ba2f64",
+    "proof201/Modulus.md": "3db080ec1f8c4ed8c7f59a8c701f178ae900124d1ce6065c04427340344c7024",
+    "proof214/Boundary.md": "8007552265d367eee9bea99beed51c034cd33ebe479da55dc98a8c5f7ffda8dd",
+    "proof215/Pinned.md": "087b1dc9110cce45db2931c0b48664b9eec22fe4e60398ecd8074305d22a62d1",
+    "proof217/Link.md": "1188908dd48806a797b1774e9689780e294cbac22762eca4e639af7826a3114d",
+    "proof217/Squeeze.md": "7af830ad89e4c128f0d2b79104ef8ab3cd6fed92cbbb93cf8bb17e9863ec379a"
+  },
+  "question": "直接对均匀模型撤掉外场，优先无条件所有零场偶自旋矩及自发磁化的统一有效误差。",
+  "route": {
+    "baseline": "201 控制 K≤Kc 的温变和自由盒。214–215 的外场矩给全温无速率的一致收敛，对 K>Kc 的指标需要有效零模。217 提供盒搜索。均未从正场得到全温显式幂律或相应的 K 积分幂律。",
+    "checked_topics": [
+      "SQUEEZE",
+      "ZEROLOCAL",
+      "ABELLIMIT",
+      "CHANGE"
+    ],
+    "screen": "research/routes/223-release.scan.json",
+    "sha256": "0f5e54f7d40fc9fd1dde1bc07437b823ed13d34d6814916895241436401798f2"
+  },
+  "scope": "真实三维最近邻模型，均匀 K≥0，正外场 h 撤至 0 正相，目标是不输入 Kc、m(K)、Pei。逐点及统一积分误差分别考虑。",
+  "stop": "禁止将正场截断相关当作零场全部相关，禁止用温度平均直接声称特定临界点幂次。若只得到重复的无速率夹界则保留具体未解项后停止本桥。",
+  "topics": [
+    "ZEROLOCAL"
+  ]
+}

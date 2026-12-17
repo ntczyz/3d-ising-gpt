@@ -1,0 +1,1347 @@
+{
+  "audit_after_plan": false,
+  "coverage": {
+    "archive_unique": 4524,
+    "current_files": 3697,
+    "current_unique": 3540,
+    "entries": 915326,
+    "historical_only": 1014,
+    "new_zips": 0,
+    "total_unique": 4554,
+    "zips": 805
+  },
+  "hits": [
+    {
+      "lines": {
+        "g1": 3,
+        "gks": 40,
+        "下界": 5,
+        "最近邻": 15,
+        "磁化": 43,
+        "红外": 42,
+        "自发磁化": 68,
+        "路径": 19,
+        "轴向": 19
+      },
+      "matched": [
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外",
+        "g1&自发磁化",
+        "轴向&自发磁化"
+      ],
+      "source": "checkpoints/pre-215-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "g1": 3,
+        "gks": 40,
+        "下界": 5,
+        "最近邻": 15,
+        "磁化": 43,
+        "红外": 42,
+        "自发磁化": 68,
+        "路径": 19,
+        "轴向": 19
+      },
+      "matched": [
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外",
+        "g1&自发磁化",
+        "轴向&自发磁化"
+      ],
+      "source": "checkpoints/pre-216-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "g1": 3,
+        "gks": 40,
+        "下界": 5,
+        "最近邻": 15,
+        "磁化": 43,
+        "红外": 42,
+        "自发磁化": 68,
+        "路径": 19,
+        "轴向": 19
+      },
+      "matched": [
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外",
+        "g1&自发磁化",
+        "轴向&自发磁化"
+      ],
+      "source": "research/topics.tsv"
+    },
+    {
+      "lines": {
+        "gks": 20,
+        "下界": 20,
+        "小盒": 110,
+        "最近邻": 5,
+        "磁化": 1,
+        "红外": 5,
+        "路径": 20
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "Fold154.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "下界": 25,
+        "小盒": 59,
+        "最近邻": 9,
+        "磁化": 95,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "g1": 33,
+        "下界": 47,
+        "最近邻": 149,
+        "磁化": 557,
+        "红外": 411,
+        "自发磁化": 557,
+        "路径": 319,
+        "轴向": 189
+      },
+      "matched": [
+        "红外&路径&下界",
+        "磁化&最近邻&红外",
+        "g1&自发磁化",
+        "轴向&自发磁化"
+      ],
+      "source": "checkpoints/pre-215-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "g1": 33,
+        "下界": 47,
+        "最近邻": 149,
+        "磁化": 557,
+        "红外": 411,
+        "自发磁化": 557,
+        "路径": 319,
+        "轴向": 189
+      },
+      "matched": [
+        "红外&路径&下界",
+        "磁化&最近邻&红外",
+        "g1&自发磁化",
+        "轴向&自发磁化"
+      ],
+      "source": "checkpoints/pre-216-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "下界": 25,
+        "小盒": 59,
+        "最近邻": 9,
+        "磁化": 95,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261126T165956Z-05a637b3.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "下界": 25,
+        "小盒": 59,
+        "最近邻": 9,
+        "磁化": 95,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261126T170008Z-028eebbd.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "下界": 25,
+        "小盒": 59,
+        "最近邻": 9,
+        "磁化": 95,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261126T170826Z-54638850.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "下界": 25,
+        "小盒": 59,
+        "最近邻": 9,
+        "磁化": 95,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261126T172043Z-dbc41daa.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "下界": 25,
+        "小盒": 59,
+        "最近邻": 9,
+        "磁化": 95,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261126T173132Z-c8b8832e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "下界": 25,
+        "小盒": 59,
+        "最近邻": 9,
+        "磁化": 95,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261126T173804Z-97e22560.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "下界": 25,
+        "小盒": 59,
+        "最近邻": 9,
+        "磁化": 95,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261126T174636Z-0af7b472.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "下界": 25,
+        "小盒": 59,
+        "最近邻": 9,
+        "磁化": 95,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261126T175638Z-011787d6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "下界": 25,
+        "小盒": 59,
+        "最近邻": 9,
+        "磁化": 95,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261126T180541Z-0ad49001.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "下界": 25,
+        "小盒": 59,
+        "最近邻": 9,
+        "磁化": 95,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261126T181430Z-6bdbd8b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "下界": 25,
+        "小盒": 59,
+        "最近邻": 9,
+        "磁化": 95,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261126T183300Z-4a570428.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "下界": 25,
+        "小盒": 59,
+        "最近邻": 9,
+        "磁化": 95,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261127T004804Z-fc2d25f6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "下界": 25,
+        "小盒": 59,
+        "最近邻": 9,
+        "磁化": 95,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261127T005647Z-fbb9d87e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "下界": 25,
+        "小盒": 59,
+        "最近邻": 9,
+        "磁化": 95,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261127T010528Z-5db3446f.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "下界": 25,
+        "小盒": 59,
+        "最近邻": 9,
+        "磁化": 95,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261127T011744Z-972d2bed.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "下界": 25,
+        "小盒": 59,
+        "最近邻": 9,
+        "磁化": 95,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261127T013357Z-f9e5a607.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "下界": 25,
+        "小盒": 59,
+        "最近邻": 9,
+        "磁化": 95,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261127T013936Z-aded21aa.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "下界": 25,
+        "小盒": 59,
+        "最近邻": 9,
+        "磁化": 95,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261127T014704Z-72e0c4d5.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 40,
+        "下界": 5,
+        "最近邻": 15,
+        "磁化": 43,
+        "红外": 42,
+        "路径": 19
+      },
+      "matched": [
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/pre-213-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "gks": 40,
+        "下界": 5,
+        "最近邻": 15,
+        "磁化": 43,
+        "红外": 42,
+        "路径": 19
+      },
+      "matched": [
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/pre-214-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "全温": 13,
+        "最近邻": 24,
+        "磁化": 13,
+        "磁化下界": 13,
+        "红外": 13,
+        "零模": 2
+      },
+      "matched": [
+        "最近邻&磁化下界",
+        "磁化&最近邻&红外",
+        "最近邻&全温&零模"
+      ],
+      "source": "research/plans/217-squeeze.plan.json"
+    },
+    {
+      "lines": {
+        "gks": 40,
+        "下界": 5,
+        "最近邻": 15,
+        "磁化": 43,
+        "红外": 42,
+        "路径": 19
+      },
+      "matched": [
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "research/versions/pre204-screen/topics.tsv"
+    },
+    {
+      "lines": {
+        "gks": 36,
+        "下界": 184,
+        "小盒": 296,
+        "红外": 573,
+        "路径": 543
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界",
+        "红外&gks&下界"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!docs/SUMMARY.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "小盒": 59,
+        "最近邻": 9,
+        "磁化": 95,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261126T160227Z-0e2362af.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "小盒": 59,
+        "最近邻": 9,
+        "磁化": 95,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261126T161125Z-c139a4b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "小盒": 59,
+        "最近邻": 9,
+        "磁化": 95,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261126T161704Z-f7aa9666.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "小盒": 59,
+        "最近邻": 9,
+        "磁化": 95,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261126T162415Z-c4269cf8.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "小盒": 59,
+        "最近邻": 9,
+        "磁化": 95,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261126T162825Z-69768c8d.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "小盒": 59,
+        "最近邻": 9,
+        "磁化": 95,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261126T163121Z-3e22d2b6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "小盒": 59,
+        "最近邻": 9,
+        "磁化": 95,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261126T163224Z-d159a759.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "小盒": 59,
+        "最近邻": 9,
+        "磁化": 95,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261126T163750Z-c63c1580.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "小盒": 59,
+        "最近邻": 9,
+        "磁化": 95,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261126T164235Z-18d0cd22.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "小盒": 59,
+        "最近邻": 9,
+        "磁化": 95,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261126T164521Z-89c33645.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "小盒": 59,
+        "最近邻": 9,
+        "磁化": 95,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261126T165101Z-078d8715.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "小盒": 59,
+        "最近邻": 9,
+        "磁化": 95,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261126T165150Z-0c22f42a.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "小盒": 59,
+        "最近邻": 9,
+        "磁化": 95,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261126T165734Z-0f4d871f.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 40,
+        "下界": 5,
+        "最近邻": 15,
+        "磁化": 43,
+        "红外": 42,
+        "路径": 19
+      },
+      "matched": [
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "gks": 40,
+        "下界": 5,
+        "最近邻": 15,
+        "磁化": 43,
+        "红外": 42,
+        "路径": 19
+      },
+      "matched": [
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "gks": 40,
+        "下界": 5,
+        "最近邻": 15,
+        "磁化": 43,
+        "红外": 42,
+        "路径": 19
+      },
+      "matched": [
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "gks": 40,
+        "下界": 5,
+        "最近邻": 15,
+        "磁化": 43,
+        "红外": 42,
+        "路径": 19
+      },
+      "matched": [
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "gks": 40,
+        "下界": 5,
+        "最近邻": 15,
+        "磁化": 43,
+        "红外": 42,
+        "路径": 19
+      },
+      "matched": [
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "gks": 40,
+        "下界": 5,
+        "最近邻": 15,
+        "磁化": 43,
+        "红外": 42,
+        "路径": 19
+      },
+      "matched": [
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "gks": 40,
+        "下界": 5,
+        "最近邻": 15,
+        "磁化": 43,
+        "红外": 42,
+        "路径": 19
+      },
+      "matched": [
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261216T060238Z-b4112bb9.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "gks": 40,
+        "下界": 5,
+        "最近邻": 15,
+        "磁化": 43,
+        "红外": 42,
+        "路径": 19
+      },
+      "matched": [
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261216T061627Z-2953b768.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "gks": 40,
+        "下界": 5,
+        "最近邻": 15,
+        "磁化": 43,
+        "红外": 42,
+        "路径": 19
+      },
+      "matched": [
+        "红外&路径&下界",
+        "红外&gks&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261216T062517Z-9a059bef.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "gks": 8,
+        "下界": 20,
+        "红外": 20,
+        "路径": 22
+      },
+      "matched": [
+        "红外&路径&下界",
+        "红外&gks&下界"
+      ],
+      "source": "Infrared20.md"
+    },
+    {
+      "lines": {
+        "gks": 7,
+        "下界": 21,
+        "最近邻": 17,
+        "磁化": 9,
+        "红外": 25
+      },
+      "matched": [
+        "红外&gks&下界",
+        "磁化&最近邻&红外"
+      ],
+      "source": "Octa26.md"
+    },
+    {
+      "lines": {
+        "gks": 7,
+        "下界": 12,
+        "红外": 7,
+        "路径": 11
+      },
+      "matched": [
+        "红外&路径&下界",
+        "红外&gks&下界"
+      ],
+      "source": "Octa27.md"
+    },
+    {
+      "lines": {
+        "gks": 28,
+        "下界": 94,
+        "红外": 137,
+        "路径": 123
+      },
+      "matched": [
+        "红外&路径&下界",
+        "红外&gks&下界"
+      ],
+      "source": "ProofGapIndex39.md"
+    },
+    {
+      "lines": {
+        "g1": 29,
+        "自发磁化": 9,
+        "轴向": 25
+      },
+      "matched": [
+        "g1&自发磁化",
+        "轴向&自发磁化"
+      ],
+      "source": "checkpoints/pre-215-catalog/README.md"
+    },
+    {
+      "lines": {
+        "g1": 31,
+        "自发磁化": 11,
+        "轴向": 27
+      },
+      "matched": [
+        "g1&自发磁化",
+        "轴向&自发磁化"
+      ],
+      "source": "checkpoints/pre-216-catalog/README.md"
+    },
+    {
+      "lines": {
+        "g1": 38,
+        "最近邻": 3,
+        "磁化下界": 151,
+        "自发磁化": 1
+      },
+      "matched": [
+        "最近邻&磁化下界",
+        "g1&自发磁化"
+      ],
+      "source": "proof214/Boundary.md"
+    },
+    {
+      "lines": {
+        "g1": 33,
+        "自发磁化": 13,
+        "轴向": 29
+      },
+      "matched": [
+        "g1&自发磁化",
+        "轴向&自发磁化"
+      ],
+      "source": "research/README.md"
+    },
+    {
+      "lines": {
+        "gks": 21,
+        "下界": 24,
+        "小盒": 13,
+        "红外": 25
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&gks&下界"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!docs/EVIDENCE.md"
+    },
+    {
+      "lines": {
+        "g1": 65,
+        "自发磁化": 79,
+        "轴向": 21
+      },
+      "matched": [
+        "g1&自发磁化",
+        "轴向&自发磁化"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!formal-audit/FORMALIZATION_SUMMARY.md"
+    },
+    {
+      "lines": {
+        "下界": 23,
+        "小盒": 29,
+        "红外": 49,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T145839Z-177f6e31.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "小盒": 35,
+        "红外": 55,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T151006Z-4cc39d87.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 23,
+        "小盒": 39,
+        "红外": 59,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T151332Z-765fdaf1.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 23,
+        "小盒": 41,
+        "红外": 61,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T151701Z-82601d77.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 23,
+        "小盒": 43,
+        "红外": 63,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T151731Z-e5e8ade4.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "小盒": 49,
+        "红外": 69,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T152430Z-e29fa295.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 23,
+        "小盒": 57,
+        "红外": 77,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T153220Z-07652916.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "小盒": 59,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T153334Z-afb830b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "小盒": 59,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T154344Z-c701e0ed.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "小盒": 59,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T155130Z-8fc7d4b8.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "小盒": 59,
+        "红外": 79,
+        "路径": 17
+      },
+      "matched": [
+        "小盒&红外",
+        "红外&路径&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T155655Z-654a335d.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "自发磁化": 3,
+        "轴向": 59
+      },
+      "matched": [
+        "轴向&自发磁化"
+      ],
+      "source": "Excursion148.md"
+    },
+    {
+      "lines": {
+        "gks": 30,
+        "下界": 30,
+        "红外": 30
+      },
+      "matched": [
+        "红外&gks&下界"
+      ],
+      "source": "Geo29.md"
+    },
+    {
+      "lines": {
+        "g1": 52,
+        "自发磁化": 48
+      },
+      "matched": [
+        "g1&自发磁化"
+      ],
+      "source": "Tagged190.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "红外": 411,
+        "路径": 319
+      },
+      "matched": [
+        "红外&路径&下界"
+      ],
+      "source": "checkpoints/pre-213-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "红外": 411,
+        "路径": 319
+      },
+      "matched": [
+        "红外&路径&下界"
+      ],
+      "source": "checkpoints/pre-214-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "自发磁化": 222,
+        "轴向": 113
+      },
+      "matched": [
+        "轴向&自发磁化"
+      ],
+      "source": "checkpoints/pre-215-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "自发磁化": 225,
+        "轴向": 105
+      },
+      "matched": [
+        "轴向&自发磁化"
+      ],
+      "source": "checkpoints/pre-215-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "自发磁化": 222,
+        "轴向": 113
+      },
+      "matched": [
+        "轴向&自发磁化"
+      ],
+      "source": "checkpoints/pre-216-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "自发磁化": 225,
+        "轴向": 105
+      },
+      "matched": [
+        "轴向&自发磁化"
+      ],
+      "source": "checkpoints/pre-216-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "最近邻": 5,
+        "磁化": 33,
+        "红外": 21
+      },
+      "matched": [
+        "磁化&最近邻&红外"
+      ],
+      "source": "proof201/Modulus.md"
+    },
+    {
+      "lines": {
+        "自发磁化": 225,
+        "轴向": 105
+      },
+      "matched": [
+        "轴向&自发磁化"
+      ],
+      "source": "research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "最近邻": 3,
+        "磁化": 25,
+        "红外": 13
+      },
+      "matched": [
+        "磁化&最近邻&红外"
+      ],
+      "source": "research/versions/pre203-review/research/PROGRESS-202.md"
+    },
+    {
+      "lines": {
+        "自发磁化": 3,
+        "轴向": 59
+      },
+      "matched": [
+        "轴向&自发磁化"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!Excursion148.md"
+    },
+    {
+      "lines": {
+        "下界": 27,
+        "红外": 39,
+        "路径": 17
+      },
+      "matched": [
+        "红外&路径&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T144929Z-ffef4812.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最近邻": 5,
+        "磁化": 33,
+        "红外": 21
+      },
+      "matched": [
+        "磁化&最近邻&红外"
+      ],
+      "source": "checkpoints/ising3d-20261216T033930Z-f3dc1fb0.zip!proof201/Modulus.md"
+    }
+  ],
+  "id": "217-link",
+  "overlap": [],
+  "plan_state": "9bfa489fee1f5e3d9329a7029aa34a248a7f66df1dc789f69c70f37ee28aa185",
+  "spec": {
+    "formula": "m_*^2 >= [R^{-2} sum_ab c^{|a-b|}]^3 -6/R. c=<σ_e σ_0>_L^free. 穷尽候选可替换各段 c_j.",
+    "inputs": "217-squeeze 的全温红外证书，有限 3D 真实自由盒的局部二点或轴向相关下界，保留 v=exp(-2K)",
+    "obstacle": "检查固定小盒替代能否支撑无限精度。若固定小盒不足，只当次级证书，保留 217 的逐级放大。",
+    "question": "用可精确收缩的小盒相关产生大块磁化下界，并在有序侧直接给出全温有效的有理网格实例",
+    "target": "避免直接计算边长大于 6 的整盒才看到非零下界，给 217 的必停止规则可运行的真实三维实例。",
+    "terms": "最近邻&磁化下界|小盒&红外|块磁化&自发|红外&路径&下界|红外&GKS&下界|自由盒&磁化&连乘|磁化&最近邻&红外|G_1&自发磁化|轴向&自发磁化|大块&磁化&下界|连乘&红外&二点|小盒&磁化&大块|最近邻&全温&零模|块平均&幂和|大块&红外",
+    "via": "GKS 沿格路反复相乘得大多数位移的下界，对全块求和后分离三个坐标，在真实小盒转移比较上界与有理验算。"
+  },
+  "topics": []
+}

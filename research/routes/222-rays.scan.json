@@ -1,0 +1,1531 @@
+{
+  "audit_after_plan": false,
+  "coverage": {
+    "archive_unique": 4625,
+    "current_files": 3807,
+    "current_unique": 3645,
+    "entries": 947130,
+    "historical_only": 1015,
+    "new_zips": 2,
+    "total_unique": 4660,
+    "zips": 814
+  },
+  "hits": [
+    {
+      "lines": {
+        "区间": 15,
+        "实温": 97,
+        "条件": 55,
+        "直链": 51,
+        "磁化": 95,
+        "端口": 23,
+        "符号": 33
+      },
+      "matched": [
+        "直链&磁化&区间",
+        "直链&符号&条件",
+        "区间&端口&实温"
+      ],
+      "source": "RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "cantor": 71,
+        "区间": 33,
+        "可达": 67,
+        "实温": 68,
+        "端口": 1,
+        "链": 67
+      },
+      "matched": [
+        "链&区间&可达",
+        "cantor&链",
+        "区间&端口&实温"
+      ],
+      "source": "proof221/Interior.md"
+    },
+    {
+      "lines": {
+        "区间": 15,
+        "实温": 97,
+        "条件": 55,
+        "直链": 51,
+        "磁化": 95,
+        "端口": 23,
+        "符号": 33
+      },
+      "matched": [
+        "直链&磁化&区间",
+        "直链&符号&条件",
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261126T161125Z-c139a4b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "区间": 15,
+        "实温": 97,
+        "条件": 55,
+        "直链": 51,
+        "磁化": 95,
+        "端口": 23,
+        "符号": 33
+      },
+      "matched": [
+        "直链&磁化&区间",
+        "直链&符号&条件",
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261126T161704Z-f7aa9666.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "区间": 15,
+        "实温": 97,
+        "条件": 55,
+        "直链": 51,
+        "磁化": 95,
+        "端口": 23,
+        "符号": 33
+      },
+      "matched": [
+        "直链&磁化&区间",
+        "直链&符号&条件",
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261126T162415Z-c4269cf8.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "区间": 15,
+        "实温": 97,
+        "条件": 55,
+        "直链": 51,
+        "磁化": 95,
+        "端口": 23,
+        "符号": 33
+      },
+      "matched": [
+        "直链&磁化&区间",
+        "直链&符号&条件",
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261126T162825Z-69768c8d.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "区间": 15,
+        "实温": 97,
+        "条件": 55,
+        "直链": 51,
+        "磁化": 95,
+        "端口": 23,
+        "符号": 33
+      },
+      "matched": [
+        "直链&磁化&区间",
+        "直链&符号&条件",
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261126T163121Z-3e22d2b6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "区间": 15,
+        "实温": 97,
+        "条件": 55,
+        "直链": 51,
+        "磁化": 95,
+        "端口": 23,
+        "符号": 33
+      },
+      "matched": [
+        "直链&磁化&区间",
+        "直链&符号&条件",
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261126T163224Z-d159a759.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "区间": 15,
+        "实温": 97,
+        "条件": 55,
+        "直链": 51,
+        "磁化": 95,
+        "端口": 23,
+        "符号": 33
+      },
+      "matched": [
+        "直链&磁化&区间",
+        "直链&符号&条件",
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261126T163750Z-c63c1580.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "区间": 15,
+        "实温": 97,
+        "条件": 55,
+        "直链": 51,
+        "磁化": 95,
+        "端口": 23,
+        "符号": 33
+      },
+      "matched": [
+        "直链&磁化&区间",
+        "直链&符号&条件",
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261126T164235Z-18d0cd22.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "区间": 15,
+        "实温": 97,
+        "条件": 55,
+        "直链": 51,
+        "磁化": 95,
+        "端口": 23,
+        "符号": 33
+      },
+      "matched": [
+        "直链&磁化&区间",
+        "直链&符号&条件",
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261126T164521Z-89c33645.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "区间": 15,
+        "实温": 97,
+        "条件": 55,
+        "直链": 51,
+        "磁化": 95,
+        "端口": 23,
+        "符号": 33
+      },
+      "matched": [
+        "直链&磁化&区间",
+        "直链&符号&条件",
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261126T165101Z-078d8715.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "区间": 15,
+        "实温": 97,
+        "条件": 55,
+        "直链": 51,
+        "磁化": 95,
+        "端口": 23,
+        "符号": 33
+      },
+      "matched": [
+        "直链&磁化&区间",
+        "直链&符号&条件",
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261126T165150Z-0c22f42a.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "区间": 15,
+        "实温": 97,
+        "条件": 55,
+        "直链": 51,
+        "磁化": 95,
+        "端口": 23,
+        "符号": 33
+      },
+      "matched": [
+        "直链&磁化&区间",
+        "直链&符号&条件",
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261126T165734Z-0f4d871f.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "区间": 15,
+        "实温": 97,
+        "条件": 55,
+        "直链": 51,
+        "磁化": 95,
+        "端口": 23,
+        "符号": 33
+      },
+      "matched": [
+        "直链&磁化&区间",
+        "直链&符号&条件",
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261126T165956Z-05a637b3.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "区间": 15,
+        "实温": 97,
+        "条件": 55,
+        "直链": 51,
+        "磁化": 95,
+        "端口": 23,
+        "符号": 33
+      },
+      "matched": [
+        "直链&磁化&区间",
+        "直链&符号&条件",
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261126T170008Z-028eebbd.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "区间": 15,
+        "实温": 97,
+        "条件": 55,
+        "直链": 51,
+        "磁化": 95,
+        "端口": 23,
+        "符号": 33
+      },
+      "matched": [
+        "直链&磁化&区间",
+        "直链&符号&条件",
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261126T170826Z-54638850.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "区间": 15,
+        "实温": 97,
+        "条件": 55,
+        "直链": 51,
+        "磁化": 95,
+        "端口": 23,
+        "符号": 33
+      },
+      "matched": [
+        "直链&磁化&区间",
+        "直链&符号&条件",
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261126T172043Z-dbc41daa.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "区间": 15,
+        "实温": 97,
+        "条件": 55,
+        "直链": 51,
+        "磁化": 95,
+        "端口": 23,
+        "符号": 33
+      },
+      "matched": [
+        "直链&磁化&区间",
+        "直链&符号&条件",
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261126T173132Z-c8b8832e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "区间": 15,
+        "实温": 97,
+        "条件": 55,
+        "直链": 51,
+        "磁化": 95,
+        "端口": 23,
+        "符号": 33
+      },
+      "matched": [
+        "直链&磁化&区间",
+        "直链&符号&条件",
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261126T173804Z-97e22560.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "区间": 15,
+        "实温": 97,
+        "条件": 55,
+        "直链": 51,
+        "磁化": 95,
+        "端口": 23,
+        "符号": 33
+      },
+      "matched": [
+        "直链&磁化&区间",
+        "直链&符号&条件",
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261126T174636Z-0af7b472.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "区间": 15,
+        "实温": 97,
+        "条件": 55,
+        "直链": 51,
+        "磁化": 95,
+        "端口": 23,
+        "符号": 33
+      },
+      "matched": [
+        "直链&磁化&区间",
+        "直链&符号&条件",
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261126T175638Z-011787d6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "区间": 15,
+        "实温": 97,
+        "条件": 55,
+        "直链": 51,
+        "磁化": 95,
+        "端口": 23,
+        "符号": 33
+      },
+      "matched": [
+        "直链&磁化&区间",
+        "直链&符号&条件",
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261126T180541Z-0ad49001.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "区间": 15,
+        "实温": 97,
+        "条件": 55,
+        "直链": 51,
+        "磁化": 95,
+        "端口": 23,
+        "符号": 33
+      },
+      "matched": [
+        "直链&磁化&区间",
+        "直链&符号&条件",
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261126T181430Z-6bdbd8b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "区间": 15,
+        "实温": 97,
+        "条件": 55,
+        "直链": 51,
+        "磁化": 95,
+        "端口": 23,
+        "符号": 33
+      },
+      "matched": [
+        "直链&磁化&区间",
+        "直链&符号&条件",
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261126T183300Z-4a570428.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "区间": 15,
+        "实温": 97,
+        "条件": 55,
+        "直链": 51,
+        "磁化": 95,
+        "端口": 23,
+        "符号": 33
+      },
+      "matched": [
+        "直链&磁化&区间",
+        "直链&符号&条件",
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261127T004804Z-fc2d25f6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "区间": 15,
+        "实温": 97,
+        "条件": 55,
+        "直链": 51,
+        "磁化": 95,
+        "端口": 23,
+        "符号": 33
+      },
+      "matched": [
+        "直链&磁化&区间",
+        "直链&符号&条件",
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261127T005647Z-fbb9d87e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "区间": 15,
+        "实温": 97,
+        "条件": 55,
+        "直链": 51,
+        "磁化": 95,
+        "端口": 23,
+        "符号": 33
+      },
+      "matched": [
+        "直链&磁化&区间",
+        "直链&符号&条件",
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261127T010528Z-5db3446f.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "区间": 15,
+        "实温": 97,
+        "条件": 55,
+        "直链": 51,
+        "磁化": 95,
+        "端口": 23,
+        "符号": 33
+      },
+      "matched": [
+        "直链&磁化&区间",
+        "直链&符号&条件",
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261127T011744Z-972d2bed.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "区间": 15,
+        "实温": 97,
+        "条件": 55,
+        "直链": 51,
+        "磁化": 95,
+        "端口": 23,
+        "符号": 33
+      },
+      "matched": [
+        "直链&磁化&区间",
+        "直链&符号&条件",
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261127T013357Z-f9e5a607.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "区间": 15,
+        "实温": 97,
+        "条件": 55,
+        "直链": 51,
+        "磁化": 95,
+        "端口": 23,
+        "符号": 33
+      },
+      "matched": [
+        "直链&磁化&区间",
+        "直链&符号&条件",
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261127T013936Z-aded21aa.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "区间": 15,
+        "实温": 97,
+        "条件": 55,
+        "直链": 51,
+        "磁化": 95,
+        "端口": 23,
+        "符号": 33
+      },
+      "matched": [
+        "直链&磁化&区间",
+        "直链&符号&条件",
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261127T014704Z-72e0c4d5.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "区间": 33,
+        "条件": 14,
+        "直链": 14,
+        "磁化": 11,
+        "符号": 1
+      },
+      "matched": [
+        "直链&磁化&区间",
+        "直链&符号&条件"
+      ],
+      "source": "proof199/Moments.md"
+    },
+    {
+      "lines": {
+        "区间": 82,
+        "实温": 17,
+        "条件磁化": 70,
+        "端口": 4,
+        "间隙": 82
+      },
+      "matched": [
+        "条件磁化&间隙",
+        "区间&端口&实温"
+      ],
+      "source": "research/topics.tsv"
+    },
+    {
+      "lines": {
+        "区间": 15,
+        "条件": 55,
+        "直链": 51,
+        "磁化": 95,
+        "符号": 33
+      },
+      "matched": [
+        "直链&磁化&区间",
+        "直链&符号&条件"
+      ],
+      "source": "checkpoints/ising3d-20261126T160227Z-0e2362af.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "区间": 7,
+        "实温": 39,
+        "端口": 3
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "BranchTrain144.md"
+    },
+    {
+      "lines": {
+        "patx": 44
+      },
+      "matched": [
+        "patx"
+      ],
+      "source": "Bridge160.lean"
+    },
+    {
+      "lines": {
+        "patx": 37
+      },
+      "matched": [
+        "patx"
+      ],
+      "source": "ButterflySeam131.lean"
+    },
+    {
+      "lines": {},
+      "matched": [
+        "patx"
+      ],
+      "source": "CliffordOverlap133.py"
+    },
+    {
+      "lines": {
+        "patx": 138
+      },
+      "matched": [
+        "patx"
+      ],
+      "source": "CriticalPower99.lean"
+    },
+    {
+      "lines": {
+        "patx": 23
+      },
+      "matched": [
+        "patx"
+      ],
+      "source": "LineMemory101.md"
+    },
+    {
+      "lines": {
+        "条件": 20,
+        "直链": 21,
+        "符号": 9
+      },
+      "matched": [
+        "直链&符号&条件"
+      ],
+      "source": "PartitionClassification.md"
+    },
+    {
+      "lines": {
+        "patx": 64
+      },
+      "matched": [
+        "patx"
+      ],
+      "source": "PortMod135Recover.py"
+    },
+    {
+      "lines": {
+        "条件": 28,
+        "直链": 11,
+        "符号": 23
+      },
+      "matched": [
+        "直链&符号&条件"
+      ],
+      "source": "Priority22.md"
+    },
+    {
+      "lines": {
+        "区间": 13,
+        "可达": 32,
+        "链": 1
+      },
+      "matched": [
+        "链&区间&可达"
+      ],
+      "source": "Resume104.md"
+    },
+    {
+      "lines": {
+        "条件": 15,
+        "直链": 7,
+        "符号": 13
+      },
+      "matched": [
+        "直链&符号&条件"
+      ],
+      "source": "Resume105.md"
+    },
+    {
+      "lines": {
+        "条件": 11,
+        "直链": 28,
+        "符号": 7
+      },
+      "matched": [
+        "直链&符号&条件"
+      ],
+      "source": "Resume106.md"
+    },
+    {
+      "lines": {
+        "区间": 7,
+        "实温": 13,
+        "端口": 13
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "Resume132.md"
+    },
+    {
+      "lines": {
+        "区间": 17,
+        "实温": 13,
+        "端口": 13
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "Resume165.md"
+    },
+    {
+      "lines": {
+        "区间": 136,
+        "单自旋": 221,
+        "覆盖": 3
+      },
+      "matched": [
+        "单自旋&区间&覆盖"
+      ],
+      "source": "Resume183.md"
+    },
+    {
+      "lines": {
+        "区间": 35,
+        "实温": 57,
+        "端口": 12
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "SignedTrain144.md"
+    },
+    {
+      "lines": {
+        "区间": 24,
+        "可达": 7,
+        "链": 3
+      },
+      "matched": [
+        "链&区间&可达"
+      ],
+      "source": "Trial17Perron.md"
+    },
+    {
+      "lines": {
+        "区间": 18,
+        "可达": 75,
+        "链": 112
+      },
+      "matched": [
+        "链&区间&可达"
+      ],
+      "source": "Tropical149.md"
+    },
+    {
+      "lines": {
+        "区间": 7,
+        "可达": 105,
+        "链": 103
+      },
+      "matched": [
+        "链&区间&可达"
+      ],
+      "source": "Tropical150.md"
+    },
+    {
+      "lines": {
+        "区间": 43,
+        "实温": 69,
+        "端口": 7
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "WickTrial136.md"
+    },
+    {
+      "lines": {
+        "区间": 34,
+        "单自旋": 87,
+        "覆盖": 60
+      },
+      "matched": [
+        "单自旋&区间&覆盖"
+      ],
+      "source": "Winding189.md"
+    },
+    {
+      "lines": {
+        "patx": 102
+      },
+      "matched": [
+        "patx"
+      ],
+      "source": "Words151Rank.lean"
+    },
+    {
+      "lines": {
+        "区间": 53,
+        "实温": 116,
+        "端口": 30
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/pre-213-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "区间": 45,
+        "实温": 108,
+        "端口": 22
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/pre-213-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "区间": 53,
+        "实温": 116,
+        "端口": 30
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/pre-214-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "区间": 45,
+        "实温": 108,
+        "端口": 22
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/pre-214-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "区间": 53,
+        "实温": 116,
+        "端口": 30
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/pre-215-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "区间": 45,
+        "实温": 108,
+        "端口": 22
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/pre-215-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "区间": 53,
+        "实温": 116,
+        "端口": 30
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/pre-216-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "区间": 45,
+        "实温": 108,
+        "端口": 22
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/pre-216-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "区间": 53,
+        "实温": 116,
+        "端口": 30
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/pre-217-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "区间": 45,
+        "实温": 108,
+        "端口": 22
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/pre-217-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "区间": 53,
+        "实温": 116,
+        "端口": 30
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/pre-218-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "区间": 45,
+        "实温": 108,
+        "端口": 22
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/pre-218-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "区间": 53,
+        "实温": 116,
+        "端口": 30
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/pre-219-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "区间": 45,
+        "实温": 108,
+        "端口": 22
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/pre-219-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "区间": 53,
+        "实温": 116,
+        "端口": 30
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/pre-220-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "区间": 45,
+        "实温": 108,
+        "端口": 22
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/pre-220-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "区间": 53,
+        "实温": 116,
+        "端口": 30
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/pre-221-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "区间": 45,
+        "实温": 108,
+        "端口": 22
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/pre-221-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "区间": 111,
+        "单自旋": 28,
+        "覆盖": 18
+      },
+      "matched": [
+        "单自旋&区间&覆盖"
+      ],
+      "source": "checkpoints/review194-original/Direct194.md"
+    },
+    {
+      "lines": {
+        "条件": 22,
+        "直链": 18,
+        "符号": 8
+      },
+      "matched": [
+        "直链&符号&条件"
+      ],
+      "source": "partition-trials.md"
+    },
+    {
+      "lines": {
+        "条件": 94,
+        "直链": 95,
+        "符号": 94
+      },
+      "matched": [
+        "直链&符号&条件"
+      ],
+      "source": "proof215/Paths.md"
+    },
+    {
+      "lines": {
+        "区间": 60,
+        "实温": 80,
+        "端口": 3
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "proof219/Ports.md"
+    },
+    {
+      "lines": {
+        "cantor": 7,
+        "链": 9
+      },
+      "matched": [
+        "cantor&链"
+      ],
+      "source": "research/CONTINUE-221.md"
+    },
+    {
+      "lines": {
+        "区间": 17,
+        "实温": 17,
+        "端口": 26
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "research/plans/221-interior.plan.json"
+    },
+    {
+      "lines": {
+        "区间": 45,
+        "实温": 108,
+        "端口": 22
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "区间": 45,
+        "实温": 108,
+        "端口": 22
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "research/versions/pre203-review/research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "区间": 45,
+        "实温": 108,
+        "端口": 22
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "research/versions/pre204-screen/rounds.tsv"
+    },
+    {
+      "lines": {
+        "区间": 17,
+        "实温": 13,
+        "端口": 13
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!Resume165.md"
+    },
+    {
+      "lines": {
+        "条件": 31,
+        "直链": 27,
+        "符号": 23
+      },
+      "matched": [
+        "直链&符号&条件"
+      ],
+      "source": "checkpoints/ising3d-20261126T151006Z-4cc39d87.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "条件": 22,
+        "直链": 18,
+        "符号": 8
+      },
+      "matched": [
+        "直链&符号&条件"
+      ],
+      "source": "checkpoints/ising3d-20261126T151006Z-4cc39d87.zip!partition-trials.md"
+    },
+    {
+      "lines": {
+        "条件": 35,
+        "直链": 31,
+        "符号": 27
+      },
+      "matched": [
+        "直链&符号&条件"
+      ],
+      "source": "checkpoints/ising3d-20261126T151332Z-765fdaf1.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "条件": 22,
+        "直链": 18,
+        "符号": 8
+      },
+      "matched": [
+        "直链&符号&条件"
+      ],
+      "source": "checkpoints/ising3d-20261126T151332Z-765fdaf1.zip!partition-trials.md"
+    },
+    {
+      "lines": {
+        "条件": 37,
+        "直链": 33,
+        "符号": 29
+      },
+      "matched": [
+        "直链&符号&条件"
+      ],
+      "source": "checkpoints/ising3d-20261126T151701Z-82601d77.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "条件": 22,
+        "直链": 18,
+        "符号": 8
+      },
+      "matched": [
+        "直链&符号&条件"
+      ],
+      "source": "checkpoints/ising3d-20261126T151701Z-82601d77.zip!partition-trials.md"
+    },
+    {
+      "lines": {
+        "条件": 39,
+        "直链": 35,
+        "符号": 31
+      },
+      "matched": [
+        "直链&符号&条件"
+      ],
+      "source": "checkpoints/ising3d-20261126T151731Z-e5e8ade4.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "条件": 45,
+        "直链": 41,
+        "符号": 23
+      },
+      "matched": [
+        "直链&符号&条件"
+      ],
+      "source": "checkpoints/ising3d-20261126T152430Z-e29fa295.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "条件": 53,
+        "直链": 49,
+        "符号": 31
+      },
+      "matched": [
+        "直链&符号&条件"
+      ],
+      "source": "checkpoints/ising3d-20261126T153220Z-07652916.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "条件": 55,
+        "直链": 51,
+        "符号": 33
+      },
+      "matched": [
+        "直链&符号&条件"
+      ],
+      "source": "checkpoints/ising3d-20261126T153334Z-afb830b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "条件": 55,
+        "直链": 51,
+        "符号": 33
+      },
+      "matched": [
+        "直链&符号&条件"
+      ],
+      "source": "checkpoints/ising3d-20261126T154344Z-c701e0ed.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "条件": 55,
+        "直链": 51,
+        "符号": 33
+      },
+      "matched": [
+        "直链&符号&条件"
+      ],
+      "source": "checkpoints/ising3d-20261126T155130Z-8fc7d4b8.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "条件": 55,
+        "直链": 51,
+        "符号": 33
+      },
+      "matched": [
+        "直链&符号&条件"
+      ],
+      "source": "checkpoints/ising3d-20261126T155655Z-654a335d.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "条件": 27,
+        "直链": 11,
+        "符号": 22
+      },
+      "matched": [
+        "直链&符号&条件"
+      ],
+      "source": "checkpoints/ising3d-20261126T162619Z-7cd95c05.zip!Priority22.md"
+    },
+    {
+      "lines": {
+        "patx": 15
+      },
+      "matched": [
+        "patx"
+      ],
+      "source": "checkpoints/ising3d-20261127T074803Z-80d7bdcd.zip!LineMemory101.md"
+    },
+    {
+      "lines": {
+        "patx": 17
+      },
+      "matched": [
+        "patx"
+      ],
+      "source": "checkpoints/ising3d-20261127T075116Z-97d2292a.zip!LineMemory101.md"
+    },
+    {
+      "lines": {
+        "patx": 17
+      },
+      "matched": [
+        "patx"
+      ],
+      "source": "checkpoints/ising3d-20261127T075431Z-b108ba94.zip!LineMemory101.md"
+    },
+    {
+      "lines": {
+        "patx": 17
+      },
+      "matched": [
+        "patx"
+      ],
+      "source": "checkpoints/ising3d-20261127T075500Z-ebd4c2cc.zip!LineMemory101.md"
+    },
+    {
+      "lines": {
+        "patx": 19
+      },
+      "matched": [
+        "patx"
+      ],
+      "source": "checkpoints/ising3d-20261127T075617Z-9e081f14.zip!LineMemory101.md"
+    },
+    {
+      "lines": {
+        "patx": 19
+      },
+      "matched": [
+        "patx"
+      ],
+      "source": "checkpoints/ising3d-20261127T075814Z-05b0eed9.zip!LineMemory101.md"
+    },
+    {
+      "lines": {
+        "patx": 21
+      },
+      "matched": [
+        "patx"
+      ],
+      "source": "checkpoints/ising3d-20261127T080015Z-9ab4b385.zip!LineMemory101.md"
+    },
+    {
+      "lines": {
+        "patx": 21
+      },
+      "matched": [
+        "patx"
+      ],
+      "source": "checkpoints/ising3d-20261127T080156Z-cebcd272.zip!LineMemory101.md"
+    },
+    {
+      "lines": {
+        "patx": 21
+      },
+      "matched": [
+        "patx"
+      ],
+      "source": "checkpoints/ising3d-20261127T080407Z-ed70a2a6.zip!LineMemory101.md"
+    },
+    {
+      "lines": {
+        "patx": 21
+      },
+      "matched": [
+        "patx"
+      ],
+      "source": "checkpoints/ising3d-20261127T080630Z-e3621a7a.zip!LineMemory101.md"
+    },
+    {
+      "lines": {
+        "patx": 21
+      },
+      "matched": [
+        "patx"
+      ],
+      "source": "checkpoints/ising3d-20261127T080827Z-396a70a6.zip!LineMemory101.md"
+    },
+    {
+      "lines": {
+        "区间": 7,
+        "实温": 13,
+        "端口": 13
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261127T195114Z-04f6cce9.zip!Resume132.md"
+    },
+    {
+      "lines": {
+        "区间": 18,
+        "可达": 75,
+        "链": 112
+      },
+      "matched": [
+        "链&区间&可达"
+      ],
+      "source": "checkpoints/ising3d-20261212T095436Z-9d4d1dfa.zip!Tropical149.md"
+    },
+    {
+      "lines": {
+        "区间": 45,
+        "实温": 108,
+        "端口": 22
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "区间": 45,
+        "实温": 108,
+        "端口": 22
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "区间": 45,
+        "实温": 108,
+        "端口": 22
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "区间": 45,
+        "实温": 108,
+        "端口": 22
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "区间": 45,
+        "实温": 108,
+        "端口": 22
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "区间": 45,
+        "实温": 108,
+        "端口": 22
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "区间": 45,
+        "实温": 108,
+        "端口": 22
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261216T060238Z-b4112bb9.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "区间": 45,
+        "实温": 108,
+        "端口": 22
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261216T061627Z-2953b768.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "区间": 45,
+        "实温": 108,
+        "端口": 22
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/ising3d-20261216T062517Z-9a059bef.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "区间": 53,
+        "实温": 116,
+        "端口": 30
+      },
+      "matched": [
+        "区间&端口&实温"
+      ],
+      "source": "checkpoints/round194-audited.zip!ising3d/research/ROUNDS.md"
+    }
+  ],
+  "id": "222-rays",
+  "overlap": [],
+  "plan_state": "a86660fa933b41e9d7af919060978f06097e8e474c8ecd2c37bdbc7e09924775",
+  "spec": {
+    "formula": "x↦tanh(h+atanh(t x)),h=0,±2K,±4K. P(x,y)=(x+y)/(1+xy), t=tanh K. finite ray convolution, gaps, actuated spin value.",
+    "inputs": "同一固定 0<K<∞，完整无限简单立方零场某一 Gibbs 态，仅指定有限个自旋符号。主变量为独立直链的末端单点偏置。保留 K，比较每位误差所需的实际支链数。",
+    "obstacle": "空隙、相邻符号相互干涉、三维交错路径、导数极小、Cantor 厚度和预设位置不足。不能把有条件的容量转成完整均匀无条件观测。",
+    "question": "用单点磁化的直链响应替换第 221 轮双轨。临界附近是否只需常数条有同一温度的独立支链",
+    "target": "保留 221 固定几何与全部条件矩实数覆盖，将临界附近每个横档 3^40 末端降到可实测的常量支链。研究单链不能成立时的精确障碍、给出真实构型和少量有限迭代验证。",
+    "terms": "直链&磁化&区间|单链&磁化&开集|链&区间&可达|条件磁化&间隙|单链&覆盖&开集|单自旋&区间&覆盖|端点偏置&直链|多支&磁化&区间|康托&自旋|Cantor&链|Möbius&Cantor|chain&Cantor&Ising|Cantor&boundary|磁化&迭代函数系|区间覆盖&磁化|直链&符号&条件|tanh(h+atanh|P(a,tx)|单股&支链|区间&端口&实温|三条直链|多条直链|三射线&覆盖|一级天线&磁化",
+    "via": "把反向场的中点通过单股入射接到少量直链。利用逐步侧场符号的选择、单链映射的分式线性结构、对称多支合并，共同填满连续范围。审查最大间隙是否在更小层继续被放大，尽可能不依赖多枝高层传递。"
+  },
+  "topics": []
+}

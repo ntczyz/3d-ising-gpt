@@ -1,0 +1,6 @@
+all labelled four-site simple graphs, coupling log(2)/2, three competing values per field
+exact comparisons 5184 ranks [(0, 216), (1, 112), (2, 288), (3, 976), (4, 3592)]
+cube, three bond strengths and signed fields, exact comparisons 144 ranks [(0, 2), (8, 142)]
+a single applied field vs zero, exact ranks [(1, 1)]
+absolute dominance alone, sign reversed on site two, variances 96/121 > 24/49
+nonlinear indicator, both +, variances 12/49 > 2/9

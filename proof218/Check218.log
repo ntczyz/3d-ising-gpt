@@ -1,0 +1,14 @@
+cycle rank 5 max coefficient 20 vacuum [1, 0, 0, 0, 6, 0, 16, 0, 9, 0, 0, 0, 0]
+v=8 e=12 bits=1 deg=20 drop=False peak=29 final=29/128 nonzeroTop=27 firstLost=(4, (2, 3), (0, 1), 3, 1)
+v=8 e=12 bits=1 deg=20 drop=True peak=29 final=7/8 nonzeroTop=16 firstLost=(4, (2, 3), (0, 1), 3, 1)
+v=8 e=12 bits=2 deg=20 drop=False peak=99 final=99/128 nonzeroTop=46 firstLost=(8, (6, 7), (0, 1, 2, 3), 6, 2)
+v=8 e=12 bits=2 deg=20 drop=True peak=99 final=8/8 nonzeroTop=14 firstLost=(8, (6, 7), (0, 1, 2, 3), 6, 2)
+v=8 e=12 bits=3 deg=20 drop=False peak=127 final=127/128 nonzeroTop=5 firstLost=(8, (6, 7), (0, 1, 2, 3, 4, 5), 5, 2)
+v=8 e=12 bits=3 deg=20 drop=True peak=127 final=8/8 nonzeroTop=2 firstLost=(8, (6, 7), (0, 1, 2, 3, 4, 5), 5, 2)
+v=8 e=12 bits=6 deg=20 drop=True peak=128 final=8/8 nonzeroTop=0 firstLost=None
+cycle rank 9 max coefficient 212 vacuum [1, 0, 0, 0, 11, 0, 36, 0, 99, 0, 184, 0, 157, 0, 20, 0, 4, 0, 0, 0, 0]
+v=12 e=20 bits=1 deg=28 drop=True peak=29 final=7/8 nonzeroTop=31 firstLost=(4, (2, 3), (0, 1), 3, 1)
+v=12 e=20 bits=2 deg=28 drop=True peak=99 final=8/8 nonzeroTop=28 firstLost=(8, (6, 7), (0, 1, 2, 3), 6, 2)
+v=12 e=20 bits=3 deg=28 drop=True peak=127 final=8/8 nonzeroTop=4 firstLost=(8, (6, 7), (0, 1, 2, 3, 4, 5), 5, 2)
+v=12 e=20 bits=10 deg=28 drop=True peak=128 final=8/8 nonzeroTop=0 firstLost=None
+All comparisons passed. firstLost=(step,edge,retained,degree,increment mod 2^r).

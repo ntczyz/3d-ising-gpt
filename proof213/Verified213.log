@@ -1,0 +1,53 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Light213.lean exit=0
+'Sparse213.selected' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Sparse213.light' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Sparse213.conservation' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Sparse213.light_seam' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Sparse213.bounded' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Sparse213.reindex' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Sparse213.sparse' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Boxes213.lean exit=0
+'Sparse213.cycleStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sparse213.sameBox' depends on axioms: [Quot.sound, propext, Classical.choice]
+'Sparse213.axisSplit' depends on axioms: [Classical.choice, propext, Quot.sound]
+'Sparse213.owners' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Sparse213.contract' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Carry213.lean exit=0
+'Sparse213.lowBound' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Sparse213.digitPayload' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Sparse213.injectMarks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sparse213.degreeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sparse213.truncated_trace' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Sparse213.recover' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Edge213.lean exit=0
+'Sparse213.cut2' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Sparse213.broken' depends on axioms: [propext, Quot.sound]
+'Sparse213.lineEnergy' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Sparse213.energy' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Entropy213.lean exit=0
+'Sparse213.packets' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Sparse213.packet_log' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Sparse213.scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sparse213.boxSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Marked213.lean exit=0
+'Sparse213.mark_ok' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Sparse213.mark_equal' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Sparse213.factorMark' depends on axioms: [propext, Quot.sound]
+'Sparse213.markedEval' depends on axioms: [propext, Quot.sound]
+'Sparse213.oneTrace' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Price213.lean exit=0
+'Sparse213.slotLog' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Sparse213.expense' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Thermal213.lean exit=0
+'Sparse213.valuation' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Sparse213.model' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Sparse213.dyadic_sum' depends on axioms: [propext, Quot.sound, Classical.choice]

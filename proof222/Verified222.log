@@ -1,0 +1,73 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Switch221.lean exit=0
+'Interval221.centre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.denomPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.effective' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Window222.lean exit=0
+'Rays222.radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rays222.bridgeWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rays222.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rays222.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Mob222.lean exit=0
+'Rays222.star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rays222.good.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rays222.stepPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rays222.attach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rays222.flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rays222.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rays222.strictLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Bridge222.lean exit=0
+'Rays222.logBridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rays222.leftBridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Chain222.lean exit=0
+'Rays222.digit.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rays222.stepGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rays222.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rays222.flipEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rays222.band' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Thick222.lean exit=0
+'Rays222.Thick.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rays222.Thick.pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Merge222.lean exit=0
+'Rays222.Thick.addCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Rung222.lean exit=0
+'Rays222.relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rays222.gapBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rays222.childBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rays222.wide.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Mesh222.lean exit=0
+'Rays222.realizeMesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Narrow222.lean exit=0
+'Rays222.narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rays222.tower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Output222.lean exit=0
+'Rays222.ratioBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rays222.leafControl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rays222.twoRays' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Single222.lean exit=0
+'Rays222.digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rays222.enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rays222.singleGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rays222.defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Physical222.lean exit=0
+'Rays222.trueT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rays222.trueRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rays222.edgeOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rays222.bandCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rays222.physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rays222.exchangeGap' depends on axioms: [propext, Classical.choice, Quot.sound]

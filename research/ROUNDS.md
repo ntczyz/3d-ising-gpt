@@ -1,4 +1,4 @@
-# 第 1–212 轮研究入口
+# 第 1–227 轮研究入口
 
 同一轮可能有多个分支。这里选一个便于追溯的入口，跨轮比较见[主题与边界](TOPICS.md)。早期专题从分割编号回溯，未给早期通用模块强行标定轮次。
 
@@ -45,7 +45,7 @@
 | 37 | [双行六阶和自由端](../Resume37.md) | [WIDTH](TOPICS.md#width) · [BAND](TOPICS.md#band) · [CORNER](TOPICS.md#corner) |
 | 38 | [集体激发与四臂项](../Resume38.md) | [WHEEL](TOPICS.md#wheel) · [BAND](TOPICS.md#band) · [COLLECT](TOPICS.md#collect) |
 | 39 | [集体模式、宽度规律和形式化缺口](../Resume39.md) | [BAND](TOPICS.md#band) · [COLLECT](TOPICS.md#collect) · [LITERATURE](TOPICS.md#literature) |
-| 40 | [模拟对照和表示类限制](../Resume40.md) | [COLLECT](TOPICS.md#collect) · [LITERATURE](TOPICS.md#literature) |
+| 40 | [模拟对照和表示类限制](../Resume40.md) | [COLLECT](TOPICS.md#collect) · [LITERATURE](TOPICS.md#literature) · [PINCLOUD](TOPICS.md#pincloud) |
 | 41 | [六个端点与整管主态](../Resume41.md) | [COLLECT](TOPICS.md#collect) |
 | 42 | [单柱谱消元与隐态延迟](../Resume42.md) | [BAND](TOPICS.md#band) · [COLLECT](TOPICS.md#collect) · [RETURN](TOPICS.md#return) |
 | 43 | [原始集体激发的密度限制](../Resume43.md) | [BAND](TOPICS.md#band) · [COLLECT](TOPICS.md#collect) |
@@ -61,9 +61,9 @@
 | 53 | [十字中心的所有游程](../Resume53.md) | [WHEEL](TOPICS.md#wheel) |
 | 54 | [两十字相接与主根次数](../Resume54.md) | [WIDTH](TOPICS.md#width) · [WHEEL](TOPICS.md#wheel) |
 | 55 | [十字链的空间压缩](../Resume55.md) | [WHEEL](TOPICS.md#wheel) |
-| 56 | [棋盘柱的均温消元](../Resume56.md) | [DECIMATE](TOPICS.md#decimate) |
+| 56 | [棋盘柱的均温消元](../Resume56.md) | [DECIMATE](TOPICS.md#decimate) · [RAYPAIR](TOPICS.md#raypair) |
 | 57 | [指数七的立方格抽样](../Resume57.md) | [DECIMATE](TOPICS.md#decimate) |
-| 58 | [抽样后的首批均匀相互作用](../Resume58.md) | [DECIMATE](TOPICS.md#decimate) |
+| 58 | [抽样后的首批均匀相互作用](../Resume58.md) | [DECIMATE](TOPICS.md#decimate) · [PORTBITS](TOPICS.md#portbits) · [PINCLOUD](TOPICS.md#pincloud) |
 | 59 | [十六自旋项与历史文献](../Resume59.md) | [DECIMATE](TOPICS.md#decimate) · [LITERATURE](TOPICS.md#literature) |
 | 60 | [自由端激发的模式数量](../Resume60.md) | [BAND](TOPICS.md#band) |
 | 61 | [主根方程中的界面高度](../Resume61.md) | [LOW](TOPICS.md#low) |
@@ -84,7 +84,7 @@
 | 76 | [六点反馈及可剔除的集体模式](../Resume76.md) | [SLANT](TOPICS.md#slant) · [PF](TOPICS.md#pf) · [RETURN](TOPICS.md#return) |
 | 77 | [三乘四管、不可约性和根式](../Resume77.md) | [WIDTH](TOPICS.md#width) · [CIRCUIT](TOPICS.md#circuit) |
 | 78 | [主配对和的精确代数门槛](../Resume78.md) | [WIDTH](TOPICS.md#width) · [CIRCUIT](TOPICS.md#circuit) |
-| 79 | [无限格局部相关与自避路径](../Resume79.md) | [BASIC](TOPICS.md#basic) · [CAUSAL](TOPICS.md#causal) |
+| 79 | [无限格局部相关与自避路径](../Resume79.md) | [BASIC](TOPICS.md#basic) · [CAUSAL](TOPICS.md#causal) · [RAYPAIR](TOPICS.md#raypair) |
 | 80 | [三角端口和六点反馈](../Resume80.md) | [SLANT](TOPICS.md#slant) |
 | 81 | [斜切面边环、十点反馈与秩](../Resume81.md) | [SLANT](TOPICS.md#slant) |
 | 82 | [首个内部点和周界截断](../Resume82.md) | [SLANT](TOPICS.md#slant) |
@@ -106,11 +106,11 @@
 | 98 | [扩域和算术检验](../Resume98.md) | [MOD](TOPICS.md#mod) · [SATJET](TOPICS.md#satjet) · [RETURN16](TOPICS.md#return16) · [MODFOUR](TOPICS.md#modfour) |
 | 99 | [一维链和二维层组成的三维相关](../Resume99.md) | [SLAB](TOPICS.md#slab) · [PF](TOPICS.md#pf) |
 | 100 | [贝塞尔窗口、复零点及多源传递](../Resume100.md) | [WIND](TOPICS.md#wind) · [BESSEL](TOPICS.md#bessel) |
-| 101 | [复零点的适用边界](../Resume101.md) | [BESSEL](TOPICS.md#bessel) |
+| 101 | [复零点的适用边界](../Resume101.md) | [BESSEL](TOPICS.md#bessel) · [CUMTRUNC](TOPICS.md#cumtrunc) · [PORTBITS](TOPICS.md#portbits) |
 | 102 | [带标记绕行的代数母函数](../Resume102.md) | [BESSEL](TOPICS.md#bessel) · [MOD](TOPICS.md#mod) |
-| 103 | [单方向全阶求和和双向退步](../Resume103.md) | [BESSEL](TOPICS.md#bessel) · [MOD](TOPICS.md#mod) |
+| 103 | [单方向全阶求和和双向退步](../Resume103.md) | [BESSEL](TOPICS.md#bessel) · [MOD](TOPICS.md#mod) · [PINCLOUD](TOPICS.md#pincloud) |
 | 104 | [三源行列式和四面体不可消项](../Resume104.md) | [PF](TOPICS.md#pf) · [BESSEL](TOPICS.md#bessel) · [MOD](TOPICS.md#mod) |
-| 105 | [轴向相关的模八降维](../Resume105.md) | [BESSEL](TOPICS.md#bessel) · [MOD](TOPICS.md#mod) · [HARDLOCK](TOPICS.md#hardlock) · [SATJET](TOPICS.md#satjet) · [RETURN16](TOPICS.md#return16) · [CONTACTALL](TOPICS.md#contactall) |
+| 105 | [轴向相关的模八降维](../Resume105.md) | [BESSEL](TOPICS.md#bessel) · [MOD](TOPICS.md#mod) · [HARDLOCK](TOPICS.md#hardlock) · [SATJET](TOPICS.md#satjet) · [RETURN16](TOPICS.md#return16) · [CONTACTALL](TOPICS.md#contactall) · [COVORDER](TOPICS.md#covorder) · [TORUSCAP](TOPICS.md#toruscap) |
 | 106 | [反射和四位系数](../Resume106.md) | [MOD](TOPICS.md#mod) · [SATJET](TOPICS.md#satjet) · [RETURN16](TOPICS.md#return16) · [MODFOUR](TOPICS.md#modfour) |
 | 107 | [特殊复温的整面联合权重](../Resume107.md) | [ARITH](TOPICS.md#arith) |
 | 108 | [两层响应及实温面积项](../Resume108.md) | [ARITH](TOPICS.md#arith) |
@@ -140,7 +140,7 @@
 | 132 | [低温分叉与闭环](../Resume132.md) | [LOW](TOPICS.md#low) |
 | 133 | [开放截面端口矩阵和线性记忆](../Resume133.md) | [POLES](TOPICS.md#poles) · [CIRCUIT](TOPICS.md#circuit) · [MODFOUR](TOPICS.md#modfour) |
 | 134 | [轴互换与面间长返回](../Resume134.md) | [SLAB](TOPICS.md#slab) · [POLES](TOPICS.md#poles) |
-| 135 | [各向同性幂级数的模幂检验](../Resume135.md) | [MOD](TOPICS.md#mod) · [POLES](TOPICS.md#poles) · [LITERATURE](TOPICS.md#literature) · [STACKS](TOPICS.md#stacks) · [CUBICDIM](TOPICS.md#cubicdim) · [RETURN16](TOPICS.md#return16) |
+| 135 | [各向同性幂级数的模幂检验](../Resume135.md) | [MOD](TOPICS.md#mod) · [POLES](TOPICS.md#poles) · [LITERATURE](TOPICS.md#literature) · [STACKS](TOPICS.md#stacks) · [CUBICDIM](TOPICS.md#cubicdim) · [RETURN16](TOPICS.md#return16) · [CUMTRUNC](TOPICS.md#cumtrunc) |
 | 136 | [层间传播与两个四键界面](../Resume136.md) | [COLLECT](TOPICS.md#collect) · [POLES](TOPICS.md#poles) · [LITERATURE](TOPICS.md#literature) · [LOCALMOD](TOPICS.md#localmod) · [SATJET](TOPICS.md#satjet) · [RETURN16](TOPICS.md#return16) |
 | 137 | [相邻四键界面的接触](../Resume137.md) | [COLLECT](TOPICS.md#collect) · [POLES](TOPICS.md#poles) |
 | 138 | [柱长、最低横向阶和完美匹配](../Resume138.md) | [COLLECT](TOPICS.md#collect) · [POLES](TOPICS.md#poles) |
@@ -157,20 +157,20 @@
 | 149 | [固定管的连通正和与反向路径](../Resume149.md) | [DIST](TOPICS.md#dist) · [RECON](TOPICS.md#recon) |
 | 150 | [首次回返与主根误差](../Resume150.md) | [BOUNDS](TOPICS.md#bounds) · [RECON](TOPICS.md#recon) · [RETURN](TOPICS.md#return) |
 | 151 | [前缀命中的指数尾](../Resume151.md) | [BOUNDS](TOPICS.md#bounds) · [RECON](TOPICS.md#recon) · [RETURN](TOPICS.md#return) |
-| 152 | [消元后主根夹界](../Resume152.md) | [BOUNDS](TOPICS.md#bounds) · [RECON](TOPICS.md#recon) |
+| 152 | [消元后主根夹界](../Resume152.md) | [BOUNDS](TOPICS.md#bounds) · [RECON](TOPICS.md#recon) · [COVORDER](TOPICS.md#covorder) |
 | 153 | [辅助孤立点和多层分布重建](../Resume153.md) | [RECON](TOPICS.md#recon) |
-| 154 | [自由初态的行配置下界](../Resume154.md) | [RECON](TOPICS.md#recon) |
+| 154 | [自由初态的行配置下界](../Resume154.md) | [RECON](TOPICS.md#recon) · [ALLORDERS](TOPICS.md#allorders) |
 | 155 | [重建主向量需要的观测数](../Resume155.md) | [RECON](TOPICS.md#recon) |
 | 156 | [角传递与中心行](../Resume156.md) | [CORNER](TOPICS.md#corner) |
 | 157 | [从正反传递恢复角权](../Resume157.md) | [CORNER](TOPICS.md#corner) |
 | 158 | [守恒块和主态](../Resume158.md) | [WIDTH](TOPICS.md#width) · [CORNER](TOPICS.md#corner) |
-| 159 | [双行非负递推和第三行](../Resume159.md) | [CORNER](TOPICS.md#corner) |
+| 159 | [双行非负递推和第三行](../Resume159.md) | [CORNER](TOPICS.md#corner) · [ALLORDERS](TOPICS.md#allorders) |
 | 160 | [长方体的格雷码消元](../Resume160.md) | [DECIMATE](TOPICS.md#decimate) · [CORNER](TOPICS.md#corner) · [HALF](TOPICS.md#half) |
 | 161 | [去除点场与圈空间递推](../Resume161.md) | [DECIMATE](TOPICS.md#decimate) · [HALF](TOPICS.md#half) |
 | 162 | [局部可行和真实贡献](../Resume162.md) | [DECIMATE](TOPICS.md#decimate) · [HALF](TOPICS.md#half) |
 | 163 | [同层正贡献分支数](../Resume163.md) | [DECIMATE](TOPICS.md#decimate) · [HALF](TOPICS.md#half) |
 | 164 | [跨层计数和局部权合并](../Resume164.md) | [DECIMATE](TOPICS.md#decimate) · [HALF](TOPICS.md#half) |
-| 165 | [周期格逐块选轴与配对](../Resume165.md) | [DECIMATE](TOPICS.md#decimate) · [HALF](TOPICS.md#half) |
+| 165 | [周期格逐块选轴与配对](../Resume165.md) | [DECIMATE](TOPICS.md#decimate) · [HALF](TOPICS.md#half) · [PORTBITS](TOPICS.md#portbits) |
 | 166 | [三面标志及特征标消项](../Resume166.md) | [DECIMATE](TOPICS.md#decimate) · [HALF](TOPICS.md#half) |
 | 167 | [双重求和与正列权](../Resume167.md) | [DECIMATE](TOPICS.md#decimate) · [HALF](TOPICS.md#half) |
 | 168 | [固定标志的六平面传递](../Resume168.md) | [DECIMATE](TOPICS.md#decimate) · [HALF](TOPICS.md#half) |
@@ -197,24 +197,39 @@
 | 189 | [四点带下一阶与二维缺陷核](../Resume189.md) | [WIND](TOPICS.md#wind) · [SLAB](TOPICS.md#slab) · [PF](TOPICS.md#pf) · [FOUR](TOPICS.md#four) · [DIM](TOPICS.md#dim) · [MODFOUR](TOPICS.md#modfour) |
 | 190 | [任意维求和后回三维](../Resume190.md) | [SHELL](TOPICS.md#shell) · [DIM](TOPICS.md#dim) · [ZEROLOCAL](TOPICS.md#zerolocal) |
 | 191 | [两条同终点行走和修正](../Resume191.md) | [SHELL](TOPICS.md#shell) · [DIM](TOPICS.md#dim) |
-| 192 | [任意维外场展开与零场](../Resume192.md) | [DIM](TOPICS.md#dim) · [ZEROLOCAL](TOPICS.md#zerolocal) · [HARDLOCK](TOPICS.md#hardlock) · [FEJER](TOPICS.md#fejer) · [CHANGE](TOPICS.md#change) |
-| 193 | [算术张量、复温点与八阶](../Resume193.md) | [ARITH](TOPICS.md#arith) · [MOD](TOPICS.md#mod) · [DIM](TOPICS.md#dim) |
+| 192 | [任意维外场展开与零场](../Resume192.md) | [DIM](TOPICS.md#dim) · [ZEROLOCAL](TOPICS.md#zerolocal) · [HARDLOCK](TOPICS.md#hardlock) · [FEJER](TOPICS.md#fejer) · [CHANGE](TOPICS.md#change) · [PINUNIFORM](TOPICS.md#pinuniform) · [ZEROCERT](TOPICS.md#zerocert) |
+| 193 | [算术张量、复温点与八阶](../Resume193.md) | [ARITH](TOPICS.md#arith) · [MOD](TOPICS.md#mod) · [DIM](TOPICS.md#dim) · [SPARSETRACE](TOPICS.md#sparsetrace) |
 | 194 | [数字递推、选根限制和三路总数](../Resume194.md) | [WIND](TOPICS.md#wind) · [INVERSE](TOPICS.md#inverse) · [CONTACT](TOPICS.md#contact) · [DIAGONAL](TOPICS.md#diagonal) · [ARITH](TOPICS.md#arith) · [BESSEL](TOPICS.md#bessel) · [TEMP](TOPICS.md#temp) · [CIRCUIT](TOPICS.md#circuit) · [JOINT](TOPICS.md#joint) |
 | 195 | [首项消去与投影的形式化](../proof195/Euler.md) | [DIAGONAL](TOPICS.md#diagonal) |
-| 196 | [零场的普通求和](../proof196/Sech.md) | [ZEROLOCAL](TOPICS.md#zerolocal) · [POSITIVITY](TOPICS.md#positivity) · [FEJER](TOPICS.md#fejer) · [CHANGE](TOPICS.md#change) · [CONTACTALL](TOPICS.md#contactall) |
+| 196 | [零场的普通求和](../proof196/Sech.md) | [ZEROLOCAL](TOPICS.md#zerolocal) · [POSITIVITY](TOPICS.md#positivity) · [FEJER](TOPICS.md#fejer) · [CHANGE](TOPICS.md#change) · [CONTACTALL](TOPICS.md#contactall) · [SPARSETRACE](TOPICS.md#sparsetrace) · [PINUNIFORM](TOPICS.md#pinuniform) · [ALLORDERS](TOPICS.md#allorders) |
 | 197 | [对数换元与绝对尾](../proof197/Log.md) | [ZEROLOCAL](TOPICS.md#zerolocal) · [CHANGE](TOPICS.md#change) |
-| 198 | [删键比较和原图增益界](../proof198/Lock.md) | [HARDLOCK](TOPICS.md#hardlock) · [QUENCHED](TOPICS.md#quenched) |
+| 198 | [删键比较和原图增益界](../proof198/Lock.md) | [HARDLOCK](TOPICS.md#hardlock) · [QUENCHED](TOPICS.md#quenched) · [FIELDCOST](TOPICS.md#fieldcost) · [ZEROCERT](TOPICS.md#zerocert) · [MASSBOUND](TOPICS.md#massbound) · [TORUSCAP](TOPICS.md#toruscap) |
 | 199 | [留数判据的反例和链](../proof199/Moments.md) | [POSITIVITY](TOPICS.md#positivity) |
-| 200 | [相关端点的梯形末端](../proof200/Rails.md) | [POSITIVITY](TOPICS.md#positivity) |
-| 201 | [左侧温度模与局部律](../proof201/Modulus.md) | [LOCALMOD](TOPICS.md#localmod) · [FEJER](TOPICS.md#fejer) · [QUENCHED](TOPICS.md#quenched) · [CHANGE](TOPICS.md#change) |
-| 202 | [高场换权和最近邻精度](../proof202/Fejer.md) | [FEJER](TOPICS.md#fejer) · [QUENCHED](TOPICS.md#quenched) · [CHANGE](TOPICS.md#change) |
-| 203 | [重叠平移图案与局部自旋公式](../proof203/Quenched.md) | [HARDLOCK](TOPICS.md#hardlock) · [QUENCHED](TOPICS.md#quenched) · [CHANGE](TOPICS.md#change) |
+| 200 | [相关端点的梯形末端](../proof200/Rails.md) | [POSITIVITY](TOPICS.md#positivity) · [REALPINS](TOPICS.md#realpins) |
+| 201 | [左侧温度模与局部律](../proof201/Modulus.md) | [LOCALMOD](TOPICS.md#localmod) · [FEJER](TOPICS.md#fejer) · [QUENCHED](TOPICS.md#quenched) · [CHANGE](TOPICS.md#change) · [ALLORDERS](TOPICS.md#allorders) · [SQUEEZE](TOPICS.md#squeeze) · [FIELDCOST](TOPICS.md#fieldcost) · [MASSBOUND](TOPICS.md#massbound) |
+| 202 | [高场换权和最近邻精度](../proof202/Fejer.md) | [FEJER](TOPICS.md#fejer) · [QUENCHED](TOPICS.md#quenched) · [CHANGE](TOPICS.md#change) · [SPARSETRACE](TOPICS.md#sparsetrace) · [ABELLIMIT](TOPICS.md#abellimit) |
+| 203 | [重叠平移图案与局部自旋公式](../proof203/Quenched.md) | [HARDLOCK](TOPICS.md#hardlock) · [QUENCHED](TOPICS.md#quenched) · [CHANGE](TOPICS.md#change) · [SPARSETRACE](TOPICS.md#sparsetrace) · [ALLORDERS](TOPICS.md#allorders) |
 | 204 | [低温近方形整段与混合微分关系](../proof204/Rim.md) | [RIM](TOPICS.md#rim) · [STACKS](TOPICS.md#stacks) |
 | 205 | [固定纵向代数参数与多层余项](../proof205/Stacks.md) | [STACKS](TOPICS.md#stacks) |
 | 206 | [等耦合高温模二导数空间的三次增长](../proof206/Cubic.md) | [CUBICDIM](TOPICS.md#cubicdim) · [JOINT](TOPICS.md#joint) · [SATJET](TOPICS.md#satjet) · [GHOST](TOPICS.md#ghost) |
 | 207 | [配分函数二阶障碍与五个热力学量的联合独立](../proof207/Joint.md) | [JOINT](TOPICS.md#joint) · [SATJET](TOPICS.md#satjet) |
 | 208 | [等耦合能量的二进高位与有限扩张判据](../proof208/Saturation.md) | [SATJET](TOPICS.md#satjet) · [RETURN16](TOPICS.md#return16) · [CONTACTALL](TOPICS.md#contactall) |
 | 209 | [等耦合能量模16、偏轴交叉返回与四次域](../proof209/Return.md) | [RETURN16](TOPICS.md#return16) · [CONTACTALL](TOPICS.md#contactall) · [GHOST](TOPICS.md#ghost) |
-| 210 | [任意有限源的局部方差与温度有理常数项展开](../proof210/Contact.md) | [CONTACTALL](TOPICS.md#contactall) · [GHOST](TOPICS.md#ghost) · [MODFOUR](TOPICS.md#modfour) |
+| 210 | [任意有限源的局部方差与温度有理常数项展开](../proof210/Contact.md) | [CONTACTALL](TOPICS.md#contactall) · [GHOST](TOPICS.md#ghost) · [MODFOUR](TOPICS.md#modfour) · [CUMTRUNC](TOPICS.md#cumtrunc) |
 | 211 | [单核温度子列升位与完整首位的逆向恢复](../proof211/Ghost.md) | [GHOST](TOPICS.md#ghost) · [MODFOUR](TOPICS.md#modfour) |
 | 212 | [单圈降维，三维配分函数的模四公式和能量递增精度](../proof212/Plane.md) | [MODFOUR](TOPICS.md#modfour) |
+| 213 | [算术张量局部值与三维稀疏切面的次指数生成](../proof213/Sparse.md) | [SPARSETRACE](TOPICS.md#sparsetrace) · [ABELLIMIT](TOPICS.md#abellimit) · [ZEROCERT](TOPICS.md#zerocert) |
+| 214 | [从稳定场系数提取自发磁化并消去零场压强一阶误差](../proof214/Boundary.md) | [ABELLIMIT](TOPICS.md#abellimit) · [PINUNIFORM](TOPICS.md#pinuniform) · [ALLORDERS](TOPICS.md#allorders) · [ZEROCERT](TOPICS.md#zerocert) |
+| 215 | [任意正钉点的一致单点磁化、异号区的精确消项和首个转弯反馈](../proof215/Pinned.md) | [PINUNIFORM](TOPICS.md#pinuniform) · [ALLORDERS](TOPICS.md#allorders) · [SQUEEZE](TOPICS.md#squeeze) · [COVORDER](TOPICS.md#covorder) · [ZEROCERT](TOPICS.md#zerocert) |
+| 216 | [全温正相任意点数的一致求值与高阶自旋乘积的锐几何项](../proof216/Orders.md) | [ALLORDERS](TOPICS.md#allorders) · [SQUEEZE](TOPICS.md#squeeze) |
+| 217 | [全温正相有理级数的有效选阶与自由盒磁化下界](../proof217/Squeeze.md) | [SQUEEZE](TOPICS.md#squeeze) · [FIELDCOST](TOPICS.md#fieldcost) · [ZEROCERT](TOPICS.md#zerocert) · [MASSBOUND](TOPICS.md#massbound) |
+| 218 | [任意插键的普通累积量整除与模幂接缝闭合](../proof218/Cumulant.md) | [CUMTRUNC](TOPICS.md#cumtrunc) · [PORTBITS](TOPICS.md#portbits) |
+| 219 | [同温三维边子图的端口容量与无源续接判别](../proof219/Ports.md) | [PORTBITS](TOPICS.md#portbits) · [PINCLOUD](TOPICS.md#pincloud) · [REALPINS](TOPICS.md#realpins) |
+| 220 | [完整均匀立方格上实际条件矩的解析唯一性](../proof220/Conditional.md) | [PINCLOUD](TOPICS.md#pincloud) · [REALPINS](TOPICS.md#realpins) · [RAYPAIR](TOPICS.md#raypair) |
+| 221 | [完整晶格条件矩闭包的全维内点与精度代价](../proof221/Interior.md) | [REALPINS](TOPICS.md#realpins) · [RAYPAIR](TOPICS.md#raypair) |
+| 222 | [两条直链覆盖全部五档端点之间的空隙](../proof222/Rays.md) | [RAYPAIR](TOPICS.md#raypair) |
+| 223 | [任意实向量下的外场协方差矩阵序](../proof223/Field.md) | [COVORDER](TOPICS.md#covorder) · [FIELDCOST](TOPICS.md#fieldcost) · [MASSBOUND](TOPICS.md#massbound) · [TORUSCAP](TOPICS.md#toruscap) |
+| 224 | [撤场的平方距离与磁化的全温积分幂律](../proof224/Bridge.md) | [FIELDCOST](TOPICS.md#fieldcost) · [ZEROCERT](TOPICS.md#zerocert) · [MASSBOUND](TOPICS.md#massbound) |
+| 225 | [高场单表的全温定阶证书、条件磁化与绝对尾](../proof225/Certificate.md) | [ZEROCERT](TOPICS.md#zerocert) · [MASSBOUND](TOPICS.md#massbound) |
+| 226 | [三维周期格的有质量红外界与撤场系数 5](../proof226/Capacity.md) | [MASSBOUND](TOPICS.md#massbound) · [TORUSCAP](TOPICS.md#toruscap) |
+| 227 | [三维偶周期格的实际删键与低频方差](../proof227/Bound.md) | [TORUSCAP](TOPICS.md#toruscap) |

@@ -1,0 +1,24 @@
+{
+  "delta": "保留两分母的乘积，按双副本共负点和异号点的边展开验证每阶抵消，计算最短路径的全部几何因子和精确漏阶。",
+  "id": "215-path",
+  "kind": "extend",
+  "prior": {
+    "Field192.md": "af0e8ef9cf2948b4c567f43eeb1cadc22aebb265afa0305cbe0ceeddbe52f6d1",
+    "Fold152.md": "5a555d27260c45a82915045dca283a30e17c51cf8cf966d5cb7c066b5df44f98",
+    "Pin192.lean": "bc1159f32889ec889aa01e73164e43f617f52e827f792e3359941f6ce9a88491",
+    "Resume116.md": "38da75d71e90b53f6adb689c3ae0018728dd04ad6b0ef86bb496334f04e301f0",
+    "Resume85.md": "453e68dd33c762f08215fde15dcd051bd8ab2e9f7cc5dc681196e8cc761addc2",
+    "proof213/Sparse.md": "5d38e98dbd9ae7faec3d7d1797c0ce0969f760d5cc35e94e34d418fd50ea44f5",
+    "proof214/Boundary.md": "8007552265d367eee9bea99beed51c034cd33ebe479da55dc98a8c5f7ffda8dd"
+  },
+  "question": "已有条件磁化计划中，找出几何截断的首个漏项及最短路系数",
+  "route": {
+    "baseline": "192 有钉点分式。152 两副本换色用于偶源边界误差。85 和 116 的路径阶数是温度 tanh K，不能给出任意固定 K 时的强场活动度距离差额首项。本轮 215-conditional 计划要求截断支撑，未登记正差值系数。",
+    "checked_topics": [],
+    "screen": "research/routes/215-path.scan.json",
+    "sha256": "5e875f5ac5af75f9f05ace46e2e9913323ccc94a9671b5e4b67b19cc0768a1bf"
+  },
+  "scope": "均匀 K 的简单立方有限环面和无限格稳定强场系数。正钉 S 与更多正钉 T 相比，考察目标单点条件磁化的差。",
+  "stop": "若双副本异色边并非独立的两色权，最短阶另有遗漏，或旧稿已经给出同一高场差值，停止这一子题并指出缺口。",
+  "topics": []
+}

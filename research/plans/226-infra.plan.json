@@ -1,0 +1,35 @@
+{
+  "delta": "用低频容量和一阶矩共同约束，证明更小的常数或可以实际使用的新频率限制，比较直接 IRB。",
+  "id": "226-infra",
+  "kind": "extend",
+  "prior": {
+    "Field192.md": "af0e8ef9cf2948b4c567f43eeb1cadc22aebb265afa0305cbe0ceeddbe52f6d1",
+    "proof197/Log.md": "d667d38b2c898f82e7f35b4a27c8dd2c20118b5c19c5628719399d5b86190507",
+    "proof198/Lock.md": "a9975d8c04091826c28ab22c58e35d9a378fa724dd78f270169d48cbf9ca22dd",
+    "proof202/Fejer.md": "90eb34ab84c8953e0417b8f10c8df49b9979adb8aa3bd97deecb8ac899b51a2b",
+    "proof214/Boundary.md": "8007552265d367eee9bea99beed51c034cd33ebe479da55dc98a8c5f7ffda8dd",
+    "proof215/Pinned.md": "087b1dc9110cce45db2931c0b48664b9eec22fe4e60398ecd8074305d22a62d1",
+    "proof217/Squeeze.md": "7af830ad89e4c128f0d2b79104ef8ab3cd6fed92cbbb93cf8bb17e9863ec379a",
+    "proof223/Field.md": "3a86fc958a899055afad8ded1ea3cba3f7a185d9a7dd13307f6efaef342bdfd2",
+    "proof224/Bridge.md": "ae477d424b3ddc47335d1b5b110fb531d7b5058f1b00b58d088dc510f0418a7d",
+    "proof224/Integrated.md": "915ded44100ae3ee551d81c77f66536454d1ede2b0c3979160b5194e7717546b",
+    "proof225/Certificate.md": "2b5344fffa3fe5bf7c309ee0a4766a22a549176e6adb03f8c592f7d36ca97c5e"
+  },
+  "question": "把矩阵序得到的撤场正谱从晶格红外上界中逐频扣除，求最近邻输运常数及高场数据能检验的有限谱不等式。",
+  "route": {
+    "baseline": "217 对 1/(2KL) 取块能量界 6/R，224 用空间四角与区间求和得到 243d，225 夹界只利用单键和常数矩。都没有在频率测度中优化并扣除正场谱的质量。",
+    "checked_topics": [
+      "FIELDCOST",
+      "COVORDER",
+      "CHANGE",
+      "FEJER"
+    ],
+    "screen": "research/routes/226-infra.scan.json",
+    "sha256": "3a571addfab96179c67bd72cd2b6160d467357597900ce92bb8a3c61761d0f54"
+  },
+  "scope": "三维最近邻铁磁正相，任意 K>0 及两个均匀场。",
+  "stop": "若归一化、差谱正性或相的剩余点质量存疑，不作严格频率推论。只重做旧块常数不报告为新增结果。",
+  "topics": [
+    "FEJER"
+  ]
+}

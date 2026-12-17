@@ -1,0 +1,2850 @@
+{
+  "audit_after_plan": false,
+  "coverage": {
+    "archive_unique": 4524,
+    "current_files": 3692,
+    "current_unique": 3535,
+    "entries": 915326,
+    "historical_only": 1014,
+    "new_zips": 3,
+    "total_unique": 4549,
+    "zips": 805
+  },
+  "hits": [
+    {
+      "lines": {
+        "m": 1,
+        "m2": 48,
+        "mk": 68,
+        "z": 2,
+        "下界": 5,
+        "两点": 19,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "有限盒": 1,
+        "磁化": 43,
+        "红外": 42,
+        "自发磁化": 68,
+        "自由盒": 42,
+        "钉": 70
+      },
+      "matched": [
+        "红外&自发磁化",
+        "下界&磁化&块",
+        "自发磁化&有限盒",
+        "m&z&钉",
+        "m2&红外",
+        "mk&自由盒",
+        "全温&磁化&下界",
+        "低温&红外&两点"
+      ],
+      "source": "checkpoints/pre-216-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "m2": 64,
+        "mk": 8,
+        "两点": 12,
+        "低温": 12,
+        "有限盒": 33,
+        "磁化": 33,
+        "红外": 21,
+        "自发磁化": 33,
+        "自由盒": 14,
+        "自由边界": 5,
+        "零模": 33
+      },
+      "matched": [
+        "红外&自发磁化",
+        "红外&自由边界&低温",
+        "磁化&零模",
+        "自发磁化&有限盒",
+        "红外&零模",
+        "m2&红外",
+        "mk&自由盒",
+        "低温&红外&两点"
+      ],
+      "source": "proof201/Modulus.md"
+    },
+    {
+      "lines": {
+        "m": 1,
+        "m2": 48,
+        "mk": 68,
+        "z": 2,
+        "下界": 5,
+        "两点": 19,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "有限盒": 1,
+        "磁化": 43,
+        "红外": 42,
+        "自发磁化": 68,
+        "自由盒": 42,
+        "钉": 70
+      },
+      "matched": [
+        "红外&自发磁化",
+        "下界&磁化&块",
+        "自发磁化&有限盒",
+        "m&z&钉",
+        "m2&红外",
+        "mk&自由盒",
+        "全温&磁化&下界",
+        "低温&红外&两点"
+      ],
+      "source": "research/topics.tsv"
+    },
+    {
+      "lines": {
+        "m2": 64,
+        "mk": 8,
+        "两点": 12,
+        "低温": 12,
+        "有限盒": 33,
+        "磁化": 33,
+        "红外": 21,
+        "自发磁化": 33,
+        "自由盒": 14,
+        "自由边界": 5,
+        "零模": 33
+      },
+      "matched": [
+        "红外&自发磁化",
+        "红外&自由边界&低温",
+        "磁化&零模",
+        "自发磁化&有限盒",
+        "红外&零模",
+        "m2&红外",
+        "mk&自由盒",
+        "低温&红外&两点"
+      ],
+      "source": "checkpoints/ising3d-20261216T033930Z-f3dc1fb0.zip!proof201/Modulus.md"
+    },
+    {
+      "lines": {
+        "m2": 48,
+        "mk": 68,
+        "下界": 5,
+        "两点": 19,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "有限盒": 1,
+        "磁化": 43,
+        "红外": 42,
+        "自发磁化": 68,
+        "自由盒": 42
+      },
+      "matched": [
+        "红外&自发磁化",
+        "下界&磁化&块",
+        "自发磁化&有限盒",
+        "m2&红外",
+        "mk&自由盒",
+        "全温&磁化&下界",
+        "低温&红外&两点"
+      ],
+      "source": "checkpoints/pre-215-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "infrared": 97,
+        "kr": 103,
+        "m": 9,
+        "m2": 101,
+        "magnetization": 113,
+        "z": 5,
+        "下界": 25,
+        "全温": 9,
+        "块": 23,
+        "磁化": 95,
+        "红外": 79,
+        "钉": 75
+      },
+      "matched": [
+        "下界&磁化&块",
+        "infrared&magnetization",
+        "m&z&钉",
+        "m2&红外",
+        "全温&磁化&下界",
+        "kr&magnetization"
+      ],
+      "source": "RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "z": 375,
+        "下界": 47,
+        "两点": 187,
+        "低温": 147,
+        "全温": 379,
+        "块": 57,
+        "有限盒": 9,
+        "磁化": 557,
+        "红外": 411,
+        "自发磁化": 557,
+        "钉": 567
+      },
+      "matched": [
+        "红外&自发磁化",
+        "下界&磁化&块",
+        "自发磁化&有限盒",
+        "m&z&钉",
+        "全温&磁化&下界",
+        "低温&红外&两点"
+      ],
+      "source": "checkpoints/pre-216-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "infrared": 97,
+        "kr": 103,
+        "m": 9,
+        "m2": 101,
+        "magnetization": 113,
+        "z": 5,
+        "下界": 25,
+        "全温": 9,
+        "块": 23,
+        "磁化": 95,
+        "红外": 79,
+        "钉": 75
+      },
+      "matched": [
+        "下界&磁化&块",
+        "infrared&magnetization",
+        "m&z&钉",
+        "m2&红外",
+        "全温&磁化&下界",
+        "kr&magnetization"
+      ],
+      "source": "checkpoints/ising3d-20261126T164521Z-89c33645.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "infrared": 97,
+        "kr": 103,
+        "m": 9,
+        "m2": 101,
+        "magnetization": 113,
+        "z": 5,
+        "下界": 25,
+        "全温": 9,
+        "块": 23,
+        "磁化": 95,
+        "红外": 79,
+        "钉": 75
+      },
+      "matched": [
+        "下界&磁化&块",
+        "infrared&magnetization",
+        "m&z&钉",
+        "m2&红外",
+        "全温&磁化&下界",
+        "kr&magnetization"
+      ],
+      "source": "checkpoints/ising3d-20261126T165101Z-078d8715.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "infrared": 97,
+        "kr": 103,
+        "m": 9,
+        "m2": 101,
+        "magnetization": 113,
+        "z": 5,
+        "下界": 25,
+        "全温": 9,
+        "块": 23,
+        "磁化": 95,
+        "红外": 79,
+        "钉": 75
+      },
+      "matched": [
+        "下界&磁化&块",
+        "infrared&magnetization",
+        "m&z&钉",
+        "m2&红外",
+        "全温&磁化&下界",
+        "kr&magnetization"
+      ],
+      "source": "checkpoints/ising3d-20261126T165150Z-0c22f42a.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "infrared": 97,
+        "kr": 103,
+        "m": 9,
+        "m2": 101,
+        "magnetization": 113,
+        "z": 5,
+        "下界": 25,
+        "全温": 9,
+        "块": 23,
+        "磁化": 95,
+        "红外": 79,
+        "钉": 75
+      },
+      "matched": [
+        "下界&磁化&块",
+        "infrared&magnetization",
+        "m&z&钉",
+        "m2&红外",
+        "全温&磁化&下界",
+        "kr&magnetization"
+      ],
+      "source": "checkpoints/ising3d-20261126T165734Z-0f4d871f.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "infrared": 97,
+        "kr": 103,
+        "m": 9,
+        "m2": 101,
+        "magnetization": 113,
+        "z": 5,
+        "下界": 25,
+        "全温": 9,
+        "块": 23,
+        "磁化": 95,
+        "红外": 79,
+        "钉": 75
+      },
+      "matched": [
+        "下界&磁化&块",
+        "infrared&magnetization",
+        "m&z&钉",
+        "m2&红外",
+        "全温&磁化&下界",
+        "kr&magnetization"
+      ],
+      "source": "checkpoints/ising3d-20261126T165956Z-05a637b3.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "infrared": 97,
+        "kr": 103,
+        "m": 9,
+        "m2": 101,
+        "magnetization": 113,
+        "z": 5,
+        "下界": 25,
+        "全温": 9,
+        "块": 23,
+        "磁化": 95,
+        "红外": 79,
+        "钉": 75
+      },
+      "matched": [
+        "下界&磁化&块",
+        "infrared&magnetization",
+        "m&z&钉",
+        "m2&红外",
+        "全温&磁化&下界",
+        "kr&magnetization"
+      ],
+      "source": "checkpoints/ising3d-20261126T170008Z-028eebbd.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "infrared": 97,
+        "kr": 103,
+        "m": 9,
+        "m2": 101,
+        "magnetization": 113,
+        "z": 5,
+        "下界": 25,
+        "全温": 9,
+        "块": 23,
+        "磁化": 95,
+        "红外": 79,
+        "钉": 75
+      },
+      "matched": [
+        "下界&磁化&块",
+        "infrared&magnetization",
+        "m&z&钉",
+        "m2&红外",
+        "全温&磁化&下界",
+        "kr&magnetization"
+      ],
+      "source": "checkpoints/ising3d-20261126T170826Z-54638850.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "infrared": 97,
+        "kr": 103,
+        "m": 9,
+        "m2": 101,
+        "magnetization": 113,
+        "z": 5,
+        "下界": 25,
+        "全温": 9,
+        "块": 23,
+        "磁化": 95,
+        "红外": 79,
+        "钉": 75
+      },
+      "matched": [
+        "下界&磁化&块",
+        "infrared&magnetization",
+        "m&z&钉",
+        "m2&红外",
+        "全温&磁化&下界",
+        "kr&magnetization"
+      ],
+      "source": "checkpoints/ising3d-20261126T172043Z-dbc41daa.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "infrared": 97,
+        "kr": 103,
+        "m": 9,
+        "m2": 101,
+        "magnetization": 113,
+        "z": 5,
+        "下界": 25,
+        "全温": 9,
+        "块": 23,
+        "磁化": 95,
+        "红外": 79,
+        "钉": 75
+      },
+      "matched": [
+        "下界&磁化&块",
+        "infrared&magnetization",
+        "m&z&钉",
+        "m2&红外",
+        "全温&磁化&下界",
+        "kr&magnetization"
+      ],
+      "source": "checkpoints/ising3d-20261126T173132Z-c8b8832e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "infrared": 97,
+        "kr": 103,
+        "m": 9,
+        "m2": 101,
+        "magnetization": 113,
+        "z": 5,
+        "下界": 25,
+        "全温": 9,
+        "块": 23,
+        "磁化": 95,
+        "红外": 79,
+        "钉": 75
+      },
+      "matched": [
+        "下界&磁化&块",
+        "infrared&magnetization",
+        "m&z&钉",
+        "m2&红外",
+        "全温&磁化&下界",
+        "kr&magnetization"
+      ],
+      "source": "checkpoints/ising3d-20261126T173804Z-97e22560.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "infrared": 97,
+        "kr": 103,
+        "m": 9,
+        "m2": 101,
+        "magnetization": 113,
+        "z": 5,
+        "下界": 25,
+        "全温": 9,
+        "块": 23,
+        "磁化": 95,
+        "红外": 79,
+        "钉": 75
+      },
+      "matched": [
+        "下界&磁化&块",
+        "infrared&magnetization",
+        "m&z&钉",
+        "m2&红外",
+        "全温&磁化&下界",
+        "kr&magnetization"
+      ],
+      "source": "checkpoints/ising3d-20261126T174636Z-0af7b472.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "infrared": 97,
+        "kr": 103,
+        "m": 9,
+        "m2": 101,
+        "magnetization": 113,
+        "z": 5,
+        "下界": 25,
+        "全温": 9,
+        "块": 23,
+        "磁化": 95,
+        "红外": 79,
+        "钉": 75
+      },
+      "matched": [
+        "下界&磁化&块",
+        "infrared&magnetization",
+        "m&z&钉",
+        "m2&红外",
+        "全温&磁化&下界",
+        "kr&magnetization"
+      ],
+      "source": "checkpoints/ising3d-20261126T175638Z-011787d6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "infrared": 97,
+        "kr": 103,
+        "m": 9,
+        "m2": 101,
+        "magnetization": 113,
+        "z": 5,
+        "下界": 25,
+        "全温": 9,
+        "块": 23,
+        "磁化": 95,
+        "红外": 79,
+        "钉": 75
+      },
+      "matched": [
+        "下界&磁化&块",
+        "infrared&magnetization",
+        "m&z&钉",
+        "m2&红外",
+        "全温&磁化&下界",
+        "kr&magnetization"
+      ],
+      "source": "checkpoints/ising3d-20261126T180541Z-0ad49001.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "infrared": 97,
+        "kr": 103,
+        "m": 9,
+        "m2": 101,
+        "magnetization": 113,
+        "z": 5,
+        "下界": 25,
+        "全温": 9,
+        "块": 23,
+        "磁化": 95,
+        "红外": 79,
+        "钉": 75
+      },
+      "matched": [
+        "下界&磁化&块",
+        "infrared&magnetization",
+        "m&z&钉",
+        "m2&红外",
+        "全温&磁化&下界",
+        "kr&magnetization"
+      ],
+      "source": "checkpoints/ising3d-20261126T181430Z-6bdbd8b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "infrared": 97,
+        "kr": 103,
+        "m": 9,
+        "m2": 101,
+        "magnetization": 113,
+        "z": 5,
+        "下界": 25,
+        "全温": 9,
+        "块": 23,
+        "磁化": 95,
+        "红外": 79,
+        "钉": 75
+      },
+      "matched": [
+        "下界&磁化&块",
+        "infrared&magnetization",
+        "m&z&钉",
+        "m2&红外",
+        "全温&磁化&下界",
+        "kr&magnetization"
+      ],
+      "source": "checkpoints/ising3d-20261126T183300Z-4a570428.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "infrared": 97,
+        "kr": 103,
+        "m": 9,
+        "m2": 101,
+        "magnetization": 113,
+        "z": 5,
+        "下界": 25,
+        "全温": 9,
+        "块": 23,
+        "磁化": 95,
+        "红外": 79,
+        "钉": 75
+      },
+      "matched": [
+        "下界&磁化&块",
+        "infrared&magnetization",
+        "m&z&钉",
+        "m2&红外",
+        "全温&磁化&下界",
+        "kr&magnetization"
+      ],
+      "source": "checkpoints/ising3d-20261127T004804Z-fc2d25f6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "infrared": 97,
+        "kr": 103,
+        "m": 9,
+        "m2": 101,
+        "magnetization": 113,
+        "z": 5,
+        "下界": 25,
+        "全温": 9,
+        "块": 23,
+        "磁化": 95,
+        "红外": 79,
+        "钉": 75
+      },
+      "matched": [
+        "下界&磁化&块",
+        "infrared&magnetization",
+        "m&z&钉",
+        "m2&红外",
+        "全温&磁化&下界",
+        "kr&magnetization"
+      ],
+      "source": "checkpoints/ising3d-20261127T005647Z-fbb9d87e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "infrared": 97,
+        "kr": 103,
+        "m": 9,
+        "m2": 101,
+        "magnetization": 113,
+        "z": 5,
+        "下界": 25,
+        "全温": 9,
+        "块": 23,
+        "磁化": 95,
+        "红外": 79,
+        "钉": 75
+      },
+      "matched": [
+        "下界&磁化&块",
+        "infrared&magnetization",
+        "m&z&钉",
+        "m2&红外",
+        "全温&磁化&下界",
+        "kr&magnetization"
+      ],
+      "source": "checkpoints/ising3d-20261127T010528Z-5db3446f.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "infrared": 97,
+        "kr": 103,
+        "m": 9,
+        "m2": 101,
+        "magnetization": 113,
+        "z": 5,
+        "下界": 25,
+        "全温": 9,
+        "块": 23,
+        "磁化": 95,
+        "红外": 79,
+        "钉": 75
+      },
+      "matched": [
+        "下界&磁化&块",
+        "infrared&magnetization",
+        "m&z&钉",
+        "m2&红外",
+        "全温&磁化&下界",
+        "kr&magnetization"
+      ],
+      "source": "checkpoints/ising3d-20261127T011744Z-972d2bed.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "infrared": 97,
+        "kr": 103,
+        "m": 9,
+        "m2": 101,
+        "magnetization": 113,
+        "z": 5,
+        "下界": 25,
+        "全温": 9,
+        "块": 23,
+        "磁化": 95,
+        "红外": 79,
+        "钉": 75
+      },
+      "matched": [
+        "下界&磁化&块",
+        "infrared&magnetization",
+        "m&z&钉",
+        "m2&红外",
+        "全温&磁化&下界",
+        "kr&magnetization"
+      ],
+      "source": "checkpoints/ising3d-20261127T013357Z-f9e5a607.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "infrared": 97,
+        "kr": 103,
+        "m": 9,
+        "m2": 101,
+        "magnetization": 113,
+        "z": 5,
+        "下界": 25,
+        "全温": 9,
+        "块": 23,
+        "磁化": 95,
+        "红外": 79,
+        "钉": 75
+      },
+      "matched": [
+        "下界&磁化&块",
+        "infrared&magnetization",
+        "m&z&钉",
+        "m2&红外",
+        "全温&磁化&下界",
+        "kr&magnetization"
+      ],
+      "source": "checkpoints/ising3d-20261127T013936Z-aded21aa.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "infrared": 97,
+        "kr": 103,
+        "m": 9,
+        "m2": 101,
+        "magnetization": 113,
+        "z": 5,
+        "下界": 25,
+        "全温": 9,
+        "块": 23,
+        "磁化": 95,
+        "红外": 79,
+        "钉": 75
+      },
+      "matched": [
+        "下界&磁化&块",
+        "infrared&magnetization",
+        "m&z&钉",
+        "m2&红外",
+        "全温&磁化&下界",
+        "kr&magnetization"
+      ],
+      "source": "checkpoints/ising3d-20261127T014704Z-72e0c4d5.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "两点": 187,
+        "低温": 147,
+        "全温": 379,
+        "块": 57,
+        "有限盒": 9,
+        "磁化": 557,
+        "红外": 411,
+        "自发磁化": 557
+      },
+      "matched": [
+        "红外&自发磁化",
+        "下界&磁化&块",
+        "自发磁化&有限盒",
+        "全温&磁化&下界",
+        "低温&红外&两点"
+      ],
+      "source": "checkpoints/pre-215-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "m2": 48,
+        "下界": 5,
+        "两点": 19,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "磁化": 43,
+        "红外": 42
+      },
+      "matched": [
+        "下界&磁化&块",
+        "m2&红外",
+        "全温&磁化&下界",
+        "低温&红外&两点"
+      ],
+      "source": "checkpoints/pre-213-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "m2": 48,
+        "下界": 5,
+        "两点": 19,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "磁化": 43,
+        "红外": 42
+      },
+      "matched": [
+        "下界&磁化&块",
+        "m2&红外",
+        "全温&磁化&下界",
+        "低温&红外&两点"
+      ],
+      "source": "checkpoints/pre-214-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "m": 9,
+        "m2": 101,
+        "z": 5,
+        "下界": 25,
+        "全温": 9,
+        "块": 23,
+        "磁化": 95,
+        "红外": 79,
+        "钉": 75
+      },
+      "matched": [
+        "下界&磁化&块",
+        "m&z&钉",
+        "m2&红外",
+        "全温&磁化&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T162415Z-c4269cf8.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "m": 9,
+        "m2": 101,
+        "z": 5,
+        "下界": 25,
+        "全温": 9,
+        "块": 23,
+        "磁化": 95,
+        "红外": 79,
+        "钉": 75
+      },
+      "matched": [
+        "下界&磁化&块",
+        "m&z&钉",
+        "m2&红外",
+        "全温&磁化&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T162825Z-69768c8d.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "m": 9,
+        "m2": 101,
+        "z": 5,
+        "下界": 25,
+        "全温": 9,
+        "块": 23,
+        "磁化": 95,
+        "红外": 79,
+        "钉": 75
+      },
+      "matched": [
+        "下界&磁化&块",
+        "m&z&钉",
+        "m2&红外",
+        "全温&磁化&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T163121Z-3e22d2b6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "m": 9,
+        "m2": 101,
+        "z": 5,
+        "下界": 25,
+        "全温": 9,
+        "块": 23,
+        "磁化": 95,
+        "红外": 79,
+        "钉": 75
+      },
+      "matched": [
+        "下界&磁化&块",
+        "m&z&钉",
+        "m2&红外",
+        "全温&磁化&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T163224Z-d159a759.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "m": 9,
+        "m2": 101,
+        "z": 5,
+        "下界": 25,
+        "全温": 9,
+        "块": 23,
+        "磁化": 95,
+        "红外": 79,
+        "钉": 75
+      },
+      "matched": [
+        "下界&磁化&块",
+        "m&z&钉",
+        "m2&红外",
+        "全温&磁化&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T163750Z-c63c1580.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "m": 9,
+        "m2": 101,
+        "z": 5,
+        "下界": 25,
+        "全温": 9,
+        "块": 23,
+        "磁化": 95,
+        "红外": 79,
+        "钉": 75
+      },
+      "matched": [
+        "下界&磁化&块",
+        "m&z&钉",
+        "m2&红外",
+        "全温&磁化&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T164235Z-18d0cd22.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "m2": 48,
+        "下界": 5,
+        "两点": 19,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "磁化": 43,
+        "红外": 42
+      },
+      "matched": [
+        "下界&磁化&块",
+        "m2&红外",
+        "全温&磁化&下界",
+        "低温&红外&两点"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "m2": 48,
+        "下界": 5,
+        "两点": 19,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "磁化": 43,
+        "红外": 42
+      },
+      "matched": [
+        "下界&磁化&块",
+        "m2&红外",
+        "全温&磁化&下界",
+        "低温&红外&两点"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "m2": 48,
+        "下界": 5,
+        "两点": 19,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "磁化": 43,
+        "红外": 42
+      },
+      "matched": [
+        "下界&磁化&块",
+        "m2&红外",
+        "全温&磁化&下界",
+        "低温&红外&两点"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "m2": 48,
+        "下界": 5,
+        "两点": 19,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "磁化": 43,
+        "红外": 42
+      },
+      "matched": [
+        "下界&磁化&块",
+        "m2&红外",
+        "全温&磁化&下界",
+        "低温&红外&两点"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "m2": 48,
+        "下界": 5,
+        "两点": 19,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "磁化": 43,
+        "红外": 42
+      },
+      "matched": [
+        "下界&磁化&块",
+        "m2&红外",
+        "全温&磁化&下界",
+        "低温&红外&两点"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "m2": 48,
+        "下界": 5,
+        "两点": 19,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "磁化": 43,
+        "红外": 42
+      },
+      "matched": [
+        "下界&磁化&块",
+        "m2&红外",
+        "全温&磁化&下界",
+        "低温&红外&两点"
+      ],
+      "source": "checkpoints/ising3d-20261216T060238Z-b4112bb9.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "m2": 48,
+        "下界": 5,
+        "两点": 19,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "磁化": 43,
+        "红外": 42
+      },
+      "matched": [
+        "下界&磁化&块",
+        "m2&红外",
+        "全温&磁化&下界",
+        "低温&红外&两点"
+      ],
+      "source": "checkpoints/ising3d-20261216T061627Z-2953b768.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "m2": 48,
+        "下界": 5,
+        "两点": 19,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "磁化": 43,
+        "红外": 42
+      },
+      "matched": [
+        "下界&磁化&块",
+        "m2&红外",
+        "全温&磁化&下界",
+        "低温&红外&两点"
+      ],
+      "source": "checkpoints/ising3d-20261216T062517Z-9a059bef.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "m": 12,
+        "z": 3,
+        "下界": 12,
+        "全温": 41,
+        "块": 23,
+        "磁化": 12,
+        "钉": 27
+      },
+      "matched": [
+        "下界&磁化&块",
+        "m&z&钉",
+        "全温&磁化&下界"
+      ],
+      "source": "Crossover99.md"
+    },
+    {
+      "lines": {
+        "m2": 75,
+        "下界": 94,
+        "全温": 41,
+        "块": 84,
+        "磁化": 28,
+        "红外": 137
+      },
+      "matched": [
+        "下界&磁化&块",
+        "m2&红外",
+        "全温&磁化&下界"
+      ],
+      "source": "ProofGapIndex39.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "z": 198,
+        "下界": 162,
+        "全温": 74,
+        "块": 3,
+        "磁化": 130,
+        "钉": 117
+      },
+      "matched": [
+        "下界&磁化&块",
+        "m&z&钉",
+        "全温&磁化&下界"
+      ],
+      "source": "checkpoints/pre-213-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "z": 198,
+        "下界": 162,
+        "全温": 74,
+        "块": 3,
+        "磁化": 130,
+        "钉": 117
+      },
+      "matched": [
+        "下界&磁化&块",
+        "m&z&钉",
+        "全温&磁化&下界"
+      ],
+      "source": "checkpoints/pre-214-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "z": 198,
+        "下界": 162,
+        "全温": 74,
+        "块": 3,
+        "磁化": 130,
+        "钉": 117
+      },
+      "matched": [
+        "下界&磁化&块",
+        "m&z&钉",
+        "全温&磁化&下界"
+      ],
+      "source": "checkpoints/pre-215-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "z": 198,
+        "下界": 162,
+        "全温": 74,
+        "块": 3,
+        "磁化": 130,
+        "钉": 117
+      },
+      "matched": [
+        "下界&磁化&块",
+        "m&z&钉",
+        "全温&磁化&下界"
+      ],
+      "source": "checkpoints/pre-216-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "下界": 21,
+        "全温": 17,
+        "块": 27,
+        "有限盒": 29,
+        "磁化": 27,
+        "自发磁化": 29
+      },
+      "matched": [
+        "下界&磁化&块",
+        "自发磁化&有限盒",
+        "全温&磁化&下界"
+      ],
+      "source": "connected-seam.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "mk": 24,
+        "z": 3,
+        "下界": 51,
+        "块": 38,
+        "磁化": 28,
+        "自由盒": 32,
+        "钉": 44
+      },
+      "matched": [
+        "下界&磁化&块",
+        "m&z&钉",
+        "mk&自由盒"
+      ],
+      "source": "proof196/Sech.md"
+    },
+    {
+      "lines": {
+        "下界": 151,
+        "全温": 12,
+        "可计算": 80,
+        "块": 163,
+        "有序相": 12,
+        "磁化": 1
+      },
+      "matched": [
+        "下界&磁化&块",
+        "磁化&有序相&可计算",
+        "全温&磁化&下界"
+      ],
+      "source": "proof214/Boundary.md"
+    },
+    {
+      "lines": {
+        "m": 5,
+        "z": 81,
+        "下界": 97,
+        "全温": 5,
+        "块": 89,
+        "磁化": 1,
+        "钉": 1
+      },
+      "matched": [
+        "下界&磁化&块",
+        "m&z&钉",
+        "全温&磁化&下界"
+      ],
+      "source": "proof215/Pinned.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "z": 3,
+        "下界": 7,
+        "全温": 5,
+        "块": 3,
+        "磁化": 3,
+        "钉": 5
+      },
+      "matched": [
+        "下界&磁化&块",
+        "m&z&钉",
+        "全温&磁化&下界"
+      ],
+      "source": "research/CONTINUE-215.md"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "两点": 19,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "磁化": 43,
+        "红外": 42
+      },
+      "matched": [
+        "下界&磁化&块",
+        "全温&磁化&下界",
+        "低温&红外&两点"
+      ],
+      "source": "research/versions/pre204-screen/topics.tsv"
+    },
+    {
+      "lines": {
+        "m": 9,
+        "z": 5,
+        "下界": 25,
+        "全温": 9,
+        "块": 23,
+        "磁化": 95,
+        "钉": 75
+      },
+      "matched": [
+        "下界&磁化&块",
+        "m&z&钉",
+        "全温&磁化&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T160227Z-0e2362af.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "m": 9,
+        "z": 5,
+        "下界": 25,
+        "全温": 9,
+        "块": 23,
+        "磁化": 95,
+        "钉": 75
+      },
+      "matched": [
+        "下界&磁化&块",
+        "m&z&钉",
+        "全温&磁化&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T161125Z-c139a4b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "m": 9,
+        "z": 5,
+        "下界": 25,
+        "全温": 9,
+        "块": 23,
+        "磁化": 95,
+        "钉": 75
+      },
+      "matched": [
+        "下界&磁化&块",
+        "m&z&钉",
+        "全温&磁化&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T161704Z-f7aa9666.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "两点": 19,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "磁化": 43,
+        "红外": 42
+      },
+      "matched": [
+        "下界&磁化&块",
+        "全温&磁化&下界",
+        "低温&红外&两点"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "全温": 31,
+        "块": 33,
+        "磁化": 50
+      },
+      "matched": [
+        "下界&磁化&块",
+        "全温&磁化&下界"
+      ],
+      "source": "Bridge159Search.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "mk": 21,
+        "z": 10,
+        "自由盒": 106,
+        "钉": 62
+      },
+      "matched": [
+        "m&z&钉",
+        "mk&自由盒"
+      ],
+      "source": "Field192.md"
+    },
+    {
+      "lines": {
+        "m": 5,
+        "z": 3,
+        "下界": 7,
+        "块": 5,
+        "磁化": 19,
+        "钉": 15
+      },
+      "matched": [
+        "下界&磁化&块",
+        "m&z&钉"
+      ],
+      "source": "LayerPower99.md"
+    },
+    {
+      "lines": {
+        "下界": 31,
+        "全温": 34,
+        "块": 33,
+        "磁化": 36
+      },
+      "matched": [
+        "下界&磁化&块",
+        "全温&磁化&下界"
+      ],
+      "source": "LiteratureAudit59.md"
+    },
+    {
+      "lines": {
+        "m2": 13,
+        "下界": 21,
+        "块": 7,
+        "磁化": 9,
+        "红外": 25
+      },
+      "matched": [
+        "下界&磁化&块",
+        "m2&红外"
+      ],
+      "source": "Octa26.md"
+    },
+    {
+      "lines": {
+        "m": 7,
+        "z": 3,
+        "下界": 11,
+        "块": 7,
+        "磁化": 5,
+        "钉": 18
+      },
+      "matched": [
+        "下界&磁化&块",
+        "m&z&钉"
+      ],
+      "source": "RadiusCheck19.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "mk": 15,
+        "z": 3,
+        "自由盒": 21,
+        "钉": 11
+      },
+      "matched": [
+        "m&z&钉",
+        "mk&自由盒"
+      ],
+      "source": "Resume130.md"
+    },
+    {
+      "lines": {
+        "m2": 30,
+        "低温": 31,
+        "红外": 15,
+        "自由边界": 19
+      },
+      "matched": [
+        "红外&自由边界&低温",
+        "m2&红外"
+      ],
+      "source": "SolutionHistory84.md"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "全温": 66,
+        "块": 16,
+        "磁化": 122
+      },
+      "matched": [
+        "下界&磁化&块",
+        "全温&磁化&下界"
+      ],
+      "source": "checkpoints/pre-213-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "全温": 66,
+        "块": 16,
+        "磁化": 122
+      },
+      "matched": [
+        "下界&磁化&块",
+        "全温&磁化&下界"
+      ],
+      "source": "checkpoints/pre-214-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "全温": 66,
+        "块": 16,
+        "磁化": 122
+      },
+      "matched": [
+        "下界&磁化&块",
+        "全温&磁化&下界"
+      ],
+      "source": "checkpoints/pre-215-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "全温": 66,
+        "块": 16,
+        "磁化": 122
+      },
+      "matched": [
+        "下界&磁化&块",
+        "全温&磁化&下界"
+      ],
+      "source": "checkpoints/pre-216-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 108,
+        "全温": 5,
+        "块": 59,
+        "磁化": 23
+      },
+      "matched": [
+        "下界&磁化&块",
+        "全温&磁化&下界"
+      ],
+      "source": "proof203/Quenched.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "mk": 52,
+        "z": 9,
+        "自由盒": 52,
+        "钉": 79
+      },
+      "matched": [
+        "m&z&钉",
+        "mk&自由盒"
+      ],
+      "source": "research/METHODS-203.md"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "全温": 66,
+        "块": 16,
+        "磁化": 122
+      },
+      "matched": [
+        "下界&磁化&块",
+        "全温&磁化&下界"
+      ],
+      "source": "research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "全温": 66,
+        "块": 16,
+        "磁化": 122
+      },
+      "matched": [
+        "下界&磁化&块",
+        "全温&磁化&下界"
+      ],
+      "source": "research/versions/pre203-review/research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "全温": 66,
+        "块": 16,
+        "磁化": 122
+      },
+      "matched": [
+        "下界&磁化&块",
+        "全温&磁化&下界"
+      ],
+      "source": "research/versions/pre204-screen/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 55,
+        "块": 4,
+        "磁化": 63,
+        "零模": 131
+      },
+      "matched": [
+        "磁化&零模",
+        "下界&磁化&块"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!formal-audit/FORMALIZATION_SUMMARY.md"
+    },
+    {
+      "lines": {
+        "m": 9,
+        "mk": 9,
+        "z": 7,
+        "自由盒": 15,
+        "钉": 5
+      },
+      "matched": [
+        "m&z&钉",
+        "mk&自由盒"
+      ],
+      "source": "checkpoints/ising3d-20261127T182646Z-b12fb19b.zip!Resume130.md"
+    },
+    {
+      "lines": {
+        "m": 9,
+        "mk": 9,
+        "z": 7,
+        "自由盒": 15,
+        "钉": 5
+      },
+      "matched": [
+        "m&z&钉",
+        "mk&自由盒"
+      ],
+      "source": "checkpoints/ising3d-20261127T183320Z-b5586c4f.zip!Resume130.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "mk": 15,
+        "z": 3,
+        "自由盒": 21,
+        "钉": 11
+      },
+      "matched": [
+        "m&z&钉",
+        "mk&自由盒"
+      ],
+      "source": "checkpoints/ising3d-20261127T184338Z-2daeece7.zip!Resume130.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "mk": 15,
+        "z": 3,
+        "自由盒": 21,
+        "钉": 11
+      },
+      "matched": [
+        "m&z&钉",
+        "mk&自由盒"
+      ],
+      "source": "checkpoints/ising3d-20261127T184454Z-49bec2bd.zip!Resume130.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "mk": 15,
+        "z": 3,
+        "自由盒": 21,
+        "钉": 11
+      },
+      "matched": [
+        "m&z&钉",
+        "mk&自由盒"
+      ],
+      "source": "checkpoints/ising3d-20261127T184640Z-8df58d43.zip!Resume130.md"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "全温": 66,
+        "块": 16,
+        "磁化": 122
+      },
+      "matched": [
+        "下界&磁化&块",
+        "全温&磁化&下界"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "全温": 66,
+        "块": 16,
+        "磁化": 122
+      },
+      "matched": [
+        "下界&磁化&块",
+        "全温&磁化&下界"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "全温": 66,
+        "块": 16,
+        "磁化": 122
+      },
+      "matched": [
+        "下界&磁化&块",
+        "全温&磁化&下界"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "全温": 66,
+        "块": 16,
+        "磁化": 122
+      },
+      "matched": [
+        "下界&磁化&块",
+        "全温&磁化&下界"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "全温": 66,
+        "块": 16,
+        "磁化": 122
+      },
+      "matched": [
+        "下界&磁化&块",
+        "全温&磁化&下界"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "全温": 66,
+        "块": 16,
+        "磁化": 122
+      },
+      "matched": [
+        "下界&磁化&块",
+        "全温&磁化&下界"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "全温": 66,
+        "块": 16,
+        "磁化": 122
+      },
+      "matched": [
+        "下界&磁化&块",
+        "全温&磁化&下界"
+      ],
+      "source": "checkpoints/ising3d-20261216T060238Z-b4112bb9.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "全温": 66,
+        "块": 16,
+        "磁化": 122
+      },
+      "matched": [
+        "下界&磁化&块",
+        "全温&磁化&下界"
+      ],
+      "source": "checkpoints/ising3d-20261216T061627Z-2953b768.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "全温": 66,
+        "块": 16,
+        "磁化": 122
+      },
+      "matched": [
+        "下界&磁化&块",
+        "全温&磁化&下界"
+      ],
+      "source": "checkpoints/ising3d-20261216T062517Z-9a059bef.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 162,
+        "全温": 74,
+        "块": 3,
+        "磁化": 130
+      },
+      "matched": [
+        "下界&磁化&块",
+        "全温&磁化&下界"
+      ],
+      "source": "checkpoints/round194-audited.zip!ising3d/research/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "质量": 17,
+        "零模": 52
+      },
+      "matched": [
+        "零模&质量"
+      ],
+      "source": "ComplexZeros100.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "z": 32,
+        "钉": 55
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "Continue191.md"
+    },
+    {
+      "lines": {
+        "m": 12,
+        "z": 3,
+        "钉": 1
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "CubeLT130.md"
+    },
+    {
+      "lines": {
+        "下界": 31,
+        "块": 1,
+        "磁化": 13
+      },
+      "matched": [
+        "下界&磁化&块"
+      ],
+      "source": "Cut43.md"
+    },
+    {
+      "lines": {
+        "下界": 32,
+        "全温": 3,
+        "磁化": 12
+      },
+      "matched": [
+        "全温&磁化&下界"
+      ],
+      "source": "Direct194.md"
+    },
+    {
+      "lines": {
+        "mk": 38,
+        "自由盒": 5
+      },
+      "matched": [
+        "mk&自由盒"
+      ],
+      "source": "Distance188.md"
+    },
+    {
+      "lines": {
+        "下界": 50,
+        "块": 106,
+        "磁化": 3
+      },
+      "matched": [
+        "下界&磁化&块"
+      ],
+      "source": "Excursion148.md"
+    },
+    {
+      "lines": {
+        "m2": 95,
+        "红外": 5
+      },
+      "matched": [
+        "m2&红外"
+      ],
+      "source": "Fold154.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "z": 15,
+        "钉": 25
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "Legendre192.md"
+    },
+    {
+      "lines": {
+        "mk": 249,
+        "自由盒": 3
+      },
+      "matched": [
+        "mk&自由盒"
+      ],
+      "source": "Local187.md"
+    },
+    {
+      "lines": {
+        "mk": 8,
+        "自由盒": 7
+      },
+      "matched": [
+        "mk&自由盒"
+      ],
+      "source": "Match187.md"
+    },
+    {
+      "lines": {
+        "free": 161,
+        "sr2": 142
+      },
+      "matched": [
+        "sr2&free"
+      ],
+      "source": "MinCut130.lean"
+    },
+    {
+      "lines": {
+        "下界": 64,
+        "块": 7,
+        "磁化": 87
+      },
+      "matched": [
+        "下界&磁化&块"
+      ],
+      "source": "MixedSeam135.md"
+    },
+    {
+      "lines": {
+        "下界": 30,
+        "块": 13,
+        "磁化": 24
+      },
+      "matched": [
+        "下界&磁化&块"
+      ],
+      "source": "OctaSurface23.md"
+    },
+    {
+      "lines": {
+        "mk": 53,
+        "自由盒": 19
+      },
+      "matched": [
+        "mk&自由盒"
+      ],
+      "source": "PairAnalytic146.md"
+    },
+    {
+      "lines": {
+        "free": 49,
+        "sr2": 15
+      },
+      "matched": [
+        "sr2&free"
+      ],
+      "source": "PathCaps139.py"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "z": 3,
+        "钉": 29
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "Plane147.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "z": 3,
+        "钉": 11
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "PlaneElim144.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "z": 3,
+        "钉": 11
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "PlaneFourth146.md"
+    },
+    {
+      "lines": {
+        "mk": 10,
+        "自由盒": 7
+      },
+      "matched": [
+        "mk&自由盒"
+      ],
+      "source": "Refined186.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "z": 7,
+        "钉": 1
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "Resume109.md"
+    },
+    {
+      "lines": {
+        "m": 13,
+        "z": 5,
+        "钉": 1
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "Resume110.md"
+    },
+    {
+      "lines": {
+        "下界": 11,
+        "块": 11,
+        "磁化": 1
+      },
+      "matched": [
+        "下界&磁化&块"
+      ],
+      "source": "Resume122.md"
+    },
+    {
+      "lines": {
+        "m": 7,
+        "z": 3,
+        "钉": 18
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "Resume129.md"
+    },
+    {
+      "lines": {
+        "mk": 17,
+        "自由盒": 7
+      },
+      "matched": [
+        "mk&自由盒"
+      ],
+      "source": "Resume133.md"
+    },
+    {
+      "lines": {
+        "mk": 29,
+        "自由盒": 7
+      },
+      "matched": [
+        "mk&自由盒"
+      ],
+      "source": "Resume177.md"
+    },
+    {
+      "lines": {
+        "mk": 9,
+        "自由盒": 16
+      },
+      "matched": [
+        "mk&自由盒"
+      ],
+      "source": "Resume179.md"
+    },
+    {
+      "lines": {
+        "infrared": 12,
+        "magnetization": 15
+      },
+      "matched": [
+        "infrared&magnetization"
+      ],
+      "source": "Resume57.md"
+    },
+    {
+      "lines": {
+        "m": 23,
+        "z": 7,
+        "钉": 11
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "Resume79.md"
+    },
+    {
+      "lines": {
+        "mk": 7,
+        "自由盒": 11
+      },
+      "matched": [
+        "mk&自由盒"
+      ],
+      "source": "Resume80.md"
+    },
+    {
+      "lines": {
+        "m": 33,
+        "z": 3,
+        "钉": 19
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "Resume81.md"
+    },
+    {
+      "lines": {
+        "m": 19,
+        "z": 3,
+        "钉": 13
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "Resume82.md"
+    },
+    {
+      "lines": {
+        "m": 9,
+        "z": 3,
+        "钉": 39
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "Resume97.md"
+    },
+    {
+      "lines": {
+        "m": 7,
+        "z": 7,
+        "钉": 25
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "Series190.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "z": 7,
+        "钉": 8
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "Structure129.md"
+    },
+    {
+      "lines": {
+        "kr": 13,
+        "magnetization": 101
+      },
+      "matched": [
+        "kr&magnetization"
+      ],
+      "source": "TiltedSeamRate.lean"
+    },
+    {
+      "lines": {
+        "m": 7,
+        "z": 5,
+        "钉": 13
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "WallGas130.md"
+    },
+    {
+      "lines": {
+        "mk": 8,
+        "自由盒": 3
+      },
+      "matched": [
+        "mk&自由盒"
+      ],
+      "source": "Walsh187.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "z": 3,
+        "钉": 27
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "Winding194.md"
+    },
+    {
+      "lines": {
+        "两点": 187,
+        "低温": 147,
+        "红外": 411
+      },
+      "matched": [
+        "低温&红外&两点"
+      ],
+      "source": "checkpoints/pre-213-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "两点": 187,
+        "低温": 147,
+        "红外": 411
+      },
+      "matched": [
+        "低温&红外&两点"
+      ],
+      "source": "checkpoints/pre-214-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "z": 15,
+        "钉": 9
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "checkpoints/pre-216-catalog/README.md"
+    },
+    {
+      "lines": {
+        "下界": 76,
+        "全温": 3,
+        "磁化": 12
+      },
+      "matched": [
+        "全温&磁化&下界"
+      ],
+      "source": "checkpoints/review194-original/Direct194.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "z": 3,
+        "钉": 27
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "checkpoints/review194-original/Winding194.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "z": 7,
+        "钉": 30
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "proof197/Log.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "z": 55,
+        "钉": 7
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "proof198/Lock.md"
+    },
+    {
+      "lines": {
+        "mk": 12,
+        "自由盒": 46
+      },
+      "matched": [
+        "mk&自由盒"
+      ],
+      "source": "proof202/Fejer.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "z": 10,
+        "钉": 1
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "proof215/Paths.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "z": 69,
+        "钉": 31
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "proof216/Orders.md"
+    },
+    {
+      "lines": {
+        "mk": 13,
+        "自由盒": 13
+      },
+      "matched": [
+        "mk&自由盒"
+      ],
+      "source": "research/CONTINUE-203.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "z": 17,
+        "钉": 11
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "research/README.md"
+    },
+    {
+      "lines": {
+        "m": 7,
+        "z": 25,
+        "钉": 20
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "research/REVIEW-203.md"
+    },
+    {
+      "lines": {
+        "m": 6,
+        "z": 26,
+        "钉": 2
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "research/plans/215-conditional.plan.json"
+    },
+    {
+      "lines": {
+        "m2": 5,
+        "红外": 27
+      },
+      "matched": [
+        "m2&红外"
+      ],
+      "source": "winding-and-pei-audit.md"
+    },
+    {
+      "lines": {
+        "下界": 50,
+        "块": 106,
+        "磁化": 3
+      },
+      "matched": [
+        "下界&磁化&块"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!Excursion148.md"
+    },
+    {
+      "lines": {
+        "mk": 10,
+        "自由盒": 7
+      },
+      "matched": [
+        "mk&自由盒"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!Refined186.md"
+    },
+    {
+      "lines": {
+        "mk": 17,
+        "自由盒": 7
+      },
+      "matched": [
+        "mk&自由盒"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!Resume133.md"
+    },
+    {
+      "lines": {
+        "m2": 42,
+        "红外": 25
+      },
+      "matched": [
+        "m2&红外"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!docs/EVIDENCE.md"
+    },
+    {
+      "lines": {
+        "m2": 328,
+        "红外": 573
+      },
+      "matched": [
+        "m2&红外"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!docs/SUMMARY.md"
+    },
+    {
+      "lines": {
+        "free": 24,
+        "sr2": 4
+      },
+      "matched": [
+        "sr2&free"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!formal-audit/lean/2503.05002/Audit.lean"
+    },
+    {
+      "lines": {
+        "m": 7,
+        "z": 25,
+        "钉": 20
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!research/REVIEW-203.md"
+    },
+    {
+      "lines": {
+        "m2": 5,
+        "红外": 25
+      },
+      "matched": [
+        "m2&红外"
+      ],
+      "source": "checkpoints/ising3d-20261126T141323Z-b1417c6a.zip!winding-and-pei-audit.md"
+    },
+    {
+      "lines": {
+        "m": 9,
+        "z": 5,
+        "钉": 27
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "checkpoints/ising3d-20261126T144459Z-7649763e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "m": 9,
+        "z": 5,
+        "钉": 35
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "checkpoints/ising3d-20261126T144929Z-ffef4812.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "m": 9,
+        "z": 5,
+        "钉": 45
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "checkpoints/ising3d-20261126T145839Z-177f6e31.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "m": 9,
+        "z": 5,
+        "钉": 51
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "checkpoints/ising3d-20261126T151006Z-4cc39d87.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "m": 9,
+        "z": 5,
+        "钉": 55
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "checkpoints/ising3d-20261126T151332Z-765fdaf1.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "m": 9,
+        "z": 5,
+        "钉": 57
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "checkpoints/ising3d-20261126T151701Z-82601d77.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "m": 9,
+        "z": 5,
+        "钉": 59
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "checkpoints/ising3d-20261126T151731Z-e5e8ade4.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "m": 9,
+        "z": 5,
+        "钉": 65
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "checkpoints/ising3d-20261126T152430Z-e29fa295.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "m": 9,
+        "z": 5,
+        "钉": 73
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "checkpoints/ising3d-20261126T153220Z-07652916.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "m": 9,
+        "z": 5,
+        "钉": 75
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "checkpoints/ising3d-20261126T153334Z-afb830b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "m": 9,
+        "z": 5,
+        "钉": 75
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "checkpoints/ising3d-20261126T154344Z-c701e0ed.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "m": 9,
+        "z": 5,
+        "钉": 75
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "checkpoints/ising3d-20261126T155130Z-8fc7d4b8.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "m": 9,
+        "z": 5,
+        "钉": 75
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "checkpoints/ising3d-20261126T155655Z-654a335d.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "z": 7,
+        "钉": 8
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "checkpoints/ising3d-20261127T180102Z-0442d385.zip!Structure129.md"
+    },
+    {
+      "lines": {
+        "m": 12,
+        "z": 3,
+        "钉": 1
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "checkpoints/ising3d-20261127T182030Z-107891ec.zip!CubeLT130.md"
+    },
+    {
+      "lines": {
+        "m": 12,
+        "z": 3,
+        "钉": 1
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "checkpoints/ising3d-20261127T182151Z-864560b4.zip!CubeLT130.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "z": 3,
+        "钉": 5
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "checkpoints/ising3d-20261127T183120Z-a23911cb.zip!WallGas130.md"
+    },
+    {
+      "lines": {
+        "m": 5,
+        "z": 5,
+        "钉": 7
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "checkpoints/ising3d-20261127T183329Z-9529ecc3.zip!WallGas130.md"
+    },
+    {
+      "lines": {
+        "m": 7,
+        "z": 5,
+        "钉": 9
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "checkpoints/ising3d-20261127T183443Z-5a1f3b94.zip!WallGas130.md"
+    },
+    {
+      "lines": {
+        "m": 7,
+        "z": 5,
+        "钉": 11
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "checkpoints/ising3d-20261127T183835Z-82161787.zip!WallGas130.md"
+    },
+    {
+      "lines": {
+        "free": 159,
+        "sr2": 140
+      },
+      "matched": [
+        "sr2&free"
+      ],
+      "source": "checkpoints/ising3d-20261127T184338Z-2daeece7.zip!MinCut130.lean"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "z": 3,
+        "钉": 11
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "checkpoints/ising3d-20261210T134651Z-c3b290ce.zip!PlaneElim144.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "z": 3,
+        "钉": 27
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "checkpoints/ising3d-20261210T143912Z-096a4509.zip!Plane147.md"
+    },
+    {
+      "lines": {
+        "下界": 20,
+        "块": 46,
+        "磁化": 14
+      },
+      "matched": [
+        "下界&磁化&块"
+      ],
+      "source": "checkpoints/ising3d-20261215T071624Z-bbe814d6.zip!Resume190.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "z": 3,
+        "钉": 27
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "checkpoints/ising3d-20261216T015937Z-229cb168.zip!Winding194.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "z": 7,
+        "钉": 30
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "checkpoints/ising3d-20261216T030250Z-b60caa5b.zip!proof197/Log.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "z": 55,
+        "钉": 7
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "checkpoints/ising3d-20261216T030403Z-b546f9f6.zip!proof198/Lock.md"
+    },
+    {
+      "lines": {
+        "mk": 12,
+        "自由盒": 46
+      },
+      "matched": [
+        "mk&自由盒"
+      ],
+      "source": "checkpoints/ising3d-20261216T033930Z-f3dc1fb0.zip!proof202/Fejer.md"
+    },
+    {
+      "lines": {
+        "mk": 13,
+        "自由盒": 13
+      },
+      "matched": [
+        "mk&自由盒"
+      ],
+      "source": "checkpoints/ising3d-20261216T041550Z-7edc50a5.zip!research/CONTINUE-203.md"
+    },
+    {
+      "lines": {
+        "下界": 64,
+        "块": 7,
+        "磁化": 87
+      },
+      "matched": [
+        "下界&磁化&块"
+      ],
+      "source": "checkpoints/mixed-seam135-20261203T125118Z.zip!MixedSeam135.md"
+    },
+    {
+      "lines": {
+        "mk": 38,
+        "自由盒": 5
+      },
+      "matched": [
+        "mk&自由盒"
+      ],
+      "source": "checkpoints/round188-30-verified.zip!Distance188.md"
+    },
+    {
+      "lines": {
+        "mk": 38,
+        "自由盒": 5
+      },
+      "matched": [
+        "mk&自由盒"
+      ],
+      "source": "checkpoints/round188-joint-intermediate.zip!Distance188.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "z": 15,
+        "钉": 25
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "checkpoints/round192-cleaner.zip!Legendre192.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "z": 15,
+        "钉": 25
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "checkpoints/round192-first.zip!Legendre192.md"
+    },
+    {
+      "lines": {
+        "m": 3,
+        "z": 3,
+        "钉": 27
+      },
+      "matched": [
+        "m&z&钉"
+      ],
+      "source": "checkpoints/round194-wound.zip!Winding194.md"
+    }
+  ],
+  "id": "217-squeeze",
+  "overlap": [],
+  "plan_state": "edd4cfa63717d3c05f1f7c55864b0a79c9edd5471a4aa73e7205f5cfedb1b34d",
+  "spec": {
+    "formula": "m_*(K)^2 >= <S_R^2>^free_L - C/(K R); Z_n ↑ m_*; M(r)-Z_n ->0 uniformly; K= -log x/4",
+    "inputs": "三维零场最近邻铁磁模型。有限自由盒内块量、无限体红外不等式的非零模、Lee–Yang 正外场。K 从零到有序相全部。",
+    "obstacle": "只有临界及高温红外界，或同一磁化下界已在旧稿等强出现则停止。若缺零模识别、几何计数或统一收敛，列出明确的外部输入。",
+    "question": "从有限自由边界块总磁化的二阶矩和红外界构造自发磁化下界，给正相任意阶解析求值全温可核实的误差",
+    "target": "给任意误差能逐步检验且必停止的全温全点数过程，尽量保持阶数位代价。解决 215 式 (4) 中低温缺少有效 Z 的问题。",
+    "terms": "红外&自发磁化|红外&磁化下界|红外&自由边界&低温|块平均&自发磁化|平均磁化&红外|磁化&零模|下界&磁化&块|自发磁化&有限盒|红外&零模|infrared&magnetization|m_*&Z&钉|m²&红外|红外&块方差|m(K)&自由盒|磁化&有序相&可计算|全温&磁化&下界|K R&magnetization|零模&质量|S_R^2&free|低温&红外&两点|有限盒&低温&长程序",
+    "via": "自由盒二点单调逼近正相偶函数，块平均的非零模总和由红外界积分估计。扣掉显式尾界后，配合有限矩的正场上界封住所有正钉点，寻求不调用未知极限的检验证书。"
+  },
+  "topics": [
+    "ZEROLOCAL",
+    "ABELLIMIT",
+    "LOW"
+  ]
+}

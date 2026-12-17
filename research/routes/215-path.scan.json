@@ -1,0 +1,1888 @@
+{
+  "audit_after_plan": false,
+  "coverage": {
+    "archive_unique": 4480,
+    "current_files": 3646,
+    "current_unique": 3491,
+    "entries": 901448,
+    "historical_only": 1014,
+    "new_zips": 1,
+    "total_unique": 4505,
+    "zips": 801
+  },
+  "hits": [
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 10,
+        "最短路": 10,
+        "第一项": 13,
+        "距离": 10,
+        "钉": 7,
+        "钉住": 7
+      },
+      "matched": [
+        "最短&钉",
+        "钉住&最短",
+        "钉住&距离",
+        "最短路&第一项"
+      ],
+      "source": "Resume116.md"
+    },
+    {
+      "lines": {
+        "双副本": 74,
+        "场": 119,
+        "最短": 99,
+        "最短路": 99,
+        "距离": 94,
+        "钉": 117,
+        "高场": 210
+      },
+      "matched": [
+        "高场&双副本",
+        "最短&钉",
+        "最短路&高场",
+        "双副本&距离&场"
+      ],
+      "source": "checkpoints/pre-213-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "双副本": 66,
+        "场": 111,
+        "最短": 91,
+        "最短路": 91,
+        "距离": 86,
+        "钉": 109,
+        "高场": 202
+      },
+      "matched": [
+        "高场&双副本",
+        "最短&钉",
+        "最短路&高场",
+        "双副本&距离&场"
+      ],
+      "source": "checkpoints/pre-213-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "双副本": 74,
+        "场": 119,
+        "最短": 99,
+        "最短路": 99,
+        "距离": 94,
+        "钉": 117,
+        "高场": 210
+      },
+      "matched": [
+        "高场&双副本",
+        "最短&钉",
+        "最短路&高场",
+        "双副本&距离&场"
+      ],
+      "source": "checkpoints/pre-214-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "双副本": 66,
+        "场": 111,
+        "最短": 91,
+        "最短路": 91,
+        "距离": 86,
+        "钉": 109,
+        "高场": 202
+      },
+      "matched": [
+        "高场&双副本",
+        "最短&钉",
+        "最短路&高场",
+        "双副本&距离&场"
+      ],
+      "source": "checkpoints/pre-214-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "双副本": 66,
+        "场": 111,
+        "最短": 91,
+        "最短路": 91,
+        "距离": 86,
+        "钉": 109,
+        "高场": 202
+      },
+      "matched": [
+        "高场&双副本",
+        "最短&钉",
+        "最短路&高场",
+        "双副本&距离&场"
+      ],
+      "source": "research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "双副本": 66,
+        "场": 111,
+        "最短": 91,
+        "最短路": 91,
+        "距离": 86,
+        "钉": 109,
+        "高场": 202
+      },
+      "matched": [
+        "高场&双副本",
+        "最短&钉",
+        "最短路&高场",
+        "双副本&距离&场"
+      ],
+      "source": "research/versions/pre204-screen/rounds.tsv"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 23,
+        "距离": 63,
+        "钉": 57,
+        "钉住": 57
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T151701Z-82601d77.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 25,
+        "距离": 65,
+        "钉": 59,
+        "钉住": 59
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T151731Z-e5e8ade4.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 31,
+        "距离": 71,
+        "钉": 65,
+        "钉住": 65
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T152430Z-e29fa295.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 39,
+        "距离": 79,
+        "钉": 73,
+        "钉住": 73
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T153220Z-07652916.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T153334Z-afb830b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T154344Z-c701e0ed.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T155130Z-8fc7d4b8.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T155655Z-654a335d.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T160227Z-0e2362af.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T161125Z-c139a4b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T161704Z-f7aa9666.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T162415Z-c4269cf8.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T162825Z-69768c8d.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T163121Z-3e22d2b6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T163224Z-d159a759.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T163750Z-c63c1580.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T164235Z-18d0cd22.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T164521Z-89c33645.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T165101Z-078d8715.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T165150Z-0c22f42a.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T165734Z-0f4d871f.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T165956Z-05a637b3.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T170008Z-028eebbd.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T170826Z-54638850.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T172043Z-dbc41daa.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T173132Z-c8b8832e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T173804Z-97e22560.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T174636Z-0af7b472.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T175638Z-011787d6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T180541Z-0ad49001.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T181430Z-6bdbd8b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T183300Z-4a570428.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261127T004804Z-fc2d25f6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261127T005647Z-fbb9d87e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261127T010528Z-5db3446f.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261127T011744Z-972d2bed.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261127T013357Z-f9e5a607.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261127T013936Z-aded21aa.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "活动度": 41,
+        "距离": 81,
+        "钉": 75,
+        "钉住": 75
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261127T014704Z-72e0c4d5.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "双副本": 66,
+        "场": 111,
+        "最短": 91,
+        "最短路": 91,
+        "距离": 86,
+        "钉": 109,
+        "高场": 202
+      },
+      "matched": [
+        "高场&双副本",
+        "最短&钉",
+        "最短路&高场",
+        "双副本&距离&场"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "双副本": 66,
+        "场": 111,
+        "最短": 91,
+        "最短路": 91,
+        "距离": 86,
+        "钉": 109,
+        "高场": 202
+      },
+      "matched": [
+        "高场&双副本",
+        "最短&钉",
+        "最短路&高场",
+        "双副本&距离&场"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "双副本": 66,
+        "场": 111,
+        "最短": 91,
+        "最短路": 91,
+        "距离": 86,
+        "钉": 109,
+        "高场": 202
+      },
+      "matched": [
+        "高场&双副本",
+        "最短&钉",
+        "最短路&高场",
+        "双副本&距离&场"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "双副本": 66,
+        "场": 111,
+        "最短": 91,
+        "最短路": 91,
+        "距离": 86,
+        "钉": 109,
+        "高场": 202
+      },
+      "matched": [
+        "高场&双副本",
+        "最短&钉",
+        "最短路&高场",
+        "双副本&距离&场"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "双副本": 66,
+        "场": 111,
+        "最短": 91,
+        "最短路": 91,
+        "距离": 86,
+        "钉": 109,
+        "高场": 202
+      },
+      "matched": [
+        "高场&双副本",
+        "最短&钉",
+        "最短路&高场",
+        "双副本&距离&场"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "双副本": 66,
+        "场": 111,
+        "最短": 91,
+        "最短路": 91,
+        "距离": 86,
+        "钉": 109,
+        "高场": 202
+      },
+      "matched": [
+        "高场&双副本",
+        "最短&钉",
+        "最短路&高场",
+        "双副本&距离&场"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "双副本": 66,
+        "场": 111,
+        "最短": 91,
+        "最短路": 91,
+        "距离": 86,
+        "钉": 109,
+        "高场": 202
+      },
+      "matched": [
+        "高场&双副本",
+        "最短&钉",
+        "最短路&高场",
+        "双副本&距离&场"
+      ],
+      "source": "checkpoints/ising3d-20261216T060238Z-b4112bb9.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "双副本": 66,
+        "场": 111,
+        "最短": 91,
+        "最短路": 91,
+        "距离": 86,
+        "钉": 109,
+        "高场": 202
+      },
+      "matched": [
+        "高场&双副本",
+        "最短&钉",
+        "最短路&高场",
+        "双副本&距离&场"
+      ],
+      "source": "checkpoints/ising3d-20261216T061627Z-2953b768.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "双副本": 66,
+        "场": 111,
+        "最短": 91,
+        "最短路": 91,
+        "距离": 86,
+        "钉": 109,
+        "高场": 202
+      },
+      "matched": [
+        "高场&双副本",
+        "最短&钉",
+        "最短路&高场",
+        "双副本&距离&场"
+      ],
+      "source": "checkpoints/ising3d-20261216T062517Z-9a059bef.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "最短": 1,
+        "活动度": 3,
+        "钉": 55,
+        "钉住": 55
+      },
+      "matched": [
+        "最短&钉",
+        "最短&活动度",
+        "钉住&最短"
+      ],
+      "source": "Continue191.md"
+    },
+    {
+      "lines": {
+        "多项式": 110,
+        "最短": 44,
+        "最短路": 44,
+        "最短路径": 110,
+        "活动": 15,
+        "活动度": 15,
+        "第一项": 34
+      },
+      "matched": [
+        "最短&活动度",
+        "多项式&最短路径&活动",
+        "最短路&第一项"
+      ],
+      "source": "Cross188.md"
+    },
+    {
+      "lines": {
+        "双副本": 16,
+        "场": 1,
+        "最短路": 20,
+        "距离": 23,
+        "高场": 39
+      },
+      "matched": [
+        "高场&双副本",
+        "最短路&高场",
+        "双副本&距离&场"
+      ],
+      "source": "checkpoints/pre-213-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "双副本": 16,
+        "场": 1,
+        "最短路": 20,
+        "距离": 23,
+        "高场": 39
+      },
+      "matched": [
+        "高场&双副本",
+        "最短路&高场",
+        "双副本&距离&场"
+      ],
+      "source": "checkpoints/pre-214-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "双副本": 16,
+        "场": 1,
+        "最短路": 20,
+        "距离": 23,
+        "高场": 39
+      },
+      "matched": [
+        "高场&双副本",
+        "最短路&高场",
+        "双副本&距离&场"
+      ],
+      "source": "research/topics.tsv"
+    },
+    {
+      "lines": {
+        "双副本": 16,
+        "场": 1,
+        "最短路": 20,
+        "距离": 23,
+        "高场": 39
+      },
+      "matched": [
+        "高场&双副本",
+        "最短路&高场",
+        "双副本&距离&场"
+      ],
+      "source": "research/versions/pre204-screen/topics.tsv"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "距离": 33,
+        "钉": 27,
+        "钉住": 27
+      },
+      "matched": [
+        "最短&钉",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T144459Z-7649763e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "距离": 41,
+        "钉": 35,
+        "钉住": 35
+      },
+      "matched": [
+        "最短&钉",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T144929Z-ffef4812.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "距离": 51,
+        "钉": 45,
+        "钉住": 45
+      },
+      "matched": [
+        "最短&钉",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T145839Z-177f6e31.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "距离": 57,
+        "钉": 51,
+        "钉住": 51
+      },
+      "matched": [
+        "最短&钉",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T151006Z-4cc39d87.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "最短": 16,
+        "距离": 61,
+        "钉": 55,
+        "钉住": 55
+      },
+      "matched": [
+        "最短&钉",
+        "钉住&最短",
+        "钉住&距离"
+      ],
+      "source": "checkpoints/ising3d-20261126T151332Z-765fdaf1.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "双副本": 16,
+        "场": 1,
+        "最短路": 20,
+        "距离": 23,
+        "高场": 39
+      },
+      "matched": [
+        "高场&双副本",
+        "最短路&高场",
+        "双副本&距离&场"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "双副本": 16,
+        "场": 1,
+        "最短路": 20,
+        "距离": 23,
+        "高场": 39
+      },
+      "matched": [
+        "高场&双副本",
+        "最短路&高场",
+        "双副本&距离&场"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "双副本": 16,
+        "场": 1,
+        "最短路": 20,
+        "距离": 23,
+        "高场": 39
+      },
+      "matched": [
+        "高场&双副本",
+        "最短路&高场",
+        "双副本&距离&场"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "双副本": 16,
+        "场": 1,
+        "最短路": 20,
+        "距离": 23,
+        "高场": 39
+      },
+      "matched": [
+        "高场&双副本",
+        "最短路&高场",
+        "双副本&距离&场"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "双副本": 16,
+        "场": 1,
+        "最短路": 20,
+        "距离": 23,
+        "高场": 39
+      },
+      "matched": [
+        "高场&双副本",
+        "最短路&高场",
+        "双副本&距离&场"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "双副本": 16,
+        "场": 1,
+        "最短路": 20,
+        "距离": 23,
+        "高场": 39
+      },
+      "matched": [
+        "高场&双副本",
+        "最短路&高场",
+        "双副本&距离&场"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "双副本": 16,
+        "场": 1,
+        "最短路": 20,
+        "距离": 23,
+        "高场": 39
+      },
+      "matched": [
+        "高场&双副本",
+        "最短路&高场",
+        "双副本&距离&场"
+      ],
+      "source": "checkpoints/ising3d-20261216T060238Z-b4112bb9.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "双副本": 16,
+        "场": 1,
+        "最短路": 20,
+        "距离": 23,
+        "高场": 39
+      },
+      "matched": [
+        "高场&双副本",
+        "最短路&高场",
+        "双副本&距离&场"
+      ],
+      "source": "checkpoints/ising3d-20261216T061627Z-2953b768.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "双副本": 16,
+        "场": 1,
+        "最短路": 20,
+        "距离": 23,
+        "高场": 39
+      },
+      "matched": [
+        "高场&双副本",
+        "最短路&高场",
+        "双副本&距离&场"
+      ],
+      "source": "checkpoints/ising3d-20261216T062517Z-9a059bef.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "多项式": 110,
+        "最短": 44,
+        "最短路": 44,
+        "最短路径": 110,
+        "活动": 15,
+        "活动度": 15,
+        "第一项": 34
+      },
+      "matched": [
+        "最短&活动度",
+        "多项式&最短路径&活动",
+        "最短路&第一项"
+      ],
+      "source": "checkpoints/round188-30-verified.zip!Cross188.md"
+    },
+    {
+      "lines": {
+        "双副本": 1,
+        "场": 30,
+        "条件磁化": 76,
+        "距离": 109
+      },
+      "matched": [
+        "条件磁化&距离",
+        "双副本&距离&场"
+      ],
+      "source": "Fold152.md"
+    },
+    {
+      "lines": {
+        "距离": 35,
+        "远处": 40,
+        "钉": 11,
+        "钉住": 11
+      },
+      "matched": [
+        "远处&钉",
+        "钉住&距离"
+      ],
+      "source": "Resume79.md"
+    },
+    {
+      "lines": {
+        "复制": 79,
+        "最短路": 22,
+        "高场": 9
+      },
+      "matched": [
+        "最短路&高场",
+        "复制&最短路"
+      ],
+      "source": "checkpoints/pre-213-catalog/README.md"
+    },
+    {
+      "lines": {
+        "双副本": 159,
+        "场": 7,
+        "距离": 231,
+        "高场": 417
+      },
+      "matched": [
+        "高场&双副本",
+        "双副本&距离&场"
+      ],
+      "source": "checkpoints/pre-213-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "复制": 81,
+        "最短路": 24,
+        "高场": 9
+      },
+      "matched": [
+        "最短路&高场",
+        "复制&最短路"
+      ],
+      "source": "checkpoints/pre-214-catalog/README.md"
+    },
+    {
+      "lines": {
+        "双副本": 159,
+        "场": 7,
+        "距离": 231,
+        "高场": 417
+      },
+      "matched": [
+        "高场&双副本",
+        "双副本&距离&场"
+      ],
+      "source": "checkpoints/pre-214-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "双副本": 15,
+        "场": 7,
+        "距离": 15,
+        "高场": 7
+      },
+      "matched": [
+        "高场&双副本",
+        "双副本&距离&场"
+      ],
+      "source": "research/CONTINUE-203.md"
+    },
+    {
+      "lines": {
+        "复制": 83,
+        "最短路": 26,
+        "高场": 11
+      },
+      "matched": [
+        "最短路&高场",
+        "复制&最短路"
+      ],
+      "source": "research/README.md"
+    },
+    {
+      "lines": {
+        "双副本": 66,
+        "场": 111,
+        "最短": 91,
+        "距离": 86,
+        "钉": 109
+      },
+      "matched": [
+        "最短&钉",
+        "双副本&距离&场"
+      ],
+      "source": "research/versions/pre203-review/research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "复制": 77,
+        "最短路": 22,
+        "高场": 9
+      },
+      "matched": [
+        "最短路&高场",
+        "复制&最短路"
+      ],
+      "source": "research/versions/pre204-screen/README.md"
+    },
+    {
+      "lines": {
+        "复制": 77,
+        "最短路": 22,
+        "高场": 9
+      },
+      "matched": [
+        "最短路&高场",
+        "复制&最短路"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/README.md"
+    },
+    {
+      "lines": {
+        "双副本": 15,
+        "场": 7,
+        "距离": 15,
+        "高场": 7
+      },
+      "matched": [
+        "高场&双副本",
+        "双副本&距离&场"
+      ],
+      "source": "checkpoints/ising3d-20261216T041550Z-7edc50a5.zip!research/CONTINUE-203.md"
+    },
+    {
+      "lines": {
+        "复制": 79,
+        "最短路": 22,
+        "高场": 9
+      },
+      "matched": [
+        "最短路&高场",
+        "复制&最短路"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/README.md"
+    },
+    {
+      "lines": {
+        "复制": 79,
+        "最短路": 22,
+        "高场": 9
+      },
+      "matched": [
+        "最短路&高场",
+        "复制&最短路"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/README.md"
+    },
+    {
+      "lines": {
+        "复制": 79,
+        "最短路": 22,
+        "高场": 9
+      },
+      "matched": [
+        "最短路&高场",
+        "复制&最短路"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/README.md"
+    },
+    {
+      "lines": {
+        "复制": 79,
+        "最短路": 22,
+        "高场": 9
+      },
+      "matched": [
+        "最短路&高场",
+        "复制&最短路"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/README.md"
+    },
+    {
+      "lines": {
+        "复制": 79,
+        "最短路": 22,
+        "高场": 9
+      },
+      "matched": [
+        "最短路&高场",
+        "复制&最短路"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/README.md"
+    },
+    {
+      "lines": {
+        "复制": 79,
+        "最短路": 22,
+        "高场": 9
+      },
+      "matched": [
+        "最短路&高场",
+        "复制&最短路"
+      ],
+      "source": "checkpoints/ising3d-20261216T060238Z-b4112bb9.zip!research/README.md"
+    },
+    {
+      "lines": {
+        "复制": 79,
+        "最短路": 22,
+        "高场": 9
+      },
+      "matched": [
+        "最短路&高场",
+        "复制&最短路"
+      ],
+      "source": "checkpoints/ising3d-20261216T061627Z-2953b768.zip!research/README.md"
+    },
+    {
+      "lines": {
+        "复制": 79,
+        "最短路": 22,
+        "高场": 9
+      },
+      "matched": [
+        "最短路&高场",
+        "复制&最短路"
+      ],
+      "source": "checkpoints/ising3d-20261216T062517Z-9a059bef.zip!research/README.md"
+    },
+    {
+      "lines": {
+        "最短": 44,
+        "最短路": 44,
+        "活动度": 15,
+        "第一项": 34
+      },
+      "matched": [
+        "最短&活动度",
+        "最短路&第一项"
+      ],
+      "source": "checkpoints/round188-outer-formula.zip!Cross188.md"
+    },
+    {
+      "lines": {
+        "双副本": 74,
+        "场": 119,
+        "最短": 99,
+        "距离": 94,
+        "钉": 117
+      },
+      "matched": [
+        "最短&钉",
+        "双副本&距离&场"
+      ],
+      "source": "checkpoints/round194-audited.zip!ising3d/research/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "最短": 19,
+        "活动度": 3
+      },
+      "matched": [
+        "最短&活动度"
+      ],
+      "source": "ColumnBound142.md"
+    },
+    {
+      "lines": {
+        "最短": 28,
+        "活动度": 3
+      },
+      "matched": [
+        "最短&活动度"
+      ],
+      "source": "CrossPort146.md"
+    },
+    {
+      "lines": {
+        "距离": 12,
+        "钉住": 27
+      },
+      "matched": [
+        "钉住&距离"
+      ],
+      "source": "Crossover99.md"
+    },
+    {
+      "lines": {
+        "距离": 85,
+        "钉住": 62
+      },
+      "matched": [
+        "钉住&距离"
+      ],
+      "source": "Field192.md"
+    },
+    {
+      "lines": {
+        "最短路": 21,
+        "第一项": 40
+      },
+      "matched": [
+        "最短路&第一项"
+      ],
+      "source": "Fold149Collision.md"
+    },
+    {
+      "lines": {
+        "最短": 10,
+        "活动度": 3
+      },
+      "matched": [
+        "最短&活动度"
+      ],
+      "source": "FourCap144.md"
+    },
+    {
+      "lines": {
+        "复制": 16,
+        "最短路": 42
+      },
+      "matched": [
+        "复制&最短路"
+      ],
+      "source": "Hidden31.md"
+    },
+    {
+      "lines": {
+        "最短": 272,
+        "活动度": 249
+      },
+      "matched": [
+        "最短&活动度"
+      ],
+      "source": "LowerDimensional.lean"
+    },
+    {
+      "lines": {
+        "最短": 61,
+        "活动度": 3
+      },
+      "matched": [
+        "最短&活动度"
+      ],
+      "source": "PairFlight146.md"
+    },
+    {
+      "lines": {
+        "最短": 7,
+        "活动度": 3
+      },
+      "matched": [
+        "最短&活动度"
+      ],
+      "source": "PartitionDesign4.md"
+    },
+    {
+      "lines": {
+        "复制": 39,
+        "最短路": 13
+      },
+      "matched": [
+        "复制&最短路"
+      ],
+      "source": "Progress188.md"
+    },
+    {
+      "lines": {
+        "最短": 75,
+        "活动度": 235
+      },
+      "matched": [
+        "最短&活动度"
+      ],
+      "source": "ProofGapIndex39.md"
+    },
+    {
+      "lines": {
+        "最短": 10,
+        "活动度": 17
+      },
+      "matched": [
+        "最短&活动度"
+      ],
+      "source": "Resume133.md"
+    },
+    {
+      "lines": {
+        "最短": 18,
+        "活动度": 7
+      },
+      "matched": [
+        "最短&活动度"
+      ],
+      "source": "Resume135.md"
+    },
+    {
+      "lines": {
+        "双副本": 50,
+        "场": 7,
+        "距离": 1
+      },
+      "matched": [
+        "双副本&距离&场"
+      ],
+      "source": "Resume177.md"
+    },
+    {
+      "lines": {
+        "最短": 41,
+        "活动度": 45
+      },
+      "matched": [
+        "最短&活动度"
+      ],
+      "source": "Resume180.md"
+    },
+    {
+      "lines": {
+        "最短": 35,
+        "活动度": 33
+      },
+      "matched": [
+        "最短&活动度"
+      ],
+      "source": "Resume183.md"
+    },
+    {
+      "lines": {
+        "最短路": 38,
+        "第一项": 5
+      },
+      "matched": [
+        "最短路&第一项"
+      ],
+      "source": "Resume190.md"
+    },
+    {
+      "lines": {
+        "最短": 7,
+        "活动度": 7
+      },
+      "matched": [
+        "最短&活动度"
+      ],
+      "source": "Resume192.md"
+    },
+    {
+      "lines": {
+        "activity": 4,
+        "shortest": 4
+      },
+      "matched": [
+        "shortest&activity"
+      ],
+      "source": "Resume47.md"
+    },
+    {
+      "lines": {
+        "双副本": 4,
+        "着色": 9
+      },
+      "matched": [
+        "双副本&着色"
+      ],
+      "source": "Ring130.md"
+    },
+    {
+      "lines": {
+        "最短": 27,
+        "活动度": 37
+      },
+      "matched": [
+        "最短&活动度"
+      ],
+      "source": "Transfer147.md"
+    },
+    {
+      "lines": {
+        "距离": 32,
+        "钉住": 49
+      },
+      "matched": [
+        "钉住&距离"
+      ],
+      "source": "proof196/Sech.md"
+    },
+    {
+      "lines": {
+        "条件磁化": 5,
+        "距离": 5
+      },
+      "matched": [
+        "条件磁化&距离"
+      ],
+      "source": "research/CONTINUE-215.md"
+    },
+    {
+      "lines": {
+        "双副本": 22,
+        "高场": 12
+      },
+      "matched": [
+        "高场&双副本"
+      ],
+      "source": "research/REVIEW-203.md"
+    },
+    {
+      "lines": {
+        "条件磁化": 18,
+        "距离": 2
+      },
+      "matched": [
+        "条件磁化&距离"
+      ],
+      "source": "research/plans/215-conditional.plan.json"
+    },
+    {
+      "lines": {
+        "复制": 75,
+        "最短路": 20
+      },
+      "matched": [
+        "复制&最短路"
+      ],
+      "source": "research/versions/pre203-review/research/README.md"
+    },
+    {
+      "lines": {
+        "双副本": 16,
+        "场": 1,
+        "距离": 23
+      },
+      "matched": [
+        "双副本&距离&场"
+      ],
+      "source": "research/versions/pre203-review/research/topics.tsv"
+    },
+    {
+      "lines": {
+        "最短": 10,
+        "活动度": 17
+      },
+      "matched": [
+        "最短&活动度"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!Resume133.md"
+    },
+    {
+      "lines": {
+        "最短": 18,
+        "活动度": 7
+      },
+      "matched": [
+        "最短&活动度"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!Resume135.md"
+    },
+    {
+      "lines": {
+        "双副本": 22,
+        "高场": 12
+      },
+      "matched": [
+        "高场&双副本"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!research/REVIEW-203.md"
+    },
+    {
+      "lines": {
+        "双副本": 16,
+        "场": 1,
+        "距离": 23
+      },
+      "matched": [
+        "双副本&距离&场"
+      ],
+      "source": "checkpoints/ising3d-20261216T022427Z-2b674d0c.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "双副本": 16,
+        "场": 1,
+        "距离": 23
+      },
+      "matched": [
+        "双副本&距离&场"
+      ],
+      "source": "checkpoints/ising3d-20261216T022736Z-5372ace2.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "双副本": 159,
+        "场": 7,
+        "距离": 231
+      },
+      "matched": [
+        "双副本&距离&场"
+      ],
+      "source": "checkpoints/round194-audited.zip!ising3d/research/TOPICS.md"
+    }
+  ],
+  "id": "215-path",
+  "overlap": [],
+  "plan_state": "73a14c0f8f0d396f3658dff6c1f5a3993f5ce1fc8aae6cc83682590cea231cf3",
+  "spec": {
+    "formula": "W_(S+i) W_T - W_(T+i) W_S, x^(2d+3) (1-x)^d y^(d+1), M_{i|T}-M_{i|S}",
+    "inputs": "正钉点 S 和 S 外新增集合，统一高场活动度 y 与 x=e^{-4K}，固定无限格首个有影响的距离。",
+    "obstacle": "旧高温最短路论证使用 tanh K 为阶数，目前高场 y 与任意钉点的几何障碍可能不同。",
+    "question": "已有条件磁化计划中，找出几何截断的首个漏项及最短路系数",
+    "target": "判别条件磁化多项式到第几阶完全不用远处钉点，最短路径数是否给出全部最先差异。",
+    "terms": "高场&双副本|最短&钉|最短&活动度|最短路&高场|条件磁化&距离|远处&钉|复制&最短路|shortest&activity|双副本&着色|钉住&最短|双副本&距离&场|钉住&距离|多项式&最短路径&活动|最短路&第一项",
+    "via": "双副本在负点并集的连通块内互换颜色，最短路上两色分类逐边求和。"
+  },
+  "topics": []
+}

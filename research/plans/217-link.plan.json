@@ -1,0 +1,22 @@
+{
+  "delta": "以真实小盒的两点核经过沿路 GKS 和大块双和导出不另求大盒的有理下界，检验其逼近极限的局限。",
+  "id": "217-link",
+  "kind": "extend",
+  "prior": {
+    "Fold154.md": "c0b94196dce2f770957dcd0e84e38bb694833bfdea8f46ae9f499d0ce45b3a64",
+    "Tagged190.md": "403125e50e14d338a0b2daa4b74e855e11cb23bcd170cad1d2fbe5841c2a9e97",
+    "proof201/Modulus.md": "3db080ec1f8c4ed8c7f59a8c701f178ae900124d1ce6065c04427340344c7024",
+    "proof217/Displaced217.lean": "f49d7aae919bd102f3f683964f1bc5cada2a78c19e800c58b98210415403b7b8",
+    "proof217/Grid217.lean": "8c278e0ca952d9d9d329dbe2e8e3610125d49189206ba942ce3879c5487bfd6d"
+  },
+  "question": "用可精确收缩的小盒相关产生大块磁化下界，并在有序侧直接给出全温有效的有理网格实例",
+  "route": {
+    "baseline": "154 的红外输入用于临界磁化上界。190 的自发磁化只在求和后出现。217-squeeze 的 6/R 需要 R>6 的真实大块才会生成非平凡的磁化下界。",
+    "checked_topics": [],
+    "screen": "research/routes/217-link.scan.json",
+    "sha256": "9b9b70f69c7140e2e33afbe9fc379797d99c420f08e114ec056727b39a92f33a"
+  },
+  "scope": "实际三维模型，自由盒中的局部相关接到全温红外证书，用小截面得到可核验的非零下界。",
+  "stop": "固定局部核若导致远端指数衰减，则只记录一次下界和局限，不用重复加大同型算例。",
+  "topics": []
+}

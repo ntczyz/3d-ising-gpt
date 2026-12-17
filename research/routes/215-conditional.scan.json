@@ -1,0 +1,3254 @@
+{
+  "audit_after_plan": false,
+  "coverage": {
+    "archive_unique": 4478,
+    "current_files": 3640,
+    "current_unique": 3485,
+    "entries": 898002,
+    "historical_only": 1014,
+    "new_zips": 3,
+    "total_unique": 4499,
+    "zips": 800
+  },
+  "hits": [
+    {
+      "lines": {
+        "任意有限": 55,
+        "圆柱": 15,
+        "条件": 29,
+        "概率": 29,
+        "温度": 68,
+        "自旋": 15,
+        "逐点": 29
+      },
+      "matched": [
+        "圆柱&概率",
+        "逐点&条件&自旋",
+        "任意有限&温度&概率"
+      ],
+      "source": "Isotropic148.md"
+    },
+    {
+      "lines": {
+        "fourier": 24,
+        "任意有限": 16,
+        "场": 184,
+        "条件": 95,
+        "概率": 37,
+        "温度": 154,
+        "自旋": 16,
+        "逐点": 229
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "fourier&场",
+        "任意有限&温度&概率"
+      ],
+      "source": "ProofGapIndex39.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "任意有限": 9,
+        "场": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "fourier&场",
+        "任意有限&温度&概率"
+      ],
+      "source": "RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 13,
+        "任意有限": 13,
+        "场": 7,
+        "条件": 29,
+        "概率": 13,
+        "温度": 7,
+        "自旋": 1,
+        "逐点": 46
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "fourier&场",
+        "任意有限&温度&概率"
+      ],
+      "source": "Series190.md"
+    },
+    {
+      "lines": {
+        "fourier": 133,
+        "任意距离": 196,
+        "场": 119,
+        "磁化": 130,
+        "钉扎": 117,
+        "高场": 210
+      },
+      "matched": [
+        "钉扎&磁化",
+        "任意距离&高场",
+        "fourier&场"
+      ],
+      "source": "checkpoints/pre-213-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "fourier": 125,
+        "任意距离": 188,
+        "场": 111,
+        "磁化": 122,
+        "钉扎": 109,
+        "高场": 202
+      },
+      "matched": [
+        "钉扎&磁化",
+        "任意距离&高场",
+        "fourier&场"
+      ],
+      "source": "checkpoints/pre-213-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "fourier": 133,
+        "任意距离": 196,
+        "场": 119,
+        "磁化": 130,
+        "钉扎": 117,
+        "高场": 210
+      },
+      "matched": [
+        "钉扎&磁化",
+        "任意距离&高场",
+        "fourier&场"
+      ],
+      "source": "checkpoints/pre-214-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "fourier": 125,
+        "任意距离": 188,
+        "场": 111,
+        "磁化": 122,
+        "钉扎": 109,
+        "高场": 202
+      },
+      "matched": [
+        "钉扎&磁化",
+        "任意距离&高场",
+        "fourier&场"
+      ],
+      "source": "checkpoints/pre-214-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "fourier": 125,
+        "任意距离": 188,
+        "场": 111,
+        "磁化": 122,
+        "钉扎": 109,
+        "高场": 202
+      },
+      "matched": [
+        "钉扎&磁化",
+        "任意距离&高场",
+        "fourier&场"
+      ],
+      "source": "research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "fourier": 125,
+        "任意距离": 188,
+        "场": 111,
+        "磁化": 122,
+        "钉扎": 109,
+        "高场": 202
+      },
+      "matched": [
+        "钉扎&磁化",
+        "任意距离&高场",
+        "fourier&场"
+      ],
+      "source": "research/versions/pre204-screen/rounds.tsv"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "任意有限": 9,
+        "场": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "fourier&场",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T163121Z-3e22d2b6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "任意有限": 9,
+        "场": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "fourier&场",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T163224Z-d159a759.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "任意有限": 9,
+        "场": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "fourier&场",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T163750Z-c63c1580.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "任意有限": 9,
+        "场": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "fourier&场",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T164235Z-18d0cd22.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "任意有限": 9,
+        "场": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "fourier&场",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T164521Z-89c33645.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "任意有限": 9,
+        "场": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "fourier&场",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T165101Z-078d8715.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "任意有限": 9,
+        "场": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "fourier&场",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T165150Z-0c22f42a.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "任意有限": 9,
+        "场": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "fourier&场",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T165734Z-0f4d871f.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "任意有限": 9,
+        "场": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "fourier&场",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T165956Z-05a637b3.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "任意有限": 9,
+        "场": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "fourier&场",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T170008Z-028eebbd.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "任意有限": 9,
+        "场": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "fourier&场",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T170826Z-54638850.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "任意有限": 9,
+        "场": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "fourier&场",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T172043Z-dbc41daa.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "任意有限": 9,
+        "场": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "fourier&场",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T173132Z-c8b8832e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "任意有限": 9,
+        "场": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "fourier&场",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T173804Z-97e22560.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "任意有限": 9,
+        "场": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "fourier&场",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T174636Z-0af7b472.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "任意有限": 9,
+        "场": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "fourier&场",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T175638Z-011787d6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "任意有限": 9,
+        "场": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "fourier&场",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T180541Z-0ad49001.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "任意有限": 9,
+        "场": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "fourier&场",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T181430Z-6bdbd8b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "任意有限": 9,
+        "场": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "fourier&场",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T183300Z-4a570428.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "任意有限": 9,
+        "场": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "fourier&场",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261127T004804Z-fc2d25f6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "任意有限": 9,
+        "场": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "fourier&场",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261127T005647Z-fbb9d87e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "任意有限": 9,
+        "场": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "fourier&场",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261127T010528Z-5db3446f.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "任意有限": 9,
+        "场": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "fourier&场",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261127T011744Z-972d2bed.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "任意有限": 9,
+        "场": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "fourier&场",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261127T013357Z-f9e5a607.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "任意有限": 9,
+        "场": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "fourier&场",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261127T013936Z-aded21aa.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 105,
+        "任意有限": 9,
+        "场": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "fourier&场",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261127T014704Z-72e0c4d5.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 125,
+        "任意距离": 188,
+        "场": 111,
+        "磁化": 122,
+        "钉扎": 109,
+        "高场": 202
+      },
+      "matched": [
+        "钉扎&磁化",
+        "任意距离&高场",
+        "fourier&场"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "fourier": 125,
+        "任意距离": 188,
+        "场": 111,
+        "磁化": 122,
+        "钉扎": 109,
+        "高场": 202
+      },
+      "matched": [
+        "钉扎&磁化",
+        "任意距离&高场",
+        "fourier&场"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "fourier": 125,
+        "任意距离": 188,
+        "场": 111,
+        "磁化": 122,
+        "钉扎": 109,
+        "高场": 202
+      },
+      "matched": [
+        "钉扎&磁化",
+        "任意距离&高场",
+        "fourier&场"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "fourier": 125,
+        "任意距离": 188,
+        "场": 111,
+        "磁化": 122,
+        "钉扎": 109,
+        "高场": 202
+      },
+      "matched": [
+        "钉扎&磁化",
+        "任意距离&高场",
+        "fourier&场"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "fourier": 125,
+        "任意距离": 188,
+        "场": 111,
+        "磁化": 122,
+        "钉扎": 109,
+        "高场": 202
+      },
+      "matched": [
+        "钉扎&磁化",
+        "任意距离&高场",
+        "fourier&场"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "fourier": 125,
+        "任意距离": 188,
+        "场": 111,
+        "磁化": 122,
+        "钉扎": 109,
+        "高场": 202
+      },
+      "matched": [
+        "钉扎&磁化",
+        "任意距离&高场",
+        "fourier&场"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "fourier": 125,
+        "任意距离": 188,
+        "场": 111,
+        "磁化": 122,
+        "钉扎": 109,
+        "高场": 202
+      },
+      "matched": [
+        "钉扎&磁化",
+        "任意距离&高场",
+        "fourier&场"
+      ],
+      "source": "checkpoints/ising3d-20261216T060238Z-b4112bb9.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "fourier": 125,
+        "任意距离": 188,
+        "场": 111,
+        "磁化": 122,
+        "钉扎": 109,
+        "高场": 202
+      },
+      "matched": [
+        "钉扎&磁化",
+        "任意距离&高场",
+        "fourier&场"
+      ],
+      "source": "checkpoints/ising3d-20261216T061627Z-2953b768.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "fourier": 125,
+        "任意距离": 188,
+        "场": 111,
+        "磁化": 122,
+        "钉扎": 109,
+        "高场": 202
+      },
+      "matched": [
+        "钉扎&磁化",
+        "任意距离&高场",
+        "fourier&场"
+      ],
+      "source": "checkpoints/ising3d-20261216T062517Z-9a059bef.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "ghs": 123,
+        "条件": 3,
+        "自旋": 1,
+        "逐点": 13
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "ghs&条件"
+      ],
+      "source": "Fold152.md"
+    },
+    {
+      "lines": {
+        "全温": 34,
+        "多点": 36,
+        "条件": 13,
+        "自旋": 3,
+        "逐点": 19
+      },
+      "matched": [
+        "全温&多点",
+        "逐点&条件&自旋"
+      ],
+      "source": "LiteratureAudit59.md"
+    },
+    {
+      "lines": {
+        "fourier": 12,
+        "场": 3,
+        "条件": 18,
+        "自旋": 7,
+        "逐点": 27
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "fourier&场"
+      ],
+      "source": "Mirror37.md"
+    },
+    {
+      "lines": {
+        "ghs": 9,
+        "条件": 13,
+        "自旋": 7,
+        "逐点": 17
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "ghs&条件"
+      ],
+      "source": "Octa26.md"
+    },
+    {
+      "lines": {
+        "任意有限": 3,
+        "条件": 3,
+        "概率": 36,
+        "温度": 36,
+        "自旋": 1,
+        "逐点": 61
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "任意有限&温度&概率"
+      ],
+      "source": "Pauli149.md"
+    },
+    {
+      "lines": {
+        "fourier": 27,
+        "ghs": 27,
+        "场": 3,
+        "条件": 18
+      },
+      "matched": [
+        "fourier&场",
+        "ghs&条件"
+      ],
+      "source": "RadiusCheck19.md"
+    },
+    {
+      "lines": {
+        "任意有限": 3,
+        "条件": 11,
+        "概率": 7,
+        "温度": 11,
+        "自旋": 5,
+        "逐点": 5
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "任意有限&温度&概率"
+      ],
+      "source": "Resume129.md"
+    },
+    {
+      "lines": {
+        "fourier": 43,
+        "任意有限": 5,
+        "场": 9,
+        "概率": 17,
+        "温度": 33
+      },
+      "matched": [
+        "fourier&场",
+        "任意有限&温度&概率"
+      ],
+      "source": "Resume130.md"
+    },
+    {
+      "lines": {
+        "任意有限": 44,
+        "条件": 7,
+        "概率": 50,
+        "温度": 1,
+        "自旋": 44,
+        "逐点": 50
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "任意有限&温度&概率"
+      ],
+      "source": "Resume177.md"
+    },
+    {
+      "lines": {
+        "任意有限": 23,
+        "条件": 21,
+        "概率": 21,
+        "温度": 21,
+        "自旋": 13,
+        "逐点": 17
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "任意有限&温度&概率"
+      ],
+      "source": "Resume82.md"
+    },
+    {
+      "lines": {
+        "任意有限": 33,
+        "条件": 38,
+        "概率": 17,
+        "温度": 1,
+        "自旋": 19,
+        "逐点": 42
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "任意有限&温度&概率"
+      ],
+      "source": "ThermoTail148.md"
+    },
+    {
+      "lines": {
+        "conditional": 173,
+        "fejer": 215,
+        "pincorr": 47
+      },
+      "matched": [
+        "conditional&fejer",
+        "pincorr"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/README.en.md"
+    },
+    {
+      "lines": {
+        "conditional": 15,
+        "fejer": 13,
+        "pincorr": 5
+      },
+      "matched": [
+        "conditional&fejer",
+        "pincorr"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/docs/2026-12-16.en.md"
+    },
+    {
+      "lines": {
+        "任意有限": 49,
+        "概率": 44,
+        "正实部": 88,
+        "温度": 1,
+        "磁化": 28
+      },
+      "matched": [
+        "正实部&磁化",
+        "任意有限&温度&概率"
+      ],
+      "source": "proof196/Sech.md"
+    },
+    {
+      "lines": {
+        "任意距离": 114,
+        "条件": 32,
+        "自旋": 36,
+        "逐点": 25,
+        "高场": 34
+      },
+      "matched": [
+        "任意距离&高场",
+        "逐点&条件&自旋"
+      ],
+      "source": "research/METHODS-203.md"
+    },
+    {
+      "lines": {
+        "fourier": 125,
+        "场": 111,
+        "磁化": 122,
+        "钉扎": 109
+      },
+      "matched": [
+        "钉扎&磁化",
+        "fourier&场"
+      ],
+      "source": "research/versions/pre203-review/research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "任意有限": 63,
+        "条件": 22,
+        "概率": 89,
+        "温度": 21,
+        "磁矩": 93,
+        "级数": 8
+      },
+      "matched": [
+        "任意有限&温度&概率",
+        "磁矩&级数&条件"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!formal-audit/FORMALIZATION_SUMMARY.md"
+    },
+    {
+      "lines": {
+        "任意有限": 9,
+        "条件": 27,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 21,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T143830Z-7f5c736d.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "任意有限": 9,
+        "条件": 29,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 25,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T144459Z-7649763e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "任意有限": 9,
+        "条件": 23,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 23,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T144929Z-ffef4812.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "任意有限": 9,
+        "条件": 25,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 23,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T145839Z-177f6e31.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "任意有限": 9,
+        "条件": 31,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 29,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T151006Z-4cc39d87.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "任意有限": 9,
+        "条件": 35,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 33,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T151332Z-765fdaf1.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "任意有限": 9,
+        "条件": 37,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 35,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T151701Z-82601d77.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "任意有限": 9,
+        "条件": 39,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 37,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T151731Z-e5e8ade4.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "任意有限": 9,
+        "条件": 45,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 43,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T152430Z-e29fa295.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "任意有限": 9,
+        "条件": 53,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 51,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T153220Z-07652916.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "任意有限": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T153334Z-afb830b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "任意有限": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T154344Z-c701e0ed.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "任意有限": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T155130Z-8fc7d4b8.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "任意有限": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T155655Z-654a335d.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "任意有限": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T160227Z-0e2362af.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "任意有限": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T161125Z-c139a4b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "任意有限": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T161704Z-f7aa9666.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "任意有限": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T162415Z-c4269cf8.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "任意有限": 9,
+        "条件": 55,
+        "概率": 17,
+        "温度": 9,
+        "自旋": 53,
+        "逐点": 15
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T162825Z-69768c8d.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fourier": 43,
+        "任意有限": 5,
+        "场": 9,
+        "概率": 17,
+        "温度": 33
+      },
+      "matched": [
+        "fourier&场",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261127T184640Z-8df58d43.zip!Resume130.md"
+    },
+    {
+      "lines": {
+        "任意有限": 33,
+        "条件": 38,
+        "概率": 17,
+        "温度": 1,
+        "自旋": 19,
+        "逐点": 42
+      },
+      "matched": [
+        "逐点&条件&自旋",
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261212T092614Z-650afb16.zip!ThermoTail148.md"
+    },
+    {
+      "lines": {
+        "fourier": 133,
+        "场": 119,
+        "磁化": 130,
+        "钉扎": 117
+      },
+      "matched": [
+        "钉扎&磁化",
+        "fourier&场"
+      ],
+      "source": "checkpoints/round194-audited.zip!ising3d/research/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "任意有限": 64,
+        "概率": 89,
+        "温度": 3
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "ATG193.md"
+    },
+    {
+      "lines": {
+        "任意有限": 5,
+        "概率": 3,
+        "温度": 9
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "Animals22.md"
+    },
+    {
+      "lines": {
+        "任意有限": 27,
+        "概率": 14,
+        "温度": 15
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "Audit147.md"
+    },
+    {
+      "lines": {
+        "条件": 32,
+        "自旋": 3,
+        "逐点": 10
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "Bridge153.md"
+    },
+    {
+      "lines": {
+        "条件": 68,
+        "自旋": 1,
+        "逐点": 9
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "Bridge154.md"
+    },
+    {
+      "lines": {
+        "任意有限": 21,
+        "概率": 13,
+        "温度": 7
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "Collective39.md"
+    },
+    {
+      "lines": {
+        "条件": 62,
+        "自旋": 5,
+        "逐点": 13
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "Corridor143.md"
+    },
+    {
+      "lines": {
+        "pincorr": 11
+      },
+      "matched": [
+        "pincorr"
+      ],
+      "source": "CriticalHidden102.md"
+    },
+    {
+      "lines": {
+        "条件": 52,
+        "自旋": 1,
+        "逐点": 44
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "Cross188.md"
+    },
+    {
+      "lines": {
+        "pincorr": 1
+      },
+      "matched": [
+        "pincorr"
+      ],
+      "source": "Cross92.py"
+    },
+    {
+      "lines": {
+        "fourier": 3,
+        "场": 7
+      },
+      "matched": [
+        "fourier&场"
+      ],
+      "source": "Crossing32.md"
+    },
+    {
+      "lines": {
+        "任意有限": 9,
+        "概率": 15,
+        "温度": 3
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "Cut43.md"
+    },
+    {
+      "lines": {
+        "条件": 17,
+        "自旋": 17,
+        "逐点": 101
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "Cylinder189.md"
+    },
+    {
+      "lines": {
+        "条件": 22,
+        "自旋": 15,
+        "逐点": 61
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "EdgeMass147.md"
+    },
+    {
+      "lines": {
+        "lee": 58,
+        "yang": 58,
+        "条件": 61
+      },
+      "matched": [
+        "条件&lee&yang"
+      ],
+      "source": "Field192.md"
+    },
+    {
+      "lines": {
+        "fourier": 27,
+        "场": 3
+      },
+      "matched": [
+        "fourier&场"
+      ],
+      "source": "FilmCut144.md"
+    },
+    {
+      "lines": {
+        "fourier": 65,
+        "场": 3
+      },
+      "matched": [
+        "fourier&场"
+      ],
+      "source": "Flight100.md"
+    },
+    {
+      "lines": {
+        "条件": 19,
+        "自旋": 3,
+        "逐点": 60
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "Fold149Collision.md"
+    },
+    {
+      "lines": {
+        "任意有限": 112,
+        "概率": 67,
+        "温度": 1
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "Fold150Overlap.md"
+    },
+    {
+      "lines": {
+        "fourier": 17,
+        "场": 9
+      },
+      "matched": [
+        "fourier&场"
+      ],
+      "source": "FullTrain144.md"
+    },
+    {
+      "lines": {
+        "fourier": 3,
+        "场": 3
+      },
+      "matched": [
+        "fourier&场"
+      ],
+      "source": "GaussianTest147.md"
+    },
+    {
+      "lines": {
+        "任意有限": 40,
+        "概率": 18,
+        "温度": 5
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "Grade44.md"
+    },
+    {
+      "lines": {
+        "条件": 15,
+        "自旋": 3,
+        "逐点": 40
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "HamiltonWindow22.md"
+    },
+    {
+      "lines": {
+        "条件": 22,
+        "自旋": 7,
+        "逐点": 7
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "Joined28.md"
+    },
+    {
+      "lines": {
+        "条件": 39,
+        "自旋": 5,
+        "逐点": 92
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "Lens190.md"
+    },
+    {
+      "lines": {
+        "任意有限": 1,
+        "概率": 1,
+        "温度": 45
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "Mirror149.md"
+    },
+    {
+      "lines": {
+        "条件": 56,
+        "自旋": 7,
+        "逐点": 1
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "Mirror150.md"
+    },
+    {
+      "lines": {
+        "条件": 45,
+        "自旋": 3,
+        "逐点": 1
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "Mirror150Anchor.md"
+    },
+    {
+      "lines": {
+        "fourier": 3,
+        "场": 3
+      },
+      "matched": [
+        "fourier&场"
+      ],
+      "source": "Momentum148.md"
+    },
+    {
+      "lines": {
+        "任意有限": 25,
+        "概率": 13,
+        "温度": 3
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "MovingPole148.md"
+    },
+    {
+      "lines": {
+        "条件": 11,
+        "自旋": 11,
+        "逐点": 14
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "Octa27.md"
+    },
+    {
+      "lines": {
+        "条件": 13,
+        "自旋": 13,
+        "逐点": 42
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "OctaSurface23.md"
+    },
+    {
+      "lines": {
+        "fourier": 49,
+        "场": 3
+      },
+      "matched": [
+        "fourier&场"
+      ],
+      "source": "PairFlight146.md"
+    },
+    {
+      "lines": {
+        "条件": 29,
+        "自旋": 3,
+        "逐点": 53
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "PairObstruction146.md"
+    },
+    {
+      "lines": {
+        "pincorr": 6
+      },
+      "matched": [
+        "pincorr"
+      ],
+      "source": "PairPlane136.md"
+    },
+    {
+      "lines": {
+        "条件": 20,
+        "自旋": 3,
+        "逐点": 9
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "PartitionClassification.md"
+    },
+    {
+      "lines": {
+        "pincorr": 3
+      },
+      "matched": [
+        "pincorr"
+      ],
+      "source": "Planar189.py"
+    },
+    {
+      "lines": {
+        "fourier": 7,
+        "场": 7
+      },
+      "matched": [
+        "fourier&场"
+      ],
+      "source": "PlanarSupports142.md"
+    },
+    {
+      "lines": {
+        "条件": 3,
+        "自旋": 3,
+        "逐点": 5
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "PlaneElim144.md"
+    },
+    {
+      "lines": {
+        "pincorr": 79
+      },
+      "matched": [
+        "pincorr"
+      ],
+      "source": "PlaneShell135.py"
+    },
+    {
+      "lines": {
+        "fourier": 3,
+        "场": 3
+      },
+      "matched": [
+        "fourier&场"
+      ],
+      "source": "Ports35.md"
+    },
+    {
+      "lines": {
+        "条件": 15,
+        "自旋": 29,
+        "逐点": 3
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "Prefix151.md"
+    },
+    {
+      "lines": {
+        "条件": 41,
+        "自旋": 3,
+        "逐点": 54
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "Prefix190.md"
+    },
+    {
+      "lines": {
+        "条件": 27,
+        "正态": 5,
+        "磁化": 65
+      },
+      "matched": [
+        "正态&条件&磁化"
+      ],
+      "source": "Renewal151.md"
+    },
+    {
+      "lines": {
+        "fourier": 7,
+        "场": 27
+      },
+      "matched": [
+        "fourier&场"
+      ],
+      "source": "Resume107.md"
+    },
+    {
+      "lines": {
+        "任意有限": 11,
+        "概率": 3,
+        "温度": 1
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "Resume111.md"
+    },
+    {
+      "lines": {
+        "条件": 13,
+        "自旋": 13,
+        "逐点": 13
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "Resume121.md"
+    },
+    {
+      "lines": {
+        "fourier": 1,
+        "场": 3
+      },
+      "matched": [
+        "fourier&场"
+      ],
+      "source": "Resume125.md"
+    },
+    {
+      "lines": {
+        "条件": 2,
+        "自旋": 3,
+        "逐点": 7
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "Resume126.md"
+    },
+    {
+      "lines": {
+        "fourier": 9,
+        "场": 3
+      },
+      "matched": [
+        "fourier&场"
+      ],
+      "source": "Resume144.md"
+    },
+    {
+      "lines": {
+        "任意有限": 24,
+        "概率": 9,
+        "温度": 16
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "Resume149.md"
+    },
+    {
+      "lines": {
+        "条件": 5,
+        "自旋": 5,
+        "逐点": 5
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "Resume151.md"
+    },
+    {
+      "lines": {
+        "条件": 21,
+        "自旋": 21,
+        "逐点": 13
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "Resume164.md"
+    },
+    {
+      "lines": {
+        "fourier": 13,
+        "场": 19
+      },
+      "matched": [
+        "fourier&场"
+      ],
+      "source": "Resume173.md"
+    },
+    {
+      "lines": {
+        "条件": 85,
+        "自旋": 9,
+        "逐点": 9
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "Resume180.md"
+    },
+    {
+      "lines": {
+        "任意有限": 214,
+        "概率": 45,
+        "温度": 29
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "Resume183.md"
+    },
+    {
+      "lines": {
+        "pincorr": 14
+      },
+      "matched": [
+        "pincorr"
+      ],
+      "source": "Resume56.md"
+    },
+    {
+      "lines": {
+        "pincorr": 15
+      },
+      "matched": [
+        "pincorr"
+      ],
+      "source": "Resume74.md"
+    },
+    {
+      "lines": {
+        "任意有限": 11,
+        "概率": 11,
+        "温度": 13
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "Resume79.md"
+    },
+    {
+      "lines": {
+        "任意有限": 5,
+        "概率": 13,
+        "温度": 38
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "Resume83.md"
+    },
+    {
+      "lines": {
+        "圆柱": 7,
+        "概率": 30
+      },
+      "matched": [
+        "圆柱&概率"
+      ],
+      "source": "Resume86.md"
+    },
+    {
+      "lines": {
+        "条件": 9,
+        "自旋": 13,
+        "逐点": 9
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "Resume87.md"
+    },
+    {
+      "lines": {
+        "fourier": 17,
+        "场": 3
+      },
+      "matched": [
+        "fourier&场"
+      ],
+      "source": "Resume88.md"
+    },
+    {
+      "lines": {
+        "fourier": 27,
+        "场": 3
+      },
+      "matched": [
+        "fourier&场"
+      ],
+      "source": "Resume91.md"
+    },
+    {
+      "lines": {
+        "fourier": 27,
+        "场": 3
+      },
+      "matched": [
+        "fourier&场"
+      ],
+      "source": "Resume93.md"
+    },
+    {
+      "lines": {
+        "fourier": 25,
+        "场": 3
+      },
+      "matched": [
+        "fourier&场"
+      ],
+      "source": "Resume95.md"
+    },
+    {
+      "lines": {
+        "条件": 31,
+        "自旋": 35,
+        "逐点": 29
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "Resume99.md"
+    },
+    {
+      "lines": {
+        "条件": 33,
+        "自旋": 7,
+        "逐点": 1
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "Return150.md"
+    },
+    {
+      "lines": {
+        "fourier": 96,
+        "场": 40
+      },
+      "matched": [
+        "fourier&场"
+      ],
+      "source": "Sheet168.md"
+    },
+    {
+      "lines": {
+        "fourier": 5,
+        "场": 3
+      },
+      "matched": [
+        "fourier&场"
+      ],
+      "source": "Shell89.md"
+    },
+    {
+      "lines": {
+        "条件": 26,
+        "自旋": 13,
+        "逐点": 30
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "Single154.md"
+    },
+    {
+      "lines": {
+        "fourier": 32,
+        "场": 21
+      },
+      "matched": [
+        "fourier&场"
+      ],
+      "source": "StripPort144.md"
+    },
+    {
+      "lines": {
+        "任意有限": 13,
+        "概率": 47,
+        "温度": 1
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "Temperature186.md"
+    },
+    {
+      "lines": {
+        "pincorr": 61
+      },
+      "matched": [
+        "pincorr"
+      ],
+      "source": "ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "条件": 5,
+        "自旋": 7,
+        "逐点": 7
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "Transfer190.md"
+    },
+    {
+      "lines": {
+        "条件": 24,
+        "自旋": 24,
+        "逐点": 36
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "Transport166.md"
+    },
+    {
+      "lines": {
+        "pincorr": 1
+      },
+      "matched": [
+        "pincorr"
+      ],
+      "source": "Ursell101.md"
+    },
+    {
+      "lines": {
+        "条件": 124,
+        "自旋": 3,
+        "逐点": 20
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "Winding194.md"
+    },
+    {
+      "lines": {
+        "任意有限": 27,
+        "概率": 8,
+        "温度": 1
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "Witness148.md"
+    },
+    {
+      "lines": {
+        "ghs": 65,
+        "条件": 15
+      },
+      "matched": [
+        "ghs&条件"
+      ],
+      "source": "Words151.md"
+    },
+    {
+      "lines": {
+        "条件": 39,
+        "自旋": 5,
+        "逐点": 95
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "Words153.md"
+    },
+    {
+      "lines": {
+        "条件": 20,
+        "自旋": 31,
+        "逐点": 20
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "Words160.md"
+    },
+    {
+      "lines": {
+        "条件": 11,
+        "自旋": 3,
+        "逐点": 31
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "XYBalance144.md"
+    },
+    {
+      "lines": {
+        "fourier": 20,
+        "场": 12
+      },
+      "matched": [
+        "fourier&场"
+      ],
+      "source": "checkpoints/2612.02396v1-literature-tree-2026-12-03.md"
+    },
+    {
+      "lines": {
+        "条件": 30,
+        "自旋": 9,
+        "逐点": 34
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "checkpoints/github-187-1631e32/2026-12-13.md"
+    },
+    {
+      "lines": {
+        "条件": 173,
+        "自旋": 18,
+        "逐点": 130
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/README.md"
+    },
+    {
+      "lines": {
+        "pincorr": 36
+      },
+      "matched": [
+        "pincorr"
+      ],
+      "source": "checkpoints/github-failures-4ddaa4e/README.en.md"
+    },
+    {
+      "lines": {
+        "条件": 38,
+        "自旋": 7,
+        "逐点": 115
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "checkpoints/github-failures-4ddaa4e/README.md"
+    },
+    {
+      "lines": {
+        "fourier": 120,
+        "场": 9
+      },
+      "matched": [
+        "fourier&场"
+      ],
+      "source": "checkpoints/github-failures-4ddaa4e/docs/FAILURES.md"
+    },
+    {
+      "lines": {
+        "pincorr": 34
+      },
+      "matched": [
+        "pincorr"
+      ],
+      "source": "checkpoints/github-readme-d9d92e7/README.en.md"
+    },
+    {
+      "lines": {
+        "条件": 36,
+        "自旋": 9,
+        "逐点": 113
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "checkpoints/github-readme-d9d92e7/README.md"
+    },
+    {
+      "lines": {
+        "pincorr": 36
+      },
+      "matched": [
+        "pincorr"
+      ],
+      "source": "checkpoints/github-token-use-bc0a934/README.en.md"
+    },
+    {
+      "lines": {
+        "条件": 38,
+        "自旋": 7,
+        "逐点": 115
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "checkpoints/github-token-use-bc0a934/README.md"
+    },
+    {
+      "lines": {
+        "pincorr": 39
+      },
+      "matched": [
+        "pincorr"
+      ],
+      "source": "checkpoints/github-token-use-bc0a934/docs/TOKEN-USE.en.md"
+    },
+    {
+      "lines": {
+        "任意有限": 519,
+        "概率": 79,
+        "温度": 29
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/pre-213-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "任意有限": 60,
+        "概率": 8,
+        "温度": 3
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/pre-213-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "任意有限": 519,
+        "概率": 79,
+        "温度": 29
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/pre-214-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "任意有限": 60,
+        "概率": 8,
+        "温度": 3
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/pre-214-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "任意有限": 22,
+        "概率": 90,
+        "温度": 3
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/review194-original/Direct194.md"
+    },
+    {
+      "lines": {
+        "条件": 133,
+        "自旋": 3,
+        "逐点": 20
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "checkpoints/review194-original/Winding194.md"
+    },
+    {
+      "lines": {
+        "条件": 3,
+        "自旋": 3,
+        "逐点": 21
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "connected-seam.md"
+    },
+    {
+      "lines": {
+        "条件": 22,
+        "自旋": 16,
+        "逐点": 34
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "partition-trials.md"
+    },
+    {
+      "lines": {
+        "任意有限": 30,
+        "概率": 47,
+        "温度": 1
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "proof194/Chart.md"
+    },
+    {
+      "lines": {
+        "条件": 30,
+        "自旋": 1,
+        "逐点": 52
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "proof197/Log.md"
+    },
+    {
+      "lines": {
+        "条件": 28,
+        "自旋": 7,
+        "逐点": 61
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "proof198/Lock.md"
+    },
+    {
+      "lines": {
+        "lee": 9,
+        "yang": 9,
+        "条件": 14
+      },
+      "matched": [
+        "条件&lee&yang"
+      ],
+      "source": "proof199/Moments.md"
+    },
+    {
+      "lines": {
+        "条件": 59,
+        "自旋": 1,
+        "逐点": 30
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "proof203/Quenched.md"
+    },
+    {
+      "lines": {
+        "条件": 124,
+        "自旋": 17,
+        "逐点": 105
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "proof205/Stacks.md"
+    },
+    {
+      "lines": {
+        "lee": 53,
+        "yang": 53,
+        "条件": 90
+      },
+      "matched": [
+        "条件&lee&yang"
+      ],
+      "source": "proof213/Sparse.md"
+    },
+    {
+      "lines": {
+        "任意有限": 53,
+        "概率": 53,
+        "温度": 1
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "proof214/Boundary.md"
+    },
+    {
+      "lines": {
+        "全温": 14,
+        "多点": 13
+      },
+      "matched": [
+        "全温&多点"
+      ],
+      "source": "research/CONTINUE-203.md"
+    },
+    {
+      "lines": {
+        "任意有限": 60,
+        "概率": 8,
+        "温度": 3
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "research/topics.tsv"
+    },
+    {
+      "lines": {
+        "条件": 7,
+        "自旋": 11,
+        "逐点": 7
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "winding-and-pei-audit.md"
+    },
+    {
+      "lines": {
+        "pincorr": 325
+      },
+      "matched": [
+        "pincorr"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!CylinderLimit148.lean"
+    },
+    {
+      "lines": {
+        "fourier": 9,
+        "场": 3
+      },
+      "matched": [
+        "fourier&场"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!Resume144.md"
+    },
+    {
+      "lines": {
+        "任意有限": 24,
+        "概率": 9,
+        "温度": 16
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!Resume149.md"
+    },
+    {
+      "lines": {
+        "条件": 5,
+        "自旋": 5,
+        "逐点": 5
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!Resume151.md"
+    },
+    {
+      "lines": {
+        "条件": 21,
+        "自旋": 21,
+        "逐点": 13
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!Resume164.md"
+    },
+    {
+      "lines": {
+        "fourier": 28,
+        "场": 34
+      },
+      "matched": [
+        "fourier&场"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!Resume173.md"
+    },
+    {
+      "lines": {
+        "条件": 371,
+        "自旋": 32,
+        "逐点": 71
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!docs/SUMMARY.md"
+    },
+    {
+      "lines": {
+        "pincorr": 14
+      },
+      "matched": [
+        "pincorr"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!formal-audit/lean/1510.07327/Audit.lean"
+    },
+    {
+      "lines": {
+        "任意有限": 9,
+        "概率": 4,
+        "温度": 4
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!formal-audit/lean/2503.21147/README.md"
+    },
+    {
+      "lines": {
+        "任意有限": 9,
+        "概率": 17,
+        "温度": 9
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T141323Z-b1417c6a.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "条件": 7,
+        "自旋": 11,
+        "逐点": 7
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "checkpoints/ising3d-20261126T141323Z-b1417c6a.zip!winding-and-pei-audit.md"
+    },
+    {
+      "lines": {
+        "任意有限": 9,
+        "概率": 17,
+        "温度": 9
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T141612Z-3a13ff09.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "任意有限": 9,
+        "概率": 17,
+        "温度": 9
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T142529Z-3716e3b8.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "任意有限": 9,
+        "概率": 17,
+        "温度": 9
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261126T142649Z-266db5a9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "条件": 22,
+        "自旋": 16,
+        "逐点": 34
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "checkpoints/ising3d-20261126T151701Z-82601d77.zip!partition-trials.md"
+    },
+    {
+      "lines": {
+        "pincorr": 1
+      },
+      "matched": [
+        "pincorr"
+      ],
+      "source": "checkpoints/ising3d-20261127T074232Z-146bc4b1.zip!Ursell101.md"
+    },
+    {
+      "lines": {
+        "pincorr": 1
+      },
+      "matched": [
+        "pincorr"
+      ],
+      "source": "checkpoints/ising3d-20261127T074357Z-bb894bae.zip!Ursell101.md"
+    },
+    {
+      "lines": {
+        "pincorr": 9
+      },
+      "matched": [
+        "pincorr"
+      ],
+      "source": "checkpoints/ising3d-20261127T075030Z-e1783a4e.zip!CriticalHidden102.md"
+    },
+    {
+      "lines": {
+        "pincorr": 61
+      },
+      "matched": [
+        "pincorr"
+      ],
+      "source": "checkpoints/ising3d-20261127T090146Z-c7f62309.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "pincorr": 61
+      },
+      "matched": [
+        "pincorr"
+      ],
+      "source": "checkpoints/ising3d-20261127T090421Z-87f92f6d.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "pincorr": 61
+      },
+      "matched": [
+        "pincorr"
+      ],
+      "source": "checkpoints/ising3d-20261127T090637Z-4bb9d315.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "pincorr": 61
+      },
+      "matched": [
+        "pincorr"
+      ],
+      "source": "checkpoints/ising3d-20261127T090917Z-cd43ee52.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "pincorr": 61
+      },
+      "matched": [
+        "pincorr"
+      ],
+      "source": "checkpoints/ising3d-20261127T091210Z-a9bcab19.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "pincorr": 61
+      },
+      "matched": [
+        "pincorr"
+      ],
+      "source": "checkpoints/ising3d-20261127T091424Z-e4c64468.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "pincorr": 61
+      },
+      "matched": [
+        "pincorr"
+      ],
+      "source": "checkpoints/ising3d-20261127T091700Z-deea23ea.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "pincorr": 61
+      },
+      "matched": [
+        "pincorr"
+      ],
+      "source": "checkpoints/ising3d-20261127T092309Z-4d7c2db1.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "pincorr": 61
+      },
+      "matched": [
+        "pincorr"
+      ],
+      "source": "checkpoints/ising3d-20261127T092518Z-bca13ab7.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "pincorr": 61
+      },
+      "matched": [
+        "pincorr"
+      ],
+      "source": "checkpoints/ising3d-20261127T092959Z-c92aa16d.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "pincorr": 61
+      },
+      "matched": [
+        "pincorr"
+      ],
+      "source": "checkpoints/ising3d-20261127T093233Z-24bc6ce0.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "pincorr": 61
+      },
+      "matched": [
+        "pincorr"
+      ],
+      "source": "checkpoints/ising3d-20261127T093816Z-e0959e8e.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "pincorr": 61
+      },
+      "matched": [
+        "pincorr"
+      ],
+      "source": "checkpoints/ising3d-20261127T094211Z-059e9c23.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "pincorr": 61
+      },
+      "matched": [
+        "pincorr"
+      ],
+      "source": "checkpoints/ising3d-20261127T094556Z-92b11cd8.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "fourier": 1,
+        "场": 3
+      },
+      "matched": [
+        "fourier&场"
+      ],
+      "source": "checkpoints/ising3d-20261127T095026Z-b02c691d.zip!Resume125.md"
+    },
+    {
+      "lines": {
+        "pincorr": 61
+      },
+      "matched": [
+        "pincorr"
+      ],
+      "source": "checkpoints/ising3d-20261127T095034Z-079ff6ae.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "任意有限": 13,
+        "概率": 11,
+        "温度": 27
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261127T182646Z-b12fb19b.zip!Resume130.md"
+    },
+    {
+      "lines": {
+        "任意有限": 13,
+        "概率": 11,
+        "温度": 27
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261127T183320Z-b5586c4f.zip!Resume130.md"
+    },
+    {
+      "lines": {
+        "任意有限": 5,
+        "概率": 17,
+        "温度": 33
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261127T184338Z-2daeece7.zip!Resume130.md"
+    },
+    {
+      "lines": {
+        "任意有限": 5,
+        "概率": 17,
+        "温度": 33
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261127T184454Z-49bec2bd.zip!Resume130.md"
+    },
+    {
+      "lines": {
+        "条件": 3,
+        "自旋": 3,
+        "逐点": 5
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "checkpoints/ising3d-20261210T134651Z-c3b290ce.zip!PlaneElim144.md"
+    },
+    {
+      "lines": {
+        "fourier": 27,
+        "场": 3
+      },
+      "matched": [
+        "fourier&场"
+      ],
+      "source": "checkpoints/ising3d-20261210T140250Z-6c2ab8a4.zip!FilmCut144.md"
+    },
+    {
+      "lines": {
+        "fourier": 9,
+        "场": 3
+      },
+      "matched": [
+        "fourier&场"
+      ],
+      "source": "checkpoints/ising3d-20261210T140250Z-6c2ab8a4.zip!Resume144.md"
+    },
+    {
+      "lines": {
+        "fourier": 27,
+        "场": 3
+      },
+      "matched": [
+        "fourier&场"
+      ],
+      "source": "checkpoints/ising3d-20261210T140503Z-5f793de3.zip!FilmCut144.md"
+    },
+    {
+      "lines": {
+        "fourier": 9,
+        "场": 3
+      },
+      "matched": [
+        "fourier&场"
+      ],
+      "source": "checkpoints/ising3d-20261210T140703Z-4cac1649.zip!Resume144.md"
+    },
+    {
+      "lines": {
+        "条件": 29,
+        "自旋": 3,
+        "逐点": 51
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "checkpoints/ising3d-20261210T142601Z-2769295f.zip!PairObstruction146.md"
+    },
+    {
+      "lines": {
+        "条件": 29,
+        "自旋": 3,
+        "逐点": 51
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "checkpoints/ising3d-20261210T142712Z-5c9f310e.zip!PairObstruction146.md"
+    },
+    {
+      "lines": {
+        "条件": 29,
+        "自旋": 3,
+        "逐点": 51
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "checkpoints/ising3d-20261210T142744Z-277d818a.zip!PairObstruction146.md"
+    },
+    {
+      "lines": {
+        "fourier": 3,
+        "场": 3
+      },
+      "matched": [
+        "fourier&场"
+      ],
+      "source": "checkpoints/ising3d-20261212T091450Z-4807b0ce.zip!Momentum148.md"
+    },
+    {
+      "lines": {
+        "任意有限": 3,
+        "概率": 36,
+        "温度": 36
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261212T095436Z-9d4d1dfa.zip!Pauli149.md"
+    },
+    {
+      "lines": {
+        "任意有限": 1,
+        "概率": 1,
+        "温度": 45
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261212T100611Z-ab0bbdf1.zip!Mirror149.md"
+    },
+    {
+      "lines": {
+        "任意有限": 24,
+        "概率": 9,
+        "温度": 16
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261212T101701Z-eab75ceb.zip!Resume149.md"
+    },
+    {
+      "lines": {
+        "条件": 27,
+        "正态": 5,
+        "磁化": 65
+      },
+      "matched": [
+        "正态&条件&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261212T102802Z-94b40259.zip!Renewal151.md"
+    },
+    {
+      "lines": {
+        "条件": 27,
+        "正态": 5,
+        "磁化": 65
+      },
+      "matched": [
+        "正态&条件&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261212T103118Z-96a478e3.zip!Renewal151.md"
+    },
+    {
+      "lines": {
+        "条件": 15,
+        "自旋": 29,
+        "逐点": 3
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "checkpoints/ising3d-20261212T103912Z-58c86518.zip!Prefix151.md"
+    },
+    {
+      "lines": {
+        "条件": 5,
+        "自旋": 5,
+        "逐点": 5
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "checkpoints/ising3d-20261212T103912Z-58c86518.zip!Resume151.md"
+    },
+    {
+      "lines": {
+        "条件": 20,
+        "自旋": 31,
+        "逐点": 20
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "checkpoints/ising3d-20261212T121702Z-642e2b9d.zip!Words160.md"
+    },
+    {
+      "lines": {
+        "条件": 21,
+        "自旋": 21,
+        "逐点": 13
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "checkpoints/ising3d-20261212T124942Z-782d4f58.zip!Resume164.md"
+    },
+    {
+      "lines": {
+        "条件": 24,
+        "自旋": 24,
+        "逐点": 36
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "checkpoints/ising3d-20261212T132431Z-3b6cde87.zip!Transport166.md"
+    },
+    {
+      "lines": {
+        "条件": 5,
+        "自旋": 7,
+        "逐点": 7
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "checkpoints/ising3d-20261215T062723Z-18c7c786.zip!Transfer190.md"
+    },
+    {
+      "lines": {
+        "条件": 41,
+        "自旋": 14,
+        "逐点": 54
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "checkpoints/ising3d-20261215T071120Z-7f687bab.zip!Prefix190.md"
+    },
+    {
+      "lines": {
+        "条件": 30,
+        "自旋": 1,
+        "逐点": 52
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "checkpoints/ising3d-20261216T030250Z-b60caa5b.zip!proof197/Log.md"
+    },
+    {
+      "lines": {
+        "条件": 28,
+        "自旋": 7,
+        "逐点": 61
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "checkpoints/ising3d-20261216T030403Z-b546f9f6.zip!proof198/Lock.md"
+    },
+    {
+      "lines": {
+        "全温": 14,
+        "多点": 13
+      },
+      "matched": [
+        "全温&多点"
+      ],
+      "source": "checkpoints/ising3d-20261216T041550Z-7edc50a5.zip!research/CONTINUE-203.md"
+    },
+    {
+      "lines": {
+        "任意有限": 60,
+        "概率": 8,
+        "温度": 3
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261216T061627Z-2953b768.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "任意有限": 60,
+        "概率": 8,
+        "温度": 3
+      },
+      "matched": [
+        "任意有限&温度&概率"
+      ],
+      "source": "checkpoints/ising3d-20261216T062517Z-9a059bef.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "条件": 52,
+        "自旋": 1,
+        "逐点": 44
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "checkpoints/round188-30-verified.zip!Cross188.md"
+    },
+    {
+      "lines": {
+        "pincorr": 2
+      },
+      "matched": [
+        "pincorr"
+      ],
+      "source": "checkpoints/round188-after-bridge.zip!Progress188.md"
+    },
+    {
+      "lines": {
+        "条件": 52,
+        "自旋": 1,
+        "逐点": 44
+      },
+      "matched": [
+        "逐点&条件&自旋"
+      ],
+      "source": "checkpoints/round188-outer-formula.zip!Cross188.md"
+    }
+  ],
+  "id": "215-conditional",
+  "overlap": [],
+  "plan_state": "acf162a53153292ad68a55e9f193eec5e92abee42b408f8da506f675d9d6b34d",
+  "spec": {
+    "formula": "A_S(y)=sum_{D disjoint S} x^B y^|D|, M_{i|S}=2 A_{S∪i}/A_S - 1, Re M(z)≥0, m=lim (U_N-U_2N)/(T_N-T_2N)",
+    "inputs": "213 的同一批切面标签和强场稳定系数，允许钉扎任意有限个正自旋，214 的正权核定理。所有 K≥0，有序相正场右极限。",
+    "obstacle": "多点分子本身不保证正实部。196 的偶源展开与 203 的矩形拼接若已包含此种全位置一致的条件谱实现就不重做。",
+    "question": "把任意有限加号钉扎后的单点条件磁化接入正圆周矩，再逐点复原三维自发相全部有限维分布",
+    "target": "由同批纯温度多项式恢复任意位置与次序的加号相圆柱概率，量化对距离和 K 的一致性，避免仅覆盖零场偶源或只得亚临界。 检验能否做到条件单点误差甚至不依赖钉扎数量。",
+    "terms": "钉扎&磁化|条件&Lee&Yang|Cayley&概率|正实部&磁化|Herglotz&有限|圆柱&概率|任意距离&高场|全温&多点|逐点&条件&自旋|conditional&Fejer|PINCORR|FOURIER&场|夹持&正边界|有限源&加号|高场&任意位置|任意有限&温度&概率|磁矩&级数&条件|正态&条件&磁化|GHS&钉扎|GHS&条件|场&增量&加号|正边界&三重|任意&加号&全温",
+    "via": "用 Lee-Yang 的单变量排根得到条件 Cayley 量的正实部和单位圆矩。检查 214 能否原样覆盖，归一条件概率连乘再作布尔反演。 用 GHS 比较加场前后的钉扎磁化改变量与无钉扎情形。"
+  },
+  "topics": [
+    "ABELLIMIT",
+    "CHANGE",
+    "FEJER",
+    "OCTA",
+    "ZEROLOCAL"
+  ]
+}

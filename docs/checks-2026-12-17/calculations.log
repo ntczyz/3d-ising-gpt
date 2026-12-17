@@ -1,0 +1,17 @@
+# Python stdout compared line by line in the release tree
+# status  program  archived log  SHA-256 of archived log
+OK  proof213/Sparse213.py  proof213/Checks213.log  0ab63a64a4dc42963ef8c1b00719ed85c621aaf9fbd39c14284f65deb2dc8400
+OK  proof214/Checks214.py  proof214/Checks214.log  dd3332d8da59d04b16c53990386398e46b9216a2f047687751d2f8849cb3ba6c
+OK  proof215/Disagree215.py  proof215/Disagree215.log  04c2992a69a70ff912dfdd3b8d763a122adbb269ea5ac9794a9a27499facc5fc
+OK  proof215/Support215.py  proof215/Support215.log  6bb21c2566982683cde7b9979be5a1e502ce49222cc19ab70b6aad11efc81816
+OK  proof216/Box216.py  proof216/Box216.log  9458288f3d4d80373af832cb7b9e188a54419f87730cd87adf3ea9c2c7a1f239
+OK  proof217/Check217.py  proof217/Check217.log  5eaa5a09531f550b253155b85c8b0aed4e5a91cedd337ca95c2425cf0ea2044a
+OK  proof218/Check218.py  proof218/Check218.log  5a4234371971144ad580bef1e2d3db05c63cb6e4d8d5540a8ef34c8648d06ada
+OK  proof219/Check219.py  proof219/Check219.log  789b484dffd406c9e4543ae3521b4348a81ec91167f8d8ae1dfb9cea1a0febbf
+OK  proof220/Check220.py  proof220/Check220.log  fe8b56a86c30e6538b837f6af35fbe59b8f8594d3e4ec5fd4e1e5663e78f9694
+OK  proof221/Check221.py  proof221/Check221.log  2daefc78dd59f069190767a990ad64132885f25bddf9b22059fbeae78e0bf25d
+OK  proof222/Check222.py  proof222/Check222.log  4b175c18630ebb03c82f9ec5af3ffb344be5843f405f84e7e65796117a0f843f
+OK  proof223/Check223.py  proof223/Check223.log  dc33cde5961e5f49cd02d866fa06533de2c24ad6cd19bc3a610bd77c9226b531
+OK  proof224/Check224.py  proof224/Check224.log  5e8dbf41d94b0649b3108ea90c11b93873f156fd23ad31568066f1124c532846
+OK  proof225/Check225.py  proof225/Check225.log  95a384d411f3919c47f7a25e68f3919ea7a3183407dcc23ade3e6162fa882005
+OK  proof226/Check226.py  proof226/Check226.log  c9796f3e4a78f417a85b2185207eb393cfb87a18c05f16ea489d53e20ac13a34

@@ -1,0 +1,137 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Quad223.lean exit=0
+'Field223.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.carry' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Tangent224.lean exit=0
+'Release224.tangent' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Release224.boundPressure' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Release224.tilt' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Release224.tiltPair' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Pin220.lean exit=0
+'Lattice220.pinBridge' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Lattice220.oddCancel' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Lattice220.pinRead' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Lattice220.factorTwo' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Band224.lean exit=0
+'Release224.normalized' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Release224.band' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Gibbs223.lean exit=0
+'Field223.spinSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.linearAgree' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.weightAgree' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.partitionPos' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.lawAgree' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.weightedOne' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.weightedShift' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.weightedSquare' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Pin223.lean exit=0
+'Field223.spinSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.vanishSwap' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.fixedEnergy' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.fixedTerm' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Fold223.lean exit=0
+'Field223.pairFold' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Odds223.lean exit=0
+'Field223.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.positiveOdds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Shift223.lean exit=0
+'Field223.rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.scaledOdds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.growZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Mix223.lean exit=0
+'Field223.divideMix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.secondLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.partitionStep' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.mixRead' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.mixVariance' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Reset223.lean exit=0
+'Field223.reflexive' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.localPin' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.zeroFieldPart' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.zeroFieldVar' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Transport223.lean exit=0
+'Field223.inheritPin' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.transport' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Fields223.lean exit=0
+'Field223.weaksupport' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.fields' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.signedField' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Order224.lean exit=0
+'Release224.close' depends on axioms: [Quot.sound, propext, Classical.choice]
+'Release224.linearPull' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Release224.secondMoment' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Release224.finite' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Corner224.lean exit=0
+'Release224.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Release224.parallelogram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Release224.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Release224.singleAxis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Release224.axisDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Release224.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Kernel202.lean exit=0
+'Kernel202.cascade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kernel202.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kernel202.fall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kernel202.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kernel202.mass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Cheap217.lean exit=0
+'Squeeze217.vpin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Squeeze217.lossAlong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Squeeze217.chainGKS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Squeeze217.rankOne3' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Squeeze217.cheapBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Squeeze217.discreteOpt' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Distance217.lean exit=0
+'Squeeze217.distanceSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Squeeze217.threeDist' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Squeeze217.manhattan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Squeeze217.blockPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Squeeze217.link' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Square224.lean exit=0
+'Release224.lineFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Release224.lineSecond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Release224.squareDistance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Release224.cubeDistance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Release224.cubeAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Power224.lean exit=0
+'Release224.power' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Cube224.lean exit=0
+'Release224.mirrored' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Release224.reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Release224.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Release224.momentPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Mesh224.lean exit=0
+'Release224.decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Release224.sumTel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Release224.mesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Limit224.lean exit=0
+'Release224.limiting' depends on axioms: [Quot.sound, propext, Classical.choice]
+'Release224.limitField' depends on axioms: [Quot.sound, propext, Classical.choice]

@@ -1,0 +1,153 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "Cover221.lean",
+    "Cube221.lean",
+    "Feedback221.lean",
+    "Finite221.lean",
+    "Gain221.lean",
+    "Grid221.lean",
+    "Header221.lean",
+    "Instrument221.lean",
+    "Maps221.lean",
+    "Packing221.lean",
+    "Parallel221.lean",
+    "Sweep221.lean",
+    "Switch221.lean",
+    "Triple221.lean"
+  ],
+  "sources": {
+    "Wire219.lean": {
+      "source": "13621adcbac4dc2629cb0945e401203f4a4997cd84babd80b66cf3531a189ad3",
+      "inputs": {},
+      "deps": {},
+      "object": "6f4a48f70e465afa3eb670fd4368e0a2cd9efbd98c0286a6fbd69e49a42e5b0e",
+      "log": "'Port219.seriesPair' depends on axioms: [propext, Quot.sound]\n'Port219.parallelPair' depends on axioms: [propext, Quot.sound]\n'Port219.doubleChange' depends on axioms: [propext, Quot.sound]\n'Port219.starInput' depends on axioms: [propext, Quot.sound]\n'Port219.starTerm' depends on axioms: [propext, Quot.sound]\n'Port219.starGap' depends on axioms: [propext, Quot.sound]\n"
+    },
+    "Switch221.lean": {
+      "source": "9551f08d44126cab187ba595c630a893563aa07cef3079c78e4bf0c751d43731",
+      "inputs": {},
+      "deps": {},
+      "object": "9ace5d8ec374c4bc854c0fb1e3440a787131b64e426f080c08f5faf8ba4fe01e",
+      "log": "'Interval221.centre' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.denomPos' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.effective' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Parallel221.lean": {
+      "source": "2051b628f6dca658d4aa1c165dba6a21ecf8778efca4c657ad34a9fc20dc21f6",
+      "inputs": {},
+      "deps": {
+        "Wire219.lean": "6f4a48f70e465afa3eb670fd4368e0a2cd9efbd98c0286a6fbd69e49a42e5b0e",
+        "Switch221.lean": "9ace5d8ec374c4bc854c0fb1e3440a787131b64e426f080c08f5faf8ba4fe01e"
+      },
+      "object": "ef65bb9f9bb278426503c52adf6cb5d90072ecf7b3c04ac4b0990518c378fc9b",
+      "log": "'Interval221.P_comm' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.P_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.P_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.P_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.P_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.P_range' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.P_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.P_gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Gain221.lean": {
+      "source": "7d2b93b939e0f2670e3a1fa6af679a474ba62ae3c5944480d2c3460484c30420",
+      "inputs": {},
+      "deps": {
+        "Parallel221.lean": "ef65bb9f9bb278426503c52adf6cb5d90072ecf7b3c04ac4b0990518c378fc9b"
+      },
+      "object": "ddbdc25f417fe620692ac8508d9adc76f918cd36b77de7d3c33e2696a9801752",
+      "log": "'Interval221.P_gain' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.restricted' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.step' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.third' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.P_strict' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.P_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Grid221.lean": {
+      "source": "50da39197bb7143d3711e8cb7a6b55e8b100741ae01f60d7b000e4ec59b4691c",
+      "inputs": {},
+      "deps": {
+        "Gain221.lean": "ddbdc25f417fe620692ac8508d9adc76f918cd36b77de7d3c33e2696a9801752"
+      },
+      "object": "f13a3113716bdfce93a73d57dd2c6fe647ca74fb42109d2a1141dfd5662bdaa5",
+      "log": "'Interval221.Grid.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.Grid.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.Grid.map' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Triple221.lean": {
+      "source": "9e0a48eb460a4323fd62de6a09f493e309a8422dbb71d7234173d2b32dcc6656",
+      "inputs": {},
+      "deps": {
+        "Grid221.lean": "f13a3113716bdfce93a73d57dd2c6fe647ca74fb42109d2a1141dfd5662bdaa5"
+      },
+      "object": "761d1b5fdaf2e4bb05e0356884d31d605dcd719f97272dfacca72aafc5d46da6",
+      "log": "'Interval221.ternarySym' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.ternaryCap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.ternary_gain' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.span' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Sweep221.lean": {
+      "source": "dbea454ffcfe10c5624c0d927819d0dd01ee21e38966d3583c7ac03a60aa9208",
+      "inputs": {},
+      "deps": {
+        "Triple221.lean": "761d1b5fdaf2e4bb05e0356884d31d605dcd719f97272dfacca72aafc5d46da6"
+      },
+      "object": "ede4e419a7523cd3fd481d40817833693734a90170bb95434695d4f9e44cfec7",
+      "log": "'Interval221.sweepOne' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.chainSpan' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.first' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.halve' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.repeatedHalves' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Header221.lean": {
+      "source": "84f912c137c98c70639f3657b9760ff4f76670d647380bd15e0ece4ed9353d23",
+      "inputs": {},
+      "deps": {
+        "Sweep221.lean": "ede4e419a7523cd3fd481d40817833693734a90170bb95434695d4f9e44cfec7"
+      },
+      "object": "5a670e947bfef67def577fe19bc546dc02b07f22d219450686a255a5feadfd0f",
+      "log": "'Interval221.header' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.enough' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.finalBank' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Maps221.lean": {
+      "source": "b4ef1a87e85ee0eb479282dbc18253d2fe7b326f20fdb66a529027665b9c8b4c",
+      "inputs": {},
+      "deps": {
+        "Header221.lean": "5a670e947bfef67def577fe19bc546dc02b07f22d219450686a255a5feadfd0f"
+      },
+      "object": "0abeb3888f89b120f6d814651794e8cd873cd4ba6593a565b36fcba91f1c0c05",
+      "log": "'Interval221.continuousStep' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.onUnit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.monotoneStep' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Cover221.lean": {
+      "source": "97b24830998c45a2e40ba37931c579583cf2327a24b9cd684f0f5a2737c5c4f8",
+      "inputs": {},
+      "deps": {
+        "Maps221.lean": "0abeb3888f89b120f6d814651794e8cd873cd4ba6593a565b36fcba91f1c0c05"
+      },
+      "object": "2b93745837e806d266f3628e11998d38bb8849e06134cd850af36ff263e02ce1",
+      "log": "'Interval221.outputSpan' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.cross' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.back' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Finite221.lean": {
+      "source": "80fc59b8abf063cbe37d94442d61abf5c0cf7b47293f2e92b43ebfd731435d6c",
+      "inputs": {},
+      "deps": {
+        "Cover221.lean": "2b93745837e806d266f3628e11998d38bb8849e06134cd850af36ff263e02ce1"
+      },
+      "object": "412fd2d0a25d27c60fb8314ba830632652af82b2166b00d4e4761e2417f70224",
+      "log": "'Interval221.forward' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.realiseRange' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.chooseAll' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Feedback221.lean": {
+      "source": "10bcc2b3970ec4aa9fe1d86ef16da21fd0a749c4687de73188b3cd356a1aa439",
+      "inputs": {},
+      "deps": {
+        "Finite221.lean": "412fd2d0a25d27c60fb8314ba830632652af82b2166b00d4e4761e2417f70224"
+      },
+      "object": "dd7b22b6eda8bc02ebe786c5c8140c8a87f45eaa45f91386191f92bdd8f474a6",
+      "log": "'Interval221.near_join' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.quantize' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.iterates' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Cube221.lean": {
+      "source": "9c18ae01c198cda4e5f113589203cc563b80c765ff21f4d031f436678d23aa2d",
+      "inputs": {},
+      "deps": {
+        "Feedback221.lean": "dd7b22b6eda8bc02ebe786c5c8140c8a87f45eaa45f91386191f92bdd8f474a6"
+      },
+      "object": "b01e17c33f3e60813c68748ce0667a55c50e9e87afde79a832bb060660f9e046",
+      "log": "'Interval221.rangeCube' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Instrument221.lean": {
+      "source": "6314dd5696d92efc0e2b01082fdf026571dfaa0eb83f0ad6118cc53fe68ec679",
+      "inputs": {},
+      "deps": {
+        "Finite221.lean": "412fd2d0a25d27c60fb8314ba830632652af82b2166b00d4e4761e2417f70224"
+      },
+      "object": "1830c81715d7eb397f5f661664ee2247937734169dc0d301854f5b0e2e5ec232",
+      "log": "'Interval221.fixedSeed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.realTemperature' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.powersSmall' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.instrument' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Packing221.lean": {
+      "source": "c4515cdfef35e365ff7935b83160f9d7568463c72a7852cd56b0bbbb11a8bcd1",
+      "inputs": {},
+      "deps": {
+        "Feedback221.lean": "dd7b22b6eda8bc02ebe786c5c8140c8a87f45eaa45f91386191f92bdd8f474a6"
+      },
+      "object": "1191a25858efb193fcda6ea7653ec63df464fcd286dec55b4ec101e5a5848a36",
+      "log": "'Interval221.oneGrid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.distinctGrid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.netPacking' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    }
+  }
+}

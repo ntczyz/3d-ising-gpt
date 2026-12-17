@@ -1,0 +1,99 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "Balance220.lean",
+    "Cubic220.lean",
+    "Family220.lean",
+    "Germ220.lean",
+    "Pin220.lean",
+    "Principal220.lean",
+    "Separate220.lean",
+    "Signs220.lean",
+    "Weight220.lean"
+  ],
+  "sources": {
+    "Balance220.lean": {
+      "source": "8408ea305cb6ce9534fb331788b6d9f069b7ba7283bb1ffe69bca865ec13bb98",
+      "inputs": {},
+      "deps": {},
+      "object": "8b24645f0cb4fce3cef83c466497b73a036df2a478c6ad4ae2bc22c3c5dad472",
+      "log": "'Lattice220.completion' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Lattice220.balanced' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Lattice220.exterior' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Lattice220.portEnergy' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "AdjacentStars135.lean": {
+      "source": "3b9980dc1719c33743d1b8644f36ae3734c22281ec77f12f18dd62f4d52b6613",
+      "inputs": {},
+      "deps": {},
+      "object": "78cb8bf775ccf7bbf18051e8b2f0eef405d99327ab96c5fc9ec5ea629be604cb",
+      "log": "'AdjacentStars135.ends' depends on axioms: [propext]\n'AdjacentStars135.vertical_pairs' depends on axioms: [propext]\n'AdjacentStars135.minimal_counts' depends on axioms: [propext]\n"
+    },
+    "Cubic220.lean": {
+      "source": "d8ab4e0a6ed86497ae63f7301c54efd21bdde1a1d3fa2cae0ca3d3a159e69b89",
+      "inputs": {},
+      "deps": {
+        "AdjacentStars135.lean": "78cb8bf775ccf7bbf18051e8b2f0eef405d99327ab96c5fc9ec5ea629be604cb",
+        "Balance220.lean": "8b24645f0cb4fce3cef83c466497b73a036df2a478c6ad4ae2bc22c3c5dad472"
+      },
+      "object": "e8229505345535591e5f3470123d714731e0ad2dadb45c27ab44ef826eaf55ce",
+      "log": "'Lattice220.reversed' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Lattice220.twoSteps' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Lattice220.cardOutside' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Separate220.lean": {
+      "source": "4ae6310728ba00e08805259a5400b646c051697d5e83292c1764dcc6e7a73adf",
+      "inputs": {},
+      "deps": {},
+      "object": "db445375dae0989081f70061155f9657cd8c7a9622001ba7cf26a6454a8128d1",
+      "log": "'Lattice220.uniqueDiv' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Lattice220.addOne' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Lattice220.partialSep' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Lattice220.supportSep' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Lattice220.costScale' depends on axioms: [propext, Quot.sound]\n'Lattice220.capMax' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Lattice220.labelled' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Weight220.lean": {
+      "source": "83e912d61676358cfbfa7985255b2bd8ec57cdd8359a4d4917e4f8b74a0da987",
+      "inputs": {},
+      "deps": {
+        "Separate220.lean": "db445375dae0989081f70061155f9657cd8c7a9622001ba7cf26a6454a8128d1"
+      },
+      "object": "b064a43942bbde23e9d09cbc847b8f1a7e7a6019d0d8c08e088ba403277376f0",
+      "log": "'Lattice220.initMono' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Lattice220.monoLimit' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Lattice220.monoAsymptotic' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Principal220.lean": {
+      "source": "6a4e4dbf23b0baf3d59e0f86982f8d1ad8d3023bba01955bd8fc17543243d3cc",
+      "inputs": {},
+      "deps": {
+        "Weight220.lean": "b064a43942bbde23e9d09cbc847b8f1a7e7a6019d0d8c08e088ba403277376f0"
+      },
+      "object": "a6daea4625e9512ee5436867864a8b4e45a79e0b528c2db485b8ecbd46cdee4e",
+      "log": "'Lattice220.principal' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Lattice220.remainder_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Family220.lean": {
+      "source": "937163ab5d58a8f3827a1201b528a3d2cc21a905fdb37c159de5fca1b82fcc5b",
+      "inputs": {},
+      "deps": {
+        "Principal220.lean": "a6daea4625e9512ee5436867864a8b4e45a79e0b528c2db485b8ecbd46cdee4e"
+      },
+      "object": "32d2acc565727a94de134ec52f3a475eff66ae4a6fc978908efa5dcae0b02ab4",
+      "log": "'Lattice220.mapCost' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Lattice220.separating_family' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Lattice220.no_common_polynomial' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Germ220.lean": {
+      "source": "0250fa75a2a5d232314d4f7008dcbe47f38fed2e30d5c935335e5db11216a2b8",
+      "inputs": {},
+      "deps": {
+        "Family220.lean": "32d2acc565727a94de134ec52f3a475eff66ae4a6fc978908efa5dcae0b02ab4"
+      },
+      "object": "1b9967c22ef34a4620ce0a58d98db4987d2d2d17d51dab9c4046ea148484c959",
+      "log": "'Lattice220.lowerScale' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Lattice220.nonflat' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Pin220.lean": {
+      "source": "087832edb6d34949389a7ce04aed76c1d34f1086e0890da965cef7574abcda7b",
+      "inputs": {},
+      "deps": {},
+      "object": "34b63837790cbfda17bbc2fbf45865f36c37b4056f8d08c063b6e7fc90eaf50f",
+      "log": "'Lattice220.pinBridge' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Lattice220.oddCancel' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Lattice220.pinRead' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Lattice220.factorTwo' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Signs220.lean": {
+      "source": "4bf7d798dbfeb10bf40dd6f3983d85d01508111f6c60fbca3b1f0dcb75977852",
+      "inputs": {},
+      "deps": {
+        "Cubic220.lean": "e8229505345535591e5f3470123d714731e0ad2dadb45c27ab44ef826eaf55ce"
+      },
+      "object": "b67274d5a70de4b0d578ca5a7d625612c56b853afe3643b35382ec06cde055c5",
+      "log": "'Lattice220.alternate' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Lattice220.belongsShared' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Lattice220.sharedBy' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Lattice220.conditionAll' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    }
+  }
+}

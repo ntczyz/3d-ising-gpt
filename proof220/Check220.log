@@ -1,0 +1,5 @@
+induced sites 174071 pins 696080 plus 347947 minus 348133 all fields zero, (degree,shared): [((2, 0), 173726), ((2, 1), 300), ((2, 2), 36), ((4, 0), 9)]
+pair orders [82, 82, 82, 82, 82, 82] connected 4 numerator (172, -2) free choices per source 64
+pair orders [82, 82, 82, 82, 82, 82] connected 4 numerator (172, -2) free choices per source 1024
+all 8 projected moments match, mod 1000003 [1, 90576, 90576, 254788, 90576, 935887, 935887, 613697]
+pair orders [1396, 1398, 1400, 1402, 1404, 1406] connected 4 numerator (2938, -2) free choices per source 1024

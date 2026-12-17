@@ -1,0 +1,25 @@
+{
+  "delta": "尽可能把有限删键与 h/m 频率预算接入真实定义，式子保持 K；补 226 的缺口。",
+  "id": "227-bond",
+  "kind": "formalize",
+  "prior": {
+    "GraphSources105.lean": "5d20fdbd1e7236b8a0bd3cdda8e7b7dae4569e103cbdc362f4eb2012a98a35b8",
+    "proof198/Cut198.lean": "5f8df634ef4182dd1306a98e361986a688b7cc8d139e0298657da2ba9700a3ac",
+    "proof198/Ferro198.lean": "121172ee10d17f7f0a01a3870fa294a729c1f2c6b31d1fae232e18cc4bcc46b1",
+    "proof198/Lock.md": "a9975d8c04091826c28ab22c58e35d9a378fa724dd78f270169d48cbf9ca22dd",
+    "proof198/Thermal198.lean": "c77ec7da1b094b836bd7efcb6eaba60abece7f7d56262bc714bf3db12844746c",
+    "proof226/Heat226.lean": "a02fa9abfadfd8ce5c67d7c17b3ea101dcf2b67ad9b255d282445db127c4f149",
+    "proof226/Mass.md": "be6ca51f99b25f2f77d71adfd7e0854ac3a09df525a7be29f8e81423cff888d9",
+    "proof226/Torus226.lean": "7e3dcd6f4295c6b103dde6e726c7c24a95680dd4aa3e4c5d549c7d6610713145"
+  },
+  "question": "把 226 的小耦合谱输入从实图配分函数接入 Lean，求任意铁磁子图现场删键可验证的磁化界。",
+  "route": {
+    "baseline": "226/Mass 第三节已有纸笔删键，Heat226 已证五方向与质量的代数。198 已机证 Walsh 非负、实权重与单次插删键，105 已有度数。缺高温磁化对子图的度数归纳到常数 5 的实际 Lean 连接。",
+    "checked_topics": [],
+    "screen": "research/routes/227-bond.scan.json",
+    "sha256": "c3cf7958e343ccaccd37188fc61b436f8a12eb3f12fba81b75bf2d204a322d00"
+  },
+  "scope": "最大度数六、允许平行边、统一非负 K 及 h，在 198 符号与实际正场谱间消除手工输入。",
+  "stop": "若旧代码已含定理则直接复用。只补有明确接口增量的步骤。",
+  "topics": []
+}

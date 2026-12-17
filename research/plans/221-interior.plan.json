@@ -1,0 +1,29 @@
+{
+  "delta": "选正负相反的两条对称路径以消除端点偏置。把多个弱输入放进同一横档，控制最宽间距与后续可覆盖宽度之比，避免单条仅给 Cantor 集的问题。以三维可实现几何和 220 的累积量首项证明开集。核算达到 ε 的长度和通用离散读数状态数。",
+  "id": "221-interior",
+  "kind": "extend",
+  "prior": {
+    "proof200/Rails.md": "5ed95f7e4d4cea093f94d2336d6410e2aa344ba3e099201591b6f3c322d0297e",
+    "proof219/Ports.md": "d07c570c0a74a2aa29fd7cecccaa65df2d69b5f3ebaa2be64e4208509b142c3a",
+    "proof219/Wire219.lean": "13621adcbac4dc2629cb0945e401203f4a4997cd84babd80b66cf3531a189ad3",
+    "proof220/Balance220.lean": "8408ea305cb6ce9534fb331788b6d9f069b7ba7283bb1ffe69bca865ec13bb98",
+    "proof220/Check220.py": "cba23eb5e538330d6786648baa99fab353780631f2828b92267b420d64d51ece",
+    "proof220/Conditional.md": "8c361d8d1ad62491266bfe10c16aa27e2c55f9906f62cd3f36f84dc1a5fb1698",
+    "proof220/Pin220.lean": "087832edb6d34949389a7ce04aed76c1d34f1086e0890da965cef7574abcda7b",
+    "proof220/Signs220.lean": "4bf7d798dbfeb10bf40dd6f3983d85d01508111f6c60fbca3b1f0dcb75977852"
+  },
+  "question": "固定温度、同一完整 Gibbs 态的有限条件分布能否稳定逼近一个有内点的全维区域",
+  "route": {
+    "baseline": "第 200 轮的三量梯形递推给异号相关的系数非负。219 横档任意级数是二进模数的独立性，220 的实际实温条件矩是解析唯一集，可能很稀疏。均未证明固定耦合与固定几何上仅靠符号改变即可得到一段实区间或全维容差下界。",
+    "checked_topics": [
+      "PORTBITS",
+      "PINCLOUD",
+      "BASIC"
+    ],
+    "screen": "research/routes/221-interior.scan.json",
+    "sha256": "f75793472927c68663a0a748a997934b69d3f24ce21b0894260f9e7e3eda1555"
+  },
+  "scope": "同一实温 0<K<∞ 和完整简单立方格 Gibbs 态，固定 b 个分开的端口，每个精度的固定条件位置，目标是实际可达集合的闭包，必要时放宽到位置可变。",
+  "stop": "若端口度数、交叉诱导、压缩失真或区间不交使覆盖失败，就写下首个明确反例或仅保留维数下界；不得把闭包内点当作有限条件集合的内点。",
+  "topics": []
+}

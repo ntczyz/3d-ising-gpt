@@ -1,0 +1,95 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Wire219.lean exit=0
+'Port219.seriesPair' depends on axioms: [propext, Quot.sound]
+'Port219.parallelPair' depends on axioms: [propext, Quot.sound]
+'Port219.doubleChange' depends on axioms: [propext, Quot.sound]
+'Port219.starInput' depends on axioms: [propext, Quot.sound]
+'Port219.starTerm' depends on axioms: [propext, Quot.sound]
+'Port219.starGap' depends on axioms: [propext, Quot.sound]
+
+Switch221.lean exit=0
+'Interval221.centre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.denomPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.effective' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Parallel221.lean exit=0
+'Interval221.P_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.P_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.P_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.P_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.P_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.P_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.P_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.P_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Gain221.lean exit=0
+'Interval221.P_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.P_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.P_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Grid221.lean exit=0
+'Interval221.Grid.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.Grid.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.Grid.map' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Triple221.lean exit=0
+'Interval221.ternarySym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.ternaryCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.ternary_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.span' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Sweep221.lean exit=0
+'Interval221.sweepOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.chainSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.halve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.repeatedHalves' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Header221.lean exit=0
+'Interval221.header' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.finalBank' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Maps221.lean exit=0
+'Interval221.continuousStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.onUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.monotoneStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Cover221.lean exit=0
+'Interval221.outputSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.back' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Finite221.lean exit=0
+'Interval221.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.realiseRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.chooseAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Feedback221.lean exit=0
+'Interval221.near_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.quantize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.iterates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Cube221.lean exit=0
+'Interval221.rangeCube' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Instrument221.lean exit=0
+'Interval221.fixedSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.realTemperature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.powersSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.instrument' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Packing221.lean exit=0
+'Interval221.oneGrid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.distinctGrid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interval221.netPacking' depends on axioms: [propext, Quot.sound, Classical.choice]

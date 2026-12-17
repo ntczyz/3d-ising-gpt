@@ -1,0 +1,82 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "Boxes213.lean",
+    "Carry213.lean",
+    "Edge213.lean",
+    "Entropy213.lean",
+    "Light213.lean",
+    "Marked213.lean",
+    "Price213.lean",
+    "Thermal213.lean"
+  ],
+  "sources": {
+    "Light213.lean": {
+      "source": "635e932295cb08f9b154c6abf654ebbe94b3d53804a966dc2e1f44d0fdc79ae1",
+      "inputs": {},
+      "deps": {},
+      "object": "c135b5d626587109cc55b8ede4818cff4ee5ec7548838508bb93064e3801f856",
+      "log": "'Sparse213.selected' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Sparse213.light' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Sparse213.conservation' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Sparse213.light_seam' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Sparse213.bounded' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Sparse213.reindex' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Sparse213.sparse' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Boxes213.lean": {
+      "source": "21cc4d6b99a27552ea20bb8efc8795084810d02db05588a87f8812bd75147bed",
+      "inputs": {},
+      "deps": {
+        "Light213.lean": "c135b5d626587109cc55b8ede4818cff4ee5ec7548838508bb93064e3801f856"
+      },
+      "object": "9c0e5590a90cd8ef6cf61c0eb87c727357037da3f5e0773ea4f59681c0220e1d",
+      "log": "'Sparse213.cycleStep' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Sparse213.sameBox' depends on axioms: [Quot.sound, propext, Classical.choice]\n'Sparse213.axisSplit' depends on axioms: [Classical.choice, propext, Quot.sound]\n'Sparse213.owners' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Sparse213.contract' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Carry213.lean": {
+      "source": "6207aff05c188a8631c90e3f6d85784f327f43513b9a6a6519a8d32d5910669c",
+      "inputs": {},
+      "deps": {
+        "Light213.lean": "c135b5d626587109cc55b8ede4818cff4ee5ec7548838508bb93064e3801f856"
+      },
+      "object": "83e613dbaba08c2a95c203bf5bf5b9f7b5f0ba9398485cb145fdb746771c70d6",
+      "log": "'Sparse213.lowBound' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Sparse213.digitPayload' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Sparse213.injectMarks' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Sparse213.degreeBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Sparse213.truncated_trace' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Sparse213.recover' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Edge213.lean": {
+      "source": "2cda1918b2132df86ef34934cb5f2b68358cf719595d1fae99ab4a356e32ec09",
+      "inputs": {},
+      "deps": {},
+      "object": "8d743b3f1f692351711269d1d856ffacacae1f783eb8d2928c191aec005293c0",
+      "log": "'Sparse213.cut2' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Sparse213.broken' depends on axioms: [propext, Quot.sound]\n'Sparse213.lineEnergy' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Sparse213.energy' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Entropy213.lean": {
+      "source": "d67f9a47d042e743ee58ddbafc436b6f31866879c9b7aff19ab5a0780142becd",
+      "inputs": {},
+      "deps": {},
+      "object": "083988c9cf398fa59ad3b1a7b3490472ee5504db861f4c2723a089381c01be12",
+      "log": "'Sparse213.packets' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Sparse213.packet_log' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Sparse213.scales' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Sparse213.boxSum' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Marked213.lean": {
+      "source": "0f9dc172cc555b5ea172166156971f8a0a363b562bbc1c1b6cb853cc964b1e7d",
+      "inputs": {},
+      "deps": {
+        "Edge213.lean": "8d743b3f1f692351711269d1d856ffacacae1f783eb8d2928c191aec005293c0",
+        "Carry213.lean": "83e613dbaba08c2a95c203bf5bf5b9f7b5f0ba9398485cb145fdb746771c70d6"
+      },
+      "object": "f75f67c4bdb866d302fd5389757944f6cc542f69d2d3d9a5187320d8997c72a4",
+      "log": "'Sparse213.mark_ok' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Sparse213.mark_equal' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Sparse213.factorMark' depends on axioms: [propext, Quot.sound]\n'Sparse213.markedEval' depends on axioms: [propext, Quot.sound]\n'Sparse213.oneTrace' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Price213.lean": {
+      "source": "401069122f0871c9e9a3f7936e31e519fc8c9ce4cfc9a5a25cce4d7b609b733d",
+      "inputs": {},
+      "deps": {
+        "Entropy213.lean": "083988c9cf398fa59ad3b1a7b3490472ee5504db861f4c2723a089381c01be12"
+      },
+      "object": "df5a4a44bc777f338e6fc1d1f7668cf56d6ebec12eb9f4fc75c7ac6ffd647b93",
+      "log": "'Sparse213.slotLog' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Sparse213.expense' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Thermal213.lean": {
+      "source": "9c2fe48a22d3f5f92e1c7df63a67992760541591336412503b8293e3130a6de8",
+      "inputs": {},
+      "deps": {
+        "Marked213.lean": "f75f67c4bdb866d302fd5389757944f6cc542f69d2d3d9a5187320d8997c72a4"
+      },
+      "object": "76da1de96abf72d2408cb27f8745e6b661f2a7c3c9e9ebff5ba69780aca78c31",
+      "log": "'Sparse213.valuation' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Sparse213.model' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Sparse213.dyadic_sum' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    }
+  }
+}

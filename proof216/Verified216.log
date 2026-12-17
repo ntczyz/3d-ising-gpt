@@ -1,0 +1,76 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Kernel202.lean exit=0
+'Kernel202.cascade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kernel202.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kernel202.fall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kernel202.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kernel202.mass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Damp216.lean exit=0
+'AllOrders216.up_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.minFault_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.checkerSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.damp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.local_damp' depends on axioms: [propext, Quot.sound, Classical.choice]
+'AllOrders216.product_replace' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Atom216.lean exit=0
+'AllOrders216.clipping' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.positiveRelative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.perPin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.gradAtom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.signedAtom' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+All216.lean exit=0
+'AllOrders216.perPinAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.combined_err' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.allOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.arbitraryScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Cut216.lean exit=0
+'AllOrders216.countPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.threeFloor' depends on axioms: [Classical.choice, propext, Quot.sound]
+'AllOrders216.cut_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.half_geom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.contour_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.facts' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Remove216.lean exit=0
+'AllOrders216.twoSteps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.remove_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.exact_perimeter' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Fault216.lean exit=0
+'AllOrders216.local_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.avg_local' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Step216.lean exit=0
+'AllOrders216.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Uniform216.lean exit=0
+'AllOrders216.dampingPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.dimerUniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Exponential216.lean exit=0
+'AllOrders216.expBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.powerDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.replaceExp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.leadingErr' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Opt216.lean exit=0
+'AllOrders216.cubicOpt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.cube_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOrders216.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Dimer216.lean exit=0
+'AllOrders216.dimerEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Projection216.lean exit=0
+'AllOrders216.lacksThree' depends on axioms: [propext, Quot.sound, Classical.choice]
+'AllOrders216.lacksTwo' depends on axioms: [propext, Quot.sound, Classical.choice]
+'AllOrders216.three_projection' depends on axioms: [propext, Quot.sound, Classical.choice]
+'AllOrders216.anyThree' depends on axioms: [propext, Quot.sound, Classical.choice]

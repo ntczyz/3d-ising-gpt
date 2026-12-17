@@ -1,0 +1,4194 @@
+{
+  "audit_after_plan": false,
+  "coverage": {
+    "archive_unique": 4568,
+    "current_files": 3741,
+    "current_unique": 3582,
+    "entries": 929365,
+    "historical_only": 1015,
+    "new_zips": 2,
+    "total_unique": 4597,
+    "zips": 809
+  },
+  "hits": [
+    {
+      "lines": {
+        "2r": 75,
+        "bound": 105,
+        "boundary": 115,
+        "cut": 33,
+        "hankel": 113,
+        "information": 113,
+        "lowerbound": 113,
+        "state": 107,
+        "terminal": 128,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩",
+        "boundary&state&lowerbound",
+        "terminal&information&bound",
+        "hankel&cut&2r"
+      ],
+      "source": "RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "bound": 105,
+        "boundary": 115,
+        "cut": 33,
+        "hankel": 113,
+        "information": 113,
+        "lowerbound": 113,
+        "state": 107,
+        "terminal": 128,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩",
+        "boundary&state&lowerbound",
+        "terminal&information&bound",
+        "hankel&cut&2r"
+      ],
+      "source": "checkpoints/ising3d-20261126T173804Z-97e22560.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "bound": 105,
+        "boundary": 115,
+        "cut": 33,
+        "hankel": 113,
+        "information": 113,
+        "lowerbound": 113,
+        "state": 107,
+        "terminal": 128,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩",
+        "boundary&state&lowerbound",
+        "terminal&information&bound",
+        "hankel&cut&2r"
+      ],
+      "source": "checkpoints/ising3d-20261126T174636Z-0af7b472.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "bound": 105,
+        "boundary": 115,
+        "cut": 33,
+        "hankel": 113,
+        "information": 113,
+        "lowerbound": 113,
+        "state": 107,
+        "terminal": 128,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩",
+        "boundary&state&lowerbound",
+        "terminal&information&bound",
+        "hankel&cut&2r"
+      ],
+      "source": "checkpoints/ising3d-20261126T175638Z-011787d6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "bound": 105,
+        "boundary": 115,
+        "cut": 33,
+        "hankel": 113,
+        "information": 113,
+        "lowerbound": 113,
+        "state": 107,
+        "terminal": 128,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩",
+        "boundary&state&lowerbound",
+        "terminal&information&bound",
+        "hankel&cut&2r"
+      ],
+      "source": "checkpoints/ising3d-20261126T180541Z-0ad49001.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "bound": 105,
+        "boundary": 115,
+        "cut": 33,
+        "hankel": 113,
+        "information": 113,
+        "lowerbound": 113,
+        "state": 107,
+        "terminal": 128,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩",
+        "boundary&state&lowerbound",
+        "terminal&information&bound",
+        "hankel&cut&2r"
+      ],
+      "source": "checkpoints/ising3d-20261126T181430Z-6bdbd8b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "bound": 105,
+        "boundary": 115,
+        "cut": 33,
+        "hankel": 113,
+        "information": 113,
+        "lowerbound": 113,
+        "state": 107,
+        "terminal": 128,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩",
+        "boundary&state&lowerbound",
+        "terminal&information&bound",
+        "hankel&cut&2r"
+      ],
+      "source": "checkpoints/ising3d-20261126T183300Z-4a570428.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "bound": 105,
+        "boundary": 115,
+        "cut": 33,
+        "hankel": 113,
+        "information": 113,
+        "lowerbound": 113,
+        "state": 107,
+        "terminal": 128,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩",
+        "boundary&state&lowerbound",
+        "terminal&information&bound",
+        "hankel&cut&2r"
+      ],
+      "source": "checkpoints/ising3d-20261127T004804Z-fc2d25f6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "bound": 105,
+        "boundary": 115,
+        "cut": 33,
+        "hankel": 113,
+        "information": 113,
+        "lowerbound": 113,
+        "state": 107,
+        "terminal": 128,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩",
+        "boundary&state&lowerbound",
+        "terminal&information&bound",
+        "hankel&cut&2r"
+      ],
+      "source": "checkpoints/ising3d-20261127T005647Z-fbb9d87e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "bound": 105,
+        "boundary": 115,
+        "cut": 33,
+        "hankel": 113,
+        "information": 113,
+        "lowerbound": 113,
+        "state": 107,
+        "terminal": 128,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩",
+        "boundary&state&lowerbound",
+        "terminal&information&bound",
+        "hankel&cut&2r"
+      ],
+      "source": "checkpoints/ising3d-20261127T010528Z-5db3446f.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "bound": 105,
+        "boundary": 115,
+        "cut": 33,
+        "hankel": 113,
+        "information": 113,
+        "lowerbound": 113,
+        "state": 107,
+        "terminal": 128,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩",
+        "boundary&state&lowerbound",
+        "terminal&information&bound",
+        "hankel&cut&2r"
+      ],
+      "source": "checkpoints/ising3d-20261127T011744Z-972d2bed.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "bound": 105,
+        "boundary": 115,
+        "cut": 33,
+        "hankel": 113,
+        "information": 113,
+        "lowerbound": 113,
+        "state": 107,
+        "terminal": 128,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩",
+        "boundary&state&lowerbound",
+        "terminal&information&bound",
+        "hankel&cut&2r"
+      ],
+      "source": "checkpoints/ising3d-20261127T013357Z-f9e5a607.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "bound": 105,
+        "boundary": 115,
+        "cut": 33,
+        "hankel": 113,
+        "information": 113,
+        "lowerbound": 113,
+        "state": 107,
+        "terminal": 128,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩",
+        "boundary&state&lowerbound",
+        "terminal&information&bound",
+        "hankel&cut&2r"
+      ],
+      "source": "checkpoints/ising3d-20261127T013936Z-aded21aa.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "bound": 105,
+        "boundary": 115,
+        "cut": 33,
+        "hankel": 113,
+        "information": 113,
+        "lowerbound": 113,
+        "state": 107,
+        "terminal": 128,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩",
+        "boundary&state&lowerbound",
+        "terminal&information&bound",
+        "hankel&cut&2r"
+      ],
+      "source": "checkpoints/ising3d-20261127T014704Z-72e0c4d5.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 58,
+        "bit": 56,
+        "bound": 5,
+        "cumulant": 76,
+        "下界": 5,
+        "复杂度": 46,
+        "接缝": 5,
+        "树": 15,
+        "模幂": 24,
+        "比特": 66,
+        "矩": 19,
+        "端口": 4,
+        "边界": 1
+      },
+      "matched": [
+        "端口&树&下界",
+        "端口&比特&下界",
+        "边界&模幂&下界",
+        "下界&2r&矩",
+        "复杂度&下界&接缝",
+        "bit&cumulant&bound"
+      ],
+      "source": "research/topics.tsv"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "boundary": 115,
+        "cut": 33,
+        "hankel": 113,
+        "lowerbound": 113,
+        "state": 107,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩",
+        "boundary&state&lowerbound",
+        "hankel&cut&2r"
+      ],
+      "source": "checkpoints/ising3d-20261126T165101Z-078d8715.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "boundary": 115,
+        "cut": 33,
+        "hankel": 113,
+        "lowerbound": 113,
+        "state": 107,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩",
+        "boundary&state&lowerbound",
+        "hankel&cut&2r"
+      ],
+      "source": "checkpoints/ising3d-20261126T165150Z-0c22f42a.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "boundary": 115,
+        "cut": 33,
+        "hankel": 113,
+        "lowerbound": 113,
+        "state": 107,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩",
+        "boundary&state&lowerbound",
+        "hankel&cut&2r"
+      ],
+      "source": "checkpoints/ising3d-20261126T165734Z-0f4d871f.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "boundary": 115,
+        "cut": 33,
+        "hankel": 113,
+        "lowerbound": 113,
+        "state": 107,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩",
+        "boundary&state&lowerbound",
+        "hankel&cut&2r"
+      ],
+      "source": "checkpoints/ising3d-20261126T165956Z-05a637b3.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "boundary": 115,
+        "cut": 33,
+        "hankel": 113,
+        "lowerbound": 113,
+        "state": 107,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩",
+        "boundary&state&lowerbound",
+        "hankel&cut&2r"
+      ],
+      "source": "checkpoints/ising3d-20261126T170008Z-028eebbd.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "boundary": 115,
+        "cut": 33,
+        "hankel": 113,
+        "lowerbound": 113,
+        "state": 107,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩",
+        "boundary&state&lowerbound",
+        "hankel&cut&2r"
+      ],
+      "source": "checkpoints/ising3d-20261126T170826Z-54638850.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "boundary": 115,
+        "cut": 33,
+        "hankel": 113,
+        "lowerbound": 113,
+        "state": 107,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩",
+        "boundary&state&lowerbound",
+        "hankel&cut&2r"
+      ],
+      "source": "checkpoints/ising3d-20261126T172043Z-dbc41daa.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "boundary": 115,
+        "cut": 33,
+        "hankel": 113,
+        "lowerbound": 113,
+        "state": 107,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩",
+        "boundary&state&lowerbound",
+        "hankel&cut&2r"
+      ],
+      "source": "checkpoints/ising3d-20261126T173132Z-c8b8832e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 58,
+        "下界": 5,
+        "复杂度": 46,
+        "接缝": 5,
+        "树": 15,
+        "模幂": 24,
+        "比特": 66,
+        "矩": 19,
+        "端口": 4,
+        "边界": 1
+      },
+      "matched": [
+        "端口&树&下界",
+        "端口&比特&下界",
+        "边界&模幂&下界",
+        "下界&2r&矩",
+        "复杂度&下界&接缝"
+      ],
+      "source": "checkpoints/pre-214-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "2r": 58,
+        "下界": 5,
+        "复杂度": 46,
+        "接缝": 5,
+        "树": 15,
+        "模幂": 24,
+        "比特": 66,
+        "矩": 19,
+        "端口": 4,
+        "边界": 1
+      },
+      "matched": [
+        "端口&树&下界",
+        "端口&比特&下界",
+        "边界&模幂&下界",
+        "下界&2r&矩",
+        "复杂度&下界&接缝"
+      ],
+      "source": "checkpoints/pre-215-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "2r": 58,
+        "下界": 5,
+        "复杂度": 46,
+        "接缝": 5,
+        "树": 15,
+        "模幂": 24,
+        "比特": 66,
+        "矩": 19,
+        "端口": 4,
+        "边界": 1
+      },
+      "matched": [
+        "端口&树&下界",
+        "端口&比特&下界",
+        "边界&模幂&下界",
+        "下界&2r&矩",
+        "复杂度&下界&接缝"
+      ],
+      "source": "checkpoints/pre-216-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "2r": 58,
+        "下界": 5,
+        "复杂度": 46,
+        "接缝": 5,
+        "树": 15,
+        "模幂": 24,
+        "比特": 66,
+        "矩": 19,
+        "端口": 4,
+        "边界": 1
+      },
+      "matched": [
+        "端口&树&下界",
+        "端口&比特&下界",
+        "边界&模幂&下界",
+        "下界&2r&矩",
+        "复杂度&下界&接缝"
+      ],
+      "source": "checkpoints/pre-217-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "2r": 58,
+        "下界": 5,
+        "复杂度": 46,
+        "接缝": 5,
+        "树": 15,
+        "模幂": 24,
+        "比特": 66,
+        "矩": 19,
+        "端口": 4,
+        "边界": 1
+      },
+      "matched": [
+        "端口&树&下界",
+        "端口&比特&下界",
+        "边界&模幂&下界",
+        "下界&2r&矩",
+        "复杂度&下界&接缝"
+      ],
+      "source": "checkpoints/pre-218-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "cut": 33,
+        "hankel": 113,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩",
+        "hankel&cut&2r"
+      ],
+      "source": "checkpoints/ising3d-20261126T164521Z-89c33645.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 34,
+        "复杂度": 37,
+        "接缝": 9,
+        "树": 10,
+        "状态数": 12,
+        "端口": 7
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "复杂度&下界&接缝"
+      ],
+      "source": "PartitionClassification.md"
+    },
+    {
+      "lines": {
+        "2r": 244,
+        "cut": 307,
+        "hankel": 369,
+        "下界": 94,
+        "树": 208,
+        "矩": 12,
+        "端口": 233,
+        "精度": 343,
+        "连通项": 229
+      },
+      "matched": [
+        "端口&树&下界",
+        "下界&2r&矩",
+        "连通项&下界&精度",
+        "hankel&cut&2r"
+      ],
+      "source": "ProofGapIndex39.md"
+    },
+    {
+      "lines": {
+        "2r": 58,
+        "下界": 5,
+        "复杂度": 46,
+        "接缝": 5,
+        "树": 15,
+        "模幂": 24,
+        "矩": 19,
+        "端口": 4,
+        "边界": 1
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界",
+        "下界&2r&矩",
+        "复杂度&下界&接缝"
+      ],
+      "source": "checkpoints/pre-213-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "2r": 519,
+        "下界": 47,
+        "树": 147,
+        "模幂": 237,
+        "比特": 549,
+        "矩": 189,
+        "端口": 41,
+        "边界": 11
+      },
+      "matched": [
+        "端口&树&下界",
+        "端口&比特&下界",
+        "边界&模幂&下界",
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/pre-214-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "2r": 519,
+        "下界": 47,
+        "树": 147,
+        "模幂": 237,
+        "比特": 549,
+        "矩": 189,
+        "端口": 41,
+        "边界": 11
+      },
+      "matched": [
+        "端口&树&下界",
+        "端口&比特&下界",
+        "边界&模幂&下界",
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/pre-215-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "2r": 519,
+        "下界": 47,
+        "树": 147,
+        "模幂": 237,
+        "比特": 549,
+        "矩": 189,
+        "端口": 41,
+        "边界": 11
+      },
+      "matched": [
+        "端口&树&下界",
+        "端口&比特&下界",
+        "边界&模幂&下界",
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/pre-216-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "2r": 519,
+        "下界": 47,
+        "树": 147,
+        "模幂": 237,
+        "比特": 549,
+        "矩": 189,
+        "端口": 41,
+        "边界": 11
+      },
+      "matched": [
+        "端口&树&下界",
+        "端口&比特&下界",
+        "边界&模幂&下界",
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/pre-217-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "2r": 519,
+        "下界": 47,
+        "树": 147,
+        "模幂": 237,
+        "比特": 549,
+        "矩": 189,
+        "端口": 41,
+        "边界": 11
+      },
+      "matched": [
+        "端口&树&下界",
+        "端口&比特&下界",
+        "边界&模幂&下界",
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/pre-218-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "2r": 73,
+        "下界": 23,
+        "接缝": 77,
+        "树": 27,
+        "状态数": 45,
+        "矩": 45,
+        "端口": 27
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261126T153220Z-07652916.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261126T153334Z-afb830b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261126T154344Z-c701e0ed.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261126T155130Z-8fc7d4b8.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261126T155655Z-654a335d.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261126T160227Z-0e2362af.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261126T161125Z-c139a4b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261126T161704Z-f7aa9666.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261126T162415Z-c4269cf8.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261126T162825Z-69768c8d.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261126T163121Z-3e22d2b6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261126T163224Z-d159a759.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261126T163750Z-c63c1580.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 75,
+        "下界": 25,
+        "接缝": 79,
+        "树": 29,
+        "状态数": 47,
+        "矩": 47,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "接缝&状态数",
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261126T164235Z-18d0cd22.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 58,
+        "下界": 5,
+        "复杂度": 46,
+        "接缝": 5,
+        "树": 15,
+        "模幂": 24,
+        "矩": 19,
+        "端口": 4,
+        "边界": 1
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界",
+        "下界&2r&矩",
+        "复杂度&下界&接缝"
+      ],
+      "source": "checkpoints/ising3d-20261216T060238Z-b4112bb9.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "2r": 58,
+        "下界": 5,
+        "复杂度": 46,
+        "接缝": 5,
+        "树": 15,
+        "模幂": 24,
+        "矩": 19,
+        "端口": 4,
+        "边界": 1
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界",
+        "下界&2r&矩",
+        "复杂度&下界&接缝"
+      ],
+      "source": "checkpoints/ising3d-20261216T061627Z-2953b768.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "2r": 58,
+        "下界": 5,
+        "复杂度": 46,
+        "接缝": 5,
+        "树": 15,
+        "模幂": 24,
+        "矩": 19,
+        "端口": 4,
+        "边界": 1
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界",
+        "下界&2r&矩",
+        "复杂度&下界&接缝"
+      ],
+      "source": "checkpoints/ising3d-20261216T062517Z-9a059bef.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "2r": 17,
+        "下界": 25,
+        "树": 3,
+        "状态数": 1,
+        "矩": 7,
+        "端口": 3
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界",
+        "下界&2r&矩"
+      ],
+      "source": "FKThree23.md"
+    },
+    {
+      "lines": {
+        "2r": 11,
+        "下界": 12,
+        "树": 17,
+        "比特": 9,
+        "矩": 10,
+        "端口": 7
+      },
+      "matched": [
+        "端口&树&下界",
+        "端口&比特&下界",
+        "下界&2r&矩"
+      ],
+      "source": "Resume133.md"
+    },
+    {
+      "lines": {
+        "bit": 38,
+        "bound": 14,
+        "boundary": 37,
+        "cumulant": 53,
+        "hidden": 38,
+        "lowerbound": 14,
+        "state": 16,
+        "tree": 53
+      },
+      "matched": [
+        "boundary&state&lowerbound",
+        "hidden&tree&cumulant",
+        "bit&cumulant&bound"
+      ],
+      "source": "checkpoints/github-failures-4ddaa4e/docs/FAILURES.en.md"
+    },
+    {
+      "lines": {
+        "2r": 519,
+        "下界": 47,
+        "树": 147,
+        "模幂": 237,
+        "矩": 189,
+        "端口": 41,
+        "边界": 11
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界",
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/pre-213-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "2r": 20,
+        "下界": 16,
+        "复杂度": 60,
+        "接缝": 29,
+        "模幂": 74,
+        "矩": 10,
+        "边界": 20
+      },
+      "matched": [
+        "边界&模幂&下界",
+        "下界&2r&矩",
+        "复杂度&下界&接缝"
+      ],
+      "source": "proof218/Cumulant.md"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "复杂度": 46,
+        "接缝": 5,
+        "树": 15,
+        "模幂": 24,
+        "端口": 4,
+        "边界": 1
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界",
+        "复杂度&下界&接缝"
+      ],
+      "source": "research/versions/pre204-screen/topics.tsv"
+    },
+    {
+      "lines": {
+        "2r": 11,
+        "下界": 12,
+        "树": 17,
+        "比特": 9,
+        "矩": 10,
+        "端口": 7
+      },
+      "matched": [
+        "端口&树&下界",
+        "端口&比特&下界",
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!Resume133.md"
+    },
+    {
+      "lines": {
+        "2r": 55,
+        "下界": 23,
+        "接缝": 59,
+        "状态数": 27,
+        "矩": 27,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "接缝&状态数",
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261126T151332Z-765fdaf1.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 57,
+        "下界": 23,
+        "接缝": 61,
+        "状态数": 29,
+        "矩": 29,
+        "端口": 25
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "接缝&状态数",
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261126T151701Z-82601d77.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 59,
+        "下界": 23,
+        "接缝": 63,
+        "状态数": 31,
+        "矩": 31,
+        "端口": 27
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "接缝&状态数",
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261126T151731Z-e5e8ade4.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 65,
+        "下界": 25,
+        "接缝": 69,
+        "状态数": 37,
+        "矩": 37,
+        "端口": 23
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "接缝&状态数",
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261126T152430Z-e29fa295.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "复杂度": 46,
+        "接缝": 5,
+        "树": 15,
+        "模幂": 24,
+        "端口": 4,
+        "边界": 1
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界",
+        "复杂度&下界&接缝"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "复杂度": 46,
+        "接缝": 5,
+        "树": 15,
+        "模幂": 24,
+        "端口": 4,
+        "边界": 1
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界",
+        "复杂度&下界&接缝"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "复杂度": 46,
+        "接缝": 5,
+        "树": 15,
+        "模幂": 24,
+        "端口": 4,
+        "边界": 1
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界",
+        "复杂度&下界&接缝"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "复杂度": 46,
+        "接缝": 5,
+        "树": 15,
+        "模幂": 24,
+        "端口": 4,
+        "边界": 1
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界",
+        "复杂度&下界&接缝"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "复杂度": 46,
+        "接缝": 5,
+        "树": 15,
+        "模幂": 24,
+        "端口": 4,
+        "边界": 1
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界",
+        "复杂度&下界&接缝"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "2r": 28,
+        "下界": 38,
+        "信息量": 3,
+        "矩": 15,
+        "边界": 9
+      },
+      "matched": [
+        "边界&信息量&下界",
+        "下界&2r&矩"
+      ],
+      "source": "ATG193.md"
+    },
+    {
+      "lines": {
+        "2r": 14,
+        "下界": 17,
+        "树": 23,
+        "矩": 27,
+        "端口": 5
+      },
+      "matched": [
+        "端口&树&下界",
+        "下界&2r&矩"
+      ],
+      "source": "Axis165.md"
+    },
+    {
+      "lines": {
+        "bit": 3,
+        "bound": 3,
+        "boundary": 17,
+        "cumulant": 23,
+        "lowerbound": 5,
+        "state": 9
+      },
+      "matched": [
+        "boundary&state&lowerbound",
+        "bit&cumulant&bound"
+      ],
+      "source": "LineMemory101.md"
+    },
+    {
+      "lines": {
+        "2r": 16,
+        "下界": 12,
+        "树": 7,
+        "矩": 12,
+        "端口": 13
+      },
+      "matched": [
+        "端口&树&下界",
+        "下界&2r&矩"
+      ],
+      "source": "Resume132.md"
+    },
+    {
+      "lines": {
+        "下界": 24,
+        "接缝": 17,
+        "状态数": 16,
+        "矩": 6
+      },
+      "matched": [
+        "接缝&状态数",
+        "下界&2r&矩"
+      ],
+      "source": "Resume136.md"
+    },
+    {
+      "lines": {
+        "2r": 21,
+        "boundary": 7,
+        "cut": 10,
+        "hankel": 7,
+        "lowerbound": 12,
+        "state": 7
+      },
+      "matched": [
+        "boundary&state&lowerbound",
+        "hankel&cut&2r"
+      ],
+      "source": "Resume55.md"
+    },
+    {
+      "lines": {
+        "bit": 14,
+        "bound": 14,
+        "cumulant": 5,
+        "hidden": 2,
+        "tree": 5
+      },
+      "matched": [
+        "hidden&tree&cumulant",
+        "bit&cumulant&bound"
+      ],
+      "source": "Resume58.md"
+    },
+    {
+      "lines": {
+        "2r": 48,
+        "下界": 89,
+        "树": 11,
+        "矩": 26,
+        "端口": 3
+      },
+      "matched": [
+        "端口&树&下界",
+        "下界&2r&矩"
+      ],
+      "source": "Transport165.md"
+    },
+    {
+      "lines": {
+        "下界": 33,
+        "树": 5,
+        "状态数": 5,
+        "端口": 3
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "端口&树&下界"
+      ],
+      "source": "Vacuum165Star.md"
+    },
+    {
+      "lines": {
+        "2r": 20,
+        "boundary": 105,
+        "cut": 116,
+        "hankel": 105,
+        "lowerbound": 134,
+        "state": 39
+      },
+      "matched": [
+        "boundary&state&lowerbound",
+        "hankel&cut&2r"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/README.en.md"
+    },
+    {
+      "lines": {
+        "下界": 59,
+        "树": 115,
+        "模幂": 107,
+        "端口": 105,
+        "边界": 140
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/README.md"
+    },
+    {
+      "lines": {
+        "2r": 10,
+        "下界": 81,
+        "模幂": 10,
+        "矩": 12,
+        "边界": 29
+      },
+      "matched": [
+        "边界&模幂&下界",
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/proof210/Contact.md"
+    },
+    {
+      "lines": {
+        "2r": 44,
+        "boundary": 90,
+        "cut": 101,
+        "hankel": 90,
+        "lowerbound": 119,
+        "state": 22
+      },
+      "matched": [
+        "boundary&state&lowerbound",
+        "hankel&cut&2r"
+      ],
+      "source": "checkpoints/github-failures-4ddaa4e/README.en.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "树": 100,
+        "模幂": 92,
+        "端口": 90,
+        "边界": 125
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界"
+      ],
+      "source": "checkpoints/github-failures-4ddaa4e/README.md"
+    },
+    {
+      "lines": {
+        "2r": 66,
+        "下界": 14,
+        "树": 53,
+        "矩": 65,
+        "端口": 34
+      },
+      "matched": [
+        "端口&树&下界",
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/github-failures-4ddaa4e/docs/FAILURES.md"
+    },
+    {
+      "lines": {
+        "2r": 42,
+        "boundary": 88,
+        "cut": 99,
+        "hankel": 88,
+        "lowerbound": 117,
+        "state": 20
+      },
+      "matched": [
+        "boundary&state&lowerbound",
+        "hankel&cut&2r"
+      ],
+      "source": "checkpoints/github-readme-d9d92e7/README.en.md"
+    },
+    {
+      "lines": {
+        "下界": 45,
+        "树": 98,
+        "模幂": 90,
+        "端口": 88,
+        "边界": 123
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界"
+      ],
+      "source": "checkpoints/github-readme-d9d92e7/README.md"
+    },
+    {
+      "lines": {
+        "2r": 44,
+        "boundary": 90,
+        "cut": 101,
+        "hankel": 90,
+        "lowerbound": 119,
+        "state": 22
+      },
+      "matched": [
+        "boundary&state&lowerbound",
+        "hankel&cut&2r"
+      ],
+      "source": "checkpoints/github-token-use-bc0a934/README.en.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "树": 100,
+        "模幂": 92,
+        "端口": 90,
+        "边界": 125
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界"
+      ],
+      "source": "checkpoints/github-token-use-bc0a934/README.md"
+    },
+    {
+      "lines": {
+        "下界": 162,
+        "树": 32,
+        "模幂": 143,
+        "端口": 30,
+        "边界": 3
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界"
+      ],
+      "source": "checkpoints/pre-213-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "树": 24,
+        "模幂": 135,
+        "端口": 22,
+        "边界": 71
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界"
+      ],
+      "source": "checkpoints/pre-213-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 162,
+        "树": 32,
+        "模幂": 143,
+        "端口": 30,
+        "边界": 3
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界"
+      ],
+      "source": "checkpoints/pre-214-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "树": 24,
+        "模幂": 135,
+        "端口": 22,
+        "边界": 71
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界"
+      ],
+      "source": "checkpoints/pre-214-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 162,
+        "树": 32,
+        "模幂": 143,
+        "端口": 30,
+        "边界": 3
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界"
+      ],
+      "source": "checkpoints/pre-215-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "树": 24,
+        "模幂": 135,
+        "端口": 22,
+        "边界": 71
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界"
+      ],
+      "source": "checkpoints/pre-215-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 162,
+        "树": 32,
+        "模幂": 143,
+        "端口": 30,
+        "边界": 3
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界"
+      ],
+      "source": "checkpoints/pre-216-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "树": 24,
+        "模幂": 135,
+        "端口": 22,
+        "边界": 71
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界"
+      ],
+      "source": "checkpoints/pre-216-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 162,
+        "树": 32,
+        "模幂": 143,
+        "端口": 30,
+        "边界": 3
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界"
+      ],
+      "source": "checkpoints/pre-217-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "树": 24,
+        "模幂": 135,
+        "端口": 22,
+        "边界": 71
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界"
+      ],
+      "source": "checkpoints/pre-217-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 162,
+        "树": 32,
+        "模幂": 143,
+        "端口": 30,
+        "边界": 3
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界"
+      ],
+      "source": "checkpoints/pre-218-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "树": 24,
+        "模幂": 135,
+        "端口": 22,
+        "边界": 71
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界"
+      ],
+      "source": "checkpoints/pre-218-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "2r": 17,
+        "下界": 5,
+        "状态数": 93,
+        "矩": 60,
+        "端口": 89
+      },
+      "matched": [
+        "状态数&下界&端口",
+        "下界&2r&矩"
+      ],
+      "source": "proof217/Squeeze.md"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "树": 24,
+        "模幂": 135,
+        "端口": 22,
+        "边界": 71
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界"
+      ],
+      "source": "research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "树": 24,
+        "模幂": 135,
+        "端口": 22,
+        "边界": 71
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界"
+      ],
+      "source": "research/versions/pre203-review/research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "树": 15,
+        "模幂": 24,
+        "端口": 4,
+        "边界": 1
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界"
+      ],
+      "source": "research/versions/pre203-review/research/topics.tsv"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "树": 24,
+        "模幂": 135,
+        "端口": 22,
+        "边界": 71
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界"
+      ],
+      "source": "research/versions/pre204-screen/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 24,
+        "接缝": 17,
+        "状态数": 16,
+        "矩": 6
+      },
+      "matched": [
+        "接缝&状态数",
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!Resume136.md"
+    },
+    {
+      "lines": {
+        "bit": 63,
+        "bound": 63,
+        "boundary": 63,
+        "cumulant": 413,
+        "lowerbound": 65,
+        "state": 112
+      },
+      "matched": [
+        "boundary&state&lowerbound",
+        "bit&cumulant&bound"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!paper/ising3d_distance_gf_paper.tex"
+    },
+    {
+      "lines": {
+        "bit": 61,
+        "bound": 61,
+        "boundary": 61,
+        "cumulant": 411,
+        "lowerbound": 63,
+        "state": 110
+      },
+      "matched": [
+        "boundary&state&lowerbound",
+        "bit&cumulant&bound"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!paper/ising3d_distance_gf_zenodo.tex"
+    },
+    {
+      "lines": {
+        "bit": 19,
+        "bound": 15,
+        "boundary": 15,
+        "cumulant": 267,
+        "lowerbound": 17,
+        "state": 21
+      },
+      "matched": [
+        "boundary&state&lowerbound",
+        "bit&cumulant&bound"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!paper/round148_paper_en.md"
+    },
+    {
+      "lines": {
+        "2r": 51,
+        "下界": 25,
+        "接缝": 55,
+        "状态数": 23,
+        "矩": 23
+      },
+      "matched": [
+        "接缝&状态数",
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261126T151006Z-4cc39d87.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bit": 17,
+        "bound": 3,
+        "boundary": 9,
+        "cumulant": 15,
+        "lowerbound": 11,
+        "state": 3
+      },
+      "matched": [
+        "boundary&state&lowerbound",
+        "bit&cumulant&bound"
+      ],
+      "source": "checkpoints/ising3d-20261127T074803Z-80d7bdcd.zip!LineMemory101.md"
+    },
+    {
+      "lines": {
+        "bit": 3,
+        "bound": 3,
+        "boundary": 3,
+        "cumulant": 17,
+        "lowerbound": 13,
+        "state": 5
+      },
+      "matched": [
+        "boundary&state&lowerbound",
+        "bit&cumulant&bound"
+      ],
+      "source": "checkpoints/ising3d-20261127T075116Z-97d2292a.zip!LineMemory101.md"
+    },
+    {
+      "lines": {
+        "bit": 3,
+        "bound": 3,
+        "boundary": 11,
+        "cumulant": 17,
+        "lowerbound": 13,
+        "state": 5
+      },
+      "matched": [
+        "boundary&state&lowerbound",
+        "bit&cumulant&bound"
+      ],
+      "source": "checkpoints/ising3d-20261127T075431Z-b108ba94.zip!LineMemory101.md"
+    },
+    {
+      "lines": {
+        "bit": 3,
+        "bound": 3,
+        "boundary": 11,
+        "cumulant": 17,
+        "lowerbound": 13,
+        "state": 5
+      },
+      "matched": [
+        "boundary&state&lowerbound",
+        "bit&cumulant&bound"
+      ],
+      "source": "checkpoints/ising3d-20261127T075500Z-ebd4c2cc.zip!LineMemory101.md"
+    },
+    {
+      "lines": {
+        "bit": 3,
+        "bound": 3,
+        "boundary": 13,
+        "cumulant": 19,
+        "lowerbound": 15,
+        "state": 7
+      },
+      "matched": [
+        "boundary&state&lowerbound",
+        "bit&cumulant&bound"
+      ],
+      "source": "checkpoints/ising3d-20261127T075617Z-9e081f14.zip!LineMemory101.md"
+    },
+    {
+      "lines": {
+        "bit": 3,
+        "bound": 3,
+        "boundary": 13,
+        "cumulant": 19,
+        "lowerbound": 5,
+        "state": 7
+      },
+      "matched": [
+        "boundary&state&lowerbound",
+        "bit&cumulant&bound"
+      ],
+      "source": "checkpoints/ising3d-20261127T075814Z-05b0eed9.zip!LineMemory101.md"
+    },
+    {
+      "lines": {
+        "bit": 3,
+        "bound": 3,
+        "boundary": 15,
+        "cumulant": 21,
+        "lowerbound": 5,
+        "state": 7
+      },
+      "matched": [
+        "boundary&state&lowerbound",
+        "bit&cumulant&bound"
+      ],
+      "source": "checkpoints/ising3d-20261127T080015Z-9ab4b385.zip!LineMemory101.md"
+    },
+    {
+      "lines": {
+        "bit": 3,
+        "bound": 3,
+        "boundary": 15,
+        "cumulant": 21,
+        "lowerbound": 5,
+        "state": 7
+      },
+      "matched": [
+        "boundary&state&lowerbound",
+        "bit&cumulant&bound"
+      ],
+      "source": "checkpoints/ising3d-20261127T080156Z-cebcd272.zip!LineMemory101.md"
+    },
+    {
+      "lines": {
+        "bit": 3,
+        "bound": 3,
+        "boundary": 15,
+        "cumulant": 21,
+        "lowerbound": 5,
+        "state": 9
+      },
+      "matched": [
+        "boundary&state&lowerbound",
+        "bit&cumulant&bound"
+      ],
+      "source": "checkpoints/ising3d-20261127T080407Z-ed70a2a6.zip!LineMemory101.md"
+    },
+    {
+      "lines": {
+        "bit": 3,
+        "bound": 3,
+        "boundary": 15,
+        "cumulant": 21,
+        "lowerbound": 5,
+        "state": 9
+      },
+      "matched": [
+        "boundary&state&lowerbound",
+        "bit&cumulant&bound"
+      ],
+      "source": "checkpoints/ising3d-20261127T080630Z-e3621a7a.zip!LineMemory101.md"
+    },
+    {
+      "lines": {
+        "bit": 3,
+        "bound": 3,
+        "boundary": 15,
+        "cumulant": 21,
+        "lowerbound": 5,
+        "state": 9
+      },
+      "matched": [
+        "boundary&state&lowerbound",
+        "bit&cumulant&bound"
+      ],
+      "source": "checkpoints/ising3d-20261127T080827Z-396a70a6.zip!LineMemory101.md"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "树": 15,
+        "模幂": 24,
+        "端口": 4,
+        "边界": 1
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界"
+      ],
+      "source": "checkpoints/ising3d-20261216T022427Z-2b674d0c.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "树": 15,
+        "模幂": 24,
+        "端口": 4,
+        "边界": 1
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界"
+      ],
+      "source": "checkpoints/ising3d-20261216T022736Z-5372ace2.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "树": 24,
+        "模幂": 135,
+        "端口": 22,
+        "边界": 71
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "树": 15,
+        "模幂": 24,
+        "端口": 4,
+        "边界": 1
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "树": 24,
+        "模幂": 135,
+        "端口": 22,
+        "边界": 71
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "树": 24,
+        "模幂": 135,
+        "端口": 22,
+        "边界": 71
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "树": 24,
+        "模幂": 135,
+        "端口": 22,
+        "边界": 71
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "树": 24,
+        "模幂": 135,
+        "端口": 22,
+        "边界": 71
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "树": 24,
+        "模幂": 135,
+        "端口": 22,
+        "边界": 71
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "树": 24,
+        "模幂": 135,
+        "端口": 22,
+        "边界": 71
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界"
+      ],
+      "source": "checkpoints/ising3d-20261216T060238Z-b4112bb9.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "2r": 10,
+        "下界": 81,
+        "模幂": 10,
+        "矩": 12,
+        "边界": 29
+      },
+      "matched": [
+        "边界&模幂&下界",
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261216T060830Z-25b54e5b.zip!proof210/Contact.md"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "树": 24,
+        "模幂": 135,
+        "端口": 22,
+        "边界": 71
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界"
+      ],
+      "source": "checkpoints/ising3d-20261216T061627Z-2953b768.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 154,
+        "树": 24,
+        "模幂": 135,
+        "端口": 22,
+        "边界": 71
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界"
+      ],
+      "source": "checkpoints/ising3d-20261216T062517Z-9a059bef.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "下界": 162,
+        "树": 32,
+        "模幂": 143,
+        "端口": 30,
+        "边界": 3
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界"
+      ],
+      "source": "checkpoints/round194-audited.zip!ising3d/research/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "树": 147,
+        "模幂": 237,
+        "端口": 41,
+        "边界": 11
+      },
+      "matched": [
+        "端口&树&下界",
+        "边界&模幂&下界"
+      ],
+      "source": "checkpoints/round194-audited.zip!ising3d/research/TOPICS.md"
+    },
+    {
+      "lines": {
+        "下界": 19,
+        "树": 13,
+        "端口": 3
+      },
+      "matched": [
+        "端口&树&下界"
+      ],
+      "source": "Animals22.md"
+    },
+    {
+      "lines": {
+        "2r": 15,
+        "下界": 14,
+        "矩": 35
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Audit147.md"
+    },
+    {
+      "lines": {
+        "boundary": 3,
+        "lowerbound": 11,
+        "state": 20
+      },
+      "matched": [
+        "boundary&state&lowerbound"
+      ],
+      "source": "BundledBlocks16.md"
+    },
+    {
+      "lines": {
+        "boundary": 47,
+        "lowerbound": 23,
+        "state": 36
+      },
+      "matched": [
+        "boundary&state&lowerbound"
+      ],
+      "source": "CausalPerron17.lean"
+    },
+    {
+      "lines": {
+        "bit": 39,
+        "bound": 40,
+        "cumulant": 50
+      },
+      "matched": [
+        "bit&cumulant&bound"
+      ],
+      "source": "Collective38.lean"
+    },
+    {
+      "lines": {
+        "boundary": 1,
+        "lowerbound": 18,
+        "state": 34
+      },
+      "matched": [
+        "boundary&state&lowerbound"
+      ],
+      "source": "Collective38.md"
+    },
+    {
+      "lines": {
+        "2r": 30,
+        "cut": 6,
+        "hankel": 71
+      },
+      "matched": [
+        "hankel&cut&2r"
+      ],
+      "source": "Column189.lean"
+    },
+    {
+      "lines": {
+        "2r": 7,
+        "下界": 47,
+        "矩": 5
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "ColumnBound142.md"
+    },
+    {
+      "lines": {
+        "2r": 74,
+        "下界": 1,
+        "矩": 10
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Contrast164.md"
+    },
+    {
+      "lines": {
+        "2r": 30,
+        "下界": 116,
+        "矩": 1
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Counter186.md"
+    },
+    {
+      "lines": {
+        "2r": 55,
+        "下界": 46,
+        "矩": 113
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Diagonal148.md"
+    },
+    {
+      "lines": {
+        "2r": 29,
+        "下界": 14,
+        "矩": 1
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "DipoleCheck146.md"
+    },
+    {
+      "lines": {
+        "bit": 14,
+        "bound": 32,
+        "cumulant": 29
+      },
+      "matched": [
+        "bit&cumulant&bound"
+      ],
+      "source": "DirectionalBox134.md"
+    },
+    {
+      "lines": {
+        "2r": 32,
+        "下界": 32,
+        "矩": 40
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Dirichlet147.md"
+    },
+    {
+      "lines": {
+        "2r": 7,
+        "下界": 11,
+        "矩": 15
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "EdgeMass147.md"
+    },
+    {
+      "lines": {
+        "2r": 62,
+        "下界": 50,
+        "矩": 10
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Excursion148.md"
+    },
+    {
+      "lines": {
+        "下界": 41,
+        "树": 15,
+        "端口": 3
+      },
+      "matched": [
+        "端口&树&下界"
+      ],
+      "source": "FKPorts22.md"
+    },
+    {
+      "lines": {
+        "2r": 13,
+        "下界": 11,
+        "矩": 3
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "FilmCut144.md"
+    },
+    {
+      "lines": {
+        "接缝": 16,
+        "状态数": 30
+      },
+      "matched": [
+        "接缝&状态数"
+      ],
+      "source": "Fold149.md"
+    },
+    {
+      "lines": {
+        "2r": 63,
+        "下界": 16,
+        "矩": 9
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Fold150Overlap.md"
+    },
+    {
+      "lines": {
+        "2r": 36,
+        "下界": 78,
+        "矩": 12
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Fold150Return.md"
+    },
+    {
+      "lines": {
+        "2r": 85,
+        "下界": 20,
+        "矩": 20
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Fold154.md"
+    },
+    {
+      "lines": {
+        "2r": 7,
+        "下界": 5,
+        "矩": 70
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Front189.md"
+    },
+    {
+      "lines": {
+        "2r": 3,
+        "下界": 24,
+        "矩": 13
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Geom188.md"
+    },
+    {
+      "lines": {
+        "下界": 3,
+        "比特": 5,
+        "端口": 5
+      },
+      "matched": [
+        "端口&比特&下界"
+      ],
+      "source": "HexTube9.md"
+    },
+    {
+      "lines": {
+        "2r": 20,
+        "下界": 225,
+        "矩": 236
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "LowerDimensional.lean"
+    },
+    {
+      "lines": {
+        "2r": 14,
+        "下界": 46,
+        "矩": 14
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Match187.md"
+    },
+    {
+      "lines": {
+        "2r": 8,
+        "下界": 49,
+        "矩": 22
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Mirror150Anchor.md"
+    },
+    {
+      "lines": {
+        "2r": 14,
+        "下界": 14,
+        "矩": 12
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Mirror37.md"
+    },
+    {
+      "lines": {
+        "2r": 72,
+        "下界": 64,
+        "矩": 5
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "MixedSeam135.md"
+    },
+    {
+      "lines": {
+        "2r": 3,
+        "下界": 21,
+        "矩": 29
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Octa26.md"
+    },
+    {
+      "lines": {
+        "2r": 3,
+        "下界": 12,
+        "矩": 24
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Octa27.md"
+    },
+    {
+      "lines": {
+        "2r": 3,
+        "下界": 1,
+        "矩": 3
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "OctaObstruction.md"
+    },
+    {
+      "lines": {
+        "2r": 3,
+        "下界": 30,
+        "矩": 42
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "OctaSurface23.md"
+    },
+    {
+      "lines": {
+        "2r": 12,
+        "下界": 29,
+        "矩": 33
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "PairAnalytic146.md"
+    },
+    {
+      "lines": {
+        "2r": 26,
+        "下界": 33,
+        "矩": 9
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "PairFlight146.md"
+    },
+    {
+      "lines": {
+        "下界": 14,
+        "矩": 18
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "PairObstruction146.md"
+    },
+    {
+      "lines": {
+        "下界": 10,
+        "树": 9,
+        "端口": 9
+      },
+      "matched": [
+        "端口&树&下界"
+      ],
+      "source": "PartitionAudit21.md"
+    },
+    {
+      "lines": {
+        "logf/f": 7
+      },
+      "matched": [
+        "logf/f"
+      ],
+      "source": "PartitionScale22.md"
+    },
+    {
+      "lines": {
+        "2r": 37,
+        "下界": 3,
+        "矩": 49
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Phase167.md"
+    },
+    {
+      "lines": {
+        "2r": 31,
+        "下界": 51,
+        "矩": 19
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Plane147.md"
+    },
+    {
+      "lines": {
+        "2r": 23,
+        "下界": 11,
+        "矩": 48
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "PlaneElim144.md"
+    },
+    {
+      "lines": {
+        "bit": 21,
+        "bound": 72,
+        "cumulant": 46
+      },
+      "matched": [
+        "bit&cumulant&bound"
+      ],
+      "source": "PlaneSeam134.py"
+    },
+    {
+      "lines": {
+        "下界": 9,
+        "树": 22,
+        "端口": 12
+      },
+      "matched": [
+        "端口&树&下界"
+      ],
+      "source": "Priority22.md"
+    },
+    {
+      "lines": {
+        "2r": 25,
+        "下界": 12,
+        "矩": 51
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Profile139.md"
+    },
+    {
+      "lines": {
+        "2r": 10,
+        "下界": 19,
+        "矩": 7
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Quantum144.md"
+    },
+    {
+      "lines": {
+        "2r": 5,
+        "下界": 25,
+        "矩": 23
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "RG29Seam.md"
+    },
+    {
+      "lines": {
+        "boundary": 33,
+        "lowerbound": 29,
+        "state": 8
+      },
+      "matched": [
+        "boundary&state&lowerbound"
+      ],
+      "source": "Ratio173Main.lean"
+    },
+    {
+      "lines": {
+        "2r": 13,
+        "下界": 44,
+        "矩": 24
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Recover187.md"
+    },
+    {
+      "lines": {
+        "2r": 51,
+        "下界": 171,
+        "矩": 1
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Refined186.md"
+    },
+    {
+      "lines": {
+        "下界": 12,
+        "树": 3,
+        "端口": 22
+      },
+      "matched": [
+        "端口&树&下界"
+      ],
+      "source": "ResidueGrowth143Audit.md"
+    },
+    {
+      "lines": {
+        "接缝": 2,
+        "状态数": 2
+      },
+      "matched": [
+        "接缝&状态数"
+      ],
+      "source": "Resume112.md"
+    },
+    {
+      "lines": {
+        "2r": 7,
+        "下界": 7,
+        "矩": 3
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Resume114.md"
+    },
+    {
+      "lines": {
+        "2r": 11,
+        "下界": 1,
+        "矩": 1
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Resume121.md"
+    },
+    {
+      "lines": {
+        "2r": 19,
+        "下界": 5,
+        "矩": 42
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Resume130.md"
+    },
+    {
+      "lines": {
+        "下界": 18,
+        "树": 10,
+        "端口": 24
+      },
+      "matched": [
+        "端口&树&下界"
+      ],
+      "source": "Resume144.md"
+    },
+    {
+      "lines": {
+        "2r": 3,
+        "下界": 3,
+        "矩": 5
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Resume153.md"
+    },
+    {
+      "lines": {
+        "2r": 38,
+        "下界": 31,
+        "矩": 25
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Resume171.md"
+    },
+    {
+      "lines": {
+        "2r": 22,
+        "下界": 16,
+        "矩": 10
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Resume172.md"
+    },
+    {
+      "lines": {
+        "2r": 14,
+        "下界": 11,
+        "矩": 13
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Resume173.md"
+    },
+    {
+      "lines": {
+        "2r": 27,
+        "下界": 3,
+        "矩": 3
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Resume176.md"
+    },
+    {
+      "lines": {
+        "2r": 202,
+        "下界": 104,
+        "矩": 158
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Resume183.md"
+    },
+    {
+      "lines": {
+        "2r": 172,
+        "下界": 114,
+        "矩": 29
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Resume184.md"
+    },
+    {
+      "lines": {
+        "2r": 4,
+        "下界": 5,
+        "矩": 4
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Resume29.md"
+    },
+    {
+      "lines": {
+        "boundary": 4,
+        "lowerbound": 4,
+        "state": 3
+      },
+      "matched": [
+        "boundary&state&lowerbound"
+      ],
+      "source": "Resume41.md"
+    },
+    {
+      "lines": {
+        "cumulant": 7,
+        "hidden": 2,
+        "tree": 10
+      },
+      "matched": [
+        "hidden&tree&cumulant"
+      ],
+      "source": "Resume59.md"
+    },
+    {
+      "lines": {
+        "boundary": 55,
+        "lowerbound": 89,
+        "state": 34
+      },
+      "matched": [
+        "boundary&state&lowerbound"
+      ],
+      "source": "Resume68.md"
+    },
+    {
+      "lines": {
+        "boundary": 26,
+        "lowerbound": 11,
+        "state": 30
+      },
+      "matched": [
+        "boundary&state&lowerbound"
+      ],
+      "source": "Resume69.md"
+    },
+    {
+      "lines": {
+        "bit": 83,
+        "bound": 1,
+        "cumulant": 14
+      },
+      "matched": [
+        "bit&cumulant&bound"
+      ],
+      "source": "Resume73.md"
+    },
+    {
+      "lines": {
+        "2r": 42,
+        "下界": 40,
+        "矩": 17
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Resume79.md"
+    },
+    {
+      "lines": {
+        "2r": 15,
+        "下界": 44,
+        "矩": 13
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Resume90.md"
+    },
+    {
+      "lines": {
+        "累积量": 32,
+        "群代数": 22
+      },
+      "matched": [
+        "群代数&累积量"
+      ],
+      "source": "Resume92.md"
+    },
+    {
+      "lines": {
+        "2r": 24,
+        "下界": 48,
+        "矩": 11
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Resume96.md"
+    },
+    {
+      "lines": {
+        "boundary": 98,
+        "lowerbound": 185,
+        "state": 192
+      },
+      "matched": [
+        "boundary&state&lowerbound"
+      ],
+      "source": "Saturated135.md"
+    },
+    {
+      "lines": {
+        "2r": 2,
+        "下界": 10,
+        "矩": 2
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "SeamMoments29.md"
+    },
+    {
+      "lines": {
+        "bit": 45,
+        "bound": 11,
+        "cumulant": 66
+      },
+      "matched": [
+        "bit&cumulant&bound"
+      ],
+      "source": "SideAudit136.lean"
+    },
+    {
+      "lines": {
+        "bit": 74,
+        "bound": 18,
+        "cumulant": 77
+      },
+      "matched": [
+        "bit&cumulant&bound"
+      ],
+      "source": "SideDefect136.lean"
+    },
+    {
+      "lines": {
+        "2r": 9,
+        "下界": 21,
+        "矩": 3
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "SixPorts41.md"
+    },
+    {
+      "lines": {
+        "2r": 53,
+        "下界": 31,
+        "矩": 29
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Temperature186.md"
+    },
+    {
+      "lines": {
+        "boundary": 5,
+        "lowerbound": 21,
+        "state": 12
+      },
+      "matched": [
+        "boundary&state&lowerbound"
+      ],
+      "source": "Tetra131.md"
+    },
+    {
+      "lines": {
+        "2r": 29,
+        "下界": 42,
+        "矩": 5
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "ThermoTail148.md"
+    },
+    {
+      "lines": {
+        "boundary": 39,
+        "lowerbound": 7,
+        "state": 55
+      },
+      "matched": [
+        "boundary&state&lowerbound"
+      ],
+      "source": "ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "2r": 50,
+        "下界": 35,
+        "矩": 18
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Transfer147.md"
+    },
+    {
+      "lines": {
+        "布线": 7,
+        "端口": 3
+      },
+      "matched": [
+        "端口&布线"
+      ],
+      "source": "Transport166.md"
+    },
+    {
+      "lines": {
+        "2r": 23,
+        "下界": 17,
+        "矩": 13
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Trial30.md"
+    },
+    {
+      "lines": {
+        "接缝": 24,
+        "状态数": 13
+      },
+      "matched": [
+        "接缝&状态数"
+      ],
+      "source": "Triangle126.md"
+    },
+    {
+      "lines": {
+        "2r": 3,
+        "下界": 83,
+        "矩": 147
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Tropical150.md"
+    },
+    {
+      "lines": {
+        "bit": 1,
+        "bound": 15,
+        "cumulant": 7
+      },
+      "matched": [
+        "bit&cumulant&bound"
+      ],
+      "source": "Ursell101.md"
+    },
+    {
+      "lines": {
+        "2r": 16,
+        "下界": 45,
+        "矩": 13
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "WickTrial136.md"
+    },
+    {
+      "lines": {
+        "2r": 72,
+        "下界": 75,
+        "矩": 5
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Words152.md"
+    },
+    {
+      "lines": {
+        "2r": 40,
+        "下界": 36,
+        "矩": 21
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Words154.md"
+    },
+    {
+      "lines": {
+        "2r": 35,
+        "下界": 41,
+        "矩": 10
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "Words155.md"
+    },
+    {
+      "lines": {
+        "下界": 21,
+        "树": 19,
+        "端口": 20
+      },
+      "matched": [
+        "端口&树&下界"
+      ],
+      "source": "docs/2026-12-10.md"
+    },
+    {
+      "lines": {
+        "logf/f": 14
+      },
+      "matched": [
+        "logf/f"
+      ],
+      "source": "octa-tilt.md"
+    },
+    {
+      "lines": {
+        "2r": 48,
+        "下界": 95,
+        "矩": 74
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "proof204/Rim.md"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "信息量": 107,
+        "边界": 94
+      },
+      "matched": [
+        "边界&信息量&下界"
+      ],
+      "source": "proof213/Sparse.md"
+    },
+    {
+      "lines": {
+        "2r": 82,
+        "下界": 151,
+        "矩": 53
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "proof214/Boundary.md"
+    },
+    {
+      "lines": {
+        "2r": 52,
+        "下界": 32,
+        "矩": 7
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "research/METHODS-203.md"
+    },
+    {
+      "lines": {
+        "2r": 9,
+        "下界": 11,
+        "矩": 3
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "research/README.md"
+    },
+    {
+      "lines": {
+        "接缝": 13,
+        "状态数": 29
+      },
+      "matched": [
+        "接缝&状态数"
+      ],
+      "source": "ribbon-pressure.md"
+    },
+    {
+      "lines": {
+        "接缝": 13,
+        "状态数": 21
+      },
+      "matched": [
+        "接缝&状态数"
+      ],
+      "source": "tilted-recursion.md"
+    },
+    {
+      "lines": {
+        "cut": 12,
+        "hankel": 107
+      },
+      "matched": [
+        "hankel&cut&2r"
+      ],
+      "source": "tilted_elimination.py"
+    },
+    {
+      "lines": {
+        "2r": 62,
+        "下界": 50,
+        "矩": 10
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!Excursion148.md"
+    },
+    {
+      "lines": {
+        "2r": 51,
+        "下界": 171,
+        "矩": 1
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!Refined186.md"
+    },
+    {
+      "lines": {
+        "下界": 18,
+        "树": 10,
+        "端口": 24
+      },
+      "matched": [
+        "端口&树&下界"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!Resume144.md"
+    },
+    {
+      "lines": {
+        "2r": 3,
+        "下界": 3,
+        "矩": 5
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!Resume153.md"
+    },
+    {
+      "lines": {
+        "2r": 38,
+        "下界": 31,
+        "矩": 25
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!Resume171.md"
+    },
+    {
+      "lines": {
+        "2r": 22,
+        "下界": 16,
+        "矩": 10
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!Resume172.md"
+    },
+    {
+      "lines": {
+        "2r": 29,
+        "下界": 1,
+        "矩": 5
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!Resume173.md"
+    },
+    {
+      "lines": {
+        "2r": 320,
+        "下界": 184,
+        "矩": 69
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!docs/SUMMARY.md"
+    },
+    {
+      "lines": {
+        "2r": 27,
+        "下界": 55,
+        "矩": 28
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!formal-audit/FORMALIZATION_SUMMARY.md"
+    },
+    {
+      "lines": {
+        "boundary": 14,
+        "lowerbound": 22,
+        "state": 5
+      },
+      "matched": [
+        "boundary&state&lowerbound"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!formal-audit/lean/hep-ph_0105143/Audit.lean"
+    },
+    {
+      "lines": {
+        "boundary": 64,
+        "lowerbound": 70,
+        "state": 412
+      },
+      "matched": [
+        "boundary&state&lowerbound"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!paper/round148_paper_en.tex"
+    },
+    {
+      "lines": {
+        "2r": 35,
+        "下界": 27,
+        "矩": 29
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261126T144929Z-ffef4812.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "2r": 45,
+        "下界": 23,
+        "矩": 39
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261126T145839Z-177f6e31.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "logf/f": 7
+      },
+      "matched": [
+        "logf/f"
+      ],
+      "source": "checkpoints/ising3d-20261126T162415Z-c4269cf8.zip!PartitionScale22.md"
+    },
+    {
+      "lines": {
+        "logf/f": 7
+      },
+      "matched": [
+        "logf/f"
+      ],
+      "source": "checkpoints/ising3d-20261126T162619Z-7cd95c05.zip!PartitionScale22.md"
+    },
+    {
+      "lines": {
+        "下界": 9,
+        "树": 21,
+        "端口": 12
+      },
+      "matched": [
+        "端口&树&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T162619Z-7cd95c05.zip!Priority22.md"
+    },
+    {
+      "lines": {
+        "2r": 4,
+        "下界": 5,
+        "矩": 4
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261126T171812Z-16152bf8.zip!Resume29.md"
+    },
+    {
+      "lines": {
+        "cumulant": 7,
+        "hidden": 2,
+        "tree": 10
+      },
+      "matched": [
+        "hidden&tree&cumulant"
+      ],
+      "source": "checkpoints/ising3d-20261127T024035Z-382b37eb.zip!Resume59.md"
+    },
+    {
+      "lines": {
+        "累积量": 32,
+        "群代数": 22
+      },
+      "matched": [
+        "群代数&累积量"
+      ],
+      "source": "checkpoints/ising3d-20261127T054545Z-537deb8b.zip!Resume92.md"
+    },
+    {
+      "lines": {
+        "bit": 1,
+        "bound": 15,
+        "cumulant": 7
+      },
+      "matched": [
+        "bit&cumulant&bound"
+      ],
+      "source": "checkpoints/ising3d-20261127T074232Z-146bc4b1.zip!Ursell101.md"
+    },
+    {
+      "lines": {
+        "bit": 1,
+        "bound": 15,
+        "cumulant": 7
+      },
+      "matched": [
+        "bit&cumulant&bound"
+      ],
+      "source": "checkpoints/ising3d-20261127T074357Z-bb894bae.zip!Ursell101.md"
+    },
+    {
+      "lines": {
+        "boundary": 39,
+        "lowerbound": 7,
+        "state": 55
+      },
+      "matched": [
+        "boundary&state&lowerbound"
+      ],
+      "source": "checkpoints/ising3d-20261127T085724Z-33dd28a3.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "boundary": 39,
+        "lowerbound": 7,
+        "state": 55
+      },
+      "matched": [
+        "boundary&state&lowerbound"
+      ],
+      "source": "checkpoints/ising3d-20261127T085954Z-e06057e0.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "boundary": 39,
+        "lowerbound": 7,
+        "state": 55
+      },
+      "matched": [
+        "boundary&state&lowerbound"
+      ],
+      "source": "checkpoints/ising3d-20261127T090146Z-c7f62309.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "boundary": 39,
+        "lowerbound": 7,
+        "state": 55
+      },
+      "matched": [
+        "boundary&state&lowerbound"
+      ],
+      "source": "checkpoints/ising3d-20261127T090421Z-87f92f6d.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "boundary": 39,
+        "lowerbound": 7,
+        "state": 55
+      },
+      "matched": [
+        "boundary&state&lowerbound"
+      ],
+      "source": "checkpoints/ising3d-20261127T090637Z-4bb9d315.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "boundary": 39,
+        "lowerbound": 7,
+        "state": 55
+      },
+      "matched": [
+        "boundary&state&lowerbound"
+      ],
+      "source": "checkpoints/ising3d-20261127T090917Z-cd43ee52.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "boundary": 39,
+        "lowerbound": 7,
+        "state": 55
+      },
+      "matched": [
+        "boundary&state&lowerbound"
+      ],
+      "source": "checkpoints/ising3d-20261127T091210Z-a9bcab19.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "boundary": 39,
+        "lowerbound": 7,
+        "state": 55
+      },
+      "matched": [
+        "boundary&state&lowerbound"
+      ],
+      "source": "checkpoints/ising3d-20261127T091424Z-e4c64468.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "boundary": 39,
+        "lowerbound": 7,
+        "state": 55
+      },
+      "matched": [
+        "boundary&state&lowerbound"
+      ],
+      "source": "checkpoints/ising3d-20261127T091700Z-deea23ea.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "boundary": 39,
+        "lowerbound": 7,
+        "state": 55
+      },
+      "matched": [
+        "boundary&state&lowerbound"
+      ],
+      "source": "checkpoints/ising3d-20261127T092309Z-4d7c2db1.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "boundary": 39,
+        "lowerbound": 7,
+        "state": 55
+      },
+      "matched": [
+        "boundary&state&lowerbound"
+      ],
+      "source": "checkpoints/ising3d-20261127T092518Z-bca13ab7.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "boundary": 39,
+        "lowerbound": 7,
+        "state": 55
+      },
+      "matched": [
+        "boundary&state&lowerbound"
+      ],
+      "source": "checkpoints/ising3d-20261127T092959Z-c92aa16d.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "boundary": 39,
+        "lowerbound": 7,
+        "state": 55
+      },
+      "matched": [
+        "boundary&state&lowerbound"
+      ],
+      "source": "checkpoints/ising3d-20261127T093233Z-24bc6ce0.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "boundary": 39,
+        "lowerbound": 7,
+        "state": 55
+      },
+      "matched": [
+        "boundary&state&lowerbound"
+      ],
+      "source": "checkpoints/ising3d-20261127T093816Z-e0959e8e.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "boundary": 39,
+        "lowerbound": 7,
+        "state": 55
+      },
+      "matched": [
+        "boundary&state&lowerbound"
+      ],
+      "source": "checkpoints/ising3d-20261127T094211Z-059e9c23.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "boundary": 39,
+        "lowerbound": 7,
+        "state": 55
+      },
+      "matched": [
+        "boundary&state&lowerbound"
+      ],
+      "source": "checkpoints/ising3d-20261127T094556Z-92b11cd8.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "boundary": 39,
+        "lowerbound": 7,
+        "state": 55
+      },
+      "matched": [
+        "boundary&state&lowerbound"
+      ],
+      "source": "checkpoints/ising3d-20261127T095034Z-079ff6ae.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "2r": 19,
+        "下界": 5,
+        "矩": 42
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261127T184454Z-49bec2bd.zip!Resume130.md"
+    },
+    {
+      "lines": {
+        "2r": 19,
+        "下界": 5,
+        "矩": 42
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261127T184640Z-8df58d43.zip!Resume130.md"
+    },
+    {
+      "lines": {
+        "下界": 12,
+        "树": 7,
+        "端口": 13
+      },
+      "matched": [
+        "端口&树&下界"
+      ],
+      "source": "checkpoints/ising3d-20261127T195114Z-04f6cce9.zip!Resume132.md"
+    },
+    {
+      "lines": {
+        "2r": 23,
+        "下界": 11,
+        "矩": 46
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261210T134651Z-c3b290ce.zip!PlaneElim144.md"
+    },
+    {
+      "lines": {
+        "2r": 13,
+        "下界": 11,
+        "矩": 3
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261210T140250Z-6c2ab8a4.zip!FilmCut144.md"
+    },
+    {
+      "lines": {
+        "2r": 13,
+        "下界": 11,
+        "矩": 3
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261210T140503Z-5f793de3.zip!FilmCut144.md"
+    },
+    {
+      "lines": {
+        "下界": 18,
+        "树": 10,
+        "端口": 24
+      },
+      "matched": [
+        "端口&树&下界"
+      ],
+      "source": "checkpoints/ising3d-20261210T140703Z-4cac1649.zip!Resume144.md"
+    },
+    {
+      "lines": {
+        "下界": 14,
+        "矩": 18
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261210T142601Z-2769295f.zip!PairObstruction146.md"
+    },
+    {
+      "lines": {
+        "2r": 12,
+        "下界": 29,
+        "矩": 33
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261210T142712Z-5c9f310e.zip!PairAnalytic146.md"
+    },
+    {
+      "lines": {
+        "下界": 14,
+        "矩": 18
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261210T142712Z-5c9f310e.zip!PairObstruction146.md"
+    },
+    {
+      "lines": {
+        "下界": 14,
+        "矩": 18
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261210T142744Z-277d818a.zip!PairObstruction146.md"
+    },
+    {
+      "lines": {
+        "2r": 32,
+        "下界": 32,
+        "矩": 40
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261210T143912Z-096a4509.zip!Dirichlet147.md"
+    },
+    {
+      "lines": {
+        "2r": 29,
+        "下界": 49,
+        "矩": 17
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261210T143912Z-096a4509.zip!Plane147.md"
+    },
+    {
+      "lines": {
+        "2r": 29,
+        "下界": 42,
+        "矩": 5
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261212T092614Z-650afb16.zip!ThermoTail148.md"
+    },
+    {
+      "lines": {
+        "2r": 3,
+        "下界": 3,
+        "矩": 5
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/ising3d-20261212T110505Z-c9270bc8.zip!Resume153.md"
+    },
+    {
+      "lines": {
+        "布线": 7,
+        "端口": 3
+      },
+      "matched": [
+        "端口&布线"
+      ],
+      "source": "checkpoints/ising3d-20261212T132431Z-3b6cde87.zip!Transport166.md"
+    },
+    {
+      "lines": {
+        "2r": 72,
+        "下界": 64,
+        "矩": 5
+      },
+      "matched": [
+        "下界&2r&矩"
+      ],
+      "source": "checkpoints/mixed-seam135-20261203T125118Z.zip!MixedSeam135.md"
+    },
+    {
+      "lines": {
+        "接缝": 17,
+        "状态数": 16
+      },
+      "matched": [
+        "接缝&状态数"
+      ],
+      "source": "checkpoints/round136-progress-20261203T134036Z.zip!Resume136.md"
+    }
+  ],
+  "id": "219-ports",
+  "overlap": [],
+  "plan_state": "3f1d688a10ff4ef71d4576e43ace101ff3aa2a8eb98f07e2c900df462c5ab9aa",
+  "spec": {
+    "formula": "log2 |states| ≥ ∑_{1≤m≤r} binom(b,2m)(r-m+1) or its multiple for formal t mod 2^r; [X_S t^d]log(F/F')=(-2)^(m-1)·delta.",
+    "inputs": "零场 K 统一、简单立方格的有限边子图，b 个固定端口，允许事后续接子图，只读无源级数，目标是通用接缝方法。先排除高次的单项锐度对截面维数已有更强结论。",
+    "obstacle": "模二的字符退化，对数分母，合并端口后超出格点度数，长线造成的阶数成本使表面下界不足，不能误用于单个全满均匀盒。",
+    "question": "检验第 218 轮的二进接缝截断在同一 K 的三维边子图是否最优，能否仅凭最终无源读数再压缩",
+    "target": "决定固定模数下通用接缝所需的状态数或每个温度系数平均比特量。尽量使上界与下界只差常数或相同。用真格的零场无源延伸来区分，给出不能推到完整均匀大盒的限制。",
+    "terms": "状态数&下界&端口|边界&信息量&下界|端口&树&下界|端口&比特&下界|接缝&状态数|接缝&容量|边界&模幂&下界|下界&2r&矩|信息论&端口|boundary&state&lower bound|terminal&information&bound|hidden&tree&cumulant|群代数&累积量|四叉树&自旋|累积量&最优|复杂度&下界&接缝|连通项&下界&精度|log(f/f|端口&布线|bit&cumulant&bound|端口&续接|三维&连接矩阵&下界|state complexity&ising|连接秩&边界|Hankel&cut&2^r",
+    "via": "给偶子集分配分叉树，等长路径经过三维布线，所有候选分割只换选择的连接边。比较两个边界群代数权重之比，取形式对数分离最大不同子集。检查整除、同温、公共终端及可续接性。"
+  },
+  "topics": [
+    "CUMTRUNC",
+    "CHANGE"
+  ]
+}

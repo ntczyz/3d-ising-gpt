@@ -1,0 +1,1738 @@
+{
+  "audit_after_plan": false,
+  "coverage": {
+    "archive_unique": 4663,
+    "current_files": 3851,
+    "current_unique": 3687,
+    "entries": 957904,
+    "historical_only": 1015,
+    "new_zips": 2,
+    "total_unique": 4702,
+    "zips": 817
+  },
+  "hits": [
+    {
+      "lines": {
+        "6/r": 72,
+        "dr": 2,
+        "δ": 42,
+        "半正定": 85,
+        "协方差矩阵": 85,
+        "块平均": 74,
+        "外场": 1,
+        "幂次": 44,
+        "平均": 3,
+        "方差": 8,
+        "最近邻": 15,
+        "矩阵序": 85,
+        "磁化": 43
+      },
+      "matched": [
+        "磁化&矩阵序",
+        "平均&方差&外场&幂次",
+        "δ&磁化&半正定",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化",
+        "块平均&协方差矩阵"
+      ],
+      "source": "research/topics.tsv"
+    },
+    {
+      "lines": {
+        "dr": 12,
+        "δ": 18,
+        "δ3": 18,
+        "半正定": 18,
+        "协方差矩阵": 18,
+        "块平均": 18,
+        "外场": 7,
+        "磁化": 18
+      },
+      "matched": [
+        "δ3&磁化",
+        "δ&磁化&半正定",
+        "dr&外场&磁化",
+        "块平均&协方差矩阵",
+        "δ3&外场"
+      ],
+      "source": "research/CONTINUE-223.md"
+    },
+    {
+      "lines": {
+        "6/r": 93,
+        "dr": 23,
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89,
+        "最近邻": 9,
+        "磁化": 95
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "6/r": 72,
+        "dr": 2,
+        "外场": 1,
+        "幂次": 44,
+        "平均": 3,
+        "方差": 8,
+        "最近邻": 15,
+        "磁化": 43
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-217-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "6/r": 72,
+        "dr": 2,
+        "外场": 1,
+        "幂次": 44,
+        "平均": 3,
+        "方差": 8,
+        "最近邻": 15,
+        "磁化": 43
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-218-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "6/r": 72,
+        "dr": 2,
+        "外场": 1,
+        "幂次": 44,
+        "平均": 3,
+        "方差": 8,
+        "最近邻": 15,
+        "磁化": 43
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-219-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "6/r": 72,
+        "dr": 2,
+        "外场": 1,
+        "幂次": 44,
+        "平均": 3,
+        "方差": 8,
+        "最近邻": 15,
+        "磁化": 43
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-220-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "6/r": 72,
+        "dr": 2,
+        "外场": 1,
+        "幂次": 44,
+        "平均": 3,
+        "方差": 8,
+        "最近邻": 15,
+        "磁化": 43
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-221-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "6/r": 72,
+        "dr": 2,
+        "外场": 1,
+        "幂次": 44,
+        "平均": 3,
+        "方差": 8,
+        "最近邻": 15,
+        "磁化": 43
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-222-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "6/r": 72,
+        "dr": 2,
+        "外场": 1,
+        "幂次": 44,
+        "平均": 3,
+        "方差": 8,
+        "最近邻": 15,
+        "磁化": 43
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-223-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "6/r": 93,
+        "dr": 23,
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89,
+        "最近邻": 9,
+        "磁化": 95
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261126T160227Z-0e2362af.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "6/r": 93,
+        "dr": 23,
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89,
+        "最近邻": 9,
+        "磁化": 95
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261126T161125Z-c139a4b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "6/r": 93,
+        "dr": 23,
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89,
+        "最近邻": 9,
+        "磁化": 95
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261126T161704Z-f7aa9666.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "6/r": 93,
+        "dr": 23,
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89,
+        "最近邻": 9,
+        "磁化": 95
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261126T162415Z-c4269cf8.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "6/r": 93,
+        "dr": 23,
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89,
+        "最近邻": 9,
+        "磁化": 95
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261126T162825Z-69768c8d.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "6/r": 93,
+        "dr": 23,
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89,
+        "最近邻": 9,
+        "磁化": 95
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261126T163121Z-3e22d2b6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "6/r": 93,
+        "dr": 23,
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89,
+        "最近邻": 9,
+        "磁化": 95
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261126T163224Z-d159a759.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "6/r": 93,
+        "dr": 23,
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89,
+        "最近邻": 9,
+        "磁化": 95
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261126T163750Z-c63c1580.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "6/r": 93,
+        "dr": 23,
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89,
+        "最近邻": 9,
+        "磁化": 95
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261126T164235Z-18d0cd22.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "6/r": 93,
+        "dr": 23,
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89,
+        "最近邻": 9,
+        "磁化": 95
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261126T164521Z-89c33645.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "6/r": 93,
+        "dr": 23,
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89,
+        "最近邻": 9,
+        "磁化": 95
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261126T165101Z-078d8715.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "6/r": 93,
+        "dr": 23,
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89,
+        "最近邻": 9,
+        "磁化": 95
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261126T165150Z-0c22f42a.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "6/r": 93,
+        "dr": 23,
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89,
+        "最近邻": 9,
+        "磁化": 95
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261126T165734Z-0f4d871f.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "6/r": 93,
+        "dr": 23,
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89,
+        "最近邻": 9,
+        "磁化": 95
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261126T165956Z-05a637b3.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "6/r": 93,
+        "dr": 23,
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89,
+        "最近邻": 9,
+        "磁化": 95
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261126T170008Z-028eebbd.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "6/r": 93,
+        "dr": 23,
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89,
+        "最近邻": 9,
+        "磁化": 95
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261126T170826Z-54638850.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "6/r": 93,
+        "dr": 23,
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89,
+        "最近邻": 9,
+        "磁化": 95
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261126T172043Z-dbc41daa.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "6/r": 93,
+        "dr": 23,
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89,
+        "最近邻": 9,
+        "磁化": 95
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261126T173132Z-c8b8832e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "6/r": 93,
+        "dr": 23,
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89,
+        "最近邻": 9,
+        "磁化": 95
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261126T173804Z-97e22560.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "6/r": 93,
+        "dr": 23,
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89,
+        "最近邻": 9,
+        "磁化": 95
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261126T174636Z-0af7b472.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "6/r": 93,
+        "dr": 23,
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89,
+        "最近邻": 9,
+        "磁化": 95
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261126T175638Z-011787d6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "6/r": 93,
+        "dr": 23,
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89,
+        "最近邻": 9,
+        "磁化": 95
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261126T180541Z-0ad49001.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "6/r": 93,
+        "dr": 23,
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89,
+        "最近邻": 9,
+        "磁化": 95
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261126T181430Z-6bdbd8b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "6/r": 93,
+        "dr": 23,
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89,
+        "最近邻": 9,
+        "磁化": 95
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261126T183300Z-4a570428.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "6/r": 93,
+        "dr": 23,
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89,
+        "最近邻": 9,
+        "磁化": 95
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261127T004804Z-fc2d25f6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "6/r": 93,
+        "dr": 23,
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89,
+        "最近邻": 9,
+        "磁化": 95
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261127T005647Z-fbb9d87e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "6/r": 93,
+        "dr": 23,
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89,
+        "最近邻": 9,
+        "磁化": 95
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261127T010528Z-5db3446f.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "6/r": 93,
+        "dr": 23,
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89,
+        "最近邻": 9,
+        "磁化": 95
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261127T011744Z-972d2bed.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "6/r": 93,
+        "dr": 23,
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89,
+        "最近邻": 9,
+        "磁化": 95
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261127T013357Z-f9e5a607.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "6/r": 93,
+        "dr": 23,
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89,
+        "最近邻": 9,
+        "磁化": 95
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261127T013936Z-aded21aa.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "6/r": 93,
+        "dr": 23,
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89,
+        "最近邻": 9,
+        "磁化": 95
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261127T014704Z-72e0c4d5.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "dr": 2,
+        "外场": 1,
+        "幂次": 44,
+        "平均": 3,
+        "方差": 8,
+        "磁化": 43
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-213-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "dr": 2,
+        "外场": 1,
+        "幂次": 44,
+        "平均": 3,
+        "方差": 8,
+        "磁化": 43
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-214-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "dr": 2,
+        "外场": 1,
+        "幂次": 44,
+        "平均": 3,
+        "方差": 8,
+        "磁化": 43
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-215-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "dr": 2,
+        "外场": 1,
+        "幂次": 44,
+        "平均": 3,
+        "方差": 8,
+        "磁化": 43
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-216-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "6/r": 583,
+        "dr": 63,
+        "外场": 11,
+        "最近邻": 149,
+        "磁化": 557
+      },
+      "matched": [
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-217-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "6/r": 583,
+        "dr": 63,
+        "外场": 11,
+        "最近邻": 149,
+        "磁化": 557
+      },
+      "matched": [
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-218-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "6/r": 583,
+        "dr": 63,
+        "外场": 11,
+        "最近邻": 149,
+        "磁化": 557
+      },
+      "matched": [
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-219-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "6/r": 583,
+        "dr": 63,
+        "外场": 11,
+        "最近邻": 149,
+        "磁化": 557
+      },
+      "matched": [
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-220-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "6/r": 583,
+        "dr": 63,
+        "外场": 11,
+        "最近邻": 149,
+        "磁化": 557
+      },
+      "matched": [
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-221-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "6/r": 583,
+        "dr": 63,
+        "外场": 11,
+        "最近邻": 149,
+        "磁化": 557
+      },
+      "matched": [
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-222-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "6/r": 583,
+        "dr": 63,
+        "外场": 11,
+        "最近邻": 149,
+        "磁化": 557
+      },
+      "matched": [
+        "6/r&磁化&最近邻",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-223-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "dr": 56,
+        "外场": 1,
+        "矩阵序": 1,
+        "磁化": 23
+      },
+      "matched": [
+        "磁化&矩阵序",
+        "dr&外场&磁化"
+      ],
+      "source": "proof223/Field.md"
+    },
+    {
+      "lines": {
+        "dr": 12,
+        "外场": 192,
+        "矩阵序": 242,
+        "磁化": 122
+      },
+      "matched": [
+        "磁化&矩阵序",
+        "dr&外场&磁化"
+      ],
+      "source": "research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "dr": 2,
+        "外场": 1,
+        "幂次": 44,
+        "平均": 3,
+        "方差": 8,
+        "磁化": 43
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "dr&外场&磁化"
+      ],
+      "source": "research/versions/pre204-screen/topics.tsv"
+    },
+    {
+      "lines": {
+        "dr": 2,
+        "外场": 1,
+        "幂次": 44,
+        "平均": 3,
+        "方差": 8,
+        "磁化": 43
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "dr": 2,
+        "外场": 1,
+        "幂次": 44,
+        "平均": 3,
+        "方差": 8,
+        "磁化": 43
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "dr": 2,
+        "外场": 1,
+        "幂次": 44,
+        "平均": 3,
+        "方差": 8,
+        "磁化": 43
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "dr": 2,
+        "外场": 1,
+        "幂次": 44,
+        "平均": 3,
+        "方差": 8,
+        "磁化": 43
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "dr": 2,
+        "外场": 1,
+        "幂次": 44,
+        "平均": 3,
+        "方差": 8,
+        "磁化": 43
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "dr": 2,
+        "外场": 1,
+        "幂次": 44,
+        "平均": 3,
+        "方差": 8,
+        "磁化": 43
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T060238Z-b4112bb9.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "dr": 2,
+        "外场": 1,
+        "幂次": 44,
+        "平均": 3,
+        "方差": 8,
+        "磁化": 43
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T061627Z-2953b768.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "dr": 2,
+        "外场": 1,
+        "幂次": 44,
+        "平均": 3,
+        "方差": 8,
+        "磁化": 43
+      },
+      "matched": [
+        "平均&方差&外场&幂次",
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T062517Z-9a059bef.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "dr": 48,
+        "外场": 60,
+        "磁化": 55
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "Continue191.md"
+    },
+    {
+      "lines": {
+        "外场": 3,
+        "幂次": 54,
+        "平均": 64,
+        "方差": 97
+      },
+      "matched": [
+        "平均&方差&外场&幂次"
+      ],
+      "source": "Field192.md"
+    },
+    {
+      "lines": {
+        "dr": 74,
+        "外场": 103,
+        "磁化": 3
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "Fold152.md"
+    },
+    {
+      "lines": {
+        "dr": 15,
+        "外场": 15,
+        "磁化": 19
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "LayerPower99.md"
+    },
+    {
+      "lines": {
+        "外场": 24,
+        "幂次": 40,
+        "平均": 34,
+        "方差": 24
+      },
+      "matched": [
+        "平均&方差&外场&幂次"
+      ],
+      "source": "Modes30.md"
+    },
+    {
+      "lines": {
+        "外场": 184,
+        "幂次": 230,
+        "平均": 230,
+        "方差": 318
+      },
+      "matched": [
+        "平均&方差&外场&幂次"
+      ],
+      "source": "ProofGapIndex39.md"
+    },
+    {
+      "lines": {
+        "efron": 19,
+        "ising": 3
+      },
+      "matched": [
+        "efron&ising"
+      ],
+      "source": "Resume133.md"
+    },
+    {
+      "lines": {
+        "efron": 5,
+        "ising": 9
+      },
+      "matched": [
+        "efron&ising"
+      ],
+      "source": "SevenCube131.md"
+    },
+    {
+      "lines": {
+        "efron": 16,
+        "ising": 11
+      },
+      "matched": [
+        "efron&ising"
+      ],
+      "source": "Verify133.py"
+    },
+    {
+      "lines": {
+        "dr": 5,
+        "外场": 200,
+        "磁化": 130
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-213-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "dr": 12,
+        "外场": 192,
+        "磁化": 122
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-213-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "dr": 5,
+        "外场": 200,
+        "磁化": 130
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-214-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "dr": 12,
+        "外场": 192,
+        "磁化": 122
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-214-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "dr": 5,
+        "外场": 200,
+        "磁化": 130
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-215-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "dr": 63,
+        "外场": 11,
+        "磁化": 557
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-215-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "dr": 12,
+        "外场": 192,
+        "磁化": 122
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-215-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "dr": 5,
+        "外场": 200,
+        "磁化": 130
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-216-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "dr": 63,
+        "外场": 11,
+        "磁化": 557
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-216-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "dr": 12,
+        "外场": 192,
+        "磁化": 122
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-216-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "dr": 5,
+        "外场": 200,
+        "磁化": 130
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-217-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "dr": 12,
+        "外场": 192,
+        "磁化": 122
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-217-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "dr": 5,
+        "外场": 200,
+        "磁化": 130
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-218-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "dr": 12,
+        "外场": 192,
+        "磁化": 122
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-218-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "dr": 5,
+        "外场": 200,
+        "磁化": 130
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-219-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "dr": 12,
+        "外场": 192,
+        "磁化": 122
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-219-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "dr": 5,
+        "外场": 200,
+        "磁化": 130
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-220-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "dr": 12,
+        "外场": 192,
+        "磁化": 122
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-220-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "dr": 5,
+        "外场": 200,
+        "磁化": 130
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-221-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "dr": 12,
+        "外场": 192,
+        "磁化": 122
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-221-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "dr": 5,
+        "外场": 200,
+        "磁化": 130
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-222-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "dr": 12,
+        "外场": 192,
+        "磁化": 122
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-222-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "dr": 5,
+        "外场": 200,
+        "磁化": 130
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-223-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "dr": 12,
+        "外场": 192,
+        "磁化": 122
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/pre-223-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "外场": 1,
+        "幂次": 61,
+        "平均": 57,
+        "方差": 7
+      },
+      "matched": [
+        "平均&方差&外场&幂次"
+      ],
+      "source": "proof198/Lock.md"
+    },
+    {
+      "lines": {
+        "最近邻": 57,
+        "磁化增量": 5
+      },
+      "matched": [
+        "磁化增量&最近邻"
+      ],
+      "source": "proof215/Pinned.md"
+    },
+    {
+      "lines": {
+        "6/r": 3,
+        "最近邻": 3,
+        "磁化": 1
+      },
+      "matched": [
+        "6/r&磁化&最近邻"
+      ],
+      "source": "proof217/Link.md"
+    },
+    {
+      "lines": {
+        "efron": 5,
+        "ising": 1
+      },
+      "matched": [
+        "efron&ising"
+      ],
+      "source": "proof217/Solver217.py"
+    },
+    {
+      "lines": {
+        "6/r": 13,
+        "最近邻": 3,
+        "磁化": 1
+      },
+      "matched": [
+        "6/r&磁化&最近邻"
+      ],
+      "source": "proof217/Squeeze.md"
+    },
+    {
+      "lines": {
+        "δ3": 7,
+        "磁化": 5
+      },
+      "matched": [
+        "δ3&磁化"
+      ],
+      "source": "research/CONTINUE-214.md"
+    },
+    {
+      "lines": {
+        "dr": 12,
+        "外场": 192,
+        "磁化": 122
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "research/versions/pre203-review/research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "dr": 12,
+        "外场": 192,
+        "磁化": 122
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "research/versions/pre204-screen/rounds.tsv"
+    },
+    {
+      "lines": {
+        "efron": 19,
+        "ising": 3
+      },
+      "matched": [
+        "efron&ising"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!Resume133.md"
+    },
+    {
+      "lines": {
+        "外场": 56,
+        "幂次": 37,
+        "平均": 60,
+        "方差": 32
+      },
+      "matched": [
+        "平均&方差&外场&幂次"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!formal-audit/FORMALIZATION_SUMMARY.md"
+    },
+    {
+      "lines": {
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89
+      },
+      "matched": [
+        "平均&方差&外场&幂次"
+      ],
+      "source": "checkpoints/ising3d-20261126T154344Z-c701e0ed.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89
+      },
+      "matched": [
+        "平均&方差&外场&幂次"
+      ],
+      "source": "checkpoints/ising3d-20261126T155130Z-8fc7d4b8.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "外场": 65,
+        "幂次": 17,
+        "平均": 17,
+        "方差": 89
+      },
+      "matched": [
+        "平均&方差&外场&幂次"
+      ],
+      "source": "checkpoints/ising3d-20261126T155655Z-654a335d.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "外场": 1,
+        "幂次": 61,
+        "平均": 57,
+        "方差": 7
+      },
+      "matched": [
+        "平均&方差&外场&幂次"
+      ],
+      "source": "checkpoints/ising3d-20261216T030403Z-b546f9f6.zip!proof198/Lock.md"
+    },
+    {
+      "lines": {
+        "dr": 12,
+        "外场": 192,
+        "磁化": 122
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "dr": 2,
+        "外场": 1,
+        "磁化": 43
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "dr": 12,
+        "外场": 192,
+        "磁化": 122
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "dr": 12,
+        "外场": 192,
+        "磁化": 122
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "dr": 12,
+        "外场": 192,
+        "磁化": 122
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "dr": 12,
+        "外场": 192,
+        "磁化": 122
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "dr": 12,
+        "外场": 192,
+        "磁化": 122
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "dr": 12,
+        "外场": 192,
+        "磁化": 122
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T060238Z-b4112bb9.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "dr": 12,
+        "外场": 192,
+        "磁化": 122
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T061627Z-2953b768.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "dr": 12,
+        "外场": 192,
+        "磁化": 122
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T062517Z-9a059bef.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "dr": 5,
+        "外场": 200,
+        "磁化": 130
+      },
+      "matched": [
+        "dr&外场&磁化"
+      ],
+      "source": "checkpoints/round194-audited.zip!ising3d/research/ROUNDS.md"
+    }
+  ],
+  "id": "224-bridge",
+  "overlap": [],
+  "plan_state": "c52b87db8c2ba2ce9d2260aadb2f08c3f61285df64a266cbf08bd668bba4e371",
+  "spec": {
+    "formula": "D=C_0−C_h⪰0, Δ=M_h²−m². δ=G_h(e)-G_0(e). Δ≤6/R+(R²−1)δ/2, Δ³≤C δ, ∫Δ³ dK ≤ Ch; translation invariant, mixed fields.",
+    "inputs": "三维最近邻，所有均匀 K 非负，任意零场正相和统一实 h≥0，未指定外部自旋。第 217 轮 IRB 和 223 轮任意方向方差。",
+    "obstacle": "独立坐标平均须用矩阵序，使温度和无外场热力学极限顺序正确。不能把积分误差直接声称给 Kc。",
+    "question": "承接 223-release 计划，使用 223 已证的矩阵序把撤场能量变化转成磁化误差。",
+    "target": "证明全温撤场幂次的 K 积分和每个温度的显式能量误差，寻找无需未知零场输入并可用于临界的加强。",
+    "terms": "Efron&撤场|独立坐标&磁化|块均值&磁化&半正定|最近邻&撤场|磁化&矩阵序|平均&方差&外场&幂次|Δ³&磁化|δ&磁化&半正定|磁化增量&最近邻|C0-Ch&能量|6/R&磁化&最近邻|D_R&外场&磁化|磁化&温度积分|变差函数&外场|Efron&Ising|块平均&协方差矩阵|平方距离&磁化|磁化&能量增量|撤场&块&误差|GKS&撤场|δ³&外场",
+    "via": "将协方差矩阵差作为半范数，沿路径叠加距离增量，坐标独立平均或对称抵消逼近，比较真块均值，再接 K 积分和零场可计算界。"
+  },
+  "topics": [
+    "COVORDER",
+    "ZEROLOCAL"
+  ]
+}

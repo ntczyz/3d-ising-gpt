@@ -1,0 +1,11 @@
+shifted source 4 period 4 leaf 2 {'seam_assignments': 76352, 'adaptive': 26176, 'max_frontier_states': 2, 'leaf': 47104}
+shifted source 4 period 4 leaf 3 {'seam_assignments': 64, 'max_frontier_states': 1897, 'leaf': 64}
+multi-cell test {'seam_assignments': 1, 'max_frontier_states': 29, 'leaf': 8}
+period 2 spacing 2 order 8 sources 2 states 256 stable orders 1 {'seam_assignments': 1024, 'max_frontier_states': 2, 'leaf': 1024}
+period 3 spacing 3 order 4 sources 0 states 20854 stable orders 2 {'seam_assignments': 13676, 'adaptive': 4764, 'max_frontier_states': 2, 'leaf': 8912}
+period 4 spacing 2 order 2 sources 2 states 2081 stable orders 2 {'seam_assignments': 3528, 'max_frontier_states': 2, 'leaf': 3648}
+period 4 spacing 4 order 3 sources 0 states 43745 stable orders 3 {'seam_assignments': 1193, 'adaptive': 409, 'max_frontier_states': 2, 'leaf': 736}
+F 4 [(3, '3/5'), (5, '9/10'), (6, '-21/20'), (7, '3/2'), (8, '-18/5'), (9, '32/15')] error ('-27/80', '9/40')
+period 4 spacing 2 order 3 sources 0 states 43745 stable orders 3 {'seam_assignments': 953, 'max_frontier_states': 2, 'leaf': 3528}
+F 4 [(3, '3/5'), (5, '9/10'), (6, '-21/20'), (7, '3/2'), (8, '-18/5'), (9, '32/15')] error ('-27/80', '9/40')
+Residual extraction, all multiplicities, transmitted parities and two independent grid choices OK.

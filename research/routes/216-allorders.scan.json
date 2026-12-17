@@ -1,0 +1,722 @@
+{
+  "audit_after_plan": false,
+  "coverage": {
+    "archive_unique": 4494,
+    "current_files": 3658,
+    "current_unique": 3503,
+    "entries": 904908,
+    "historical_only": 1014,
+    "new_zips": 1,
+    "total_unique": 4517,
+    "zips": 802
+  },
+  "hits": [
+    {
+      "lines": {
+        "k-2/3": 7,
+        "tanh6": 7,
+        "tanh6k": 7,
+        "一致": 5,
+        "乘积": 7,
+        "任意点数": 7,
+        "任意阶": 7,
+        "全温": 5,
+        "六邻居": 7,
+        "独立": 7,
+        "自旋": 7,
+        "自旋乘积": 7,
+        "负点": 7,
+        "负点对": 7,
+        "轮廓": 7
+      },
+      "matched": [
+        "tanh6k&乘积",
+        "tanh6k&一致",
+        "自旋乘积&任意点数",
+        "任意阶&全温",
+        "负点对&轮廓",
+        "轮廓&六邻居",
+        "负点&独立&乘积",
+        "k-2/3&自旋",
+        "tanh6&乘积"
+      ],
+      "source": "research/CONTINUE-215.md"
+    },
+    {
+      "lines": {
+        "乘积": 37,
+        "任意": 1,
+        "任意阶": 116,
+        "全温": 5,
+        "正钉扎": 3,
+        "独立": 109,
+        "负点": 9
+      },
+      "matched": [
+        "任意阶&全温",
+        "负点&独立&乘积",
+        "正钉扎&任意"
+      ],
+      "source": "proof215/Pinned.md"
+    },
+    {
+      "lines": {
+        "tanh6": 50,
+        "tanh6k": 50,
+        "乘积": 33
+      },
+      "matched": [
+        "tanh6k&乘积",
+        "tanh6&乘积"
+      ],
+      "source": "Bridge159Search.md"
+    },
+    {
+      "lines": {
+        "乘积": 477,
+        "低温": 147,
+        "棋盘": 157,
+        "独立": 59,
+        "负点": 549
+      },
+      "matched": [
+        "棋盘&乘积&低温",
+        "负点&独立&乘积"
+      ],
+      "source": "checkpoints/pre-214-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "乘积": 52,
+        "低温": 15,
+        "棋盘": 16,
+        "独立": 6,
+        "负点": 66
+      },
+      "matched": [
+        "棋盘&乘积&低温",
+        "负点&独立&乘积"
+      ],
+      "source": "checkpoints/pre-214-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "大阶": 163,
+        "正相": 151,
+        "磁化": 1
+      },
+      "matched": [
+        "大阶&正相",
+        "大阶&磁化"
+      ],
+      "source": "proof214/Boundary.md"
+    },
+    {
+      "lines": {
+        "乘积": 52,
+        "低温": 15,
+        "棋盘": 16,
+        "独立": 6,
+        "负点": 66
+      },
+      "matched": [
+        "棋盘&乘积&低温",
+        "负点&独立&乘积"
+      ],
+      "source": "research/topics.tsv"
+    },
+    {
+      "lines": {
+        "乘积": 3,
+        "独立": 42,
+        "负点": 55
+      },
+      "matched": [
+        "负点&独立&乘积"
+      ],
+      "source": "Contrast164.md"
+    },
+    {
+      "lines": {
+        "任意阶": 108,
+        "全温": 132
+      },
+      "matched": [
+        "任意阶&全温"
+      ],
+      "source": "Cross188.md"
+    },
+    {
+      "lines": {
+        "tanh6": 26,
+        "乘积": 34
+      },
+      "matched": [
+        "tanh6&乘积"
+      ],
+      "source": "Eighth193.md"
+    },
+    {
+      "lines": {
+        "任意阶": 47,
+        "全温": 69
+      },
+      "matched": [
+        "任意阶&全温"
+      ],
+      "source": "Flight100.md"
+    },
+    {
+      "lines": {
+        "全温": 34,
+        "多点": 36
+      },
+      "matched": [
+        "多点&全温"
+      ],
+      "source": "LiteratureAudit59.md"
+    },
+    {
+      "lines": {
+        "乘积": 65,
+        "低温": 34,
+        "棋盘": 22
+      },
+      "matched": [
+        "棋盘&乘积&低温"
+      ],
+      "source": "PartitionClassification.md"
+    },
+    {
+      "lines": {
+        "任意阶": 90,
+        "全温": 41
+      },
+      "matched": [
+        "任意阶&全温"
+      ],
+      "source": "ProofGapIndex39.md"
+    },
+    {
+      "lines": {
+        "任意阶": 15,
+        "全温": 3
+      },
+      "matched": [
+        "任意阶&全温"
+      ],
+      "source": "Resume130.md"
+    },
+    {
+      "lines": {
+        "任意阶": 64,
+        "全温": 3
+      },
+      "matched": [
+        "任意阶&全温"
+      ],
+      "source": "Resume98.md"
+    },
+    {
+      "lines": {
+        "任意阶": 15,
+        "全温": 129
+      },
+      "matched": [
+        "任意阶&全温"
+      ],
+      "source": "Winding189.md"
+    },
+    {
+      "lines": {
+        "乘积": 31,
+        "低温": 92,
+        "棋盘": 69
+      },
+      "matched": [
+        "棋盘&乘积&低温"
+      ],
+      "source": "Words154.md"
+    },
+    {
+      "lines": {
+        "任意阶": 60,
+        "全温": 9
+      },
+      "matched": [
+        "任意阶&全温"
+      ],
+      "source": "checkpoints/github-187-1631e32/next-187.md"
+    },
+    {
+      "lines": {
+        "乘积": 71,
+        "低温": 66,
+        "棋盘": 55
+      },
+      "matched": [
+        "棋盘&乘积&低温"
+      ],
+      "source": "checkpoints/github-failures-4ddaa4e/docs/FAILURES.md"
+    },
+    {
+      "lines": {
+        "任意阶": 117,
+        "全温": 74
+      },
+      "matched": [
+        "任意阶&全温"
+      ],
+      "source": "checkpoints/pre-213-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "乘积": 477,
+        "低温": 147,
+        "棋盘": 157
+      },
+      "matched": [
+        "棋盘&乘积&低温"
+      ],
+      "source": "checkpoints/pre-213-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "任意阶": 109,
+        "全温": 66
+      },
+      "matched": [
+        "任意阶&全温"
+      ],
+      "source": "checkpoints/pre-213-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "乘积": 52,
+        "低温": 15,
+        "棋盘": 16
+      },
+      "matched": [
+        "棋盘&乘积&低温"
+      ],
+      "source": "checkpoints/pre-213-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "任意阶": 117,
+        "全温": 74
+      },
+      "matched": [
+        "任意阶&全温"
+      ],
+      "source": "checkpoints/pre-214-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "任意阶": 109,
+        "全温": 66
+      },
+      "matched": [
+        "任意阶&全温"
+      ],
+      "source": "checkpoints/pre-214-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "乘积": 22,
+        "低温": 14,
+        "棋盘": 20
+      },
+      "matched": [
+        "棋盘&乘积&低温"
+      ],
+      "source": "partition-trials.md"
+    },
+    {
+      "lines": {
+        "乘积": 28,
+        "独立": 49,
+        "负点": 38
+      },
+      "matched": [
+        "负点&独立&乘积"
+      ],
+      "source": "proof196/Sech.md"
+    },
+    {
+      "lines": {
+        "乘积": 78,
+        "独立": 11,
+        "负点": 32
+      },
+      "matched": [
+        "负点&独立&乘积"
+      ],
+      "source": "proof205/Stacks.md"
+    },
+    {
+      "lines": {
+        "乘积": 44,
+        "独立": 73,
+        "负点": 19
+      },
+      "matched": [
+        "负点&独立&乘积"
+      ],
+      "source": "proof213/Sparse.md"
+    },
+    {
+      "lines": {
+        "全温": 14,
+        "多点": 13
+      },
+      "matched": [
+        "多点&全温"
+      ],
+      "source": "research/CONTINUE-203.md"
+    },
+    {
+      "lines": {
+        "乘积": 2,
+        "独立": 22,
+        "负点": 2
+      },
+      "matched": [
+        "负点&独立&乘积"
+      ],
+      "source": "research/plans/215-path.plan.json"
+    },
+    {
+      "lines": {
+        "任意阶": 109,
+        "全温": 66
+      },
+      "matched": [
+        "任意阶&全温"
+      ],
+      "source": "research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "任意阶": 109,
+        "全温": 66
+      },
+      "matched": [
+        "任意阶&全温"
+      ],
+      "source": "research/versions/pre203-review/research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "任意阶": 109,
+        "全温": 66
+      },
+      "matched": [
+        "任意阶&全温"
+      ],
+      "source": "research/versions/pre204-screen/rounds.tsv"
+    },
+    {
+      "lines": {
+        "任意阶": 22,
+        "全温": 26
+      },
+      "matched": [
+        "任意阶&全温"
+      ],
+      "source": "sector-elimination.md"
+    },
+    {
+      "lines": {
+        "任意阶": 22,
+        "全温": 26
+      },
+      "matched": [
+        "任意阶&全温"
+      ],
+      "source": "checkpoints/ising3d-20261126T142529Z-3716e3b8.zip!sector-elimination.md"
+    },
+    {
+      "lines": {
+        "乘积": 22,
+        "低温": 14,
+        "棋盘": 20
+      },
+      "matched": [
+        "棋盘&乘积&低温"
+      ],
+      "source": "checkpoints/ising3d-20261126T151006Z-4cc39d87.zip!partition-trials.md"
+    },
+    {
+      "lines": {
+        "乘积": 22,
+        "低温": 14,
+        "棋盘": 20
+      },
+      "matched": [
+        "棋盘&乘积&低温"
+      ],
+      "source": "checkpoints/ising3d-20261126T151332Z-765fdaf1.zip!partition-trials.md"
+    },
+    {
+      "lines": {
+        "乘积": 22,
+        "低温": 14,
+        "棋盘": 20
+      },
+      "matched": [
+        "棋盘&乘积&低温"
+      ],
+      "source": "checkpoints/ising3d-20261126T151701Z-82601d77.zip!partition-trials.md"
+    },
+    {
+      "lines": {
+        "任意阶": 9,
+        "全温": 27
+      },
+      "matched": [
+        "任意阶&全温"
+      ],
+      "source": "checkpoints/ising3d-20261127T182646Z-b12fb19b.zip!Resume130.md"
+    },
+    {
+      "lines": {
+        "任意阶": 9,
+        "全温": 27
+      },
+      "matched": [
+        "任意阶&全温"
+      ],
+      "source": "checkpoints/ising3d-20261127T183320Z-b5586c4f.zip!Resume130.md"
+    },
+    {
+      "lines": {
+        "任意阶": 15,
+        "全温": 3
+      },
+      "matched": [
+        "任意阶&全温"
+      ],
+      "source": "checkpoints/ising3d-20261127T184338Z-2daeece7.zip!Resume130.md"
+    },
+    {
+      "lines": {
+        "任意阶": 15,
+        "全温": 3
+      },
+      "matched": [
+        "任意阶&全温"
+      ],
+      "source": "checkpoints/ising3d-20261127T184454Z-49bec2bd.zip!Resume130.md"
+    },
+    {
+      "lines": {
+        "任意阶": 15,
+        "全温": 3
+      },
+      "matched": [
+        "任意阶&全温"
+      ],
+      "source": "checkpoints/ising3d-20261127T184640Z-8df58d43.zip!Resume130.md"
+    },
+    {
+      "lines": {
+        "任意阶": 109,
+        "全温": 66
+      },
+      "matched": [
+        "任意阶&全温"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "全温": 14,
+        "多点": 13
+      },
+      "matched": [
+        "多点&全温"
+      ],
+      "source": "checkpoints/ising3d-20261216T041550Z-7edc50a5.zip!research/CONTINUE-203.md"
+    },
+    {
+      "lines": {
+        "任意阶": 109,
+        "全温": 66
+      },
+      "matched": [
+        "任意阶&全温"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "任意阶": 109,
+        "全温": 66
+      },
+      "matched": [
+        "任意阶&全温"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "任意阶": 109,
+        "全温": 66
+      },
+      "matched": [
+        "任意阶&全温"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "乘积": 52,
+        "低温": 15,
+        "棋盘": 16
+      },
+      "matched": [
+        "棋盘&乘积&低温"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "任意阶": 109,
+        "全温": 66
+      },
+      "matched": [
+        "任意阶&全温"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "乘积": 52,
+        "低温": 15,
+        "棋盘": 16
+      },
+      "matched": [
+        "棋盘&乘积&低温"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "任意阶": 109,
+        "全温": 66
+      },
+      "matched": [
+        "任意阶&全温"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "乘积": 52,
+        "低温": 15,
+        "棋盘": 16
+      },
+      "matched": [
+        "棋盘&乘积&低温"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "任意阶": 109,
+        "全温": 66
+      },
+      "matched": [
+        "任意阶&全温"
+      ],
+      "source": "checkpoints/ising3d-20261216T060238Z-b4112bb9.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "乘积": 52,
+        "低温": 15,
+        "棋盘": 16
+      },
+      "matched": [
+        "棋盘&乘积&低温"
+      ],
+      "source": "checkpoints/ising3d-20261216T060238Z-b4112bb9.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "任意阶": 109,
+        "全温": 66
+      },
+      "matched": [
+        "任意阶&全温"
+      ],
+      "source": "checkpoints/ising3d-20261216T061627Z-2953b768.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "乘积": 52,
+        "低温": 15,
+        "棋盘": 16
+      },
+      "matched": [
+        "棋盘&乘积&低温"
+      ],
+      "source": "checkpoints/ising3d-20261216T061627Z-2953b768.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "任意阶": 109,
+        "全温": 66
+      },
+      "matched": [
+        "任意阶&全温"
+      ],
+      "source": "checkpoints/ising3d-20261216T062517Z-9a059bef.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "乘积": 52,
+        "低温": 15,
+        "棋盘": 16
+      },
+      "matched": [
+        "棋盘&乘积&低温"
+      ],
+      "source": "checkpoints/ising3d-20261216T062517Z-9a059bef.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "任意阶": 117,
+        "全温": 74
+      },
+      "matched": [
+        "任意阶&全温"
+      ],
+      "source": "checkpoints/round194-audited.zip!ising3d/research/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "任意阶": 186,
+        "全温": 55
+      },
+      "matched": [
+        "任意阶&全温"
+      ],
+      "source": "checkpoints/round194-audited.zip!ising3d/research/test_protocol.py"
+    }
+  ],
+  "id": "216-allorders",
+  "overlap": [],
+  "plan_state": "88ae7f10e303371cd40f58a10c65a909cd11d9b66b9180c0b25162563ab43377",
+  "spec": {
+    "formula": "sup_{K,A:|A|=k} |G_A^+(K)-tanh(6K)^k| = Theta(k^(-2/3)), x=e^(-4K), b=x³/(1+x³), 0≤q-b≤C x^5",
+    "inputs": "三维无限简单立方格最近邻全温铁磁模型，固定 k 但位置任意，k 再趋于无穷。正相或零场偶数点。复用 215 正钉点的一致误差。",
+    "obstacle": "固定点数精度或单个低温展开不能控制 k 与 K 同时变化。若无法消除几何或缺陷计数依赖，保留反例。",
+    "question": "正相任意 k 个格点乘积的全温一致独立自旋近似，检验最坏幂次并连接不受限的局部求值",
+    "target": "全温任意位置的 k 点相关随点数而变的最优一致幂次。与逐点条件矩方法组合后，对任意阶数同时求解全部有限乘积和局部事件。",
+    "terms": "棋盘&乘积&低温|独立自旋&低温|tanh(6K)&乘积|tanh6K&多点|tanh(6K)&一致|自旋乘积&任意点数|大阶&正相|大阶&磁化|多点&全温|任意阶&全温|Peierls&邻点|负点对&轮廓|轮廓&六邻居|负点&独立&乘积|k^{-2/3}&自旋|广义&k点&全温|multispin&uniform|Peierls&棋盘|正钉扎&任意|任意大小&联合概率|Dobrushin&乘积&k阶|tanh6&乘积",
+    "via": "最小负点对轮廓与局部 DLR 比较，全条件的一种棋盘色自旋独立，乘积逐项替换保留其余指数衰减，再取大 k 极值。分离点反下界。用低温概率上下界控制正事件的相对误差及远端大阶。"
+  },
+  "topics": []
+}

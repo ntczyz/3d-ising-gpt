@@ -1,0 +1,1900 @@
+{
+  "audit_after_plan": false,
+  "coverage": {
+    "archive_unique": 4727,
+    "current_files": 3919,
+    "current_unique": 3753,
+    "entries": 979703,
+    "historical_only": 1017,
+    "new_zips": 3,
+    "total_unique": 4770,
+    "zips": 823
+  },
+  "hits": [
+    {
+      "lines": {
+        "degree": 26,
+        "ferro": 3,
+        "magnet": 3,
+        "tanh": 3,
+        "walsh": 7
+      },
+      "matched": [
+        "ferro&magnet&degree",
+        "tanh&walsh&ferro"
+      ],
+      "source": "Collective38.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "lean": 3,
+        "乘积": 75,
+        "五个": 47,
+        "磁化": 95,
+        "铁磁": 9,
+        "高温": 53
+      },
+      "matched": [
+        "高温&磁化&五个",
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "1-5t": 13,
+        "gks": 11,
+        "lean": 15,
+        "χ": 5,
+        "三维": 13,
+        "乘积": 9,
+        "铁磁": 13
+      },
+      "matched": [
+        "χ&1-5t&三维",
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "Resume122.md"
+    },
+    {
+      "lines": {
+        "degree": 7,
+        "ferro": 57,
+        "magnet": 57,
+        "tanh": 3,
+        "walsh": 121
+      },
+      "matched": [
+        "ferro&magnet&degree",
+        "tanh&walsh&ferro"
+      ],
+      "source": "ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "degree": 42,
+        "ferro": 9,
+        "magnet": 9,
+        "tanh": 9,
+        "walsh": 75
+      },
+      "matched": [
+        "ferro&magnet&degree",
+        "tanh&walsh&ferro"
+      ],
+      "source": "checkpoints/github-failures-4ddaa4e/docs/FAILURES.en.md"
+    },
+    {
+      "lines": {
+        "ferro": 40,
+        "gks": 40,
+        "lean": 1,
+        "tanh": 72,
+        "walsh": 1,
+        "乘积": 52,
+        "铁磁": 85
+      },
+      "matched": [
+        "tanh&walsh&ferro",
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "checkpoints/pre-224-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "ferro": 40,
+        "gks": 40,
+        "lean": 1,
+        "tanh": 72,
+        "walsh": 1,
+        "乘积": 52,
+        "铁磁": 85
+      },
+      "matched": [
+        "tanh&walsh&ferro",
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "checkpoints/pre-225-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "ferro": 40,
+        "gks": 40,
+        "lean": 1,
+        "tanh": 72,
+        "walsh": 1,
+        "乘积": 52,
+        "铁磁": 85
+      },
+      "matched": [
+        "tanh&walsh&ferro",
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "research/topics.tsv"
+    },
+    {
+      "lines": {
+        "degree": 65,
+        "ferro": 63,
+        "magnet": 63,
+        "tanh": 99,
+        "walsh": 137
+      },
+      "matched": [
+        "ferro&magnet&degree",
+        "tanh&walsh&ferro"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!paper/ising3d_distance_gf_paper.tex"
+    },
+    {
+      "lines": {
+        "degree": 63,
+        "ferro": 61,
+        "magnet": 61,
+        "tanh": 97,
+        "walsh": 135
+      },
+      "matched": [
+        "ferro&magnet&degree",
+        "tanh&walsh&ferro"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!paper/ising3d_distance_gf_zenodo.tex"
+    },
+    {
+      "lines": {
+        "degree": 17,
+        "ferro": 15,
+        "magnet": 15,
+        "tanh": 33,
+        "walsh": 97
+      },
+      "matched": [
+        "ferro&magnet&degree",
+        "tanh&walsh&ferro"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!paper/round148_paper_en.md"
+    },
+    {
+      "lines": {
+        "degree": 70,
+        "ferro": 68,
+        "magnet": 68,
+        "tanh": 90,
+        "walsh": 188
+      },
+      "matched": [
+        "ferro&magnet&degree",
+        "tanh&walsh&ferro"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!paper/round148_paper_en.tex"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "lean": 3,
+        "乘积": 75,
+        "五个": 47,
+        "磁化": 95,
+        "铁磁": 9,
+        "高温": 53
+      },
+      "matched": [
+        "高温&磁化&五个",
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "checkpoints/ising3d-20261126T165956Z-05a637b3.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "lean": 3,
+        "乘积": 75,
+        "五个": 47,
+        "磁化": 95,
+        "铁磁": 9,
+        "高温": 53
+      },
+      "matched": [
+        "高温&磁化&五个",
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "checkpoints/ising3d-20261126T170008Z-028eebbd.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "lean": 3,
+        "乘积": 75,
+        "五个": 47,
+        "磁化": 95,
+        "铁磁": 9,
+        "高温": 53
+      },
+      "matched": [
+        "高温&磁化&五个",
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "checkpoints/ising3d-20261126T170826Z-54638850.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "lean": 3,
+        "乘积": 75,
+        "五个": 47,
+        "磁化": 95,
+        "铁磁": 9,
+        "高温": 53
+      },
+      "matched": [
+        "高温&磁化&五个",
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "checkpoints/ising3d-20261126T172043Z-dbc41daa.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "lean": 3,
+        "乘积": 75,
+        "五个": 47,
+        "磁化": 95,
+        "铁磁": 9,
+        "高温": 53
+      },
+      "matched": [
+        "高温&磁化&五个",
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "checkpoints/ising3d-20261126T173132Z-c8b8832e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "lean": 3,
+        "乘积": 75,
+        "五个": 47,
+        "磁化": 95,
+        "铁磁": 9,
+        "高温": 53
+      },
+      "matched": [
+        "高温&磁化&五个",
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "checkpoints/ising3d-20261126T173804Z-97e22560.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "lean": 3,
+        "乘积": 75,
+        "五个": 47,
+        "磁化": 95,
+        "铁磁": 9,
+        "高温": 53
+      },
+      "matched": [
+        "高温&磁化&五个",
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "checkpoints/ising3d-20261126T174636Z-0af7b472.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "lean": 3,
+        "乘积": 75,
+        "五个": 47,
+        "磁化": 95,
+        "铁磁": 9,
+        "高温": 53
+      },
+      "matched": [
+        "高温&磁化&五个",
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "checkpoints/ising3d-20261126T175638Z-011787d6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "lean": 3,
+        "乘积": 75,
+        "五个": 47,
+        "磁化": 95,
+        "铁磁": 9,
+        "高温": 53
+      },
+      "matched": [
+        "高温&磁化&五个",
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "checkpoints/ising3d-20261126T180541Z-0ad49001.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "lean": 3,
+        "乘积": 75,
+        "五个": 47,
+        "磁化": 95,
+        "铁磁": 9,
+        "高温": 53
+      },
+      "matched": [
+        "高温&磁化&五个",
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "checkpoints/ising3d-20261126T181430Z-6bdbd8b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "lean": 3,
+        "乘积": 75,
+        "五个": 47,
+        "磁化": 95,
+        "铁磁": 9,
+        "高温": 53
+      },
+      "matched": [
+        "高温&磁化&五个",
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "checkpoints/ising3d-20261126T183300Z-4a570428.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "lean": 3,
+        "乘积": 75,
+        "五个": 47,
+        "磁化": 95,
+        "铁磁": 9,
+        "高温": 53
+      },
+      "matched": [
+        "高温&磁化&五个",
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "checkpoints/ising3d-20261127T004804Z-fc2d25f6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "lean": 3,
+        "乘积": 75,
+        "五个": 47,
+        "磁化": 95,
+        "铁磁": 9,
+        "高温": 53
+      },
+      "matched": [
+        "高温&磁化&五个",
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "checkpoints/ising3d-20261127T005647Z-fbb9d87e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "lean": 3,
+        "乘积": 75,
+        "五个": 47,
+        "磁化": 95,
+        "铁磁": 9,
+        "高温": 53
+      },
+      "matched": [
+        "高温&磁化&五个",
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "checkpoints/ising3d-20261127T010528Z-5db3446f.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "lean": 3,
+        "乘积": 75,
+        "五个": 47,
+        "磁化": 95,
+        "铁磁": 9,
+        "高温": 53
+      },
+      "matched": [
+        "高温&磁化&五个",
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "checkpoints/ising3d-20261127T011744Z-972d2bed.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "lean": 3,
+        "乘积": 75,
+        "五个": 47,
+        "磁化": 95,
+        "铁磁": 9,
+        "高温": 53
+      },
+      "matched": [
+        "高温&磁化&五个",
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "checkpoints/ising3d-20261127T013357Z-f9e5a607.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "lean": 3,
+        "乘积": 75,
+        "五个": 47,
+        "磁化": 95,
+        "铁磁": 9,
+        "高温": 53
+      },
+      "matched": [
+        "高温&磁化&五个",
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "checkpoints/ising3d-20261127T013936Z-aded21aa.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "gks": 121,
+        "lean": 3,
+        "乘积": 75,
+        "五个": 47,
+        "磁化": 95,
+        "铁磁": 9,
+        "高温": 53
+      },
+      "matched": [
+        "高温&磁化&五个",
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "checkpoints/ising3d-20261127T014704Z-72e0c4d5.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "degree": 7,
+        "ferro": 17,
+        "magnet": 17
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "BundledBlocks16.md"
+    },
+    {
+      "lines": {
+        "gks": 5,
+        "lean": 14,
+        "乘积": 14,
+        "铁磁": 3
+      },
+      "matched": [
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "CausalPerron17.md"
+    },
+    {
+      "lines": {
+        "degree": 17,
+        "ferro": 13,
+        "magnet": 13
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "CriticalHidden102.md"
+    },
+    {
+      "lines": {
+        "gks": 25,
+        "lean": 43,
+        "乘积": 3,
+        "铁磁": 12
+      },
+      "matched": [
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "Crossover99.md"
+    },
+    {
+      "lines": {
+        "gks": 27,
+        "lean": 31,
+        "乘积": 21,
+        "铁磁": 3
+      },
+      "matched": [
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "Cut43.md"
+    },
+    {
+      "lines": {
+        "gks": 11,
+        "lean": 48,
+        "乘积": 15,
+        "铁磁": 11
+      },
+      "matched": [
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "FilmCut144.md"
+    },
+    {
+      "lines": {
+        "gks": 51,
+        "lean": 3,
+        "乘积": 3,
+        "铁磁": 34
+      },
+      "matched": [
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "Fold152.md"
+    },
+    {
+      "lines": {
+        "gks": 9,
+        "lean": 17,
+        "乘积": 19,
+        "铁磁": 24
+      },
+      "matched": [
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "FullTrain144.md"
+    },
+    {
+      "lines": {
+        "gks": 15,
+        "lean": 25,
+        "乘积": 19,
+        "铁磁": 3
+      },
+      "matched": [
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "Grouped21.md"
+    },
+    {
+      "lines": {
+        "gks": 15,
+        "lean": 25,
+        "乘积": 5,
+        "铁磁": 3
+      },
+      "matched": [
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "LayerPower99.md"
+    },
+    {
+      "lines": {
+        "degree": 9,
+        "ferro": 187,
+        "magnet": 187
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "LebowitzPairs136.lean"
+    },
+    {
+      "lines": {
+        "degree": 7,
+        "ferro": 3,
+        "magnet": 3
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "LineMemory101.md"
+    },
+    {
+      "lines": {
+        "gks": 237,
+        "lean": 280,
+        "乘积": 245,
+        "铁磁": 236
+      },
+      "matched": [
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "LowerDimensional.lean"
+    },
+    {
+      "lines": {
+        "gks": 50,
+        "lean": 91,
+        "乘积": 7,
+        "铁磁": 50
+      },
+      "matched": [
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "MixedSeam135.md"
+    },
+    {
+      "lines": {
+        "gks": 7,
+        "lean": 56,
+        "乘积": 38,
+        "铁磁": 3
+      },
+      "matched": [
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "Octa27.md"
+    },
+    {
+      "lines": {
+        "gks": 23,
+        "lean": 63,
+        "乘积": 27,
+        "铁磁": 7
+      },
+      "matched": [
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "PlaneFourth146.md"
+    },
+    {
+      "lines": {
+        "gks": 18,
+        "lean": 29,
+        "乘积": 18,
+        "铁磁": 3
+      },
+      "matched": [
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "RadiusCheck19.md"
+    },
+    {
+      "lines": {
+        "gks": 13,
+        "lean": 5,
+        "乘积": 3,
+        "铁磁": 3
+      },
+      "matched": [
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "Resume121.md"
+    },
+    {
+      "lines": {
+        "gks": 5,
+        "lean": 7,
+        "乘积": 15,
+        "铁磁": 5
+      },
+      "matched": [
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "Resume130.md"
+    },
+    {
+      "lines": {
+        "gks": 39,
+        "lean": 3,
+        "乘积": 19,
+        "铁磁": 39
+      },
+      "matched": [
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "Resume134.md"
+    },
+    {
+      "lines": {
+        "degree": 6,
+        "ferro": 3,
+        "magnet": 3
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "Resume54.md"
+    },
+    {
+      "lines": {
+        "degree": 34,
+        "ferro": 90,
+        "magnet": 90
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "Resume66.md"
+    },
+    {
+      "lines": {
+        "degree": 44,
+        "ferro": 12,
+        "magnet": 12
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "Resume68.md"
+    },
+    {
+      "lines": {
+        "ferro": 3,
+        "tanh": 4,
+        "walsh": 22
+      },
+      "matched": [
+        "tanh&walsh&ferro"
+      ],
+      "source": "Resume71.md"
+    },
+    {
+      "lines": {
+        "gks": 13,
+        "lean": 25,
+        "乘积": 11,
+        "铁磁": 3
+      },
+      "matched": [
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "SixPorts41.md"
+    },
+    {
+      "lines": {
+        "degree": 9,
+        "ferro": 48,
+        "magnet": 17
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "Ursell101.md"
+    },
+    {
+      "lines": {
+        "gks": 7,
+        "lean": 5,
+        "乘积": 3,
+        "铁磁": 7
+      },
+      "matched": [
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "WallGas130.md"
+    },
+    {
+      "lines": {
+        "degree": 17,
+        "ferro": 3,
+        "magnet": 3
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "WiredEndpoints18.md"
+    },
+    {
+      "lines": {
+        "degree": 110,
+        "ferro": 5,
+        "magnet": 5
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/README.en.md"
+    },
+    {
+      "lines": {
+        "degree": 95,
+        "ferro": 5,
+        "magnet": 5
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "checkpoints/github-failures-4ddaa4e/README.en.md"
+    },
+    {
+      "lines": {
+        "degree": 93,
+        "ferro": 5,
+        "magnet": 5
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "checkpoints/github-readme-d9d92e7/README.en.md"
+    },
+    {
+      "lines": {
+        "degree": 95,
+        "ferro": 5,
+        "magnet": 5
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "checkpoints/github-token-use-bc0a934/README.en.md"
+    },
+    {
+      "lines": {
+        "五个": 215,
+        "磁化": 130,
+        "高温": 214
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/pre-213-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "五个": 211,
+        "磁化": 122,
+        "高温": 209
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/pre-213-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "五个": 215,
+        "磁化": 130,
+        "高温": 214
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/pre-214-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "五个": 211,
+        "磁化": 122,
+        "高温": 209
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/pre-214-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "五个": 215,
+        "磁化": 130,
+        "高温": 214
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/pre-215-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "五个": 211,
+        "磁化": 122,
+        "高温": 209
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/pre-215-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "五个": 215,
+        "磁化": 130,
+        "高温": 214
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/pre-216-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "五个": 211,
+        "磁化": 122,
+        "高温": 209
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/pre-216-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "五个": 215,
+        "磁化": 130,
+        "高温": 214
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/pre-217-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "五个": 211,
+        "磁化": 122,
+        "高温": 209
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/pre-217-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "ferro": 40,
+        "tanh": 72,
+        "walsh": 1
+      },
+      "matched": [
+        "tanh&walsh&ferro"
+      ],
+      "source": "checkpoints/pre-217-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "五个": 215,
+        "磁化": 130,
+        "高温": 214
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/pre-218-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "五个": 211,
+        "磁化": 122,
+        "高温": 209
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/pre-218-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "ferro": 40,
+        "tanh": 72,
+        "walsh": 1
+      },
+      "matched": [
+        "tanh&walsh&ferro"
+      ],
+      "source": "checkpoints/pre-218-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "五个": 215,
+        "磁化": 130,
+        "高温": 214
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/pre-219-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "五个": 211,
+        "磁化": 122,
+        "高温": 209
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/pre-219-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "ferro": 40,
+        "tanh": 72,
+        "walsh": 1
+      },
+      "matched": [
+        "tanh&walsh&ferro"
+      ],
+      "source": "checkpoints/pre-219-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "五个": 215,
+        "磁化": 130,
+        "高温": 214
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/pre-220-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "五个": 211,
+        "磁化": 122,
+        "高温": 209
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/pre-220-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "ferro": 40,
+        "tanh": 72,
+        "walsh": 1
+      },
+      "matched": [
+        "tanh&walsh&ferro"
+      ],
+      "source": "checkpoints/pre-220-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "五个": 215,
+        "磁化": 130,
+        "高温": 214
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/pre-221-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "五个": 211,
+        "磁化": 122,
+        "高温": 209
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/pre-221-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "ferro": 40,
+        "tanh": 72,
+        "walsh": 1
+      },
+      "matched": [
+        "tanh&walsh&ferro"
+      ],
+      "source": "checkpoints/pre-221-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "五个": 215,
+        "磁化": 130,
+        "高温": 214
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/pre-222-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "五个": 211,
+        "磁化": 122,
+        "高温": 209
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/pre-222-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "ferro": 40,
+        "tanh": 72,
+        "walsh": 1
+      },
+      "matched": [
+        "tanh&walsh&ferro"
+      ],
+      "source": "checkpoints/pre-222-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "五个": 215,
+        "磁化": 130,
+        "高温": 214
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/pre-223-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "五个": 211,
+        "磁化": 122,
+        "高温": 209
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/pre-223-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "ferro": 40,
+        "tanh": 72,
+        "walsh": 1
+      },
+      "matched": [
+        "tanh&walsh&ferro"
+      ],
+      "source": "checkpoints/pre-223-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "五个": 215,
+        "磁化": 130,
+        "高温": 214
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/pre-224-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "五个": 211,
+        "磁化": 122,
+        "高温": 209
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/pre-224-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "五个": 215,
+        "磁化": 130,
+        "高温": 214
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/pre-225-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "五个": 211,
+        "磁化": 122,
+        "高温": 209
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/pre-225-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "gks": 27,
+        "lean": 17,
+        "乘积": 3,
+        "铁磁": 15
+      },
+      "matched": [
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "connected-seam.md"
+    },
+    {
+      "lines": {
+        "gks": 28,
+        "lean": 66,
+        "乘积": 3,
+        "铁磁": 7
+      },
+      "matched": [
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "proof198/Lock.md"
+    },
+    {
+      "lines": {
+        "gks": 64,
+        "lean": 3,
+        "乘积": 64,
+        "铁磁": 64
+      },
+      "matched": [
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "proof203/Quenched.md"
+    },
+    {
+      "lines": {
+        "degree": 62,
+        "ferro": 1,
+        "magnet": 1
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "proof217/Solver217.py"
+    },
+    {
+      "lines": {
+        "gks": 40,
+        "lean": 97,
+        "乘积": 3,
+        "铁磁": 26
+      },
+      "matched": [
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "proof217/Squeeze.md"
+    },
+    {
+      "lines": {
+        "五方向": 68,
+        "删边": 9
+      },
+      "matched": [
+        "五方向&删边"
+      ],
+      "source": "proof226/Mass.md"
+    },
+    {
+      "lines": {
+        "五个": 211,
+        "磁化": 122,
+        "高温": 209
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "gks": 39,
+        "lean": 3,
+        "乘积": 19,
+        "铁磁": 39
+      },
+      "matched": [
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!Resume134.md"
+    },
+    {
+      "lines": {
+        "gks": 36,
+        "lean": 21,
+        "乘积": 407,
+        "铁磁": 33
+      },
+      "matched": [
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!docs/SUMMARY.md"
+    },
+    {
+      "lines": {
+        "degree": 7,
+        "ferro": 17,
+        "magnet": 17
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "checkpoints/ising3d-20261126T154344Z-c701e0ed.zip!BundledBlocks16.md"
+    },
+    {
+      "lines": {
+        "gks": 5,
+        "lean": 14,
+        "乘积": 14,
+        "铁磁": 3
+      },
+      "matched": [
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "checkpoints/ising3d-20261126T155035Z-5adfbabb.zip!CausalPerron17.md"
+    },
+    {
+      "lines": {
+        "五个": 47,
+        "磁化": 95,
+        "高温": 53
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/ising3d-20261126T160227Z-0e2362af.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "五个": 47,
+        "磁化": 95,
+        "高温": 53
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/ising3d-20261126T161125Z-c139a4b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "五个": 47,
+        "磁化": 95,
+        "高温": 53
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/ising3d-20261126T161704Z-f7aa9666.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "五个": 47,
+        "磁化": 95,
+        "高温": 53
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/ising3d-20261126T162415Z-c4269cf8.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "五个": 47,
+        "磁化": 95,
+        "高温": 53
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/ising3d-20261126T162825Z-69768c8d.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "五个": 47,
+        "磁化": 95,
+        "高温": 53
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/ising3d-20261126T163121Z-3e22d2b6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "五个": 47,
+        "磁化": 95,
+        "高温": 53
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/ising3d-20261126T163224Z-d159a759.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "五个": 47,
+        "磁化": 95,
+        "高温": 53
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/ising3d-20261126T163750Z-c63c1580.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "五个": 47,
+        "磁化": 95,
+        "高温": 53
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/ising3d-20261126T164235Z-18d0cd22.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "五个": 47,
+        "磁化": 95,
+        "高温": 53
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/ising3d-20261126T164521Z-89c33645.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "五个": 47,
+        "磁化": 95,
+        "高温": 53
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/ising3d-20261126T165101Z-078d8715.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "五个": 47,
+        "磁化": 95,
+        "高温": 53
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/ising3d-20261126T165150Z-0c22f42a.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "五个": 47,
+        "磁化": 95,
+        "高温": 53
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/ising3d-20261126T165734Z-0f4d871f.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "degree": 9,
+        "ferro": 27,
+        "magnet": 17
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "checkpoints/ising3d-20261127T074232Z-146bc4b1.zip!Ursell101.md"
+    },
+    {
+      "lines": {
+        "degree": 9,
+        "ferro": 39,
+        "magnet": 17
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "checkpoints/ising3d-20261127T074357Z-bb894bae.zip!Ursell101.md"
+    },
+    {
+      "lines": {
+        "degree": 15,
+        "ferro": 11,
+        "magnet": 11
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "checkpoints/ising3d-20261127T075030Z-e1783a4e.zip!CriticalHidden102.md"
+    },
+    {
+      "lines": {
+        "degree": 5,
+        "ferro": 3,
+        "magnet": 3
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "checkpoints/ising3d-20261127T075617Z-9e081f14.zip!LineMemory101.md"
+    },
+    {
+      "lines": {
+        "degree": 7,
+        "ferro": 3,
+        "magnet": 3
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "checkpoints/ising3d-20261127T080156Z-cebcd272.zip!LineMemory101.md"
+    },
+    {
+      "lines": {
+        "degree": 7,
+        "ferro": 3,
+        "magnet": 3
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "checkpoints/ising3d-20261127T080407Z-ed70a2a6.zip!LineMemory101.md"
+    },
+    {
+      "lines": {
+        "degree": 7,
+        "ferro": 3,
+        "magnet": 3
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "checkpoints/ising3d-20261127T080630Z-e3621a7a.zip!LineMemory101.md"
+    },
+    {
+      "lines": {
+        "degree": 7,
+        "ferro": 3,
+        "magnet": 3
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "checkpoints/ising3d-20261127T080827Z-396a70a6.zip!LineMemory101.md"
+    },
+    {
+      "lines": {
+        "degree": 7,
+        "ferro": 57,
+        "magnet": 57
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "checkpoints/ising3d-20261127T085954Z-e06057e0.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "degree": 7,
+        "ferro": 57,
+        "magnet": 57
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "checkpoints/ising3d-20261127T090146Z-c7f62309.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "degree": 7,
+        "ferro": 57,
+        "magnet": 57
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "checkpoints/ising3d-20261127T090421Z-87f92f6d.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "degree": 7,
+        "ferro": 57,
+        "magnet": 57
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "checkpoints/ising3d-20261127T090637Z-4bb9d315.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "degree": 7,
+        "ferro": 57,
+        "magnet": 57
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "checkpoints/ising3d-20261127T090917Z-cd43ee52.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "degree": 7,
+        "ferro": 57,
+        "magnet": 57
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "checkpoints/ising3d-20261127T091210Z-a9bcab19.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "degree": 7,
+        "ferro": 57,
+        "magnet": 57
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "checkpoints/ising3d-20261127T091424Z-e4c64468.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "degree": 7,
+        "ferro": 57,
+        "magnet": 57
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "checkpoints/ising3d-20261127T091700Z-deea23ea.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "degree": 7,
+        "ferro": 57,
+        "magnet": 57
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "checkpoints/ising3d-20261127T092309Z-4d7c2db1.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "degree": 7,
+        "ferro": 57,
+        "magnet": 57
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "checkpoints/ising3d-20261127T092518Z-bca13ab7.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "degree": 7,
+        "ferro": 57,
+        "magnet": 57
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "checkpoints/ising3d-20261127T092959Z-c92aa16d.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "degree": 7,
+        "ferro": 57,
+        "magnet": 57
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "checkpoints/ising3d-20261127T093233Z-24bc6ce0.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "degree": 7,
+        "ferro": 57,
+        "magnet": 57
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "checkpoints/ising3d-20261127T093816Z-e0959e8e.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "degree": 7,
+        "ferro": 57,
+        "magnet": 57
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "checkpoints/ising3d-20261127T094211Z-059e9c23.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "degree": 7,
+        "ferro": 57,
+        "magnet": 57
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "checkpoints/ising3d-20261127T094556Z-92b11cd8.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "degree": 7,
+        "ferro": 57,
+        "magnet": 57
+      },
+      "matched": [
+        "ferro&magnet&degree"
+      ],
+      "source": "checkpoints/ising3d-20261127T095034Z-079ff6ae.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "gks": 7,
+        "lean": 5,
+        "乘积": 3,
+        "铁磁": 7
+      },
+      "matched": [
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "checkpoints/ising3d-20261127T183835Z-82161787.zip!WallGas130.md"
+    },
+    {
+      "lines": {
+        "gks": 5,
+        "lean": 7,
+        "乘积": 15,
+        "铁磁": 5
+      },
+      "matched": [
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "checkpoints/ising3d-20261127T184338Z-2daeece7.zip!Resume130.md"
+    },
+    {
+      "lines": {
+        "gks": 5,
+        "lean": 7,
+        "乘积": 15,
+        "铁磁": 5
+      },
+      "matched": [
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "checkpoints/ising3d-20261127T184454Z-49bec2bd.zip!Resume130.md"
+    },
+    {
+      "lines": {
+        "gks": 5,
+        "lean": 7,
+        "乘积": 15,
+        "铁磁": 5
+      },
+      "matched": [
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "checkpoints/ising3d-20261127T184640Z-8df58d43.zip!Resume130.md"
+    },
+    {
+      "lines": {
+        "gks": 11,
+        "lean": 48,
+        "乘积": 15,
+        "铁磁": 11
+      },
+      "matched": [
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "checkpoints/ising3d-20261210T140250Z-6c2ab8a4.zip!FilmCut144.md"
+    },
+    {
+      "lines": {
+        "gks": 11,
+        "lean": 48,
+        "乘积": 15,
+        "铁磁": 11
+      },
+      "matched": [
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "checkpoints/ising3d-20261210T140503Z-5f793de3.zip!FilmCut144.md"
+    },
+    {
+      "lines": {
+        "五个": 211,
+        "磁化": 122,
+        "高温": 209
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "五个": 211,
+        "磁化": 122,
+        "高温": 209
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "五个": 211,
+        "磁化": 122,
+        "高温": 209
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/ising3d-20261216T060238Z-b4112bb9.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "五个": 211,
+        "磁化": 122,
+        "高温": 209
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/ising3d-20261216T061627Z-2953b768.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "五个": 211,
+        "磁化": 122,
+        "高温": 209
+      },
+      "matched": [
+        "高温&磁化&五个"
+      ],
+      "source": "checkpoints/ising3d-20261216T062517Z-9a059bef.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "gks": 50,
+        "lean": 91,
+        "乘积": 7,
+        "铁磁": 50
+      },
+      "matched": [
+        "gks&乘积&lean&铁磁"
+      ],
+      "source": "checkpoints/mixed-seam135-20261203T125118Z.zip!MixedSeam135.md"
+    }
+  ],
+  "id": "227-bond",
+  "overlap": [],
+  "plan_state": "024486a48e599e113dd3aa69c908daad1f8d734fccd161287857fb01b3275c7c",
+  "spec": {
+    "formula": "(1-5t)M_i(S)≤(1-5t+deg_S(i)t)tanh h, S⊂E, m_i'=(m_i+t m_j)/(1+tGij), t=tanh K",
+    "inputs": "零场 Walsh 特征或一般 ferromagnetic Gibbs 有限权重、任意平行边和额外均匀场",
+    "obstacle": "同一不等式已有纸笔，不能仅改名重算。若已有端到端机证，则直接引用。",
+    "question": "把 226 的小耦合谱输入从实图配分函数接入 Lean，求任意铁磁子图现场删键可验证的磁化界。",
+    "target": "只填 Lean 接口及有限点数权重，不能冒充新的解析解。若存在可加强的有限温度范围，补入定阶检验。",
+    "terms": "五方向&删边|最高度&删键|删键&1-5t|非折返&磁化&上界|χ&1-5t&三维|场&割边&有限图&消去|ferro&magnet&degree|tanh&walsh&ferro|高温&磁化&五个|删去&五条&磁化|GKS&乘积&Lean&铁磁",
+    "via": "乘积正性推出真实有限表非负，删边归纳保持度数表达式，接入 226 质量下界。"
+  },
+  "topics": []
+}

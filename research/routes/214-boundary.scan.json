@@ -1,0 +1,1609 @@
+{
+  "audit_after_plan": false,
+  "coverage": {
+    "archive_unique": 4452,
+    "current_files": 3610,
+    "current_unique": 3456,
+    "entries": 887687,
+    "historical_only": 1014,
+    "new_zips": 1,
+    "total_unique": 4470,
+    "zips": 797
+  },
+  "hits": [
+    {
+      "lines": {
+        "1/n": 66,
+        "fejer": 43,
+        "pei": 3,
+        "临界": 3,
+        "外场": 1,
+        "泊松核": 43,
+        "磁化": 43,
+        "费耶": 43,
+        "高场": 39
+      },
+      "matched": [
+        "费耶&磁化",
+        "1/n&fejer",
+        "临界&高场&磁化",
+        "高场&泊松核",
+        "pei&磁化&外场"
+      ],
+      "source": "research/topics.tsv"
+    },
+    {
+      "lines": {
+        "pei": 3,
+        "临界": 3,
+        "外场": 1,
+        "泊松核": 43,
+        "磁化": 43,
+        "费耶": 43,
+        "高场": 39
+      },
+      "matched": [
+        "费耶&磁化",
+        "临界&高场&磁化",
+        "高场&泊松核",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/pre-213-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "bn": 60,
+        "fn": 16,
+        "tn": 17,
+        "临界": 75,
+        "压强": 46,
+        "场": 1,
+        "核": 75,
+        "泊松核": 75,
+        "磁化": 12,
+        "高场": 1
+      },
+      "matched": [
+        "tn&场&bn",
+        "临界&高场&磁化",
+        "fn&压强&核",
+        "高场&泊松核"
+      ],
+      "source": "proof202/Fejer.md"
+    },
+    {
+      "lines": {
+        "1/n": 2,
+        "202-fejer": 3,
+        "fejer": 3,
+        "临界": 12,
+        "泊松核": 2,
+        "磁化": 2,
+        "零场": 11,
+        "高场": 11
+      },
+      "matched": [
+        "1/n&fejer",
+        "临界&高场&磁化",
+        "高场&泊松核",
+        "202-fejer&零场"
+      ],
+      "source": "research/plans/202-fejer.plan.json"
+    },
+    {
+      "lines": {
+        "pei": 3,
+        "临界": 3,
+        "外场": 1,
+        "泊松核": 43,
+        "磁化": 43,
+        "费耶": 43,
+        "高场": 39
+      },
+      "matched": [
+        "费耶&磁化",
+        "临界&高场&磁化",
+        "高场&泊松核",
+        "pei&磁化&外场"
+      ],
+      "source": "research/versions/pre204-screen/topics.tsv"
+    },
+    {
+      "lines": {
+        "bn": 60,
+        "fn": 16,
+        "tn": 17,
+        "临界": 75,
+        "压强": 46,
+        "场": 1,
+        "核": 75,
+        "泊松核": 75,
+        "磁化": 12,
+        "高场": 1
+      },
+      "matched": [
+        "tn&场&bn",
+        "临界&高场&磁化",
+        "fn&压强&核",
+        "高场&泊松核"
+      ],
+      "source": "checkpoints/ising3d-20261216T033930Z-f3dc1fb0.zip!proof202/Fejer.md"
+    },
+    {
+      "lines": {
+        "pei": 3,
+        "临界": 3,
+        "外场": 1,
+        "泊松核": 43,
+        "磁化": 43,
+        "费耶": 43,
+        "高场": 39
+      },
+      "matched": [
+        "费耶&磁化",
+        "临界&高场&磁化",
+        "高场&泊松核",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "pei": 3,
+        "临界": 3,
+        "外场": 1,
+        "泊松核": 43,
+        "磁化": 43,
+        "费耶": 43,
+        "高场": 39
+      },
+      "matched": [
+        "费耶&磁化",
+        "临界&高场&磁化",
+        "高场&泊松核",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "pei": 3,
+        "临界": 3,
+        "外场": 1,
+        "泊松核": 43,
+        "磁化": 43,
+        "费耶": 43,
+        "高场": 39
+      },
+      "matched": [
+        "费耶&磁化",
+        "临界&高场&磁化",
+        "高场&泊松核",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "pei": 3,
+        "临界": 3,
+        "外场": 1,
+        "泊松核": 43,
+        "磁化": 43,
+        "费耶": 43,
+        "高场": 39
+      },
+      "matched": [
+        "费耶&磁化",
+        "临界&高场&磁化",
+        "高场&泊松核",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "pei": 3,
+        "临界": 3,
+        "外场": 1,
+        "泊松核": 43,
+        "磁化": 43,
+        "费耶": 43,
+        "高场": 39
+      },
+      "matched": [
+        "费耶&磁化",
+        "临界&高场&磁化",
+        "高场&泊松核",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "pei": 3,
+        "临界": 3,
+        "外场": 1,
+        "泊松核": 43,
+        "磁化": 43,
+        "费耶": 43,
+        "高场": 39
+      },
+      "matched": [
+        "费耶&磁化",
+        "临界&高场&磁化",
+        "高场&泊松核",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "pei": 3,
+        "临界": 3,
+        "外场": 1,
+        "泊松核": 43,
+        "磁化": 43,
+        "费耶": 43,
+        "高场": 39
+      },
+      "matched": [
+        "费耶&磁化",
+        "临界&高场&磁化",
+        "高场&泊松核",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261216T060238Z-b4112bb9.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "pei": 3,
+        "临界": 3,
+        "外场": 1,
+        "泊松核": 43,
+        "磁化": 43,
+        "费耶": 43,
+        "高场": 39
+      },
+      "matched": [
+        "费耶&磁化",
+        "临界&高场&磁化",
+        "高场&泊松核",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261216T061627Z-2953b768.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "pei": 3,
+        "临界": 3,
+        "外场": 1,
+        "泊松核": 43,
+        "磁化": 43,
+        "费耶": 43,
+        "高场": 39
+      },
+      "matched": [
+        "费耶&磁化",
+        "临界&高场&磁化",
+        "高场&泊松核",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261216T062517Z-9a059bef.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "pei": 17,
+        "tn": 79,
+        "场": 9,
+        "外场": 65,
+        "磁化": 95
+      },
+      "matched": [
+        "tn&场&bn",
+        "pei&磁化&外场"
+      ],
+      "source": "RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fn": 17,
+        "临界": 25,
+        "压强": 23,
+        "核": 145,
+        "磁化": 23,
+        "高场": 5
+      },
+      "matched": [
+        "临界&高场&磁化",
+        "fn&压强&核"
+      ],
+      "source": "proof203/Quenched.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "pei": 17,
+        "tn": 79,
+        "场": 9,
+        "外场": 65,
+        "磁化": 95
+      },
+      "matched": [
+        "tn&场&bn",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T160227Z-0e2362af.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "pei": 17,
+        "tn": 79,
+        "场": 9,
+        "外场": 65,
+        "磁化": 95
+      },
+      "matched": [
+        "tn&场&bn",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T161125Z-c139a4b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "pei": 17,
+        "tn": 79,
+        "场": 9,
+        "外场": 65,
+        "磁化": 95
+      },
+      "matched": [
+        "tn&场&bn",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T161704Z-f7aa9666.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "pei": 17,
+        "tn": 79,
+        "场": 9,
+        "外场": 65,
+        "磁化": 95
+      },
+      "matched": [
+        "tn&场&bn",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T162415Z-c4269cf8.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "pei": 17,
+        "tn": 79,
+        "场": 9,
+        "外场": 65,
+        "磁化": 95
+      },
+      "matched": [
+        "tn&场&bn",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T162825Z-69768c8d.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "pei": 17,
+        "tn": 79,
+        "场": 9,
+        "外场": 65,
+        "磁化": 95
+      },
+      "matched": [
+        "tn&场&bn",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T163121Z-3e22d2b6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "pei": 17,
+        "tn": 79,
+        "场": 9,
+        "外场": 65,
+        "磁化": 95
+      },
+      "matched": [
+        "tn&场&bn",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T163224Z-d159a759.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "pei": 17,
+        "tn": 79,
+        "场": 9,
+        "外场": 65,
+        "磁化": 95
+      },
+      "matched": [
+        "tn&场&bn",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T163750Z-c63c1580.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "pei": 17,
+        "tn": 79,
+        "场": 9,
+        "外场": 65,
+        "磁化": 95
+      },
+      "matched": [
+        "tn&场&bn",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T164235Z-18d0cd22.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "pei": 17,
+        "tn": 79,
+        "场": 9,
+        "外场": 65,
+        "磁化": 95
+      },
+      "matched": [
+        "tn&场&bn",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T164521Z-89c33645.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "pei": 17,
+        "tn": 79,
+        "场": 9,
+        "外场": 65,
+        "磁化": 95
+      },
+      "matched": [
+        "tn&场&bn",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T165101Z-078d8715.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "pei": 17,
+        "tn": 79,
+        "场": 9,
+        "外场": 65,
+        "磁化": 95
+      },
+      "matched": [
+        "tn&场&bn",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T165150Z-0c22f42a.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "pei": 17,
+        "tn": 79,
+        "场": 9,
+        "外场": 65,
+        "磁化": 95
+      },
+      "matched": [
+        "tn&场&bn",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T165734Z-0f4d871f.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "pei": 17,
+        "tn": 79,
+        "场": 9,
+        "外场": 65,
+        "磁化": 95
+      },
+      "matched": [
+        "tn&场&bn",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T165956Z-05a637b3.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "pei": 17,
+        "tn": 79,
+        "场": 9,
+        "外场": 65,
+        "磁化": 95
+      },
+      "matched": [
+        "tn&场&bn",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T170008Z-028eebbd.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "pei": 17,
+        "tn": 79,
+        "场": 9,
+        "外场": 65,
+        "磁化": 95
+      },
+      "matched": [
+        "tn&场&bn",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T170826Z-54638850.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "pei": 17,
+        "tn": 79,
+        "场": 9,
+        "外场": 65,
+        "磁化": 95
+      },
+      "matched": [
+        "tn&场&bn",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T172043Z-dbc41daa.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "pei": 17,
+        "tn": 79,
+        "场": 9,
+        "外场": 65,
+        "磁化": 95
+      },
+      "matched": [
+        "tn&场&bn",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T173132Z-c8b8832e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "pei": 17,
+        "tn": 79,
+        "场": 9,
+        "外场": 65,
+        "磁化": 95
+      },
+      "matched": [
+        "tn&场&bn",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T173804Z-97e22560.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "pei": 17,
+        "tn": 79,
+        "场": 9,
+        "外场": 65,
+        "磁化": 95
+      },
+      "matched": [
+        "tn&场&bn",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T174636Z-0af7b472.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "pei": 17,
+        "tn": 79,
+        "场": 9,
+        "外场": 65,
+        "磁化": 95
+      },
+      "matched": [
+        "tn&场&bn",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T175638Z-011787d6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "pei": 17,
+        "tn": 79,
+        "场": 9,
+        "外场": 65,
+        "磁化": 95
+      },
+      "matched": [
+        "tn&场&bn",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T180541Z-0ad49001.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "pei": 17,
+        "tn": 79,
+        "场": 9,
+        "外场": 65,
+        "磁化": 95
+      },
+      "matched": [
+        "tn&场&bn",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T181430Z-6bdbd8b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "pei": 17,
+        "tn": 79,
+        "场": 9,
+        "外场": 65,
+        "磁化": 95
+      },
+      "matched": [
+        "tn&场&bn",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T183300Z-4a570428.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "pei": 17,
+        "tn": 79,
+        "场": 9,
+        "外场": 65,
+        "磁化": 95
+      },
+      "matched": [
+        "tn&场&bn",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261127T004804Z-fc2d25f6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "pei": 17,
+        "tn": 79,
+        "场": 9,
+        "外场": 65,
+        "磁化": 95
+      },
+      "matched": [
+        "tn&场&bn",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261127T005647Z-fbb9d87e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "pei": 17,
+        "tn": 79,
+        "场": 9,
+        "外场": 65,
+        "磁化": 95
+      },
+      "matched": [
+        "tn&场&bn",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261127T010528Z-5db3446f.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "pei": 17,
+        "tn": 79,
+        "场": 9,
+        "外场": 65,
+        "磁化": 95
+      },
+      "matched": [
+        "tn&场&bn",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261127T011744Z-972d2bed.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "pei": 17,
+        "tn": 79,
+        "场": 9,
+        "外场": 65,
+        "磁化": 95
+      },
+      "matched": [
+        "tn&场&bn",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261127T013357Z-f9e5a607.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "pei": 17,
+        "tn": 79,
+        "场": 9,
+        "外场": 65,
+        "磁化": 95
+      },
+      "matched": [
+        "tn&场&bn",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261127T013936Z-aded21aa.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "pei": 17,
+        "tn": 79,
+        "场": 9,
+        "外场": 65,
+        "磁化": 95
+      },
+      "matched": [
+        "tn&场&bn",
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/ising3d-20261127T014704Z-72e0c4d5.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "fn": 37,
+        "压强": 31,
+        "核": 51
+      },
+      "matched": [
+        "fn&压强&核"
+      ],
+      "source": "Distance188.md"
+    },
+    {
+      "lines": {
+        "pei": 117,
+        "外场": 103,
+        "磁化": 3
+      },
+      "matched": [
+        "pei&磁化&外场"
+      ],
+      "source": "Fold152.md"
+    },
+    {
+      "lines": {
+        "bn": 37,
+        "tn": 23,
+        "场": 3
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "Isotropic148.md"
+    },
+    {
+      "lines": {
+        "fn": 43,
+        "压强": 135,
+        "核": 37
+      },
+      "matched": [
+        "fn&压强&核"
+      ],
+      "source": "Legendre192.md"
+    },
+    {
+      "lines": {
+        "tn": 193,
+        "场": 236
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "LowerDimensional.lean"
+    },
+    {
+      "lines": {
+        "bn": 83,
+        "tn": 57,
+        "场": 3
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "Momentum148.md"
+    },
+    {
+      "lines": {
+        "bn": 3,
+        "tn": 18,
+        "场": 3
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "PairMemory148.md"
+    },
+    {
+      "lines": {
+        "bn": 29,
+        "tn": 29,
+        "场": 3
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "PairObstruction146.md"
+    },
+    {
+      "lines": {
+        "pei": 171,
+        "外场": 184,
+        "磁化": 28
+      },
+      "matched": [
+        "pei&磁化&外场"
+      ],
+      "source": "ProofGapIndex39.md"
+    },
+    {
+      "lines": {
+        "bn": 6,
+        "tn": 4,
+        "场": 3
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "Resume122.md"
+    },
+    {
+      "lines": {
+        "bn": 10,
+        "tn": 7,
+        "场": 3
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "Resume133.md"
+    },
+    {
+      "lines": {
+        "bn": 21,
+        "tn": 56,
+        "场": 3
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "Resume178.md"
+    },
+    {
+      "lines": {
+        "bn": 15,
+        "tn": 37,
+        "场": 3
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "Resume179.md"
+    },
+    {
+      "lines": {
+        "2u2n": 67
+      },
+      "matched": [
+        "2u2n"
+      ],
+      "source": "StarLeak148.lean"
+    },
+    {
+      "lines": {
+        "bn": 6,
+        "tn": 41,
+        "场": 3
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "Transfer147.md"
+    },
+    {
+      "lines": {
+        "bn": 80,
+        "tn": 77,
+        "场": 3
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "Winding194.md"
+    },
+    {
+      "lines": {
+        "fn": 57,
+        "压强": 63,
+        "核": 5
+      },
+      "matched": [
+        "fn&压强&核"
+      ],
+      "source": "checkpoints/github-failures-4ddaa4e/docs/FAILURES.md"
+    },
+    {
+      "lines": {
+        "临界": 35,
+        "磁化": 130,
+        "高场": 210
+      },
+      "matched": [
+        "临界&高场&磁化"
+      ],
+      "source": "checkpoints/pre-213-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "临界": 27,
+        "磁化": 122,
+        "高场": 202
+      },
+      "matched": [
+        "临界&高场&磁化"
+      ],
+      "source": "checkpoints/pre-213-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "bn": 80,
+        "tn": 77,
+        "场": 3
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "checkpoints/review194-original/Winding194.md"
+    },
+    {
+      "lines": {
+        "正权": 33,
+        "自发": 29
+      },
+      "matched": [
+        "正权&自发"
+      ],
+      "source": "connected-seam.md"
+    },
+    {
+      "lines": {
+        "临界": 26,
+        "磁化": 28,
+        "高场": 12
+      },
+      "matched": [
+        "临界&高场&磁化"
+      ],
+      "source": "proof196/Sech.md"
+    },
+    {
+      "lines": {
+        "bn": 14,
+        "tn": 36,
+        "场": 3
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "proof197/Log.md"
+    },
+    {
+      "lines": {
+        "1/n": 14,
+        "fejer": 72
+      },
+      "matched": [
+        "1/n&fejer"
+      ],
+      "source": "proof202/Bridge202.lean"
+    },
+    {
+      "lines": {
+        "1/n": 71,
+        "fejer": 69
+      },
+      "matched": [
+        "1/n&fejer"
+      ],
+      "source": "proof202/Dirichlet202.lean"
+    },
+    {
+      "lines": {
+        "1/n": 8,
+        "fejer": 7
+      },
+      "matched": [
+        "1/n&fejer"
+      ],
+      "source": "proof202/Poisson202.lean"
+    },
+    {
+      "lines": {
+        "fn": 60,
+        "压强": 1,
+        "核": 80
+      },
+      "matched": [
+        "fn&压强&核"
+      ],
+      "source": "proof207/Joint.md"
+    },
+    {
+      "lines": {
+        "bn": 125,
+        "tn": 77,
+        "场": 3
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "proof213/Sparse.md"
+    },
+    {
+      "lines": {
+        "bn": 35,
+        "tn": 60,
+        "场": 3
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "research/CONTINUE-212.md"
+    },
+    {
+      "lines": {
+        "1/n": 81,
+        "fejer": 48
+      },
+      "matched": [
+        "1/n&fejer"
+      ],
+      "source": "research/METHODS-203.md"
+    },
+    {
+      "lines": {
+        "202-fejer": 23,
+        "零场": 3
+      },
+      "matched": [
+        "202-fejer&零场"
+      ],
+      "source": "research/PROGRESS-202.md"
+    },
+    {
+      "lines": {
+        "fn": 2,
+        "压强": 2,
+        "核": 2
+      },
+      "matched": [
+        "fn&压强&核"
+      ],
+      "source": "research/plans/202-fejer.result.json"
+    },
+    {
+      "lines": {
+        "临界": 27,
+        "磁化": 122,
+        "高场": 202
+      },
+      "matched": [
+        "临界&高场&磁化"
+      ],
+      "source": "research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "临界": 13,
+        "磁化": 25,
+        "高场": 8
+      },
+      "matched": [
+        "临界&高场&磁化"
+      ],
+      "source": "research/versions/pre203-review/research/PROGRESS-202.md"
+    },
+    {
+      "lines": {
+        "临界": 27,
+        "磁化": 122,
+        "高场": 202
+      },
+      "matched": [
+        "临界&高场&磁化"
+      ],
+      "source": "research/versions/pre204-screen/rounds.tsv"
+    },
+    {
+      "lines": {
+        "bn": 10,
+        "tn": 7,
+        "场": 3
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!Resume133.md"
+    },
+    {
+      "lines": {
+        "pei": 79,
+        "外场": 56,
+        "磁化": 63
+      },
+      "matched": [
+        "pei&磁化&外场"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!formal-audit/FORMALIZATION_SUMMARY.md"
+    },
+    {
+      "lines": {
+        "lee": 253,
+        "tauber": 144
+      },
+      "matched": [
+        "tauber&lee"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!paper/ising3d_distance_gf_paper.tex"
+    },
+    {
+      "lines": {
+        "lee": 251,
+        "tauber": 142
+      },
+      "matched": [
+        "tauber&lee"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!paper/ising3d_distance_gf_zenodo.tex"
+    },
+    {
+      "lines": {
+        "lee": 141,
+        "tauber": 228
+      },
+      "matched": [
+        "tauber&lee"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!paper/round148_paper_en.md"
+    },
+    {
+      "lines": {
+        "bn": 23,
+        "tn": 39,
+        "场": 9
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "checkpoints/ising3d-20261126T144929Z-ffef4812.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 33,
+        "tn": 49,
+        "场": 9
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "checkpoints/ising3d-20261126T145839Z-177f6e31.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 39,
+        "tn": 55,
+        "场": 9
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "checkpoints/ising3d-20261126T151006Z-4cc39d87.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 43,
+        "tn": 59,
+        "场": 9
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "checkpoints/ising3d-20261126T151332Z-765fdaf1.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 45,
+        "tn": 61,
+        "场": 9
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "checkpoints/ising3d-20261126T151701Z-82601d77.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 47,
+        "tn": 63,
+        "场": 9
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "checkpoints/ising3d-20261126T151731Z-e5e8ade4.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 53,
+        "tn": 69,
+        "场": 9
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "checkpoints/ising3d-20261126T152430Z-e29fa295.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 61,
+        "tn": 77,
+        "场": 9
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "checkpoints/ising3d-20261126T153220Z-07652916.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "tn": 79,
+        "场": 9
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "checkpoints/ising3d-20261126T153334Z-afb830b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "tn": 79,
+        "场": 9
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "checkpoints/ising3d-20261126T154344Z-c701e0ed.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "tn": 79,
+        "场": 9
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "checkpoints/ising3d-20261126T155130Z-8fc7d4b8.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 63,
+        "tn": 79,
+        "场": 9
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "checkpoints/ising3d-20261126T155655Z-654a335d.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "bn": 29,
+        "tn": 29,
+        "场": 3
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "checkpoints/ising3d-20261210T142601Z-2769295f.zip!PairObstruction146.md"
+    },
+    {
+      "lines": {
+        "bn": 29,
+        "tn": 29,
+        "场": 3
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "checkpoints/ising3d-20261210T142712Z-5c9f310e.zip!PairObstruction146.md"
+    },
+    {
+      "lines": {
+        "bn": 29,
+        "tn": 29,
+        "场": 3
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "checkpoints/ising3d-20261210T142744Z-277d818a.zip!PairObstruction146.md"
+    },
+    {
+      "lines": {
+        "bn": 83,
+        "tn": 57,
+        "场": 3
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "checkpoints/ising3d-20261212T091450Z-4807b0ce.zip!Momentum148.md"
+    },
+    {
+      "lines": {
+        "bn": 3,
+        "tn": 18,
+        "场": 3
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "checkpoints/ising3d-20261212T091450Z-4807b0ce.zip!PairMemory148.md"
+    },
+    {
+      "lines": {
+        "bn": 80,
+        "tn": 77,
+        "场": 3
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "checkpoints/ising3d-20261216T015937Z-229cb168.zip!Winding194.md"
+    },
+    {
+      "lines": {
+        "bn": 14,
+        "tn": 36,
+        "场": 3
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "checkpoints/ising3d-20261216T030250Z-b60caa5b.zip!proof197/Log.md"
+    },
+    {
+      "lines": {
+        "1/n": 8,
+        "fejer": 7
+      },
+      "matched": [
+        "1/n&fejer"
+      ],
+      "source": "checkpoints/ising3d-20261216T034119Z-c4dafe88.zip!proof202/Poisson202.lean"
+    },
+    {
+      "lines": {
+        "临界": 27,
+        "磁化": 122,
+        "高场": 202
+      },
+      "matched": [
+        "临界&高场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "临界": 27,
+        "磁化": 122,
+        "高场": 202
+      },
+      "matched": [
+        "临界&高场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "临界": 27,
+        "磁化": 122,
+        "高场": 202
+      },
+      "matched": [
+        "临界&高场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "临界": 27,
+        "磁化": 122,
+        "高场": 202
+      },
+      "matched": [
+        "临界&高场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "临界": 27,
+        "磁化": 122,
+        "高场": 202
+      },
+      "matched": [
+        "临界&高场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "临界": 27,
+        "磁化": 122,
+        "高场": 202
+      },
+      "matched": [
+        "临界&高场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "临界": 27,
+        "磁化": 122,
+        "高场": 202
+      },
+      "matched": [
+        "临界&高场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T060238Z-b4112bb9.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "临界": 27,
+        "磁化": 122,
+        "高场": 202
+      },
+      "matched": [
+        "临界&高场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T061627Z-2953b768.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "临界": 27,
+        "磁化": 122,
+        "高场": 202
+      },
+      "matched": [
+        "临界&高场&磁化"
+      ],
+      "source": "checkpoints/ising3d-20261216T062517Z-9a059bef.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "bn": 35,
+        "tn": 60,
+        "场": 3
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "checkpoints/ising3d-20261216T063205Z-e7db1157.zip!research/CONTINUE-212.md"
+    },
+    {
+      "lines": {
+        "fn": 37,
+        "压强": 31,
+        "核": 51
+      },
+      "matched": [
+        "fn&压强&核"
+      ],
+      "source": "checkpoints/round188-30-verified.zip!Distance188.md"
+    },
+    {
+      "lines": {
+        "fn": 37,
+        "压强": 31,
+        "核": 51
+      },
+      "matched": [
+        "fn&压强&核"
+      ],
+      "source": "checkpoints/round188-joint-intermediate.zip!Distance188.md"
+    },
+    {
+      "lines": {
+        "fn": 43,
+        "压强": 135,
+        "核": 37
+      },
+      "matched": [
+        "fn&压强&核"
+      ],
+      "source": "checkpoints/round192-first.zip!Legendre192.md"
+    },
+    {
+      "lines": {
+        "bn": 80,
+        "tn": 77,
+        "场": 3
+      },
+      "matched": [
+        "tn&场&bn"
+      ],
+      "source": "checkpoints/round194-wound.zip!Winding194.md"
+    }
+  ],
+  "id": "214-boundary",
+  "overlap": [],
+  "plan_state": "1b4d6ee694555f445348bb3631e96fc3efa61ab8c6975016505bd7f021f45606",
+  "spec": {
+    "formula": "U_N=F_N+T_N, B_n=Fejer, (1-r)^2 sum n B_n r^(n-1), N(U_N-p+3K) -> m_+(K), 2U_{2N}-U_N",
+    "inputs": "213 的零场稳定高场系数、202 正 Fejer 核和任意 K 温度变量，允许铁磁实场基本定理",
+    "obstacle": "202 只得 O(1/N)，零角附近可能有非零的密度，低温正磁化不能被误设为零。不能预先输入未知的 m_+(K)。",
+    "question": "从三维场多项式的正尾权读出自发磁化并消去零场压强的一阶截断误差",
+    "target": "全温真实零场压强的统一 o(1/N)，亚临界及临界时的可检验余项界，从纯有限数据恢复自发磁化",
+    "terms": "Fejer&自发磁化|费耶&磁化|Abel&自发磁化|Karamata&压强|TAUBER&lee|T_N&场&B_n|1/N&Fejer|临界&高场&磁化|F_N&压强&核|正权&自发|2U_{2N}|高场&泊松核|202-fejer&零场|Pei&磁化&外场",
+    "via": "根密度的泊松核写为 n B_n 正权母函数，按受控单侧极限抽取 N 阶尾的主项，用同组多项式消去，检查能否取得可读的临界误差和自发磁化"
+  },
+  "topics": [
+    "FEJER",
+    "ZEROLOCAL",
+    "OCTA",
+    "CHANGE"
+  ]
+}

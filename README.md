@@ -2,9 +2,23 @@
 
 **简体中文** · [English](README.en.md)　|　[英文预印本](paper/ising3d_distance_gf_zenodo.pdf) · [文献形式化审计](formal-audit/FORMALIZATION_SUMMARY.md) · [失败与修正](docs/FAILURES.md) · [节省推理 token](docs/TOKEN-USE.md) · [复验](#verify) · [逐轮索引](#round-index) · [最新导读](docs/2026-12-16.md)
 
-**更新至第 212 轮，2026 年 12 月 16 日。** 本项目研究简单立方格上的零场、均匀最近邻铁磁 Ising 模型。目标是求出全温区解析解，或证明哪些表示形式行不通。全温闭式与等耦合压强的一般微分超越性问题仍然开放。
+**更新至第 227 轮，2026 年 12 月 17 日。** 本项目研究简单立方格上的零场、均匀最近邻铁磁 Ising 模型。目标是求出全温区解析解，或证明哪些表示形式行不通。全温闭式与等耦合压强的一般微分超越性问题仍然开放。
 
 ## 本次进展
+
+[第 213–227 轮导读](docs/2026-12-17.md) · [本次审计](docs/checks-2026-12-17/rounds-213-227.log) · [第 227 轮 Lean](proof227/Endpoint227.lean) · [公理记录](proof227/Verified227.log)
+
+**保留温度的级数。** [第 213 轮](proof213/Sparse.md)将负自旋数与边界键数编码为可单独读回的整数位，配合稀疏切面生成关于 $x=e^{-4K}$ 的高场系数表。[第 214 轮](proof214/Boundary.md)从压强误差的首项读出自发磁化。[第 225 轮](proof225/Certificate.md)用同一张表恢复最近邻相关，给出全温绝对收敛级数和可检查的截断条件。其他条件自旋分布仍需要额外系数。随附示例只含八阶输入。
+
+**从实际格边得到的 Lean 定理。** [第 223 轮](proof223/Field.md)比较任意实方向的方差。[第 226 轮](proof226/Mass.md)和[第 227 轮](proof227/Bound.md)在任意偶边长三维周期格上，对 $K,h>0$、$L_Ku=Kq\,u$、$0\le q\le4$，证明
+
+$$
+ q\,\operatorname{Var}_{K,h}\!\left(\sum_i u_i\sigma_i\right)\le 5\sum_i u_i^2.
+$$
+
+[无限格撤场推导](proof226/Capacity.md)还需处理热力学极限和谱积分。它把第 224 轮的常数 243 改进到 5。[小格反例](proof226/Check226.log)说明为什么两个结论的适用范围必须分开。这些结果没有给出指定临界点的指数或全温闭式。
+
+### 前次进展　高温级数的算术降维
 
 [第 212 轮](proof212/Plane.md)把约化每点配分函数模 4 时剩余的单圈贡献降到二维方格。令 $z=\tanh K$，$G_3=\exp F_3$，其中 $F_3$ 是扣除 $\log 2+3\log\cosh K$ 的每点压强。研究稿得到高温原点的逐系数同余
 
@@ -17,7 +31,7 @@ $\Phi_3$ 只用立方格自由游走的返回数。该式确定每个温度阶�
 
 - [第 210 轮](proof210/Contact.md)给出有限自旋乘积的高温展开与显式尾界，保证范围为 $|z|\le 1/20$。
 - [第 209 轮](proof209/Return.md)与[第 212 轮](proof212/Plane.md)两条公式在共同精度下核对至 1024 阶。独立文献表只覆盖到 46 阶。[运行代码](proof212/Additional212.py) · [原始输出](docs/checks-209-212.log)
-- [第 188–212 轮导读](docs/2026-12-16.md) · [第 1–212 轮逐轮入口](research/ROUNDS.md) · [主题与已知障碍](research/TOPICS.md) · [重复方法复核](research/METHODS-203.md)
+- [第 188–212 轮导读](docs/2026-12-16.md) · [第 1–227 轮逐轮入口](research/ROUNDS.md) · [主题与已知障碍](research/TOPICS.md) · [重复方法复核](research/METHODS-203.md)
 
 **[第 1–187 轮失败与修正](docs/FAILURES.md)**　哪些猜想已有反例，哪些还缺证明？复盘追踪了小截面的四次方程、共享自旋导致的排序翻转、第 182 轮的分母遗漏，以及 Lean 反复报在第 11 行的原因。
 
@@ -75,16 +89,17 @@ python verify_rounds.py
 | [第 148 轮扩展包](verify_all.py) | [清单](CheckedAll148.json)和[日志](VerifiedAll148.log)覆盖 31 个模块。26 个未使用原生求值，5 个含 `Lean.ofReduceBool`。 |
 | [第 149–187 轮](verify_rounds.py) | 39 轮共 651 个目标，含依赖去重后为 663 个本地模块。[第 149–173 轮指南](docs/2026-12-12.md)列出两份涉及原生求值的文件。[第 174–187 轮指南](docs/2026-12-13.md)附[最近两轮重编记录](docs/replay-186-187.log)。 |
 | [第 188–212 轮](docs/2026-12-16.md) | 25 轮、26 套清单、298 个 Lean 目标，含依赖共 339 份不同源码。第 194 轮有[原包](Checked194.json)和[增补](proof194/Checked194.json)。[选定轮次重新编译记录](docs/replay-194-210-212.log) |
+| [第 213–227 轮](docs/2026-12-17.md) | 15 轮、15 套清单、174 个 Lean 目标，含依赖共 210 份不同源码。[离线审计](docs/checks-2026-12-17/rounds-213-227.log) · [第 227 轮重编](docs/checks-2026-12-17/replay-227.log) |
 
-要重新编译，请按 [Lean 工具链](lean-toolchain)和 [Mathlib 配置](lakefile.lean)使用 4.8.0。以下示例构建[第 148 轮无原生求值子集](Ising148Pure.lean)，再将第 194 轮的两个包和第 210–212 轮连同依赖复制到临时目录重编。
+要重新编译，请按 [Lean 工具链](lean-toolchain)和 [Mathlib 配置](lakefile.lean)使用 4.8.0。以下示例构建[第 148 轮无原生求值子集](Ising148Pure.lean)，再将第 194 轮的两个包和第 210–212、227 轮连同依赖复制到临时目录重编。
 
 ~~~sh
 lake exe cache get
 lake build Ising148Pure
-lake env python verify_rounds.py --replay 194 210 211 212
+lake env python verify_rounds.py --replay 194 210 211 212 227
 ~~~
 
-可在 `verify_rounds.py` 后列出第 149–212 轮中的任意轮号。省略轮号会审计全部 64 轮，共 65 套清单、949 个目标和 998 份不同源码。`--replay` 不会修改归档记录。
+可在 `verify_rounds.py` 后列出第 149–227 轮中的任意轮号。省略轮号会审计全部 79 轮，共 80 套清单、1123 个目标和 1173 份不同源码。`--replay` 不会修改归档记录。
 
 完整的[第 148 轮入口](Ising148All.lean)包含原生求值模块。执行 `python verify_all.py` 会重写该包的清单和日志。Lean 证明的范围以每条定理的假设和结论为准。谱表示、热力学极限和部分格点计数仍有书面推导，独立计算的作用是检验指定实例。
 
@@ -231,6 +246,37 @@ lake env python verify_rounds.py --replay 194 210 211 212
 | [第 210 轮](proof210/Contact.md) | 有限自旋组的高温常数项展开与余项 | [History210](proof210/History210.lean) | [JSON](proof210/Checked210.json) | [日志](proof210/Verified210.log) |
 | [第 211 轮](proof211/Ghost.md) | 温度子列的精度与逆向恢复 | [Inverse211](proof211/Inverse211.lean) | [JSON](proof211/Checked211.json) | [日志](proof211/Verified211.log) |
 | [第 212 轮](proof212/Plane.md) | 单圈降维与三维配分函数模 4 | [Bridge212](proof212/Bridge212.lean) | [JSON](proof212/Checked212.json) | [日志](proof212/Verified212.log) |
+
+</details>
+
+<details>
+<summary>第 213–222 轮　全温级数、累积量和条件端口</summary>
+
+| 轮次记录 | 研究内容 | Lean 源码 | 清单 | 日志 |
+| --- | --- | --- | --- | --- |
+| [第 213 轮](proof213/Sparse.md) | 带权对角值、无进位计数和稀疏切面 | [Carry213](proof213/Carry213.lean) | [JSON](proof213/Checked213.json) | [日志](proof213/Verified213.log) |
+| [第 214 轮](proof214/Boundary.md) | 由压强误差的首项提取自发磁化 | [Result214](proof214/Result214.lean) | [JSON](proof214/Checked214.json) | [日志](proof214/Verified214.log) |
+| [第 215 轮](proof215/Pinned.md) | 正钉点的一致恢复与转弯路径 | [Condition215](proof215/Condition215.lean) | [JSON](proof215/Checked215.json) | [日志](proof215/Verified215.log) |
+| [第 216 轮](proof216/Orders.md) | 任意点数的自旋乘积与首个几何修正 | [Dimer216](proof216/Dimer216.lean) | [JSON](proof216/Checked216.json) | [日志](proof216/Verified216.log) |
+| [第 217 轮](proof217/Squeeze.md) | 自由盒下界与全温有理级数 | [Certificate217](proof217/Certificate217.lean) | [JSON](proof217/Checked217.json) | [日志](proof217/Verified217.log) |
+| [第 218 轮](proof218/Cumulant.md) | 零场累积量整除与模幂接缝 | [Close218](proof218/Close218.lean) | [JSON](proof218/Checked218.json) | [日志](proof218/Verified218.log) |
+| [第 219 轮](proof219/Ports.md) | 相同耦合的边子图能传递多少位 | [Capacity219](proof219/Capacity219.lean) | [JSON](proof219/Checked219.json) | [日志](proof219/Verified219.log) |
+| [第 220 轮](proof220/Conditional.md) | 完整晶格的条件矩与解析唯一性 | [Germ220](proof220/Germ220.lean) | [JSON](proof220/Checked220.json) | [日志](proof220/Verified220.log) |
+| [第 221 轮](proof221/Interior.md) | 条件矩的内点与精度代价 | [Packing221](proof221/Packing221.lean) | [JSON](proof221/Checked221.json) | [日志](proof221/Verified221.log) |
+| [第 222 轮](proof222/Rays.md) | 两条条件直链填补一条链的间隙 | [Bridge222](proof222/Bridge222.lean) | [JSON](proof222/Checked222.json) | [日志](proof222/Verified222.log) |
+
+</details>
+
+<details>
+<summary>第 223–227 轮　外场协方差、单表递推与三维方差界</summary>
+
+| 轮次记录 | 研究内容 | Lean 源码 | 清单 | 日志 |
+| --- | --- | --- | --- | --- |
+| [第 223 轮](proof223/Field.md) | 外场给出全协方差矩阵序 | [Fields223](proof223/Fields223.lean) | [JSON](proof223/Checked223.json) | [日志](proof223/Verified223.log) |
+| [第 224 轮](proof224/Bridge.md) | 从单键到全温撤场的六次矩界 | [Power224](proof224/Power224.lean) | [JSON](proof224/Checked224.json) | [日志](proof224/Verified224.log) |
+| [第 225 轮](proof225/Certificate.md) | 高场单表的邻点递推与绝对尾 | [Stop225](proof225/Stop225.lean) | [JSON](proof225/Checked225.json) | [日志](proof225/Verified225.log) |
+| [第 226 轮](proof226/Capacity.md) | 三维带质量方差界与无限体撤场常数 5 | [Torus226](proof226/Torus226.lean) | [JSON](proof226/Checked226.json) | [日志](proof226/Verified226.log) |
+| [第 227 轮](proof227/Bound.md) | 从有限删键到偶周期三维格的低频方差 | [Endpoint227](proof227/Endpoint227.lean) | [JSON](proof227/Checked227.json) | [日志](proof227/Verified227.log) |
 
 </details>
 

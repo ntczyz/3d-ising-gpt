@@ -1,0 +1,300 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+FourFunctions102.lean exit=0
+
+WordMass102.lean exit=0
+
+Bands34.lean exit=0
+
+Collective38.lean exit=0
+
+Collective39.lean exit=0
+
+Hidden42.lean exit=0
+
+Pole42.lean exit=0
+
+Kink44.lean exit=0
+
+Line44.lean exit=0
+
+Local46.lean exit=0
+
+Excess47.lean exit=0
+
+Reciprocal48.lean exit=0
+
+Poles49.lean exit=0
+
+Trees50.lean exit=0
+
+Bulk51.lean exit=0
+
+Channel52.lean exit=0
+
+Quintic53.lean exit=0
+
+Spatial55.lean exit=0
+
+Columns56.lean exit=0
+
+Sparse57.lean exit=0
+
+Incident102.lean exit=0
+
+GraphSources105.lean exit=0
+
+Double105.lean exit=0
+
+Ferro198.lean exit=0
+'Ferro198.zpos' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.mstep' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.interval' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.mask' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+GKS198.lean exit=0
+'Ferro198.identity' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.duplicate_sum' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.gks' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Cut198.lean exit=0
+'Ferro198.remove' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.delete' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.exact_cut' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.cut' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Path198.lean exit=0
+'Ferro198.path' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ferro198.price_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ferro198.price_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Gain198.lean exit=0
+'Ferro198.ferro_grows' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.can_grows' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.gain' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.grows' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.compare' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.uniform' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Thermal198.lean exit=0
+'Ferro198.factor' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.can_all' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.phys' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.measured' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Ferro198.real_compare' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Quad223.lean exit=0
+'Field223.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.carry' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Gibbs223.lean exit=0
+'Field223.spinSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.linearAgree' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.weightAgree' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.partitionPos' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.lawAgree' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.weightedOne' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.weightedShift' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.weightedSquare' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Pin223.lean exit=0
+'Field223.spinSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.vanishSwap' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.fixedEnergy' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.fixedTerm' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Pin220.lean exit=0
+'Lattice220.pinBridge' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Lattice220.oddCancel' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Lattice220.pinRead' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Lattice220.factorTwo' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Bond227.lean exit=0
+'Six227.unitChi' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Six227.momentStep' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Six227.oneEdge' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Six227.fieldDirect' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Isolated227.lean exit=0
+'Six227.good' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Six227.flipMoment' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Six227.deleteField' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Six227.isolate' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Degree227.lean exit=0
+'Six227.bondStep' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Six227.subDegree' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Fold223.lean exit=0
+'Field223.pairFold' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Odds223.lean exit=0
+'Field223.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.positiveOdds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Shift223.lean exit=0
+'Field223.rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.scaledOdds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.growZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Mix223.lean exit=0
+'Field223.divideMix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.secondLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Field223.partitionStep' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.mixRead' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.mixVariance' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Reset223.lean exit=0
+'Field223.reflexive' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.localPin' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.zeroFieldPart' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.zeroFieldVar' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Transport223.lean exit=0
+'Field223.inheritPin' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.transport' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Fields223.lean exit=0
+'Field223.weaksupport' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.fields' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Field223.signedField' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Ray226.lean exit=0
+'Infra226.rayWeight' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Infra226.rayPartition' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Infra226.rayRaw' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Infra226.rayPressure' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Infra226.meanDerivative' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Uniform226.lean exit=0
+'Infra226.derivativeBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infra226.ratioMag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infra226.modTilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Heat226.lean exit=0
+'Infra226.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infra226.effectiveMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infra226.term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infra226.capMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Temp227.lean exit=0
+'Six227.tbound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six227.lowerAll' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Six227.realBounds' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Cost225.lean exit=0
+'Certificate225.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Certificate225.zero_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Certificate225.secant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Certificate225.leftEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Euler226.lean exit=0
+'Infra226.euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Gram226.lean exit=0
+'Infra226.positiveOne' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Infra226.expKernel' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Infra226.oneGaussian' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Infra226.portGaussian' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Reflect226.lean exit=0
+'Infra226.pairSymm' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Infra226.split' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Infra226.plane' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Infra226.climb' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Even226.lean exit=0
+'Infra226.zeroMag' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Infra226.tiltField' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Moment226.lean exit=0
+'Infra226.expPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infra226.subGauss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infra226.mgf' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Tilt226.lean exit=0
+'Infra226.constantDom' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Infra226.gradientSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infra226.normChallenge' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Infra226.gaussianToMoment' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Sew226.lean exit=0
+'Infra226.pairedHalves' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Infra226.breakSides' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Infra226.decompose' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Mirror226.lean exit=0
+'Infra226.mirror_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infra226.mirrorSum' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Infra226.graphMax' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Board226.lean exit=0
+'Infra226.onGraph' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Infra226.upperDeformed' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Spectrum226.lean exit=0
+'Infra226.bill' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Infra226.massIR' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Action226.lean exit=0
+'Infra226.lapTest' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Infra226.trueAction' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Infra226.lapNull' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Plane226.lean exit=0
+'Infra226.splitGeneral' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Infra226.seam' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Defect226.lean exit=0
+'Infra226.equalEnds' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Infra226.jumpFormula' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Infra226.jumpMirror' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Infra226.realPanels' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Full226.lean exit=0
+'Infra226.fullIR' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Arc226.lean exit=0
+'Infra226.arcInjective' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Infra226.crossLeft' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Cycle226.lean exit=0
+'Infra226.cyclePlate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infra226.cycleReflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infra226.cycleConn' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Product226.lean exit=0
+'Infra226.boxPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infra226.boxConn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infra226.cutOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infra226.boxGeo' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Torus226.lean exit=0
+'Infra226.geo3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infra226.torusIR' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Axis227.lean exit=0
+'Six227.six' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Six227.along' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Six227.permWeight' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Total227.lean exit=0
+'Six227.trueMean' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Six227.permBound' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Cubic227.lean exit=0
+'Six227.liftX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six227.liftY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six227.asTorus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six227.magnetEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six227.torusMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Endpoint227.lean exit=0
+'Six227.actualIR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six227.torusCap' depends on axioms: [propext, Classical.choice, Quot.sound]

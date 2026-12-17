@@ -1,0 +1,1604 @@
+{
+  "audit_after_plan": false,
+  "coverage": {
+    "archive_unique": 4586,
+    "current_files": 3762,
+    "current_unique": 3602,
+    "entries": 932901,
+    "historical_only": 1015,
+    "new_zips": 1,
+    "total_unique": 4617,
+    "zips": 810
+  },
+  "hits": [
+    {
+      "lines": {
+        "代数": 8,
+        "条件": 6,
+        "独立": 6,
+        "端口": 3,
+        "诱导子图": 3
+      },
+      "matched": [
+        "条件&端口&代数",
+        "诱导子图&条件&独立"
+      ],
+      "source": "PortObstruction.md"
+    },
+    {
+      "lines": {
+        "同温": 15,
+        "条件": 3,
+        "解析关系": 45
+      },
+      "matched": [
+        "条件&解析关系",
+        "同温&解析关系"
+      ],
+      "source": "Resume174.md"
+    },
+    {
+      "lines": {
+        "条件": 11,
+        "独立": 1,
+        "诱导子图": 7
+      },
+      "matched": [
+        "诱导子图&条件&独立"
+      ],
+      "source": "AperiodicDiamonds11.md"
+    },
+    {
+      "lines": {
+        "条件": 21,
+        "独立": 15,
+        "诱导子图": 37
+      },
+      "matched": [
+        "诱导子图&条件&独立"
+      ],
+      "source": "BinaryBand148.md"
+    },
+    {
+      "lines": {
+        "代数": 48,
+        "条件": 17,
+        "端口": 3
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "FKThree23.md"
+    },
+    {
+      "lines": {
+        "条件": 34,
+        "独立": 29,
+        "诱导子图": 29
+      },
+      "matched": [
+        "诱导子图&条件&独立"
+      ],
+      "source": "Fold150Overlap.md"
+    },
+    {
+      "lines": {
+        "代数": 28,
+        "条件": 21,
+        "端口": 1
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "ForkTrain144.md"
+    },
+    {
+      "lines": {
+        "代数": 40,
+        "条件": 15,
+        "端口": 3
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "HamiltonWindow22.md"
+    },
+    {
+      "lines": {
+        "条件": 18,
+        "独立": 3,
+        "诱导子图": 25
+      },
+      "matched": [
+        "诱导子图&条件&独立"
+      ],
+      "source": "InverseCancellation.md"
+    },
+    {
+      "lines": {
+        "条件": 39,
+        "独立": 31,
+        "诱导子图": 5
+      },
+      "matched": [
+        "诱导子图&条件&独立"
+      ],
+      "source": "Lens190.md"
+    },
+    {
+      "lines": {
+        "代数": 3,
+        "条件": 29,
+        "端口": 1
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "Local167.md"
+    },
+    {
+      "lines": {
+        "代数": 11,
+        "条件": 3,
+        "端口": 7
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "Obstruction40.md"
+    },
+    {
+      "lines": {
+        "条件": 66,
+        "独立": 118,
+        "诱导子图": 40
+      },
+      "matched": [
+        "诱导子图&条件&独立"
+      ],
+      "source": "Orders148.md"
+    },
+    {
+      "lines": {
+        "条件": 26,
+        "独立": 13,
+        "诱导子图": 22
+      },
+      "matched": [
+        "诱导子图&条件&独立"
+      ],
+      "source": "PairGeometry.md"
+    },
+    {
+      "lines": {
+        "代数": 51,
+        "条件": 20,
+        "端口": 7
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "PartitionClassification.md"
+    },
+    {
+      "lines": {
+        "条件": 3,
+        "独立": 3,
+        "诱导子图": 46
+      },
+      "matched": [
+        "诱导子图&条件&独立"
+      ],
+      "source": "PlaneElim144.md"
+    },
+    {
+      "lines": {
+        "代数": 100,
+        "条件": 95,
+        "端口": 233
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "ProofGapIndex39.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 43,
+        "条件": 9,
+        "端口": 43
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "RG29Seam.md"
+    },
+    {
+      "lines": {
+        "正负": 13,
+        "消场": 46
+      },
+      "matched": [
+        "正负&消场"
+      ],
+      "source": "Resume111.md"
+    },
+    {
+      "lines": {
+        "条件": 11,
+        "独立": 9,
+        "诱导子图": 11
+      },
+      "matched": [
+        "诱导子图&条件&独立"
+      ],
+      "source": "Resume129.md"
+    },
+    {
+      "lines": {
+        "代数": 7,
+        "条件": 39,
+        "端口": 51
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "Resume134.md"
+    },
+    {
+      "lines": {
+        "条件": 18,
+        "独立": 8,
+        "诱导子图": 8
+      },
+      "matched": [
+        "诱导子图&条件&独立"
+      ],
+      "source": "Resume138.md"
+    },
+    {
+      "lines": {
+        "代数": 9,
+        "条件": 13,
+        "端口": 24
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "Resume144.md"
+    },
+    {
+      "lines": {
+        "条件": 5,
+        "解析关系": 23
+      },
+      "matched": [
+        "条件&解析关系"
+      ],
+      "source": "Resume178.md"
+    },
+    {
+      "lines": {
+        "条件": 220,
+        "独立": 33,
+        "诱导子图": 7
+      },
+      "matched": [
+        "诱导子图&条件&独立"
+      ],
+      "source": "Resume183.md"
+    },
+    {
+      "lines": {
+        "条件": 130,
+        "独立": 20,
+        "诱导子图": 3
+      },
+      "matched": [
+        "诱导子图&条件&独立"
+      ],
+      "source": "Resume191.md"
+    },
+    {
+      "lines": {
+        "条件": 31,
+        "独立": 9,
+        "诱导子图": 29
+      },
+      "matched": [
+        "诱导子图&条件&独立"
+      ],
+      "source": "Resume99.md"
+    },
+    {
+      "lines": {
+        "代数": 11,
+        "条件": 13,
+        "端口": 21
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "SixPorts41.md"
+    },
+    {
+      "lines": {
+        "代数": 15,
+        "条件": 22,
+        "端口": 17
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "SolutionHistory84.md"
+    },
+    {
+      "lines": {
+        "条件": 20,
+        "独立": 43,
+        "诱导子图": 5
+      },
+      "matched": [
+        "诱导子图&条件&独立"
+      ],
+      "source": "Vacuum165Star.md"
+    },
+    {
+      "lines": {
+        "代数": 21,
+        "条件": 29,
+        "端口": 7
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "WickTrial136.md"
+    },
+    {
+      "lines": {
+        "代数": 170,
+        "条件": 173,
+        "端口": 105
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/README.md"
+    },
+    {
+      "lines": {
+        "代数": 38,
+        "条件": 38,
+        "端口": 90
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/github-failures-4ddaa4e/README.md"
+    },
+    {
+      "lines": {
+        "代数": 91,
+        "条件": 24,
+        "端口": 34
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/github-failures-4ddaa4e/docs/FAILURES.md"
+    },
+    {
+      "lines": {
+        "代数": 36,
+        "条件": 36,
+        "端口": 88
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/github-readme-d9d92e7/README.md"
+    },
+    {
+      "lines": {
+        "代数": 38,
+        "条件": 38,
+        "端口": 90
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/github-token-use-bc0a934/README.md"
+    },
+    {
+      "lines": {
+        "代数": 86,
+        "条件": 35,
+        "端口": 30
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/pre-213-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "代数": 149,
+        "条件": 1,
+        "端口": 41
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/pre-213-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "代数": 78,
+        "条件": 27,
+        "端口": 22
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/pre-213-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "代数": 15,
+        "条件": 1,
+        "端口": 4
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/pre-213-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "代数": 86,
+        "条件": 35,
+        "端口": 30
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/pre-214-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "代数": 149,
+        "条件": 1,
+        "端口": 41
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/pre-214-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "代数": 78,
+        "条件": 27,
+        "端口": 22
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/pre-214-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "代数": 15,
+        "条件": 1,
+        "端口": 4
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/pre-214-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "代数": 86,
+        "条件": 35,
+        "端口": 30
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/pre-215-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "代数": 149,
+        "条件": 1,
+        "端口": 41
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/pre-215-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "代数": 78,
+        "条件": 27,
+        "端口": 22
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/pre-215-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "代数": 15,
+        "条件": 1,
+        "端口": 4
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/pre-215-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "代数": 86,
+        "条件": 35,
+        "端口": 30
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/pre-216-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "代数": 149,
+        "条件": 1,
+        "端口": 41
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/pre-216-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "代数": 78,
+        "条件": 27,
+        "端口": 22
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/pre-216-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "代数": 15,
+        "条件": 1,
+        "端口": 4
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/pre-216-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "代数": 86,
+        "条件": 35,
+        "端口": 30
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/pre-217-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "代数": 149,
+        "条件": 1,
+        "端口": 41
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/pre-217-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "代数": 78,
+        "条件": 27,
+        "端口": 22
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/pre-217-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "代数": 15,
+        "条件": 1,
+        "端口": 4
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/pre-217-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "代数": 86,
+        "条件": 35,
+        "端口": 30
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/pre-218-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "代数": 149,
+        "条件": 1,
+        "端口": 41
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/pre-218-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "代数": 78,
+        "条件": 27,
+        "端口": 22
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/pre-218-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "代数": 15,
+        "条件": 1,
+        "端口": 4
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/pre-218-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "代数": 86,
+        "条件": 35,
+        "端口": 30
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/pre-219-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "代数": 149,
+        "条件": 1,
+        "端口": 41
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/pre-219-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "代数": 78,
+        "条件": 27,
+        "端口": 22
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/pre-219-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "代数": 15,
+        "条件": 1,
+        "端口": 4
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/pre-219-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "代数": 35,
+        "条件": 5,
+        "端口": 9
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "research/README.md"
+    },
+    {
+      "lines": {
+        "固定实温": 25,
+        "端口": 17
+      },
+      "matched": [
+        "固定实温&端口"
+      ],
+      "source": "research/plans/219-ports.plan.json"
+    },
+    {
+      "lines": {
+        "固定实温": 2,
+        "端口": 2
+      },
+      "matched": [
+        "固定实温&端口"
+      ],
+      "source": "research/plans/219-ports.result.json"
+    },
+    {
+      "lines": {
+        "代数": 78,
+        "条件": 27,
+        "端口": 22
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "代数": 15,
+        "条件": 1,
+        "端口": 4
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "research/topics.tsv"
+    },
+    {
+      "lines": {
+        "代数": 78,
+        "条件": 27,
+        "端口": 22
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "research/versions/pre203-review/research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "代数": 15,
+        "条件": 1,
+        "端口": 4
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "research/versions/pre203-review/research/topics.tsv"
+    },
+    {
+      "lines": {
+        "代数": 78,
+        "条件": 27,
+        "端口": 22
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "research/versions/pre204-screen/rounds.tsv"
+    },
+    {
+      "lines": {
+        "代数": 15,
+        "条件": 1,
+        "端口": 4
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "research/versions/pre204-screen/topics.tsv"
+    },
+    {
+      "lines": {
+        "代数": 7,
+        "条件": 39,
+        "端口": 51
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!Resume134.md"
+    },
+    {
+      "lines": {
+        "代数": 9,
+        "条件": 13,
+        "端口": 24
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!Resume144.md"
+    },
+    {
+      "lines": {
+        "代数": 47,
+        "条件": 35,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261126T151332Z-765fdaf1.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 49,
+        "条件": 37,
+        "端口": 25
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261126T151701Z-82601d77.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 51,
+        "条件": 39,
+        "端口": 27
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261126T151731Z-e5e8ade4.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 57,
+        "条件": 45,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261126T152430Z-e29fa295.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 65,
+        "条件": 53,
+        "端口": 27
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261126T153220Z-07652916.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261126T153334Z-afb830b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261126T154344Z-c701e0ed.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261126T155130Z-8fc7d4b8.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261126T155655Z-654a335d.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261126T160227Z-0e2362af.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261126T161125Z-c139a4b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261126T161704Z-f7aa9666.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261126T162415Z-c4269cf8.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261126T162825Z-69768c8d.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261126T163121Z-3e22d2b6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261126T163224Z-d159a759.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261126T163750Z-c63c1580.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261126T164235Z-18d0cd22.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261126T164521Z-89c33645.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261126T165101Z-078d8715.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261126T165150Z-0c22f42a.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261126T165734Z-0f4d871f.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261126T165956Z-05a637b3.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261126T170008Z-028eebbd.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261126T170826Z-54638850.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261126T172043Z-dbc41daa.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261126T173132Z-c8b8832e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261126T173804Z-97e22560.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261126T174636Z-0af7b472.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261126T175638Z-011787d6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261126T180541Z-0ad49001.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261126T181430Z-6bdbd8b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261126T183300Z-4a570428.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261127T004804Z-fc2d25f6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261127T005647Z-fbb9d87e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261127T010528Z-5db3446f.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261127T011744Z-972d2bed.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261127T013357Z-f9e5a607.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261127T013936Z-aded21aa.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "代数": 67,
+        "条件": 55,
+        "端口": 23
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261127T014704Z-72e0c4d5.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "条件": 3,
+        "独立": 3,
+        "诱导子图": 44
+      },
+      "matched": [
+        "诱导子图&条件&独立"
+      ],
+      "source": "checkpoints/ising3d-20261210T134651Z-c3b290ce.zip!PlaneElim144.md"
+    },
+    {
+      "lines": {
+        "代数": 9,
+        "条件": 13,
+        "端口": 18
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261210T140250Z-6c2ab8a4.zip!Resume144.md"
+    },
+    {
+      "lines": {
+        "代数": 9,
+        "条件": 13,
+        "端口": 24
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261210T140703Z-4cac1649.zip!Resume144.md"
+    },
+    {
+      "lines": {
+        "条件": 21,
+        "独立": 15,
+        "诱导子图": 37
+      },
+      "matched": [
+        "诱导子图&条件&独立"
+      ],
+      "source": "checkpoints/ising3d-20261212T092020Z-8b2411d8.zip!BinaryBand148.md"
+    },
+    {
+      "lines": {
+        "条件": 130,
+        "独立": 20,
+        "诱导子图": 3
+      },
+      "matched": [
+        "诱导子图&条件&独立"
+      ],
+      "source": "checkpoints/ising3d-20261215T074126Z-8a881924.zip!Resume191.md"
+    },
+    {
+      "lines": {
+        "代数": 15,
+        "条件": 1,
+        "端口": 4
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261216T022427Z-2b674d0c.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "代数": 15,
+        "条件": 1,
+        "端口": 4
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261216T022736Z-5372ace2.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "代数": 78,
+        "条件": 27,
+        "端口": 22
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "代数": 15,
+        "条件": 1,
+        "端口": 4
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "代数": 78,
+        "条件": 27,
+        "端口": 22
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "代数": 15,
+        "条件": 1,
+        "端口": 4
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "代数": 78,
+        "条件": 27,
+        "端口": 22
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "代数": 15,
+        "条件": 1,
+        "端口": 4
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "代数": 78,
+        "条件": 27,
+        "端口": 22
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "代数": 15,
+        "条件": 1,
+        "端口": 4
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "代数": 78,
+        "条件": 27,
+        "端口": 22
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "代数": 15,
+        "条件": 1,
+        "端口": 4
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "代数": 78,
+        "条件": 27,
+        "端口": 22
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "代数": 15,
+        "条件": 1,
+        "端口": 4
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "代数": 78,
+        "条件": 27,
+        "端口": 22
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261216T060238Z-b4112bb9.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "代数": 15,
+        "条件": 1,
+        "端口": 4
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261216T060238Z-b4112bb9.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "代数": 78,
+        "条件": 27,
+        "端口": 22
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261216T061627Z-2953b768.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "代数": 15,
+        "条件": 1,
+        "端口": 4
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261216T061627Z-2953b768.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "代数": 78,
+        "条件": 27,
+        "端口": 22
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261216T062517Z-9a059bef.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "代数": 15,
+        "条件": 1,
+        "端口": 4
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/ising3d-20261216T062517Z-9a059bef.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "代数": 86,
+        "条件": 35,
+        "端口": 30
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/round194-audited.zip!ising3d/research/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "代数": 149,
+        "条件": 1,
+        "端口": 41
+      },
+      "matched": [
+        "条件&端口&代数"
+      ],
+      "source": "checkpoints/round194-audited.zip!ising3d/research/TOPICS.md"
+    }
+  ],
+  "id": "220-conditional",
+  "overlap": [],
+  "plan_state": "0234b812792619dbc3f2102c7f4c2965958b0e92fab8e5f15a5301e349a75212",
+  "spec": {
+    "formula": "κ_T(t^q,x) ~ (-2)^(m-1) t^(q d_m) x_T, x_T in {t^(2j)}; analytic germ P(κ)=0 implies P=0; Σ_{u∼v outside} σ_u=0.",
+    "inputs": "同一无限立方晶格零外场 Gibbs 态，固定实铁磁 K>0、b 个固定端口，外围有限个已知正负自旋。局部条件不允许修改耦合，比较全部偶矩，另看能否包括奇矩。",
+    "obstacle": "诱导场和非预期相邻、外皮不相容、奇度点、稀疏极限不能代入解析关系、把任意条件量的独立性误用于无条件关联。",
+    "question": "完整均匀三维格上固定实 K 与固定观测端口，比较不同有限自旋条件后的矩，能否排除其通用解析关系",
+    "target": "给出实际同一 Gibbs 态的不同有限条件下端口聚合量作为实解析函数唯一集的充分判据，推出多项式非闭合的确切限定范围。",
+    "terms": "条件&Zariski|条件矩&代数独立|外围&诱导场|条件&端口&代数|条件&解析关系|消场&偶度|钉点&消场|正负&消场|均衡&诱导场|平衡&钉点|固定实温&端口|Zariski&boundary|conditional&Zariski|zero induced field|analytically independent&boundary|port&weighted degree|诱导子图&条件&独立|实解析&唯一集|条件态&解析|端口&唯一集|Zariski dense|加权最低次|奇度&补路|指定自旋&端口&星|同温&解析关系",
+    "via": "引用 219 的隐藏树首项和真实格布线。在外围赋号使全部未观测点的外部诱导场消失。奇度处接长路闭合，利用真实晶格子图和比值。用路径长度代替独立权，按一个共同尺度的加权最低次和独立延长量作解析恒等检验。"
+  },
+  "topics": [
+    "CUMTRUNC",
+    "PORTBITS"
+  ]
+}

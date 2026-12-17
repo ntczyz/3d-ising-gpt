@@ -1,0 +1,81 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Jet218.lean exit=0
+'Cumulant218.jetRing' depends on axioms: [propext]
+'Cumulant218.lift_unit' depends on axioms: [propext, Quot.sound]
+
+Grade218.lean exit=0
+'Cumulant218.Grade.plain' depends on axioms: [propext]
+'Cumulant218.Grade.prolong' depends on axioms: [propext, Quot.sound]
+
+Parity218.lean exit=0
+'Cumulant218.parityStep' depends on axioms: [propext, Quot.sound]
+'Cumulant218.gradeStep' depends on axioms: [propext, Quot.sound]
+
+Probe218.lean exit=0
+'Cumulant218.unitAux' depends on axioms: [propext, Quot.sound]
+'Cumulant218.probe_tilt' depends on axioms: [propext, Quot.sound]
+'Cumulant218.extra' depends on axioms: [propext, Quot.sound]
+'Cumulant218.twoSource' depends on axioms: [propext, Quot.sound]
+'Cumulant218.threeSource' depends on axioms: [propext, Quot.sound]
+
+Free218.lean exit=0
+'Cumulant218.initialInd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cumulant218.keepIndependent' depends on axioms: [propext, Quot.sound]
+'Cumulant218.observeIndependent' depends on axioms: [propext, Quot.sound]
+'Cumulant218.initialMeasured' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Move218.lean exit=0
+'Cumulant218.singleEdge' depends on axioms: [propext, Quot.sound]
+'Cumulant218.moveEdge' depends on axioms: [propext, Quot.sound]
+'Cumulant218.marked' depends on axioms: [propext, Quot.sound]
+
+Content218.lean exit=0
+'Cumulant218.jetScale' depends on axioms: [propext]
+'Cumulant218.content' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cumulant218.baseParity' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cumulant218.oddZero' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Graph218.lean exit=0
+'Cumulant218.insert_normalized' depends on axioms: [Classical.choice, propext, Quot.sound]
+'Cumulant218.measuredGraph' depends on axioms: [Classical.choice, propext, Quot.sound]
+'Cumulant218.exactDiv' depends on axioms: [Classical.choice, propext, Quot.sound]
+'Cumulant218.cutoff' depends on axioms: [Classical.choice, propext, Quot.sound]
+
+Restore218.lean exit=0
+'Cumulant218.cumulant_gap' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cumulant218.recover' depends on axioms: [Classical.choice, propext, Quot.sound]
+'Cumulant218.repeated' depends on axioms: [Classical.choice, propext, Quot.sound]
+
+Close218.lean exit=0
+'Cumulant218.nextTotal' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cumulant218.totalSource' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cumulant218.oddTable' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cumulant218.masked' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cumulant218.first_level' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cumulant218.closure' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cumulant218.unitRead' depends on axioms: [Classical.choice, propext, Quot.sound]
+
+Ising218.lean exit=0
+'Cumulant218.vacuum' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cumulant218.endpoint_pair' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cumulant218.isingIdentity' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Real218.lean exit=0
+'Cumulant218.factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cumulant218.scalePositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cumulant218.trueK' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cumulant218.exactReal' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Unit218.lean exit=0
+'Cumulant218.zeroBase' depends on axioms: [Classical.choice, propext, Quot.sound]
+'Cumulant218.regularBase' depends on axioms: [Classical.choice, propext, Quot.sound]
+'Cumulant218.universal' depends on axioms: [Classical.choice, propext, Quot.sound]
+
+Series218.lean exit=0
+'Cumulant218.inverse_series' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cumulant218.coeffDiv' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cumulant218.equalTemp' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cumulant218.twoPower' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cumulant218.sufficient' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Cumulant218.power_series_closure' depends on axioms: [propext, Quot.sound, Classical.choice]

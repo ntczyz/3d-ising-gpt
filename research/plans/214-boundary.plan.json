@@ -1,0 +1,31 @@
+{
+  "delta": "从磁化的正权母函数推出原尾项一阶常数并在同批系数上消去，不代入未知磁化。构造可计算的磁化上界及临界与常规区间的差异。",
+  "id": "214-boundary",
+  "kind": "extend",
+  "prior": {
+    "proof196/Sech.md": "8b4e71af14a19612d33a761f713bb8c55add1322479d668d74cf496ebd599709",
+    "proof202/Bridge202.lean": "384fd140e22b377cf3b9f1cab4f7f173d4d471dc6feca745d840b92bb92e174b",
+    "proof202/Fejer.md": "90eb34ab84c8953e0417b8f10c8df49b9979adb8aa3bd97deecb8ac899b51a2b",
+    "proof202/Poisson202.lean": "18794770cc9cb450a7d9b1986c42db3f17e9d0d25b011614bcd04aaa582efcb9",
+    "proof202/Tails202.lean": "f3f9402ca1480a86b76628852bc4646e535dc54d7b66d61141de3be40f98e5a3",
+    "proof213/Sparse.md": "5d38e98dbd9ae7faec3d7d1797c0ce0969f760d5cc35e94e34d418fd50ea44f5"
+  },
+  "question": "从三维场多项式的正尾权读出自发磁化并消去零场压强的一阶截断误差",
+  "route": {
+    "baseline": "202 的核给全温双侧 O(1/N)，旧式允许低温一阶项，213 能精确计算但未消去这个项。196 是换元普通收敛。有限空间盒 1/L 的外推量词不同。",
+    "checked_topics": [
+      "FEJER",
+      "ZEROLOCAL",
+      "OCTA",
+      "CHANGE"
+    ],
+    "screen": "research/routes/214-boundary.scan.json",
+    "sha256": "4b99d0403df461b64a5f3a12ec4434dbf9536664554c6ba6b0c72d6e0683ada9"
+  },
+  "scope": "零场简单立方格全部 K≥0 的稳定高场系数，目标含自发磁化和零场压强的有限多项式近似，另检验临界边界。",
+  "stop": "如果低温项被当作零、需要预先知道未知的磁化或同一系数不能决定一致的一阶尾项，就保留反例并停止这种消去。",
+  "topics": [
+    "CHANGE",
+    "ZEROLOCAL"
+  ]
+}

@@ -1,0 +1,10 @@
+Independent cubic connected supports incl repetitions, u and pinned v through j=6, all powers of x.
+support counts [1, 6, 45, 344, 2670, 20886]
+v[6] [(11, 66), (12, 1984), (13, 7333), (14, -95028), (15, 274830), (16, -360248), (17, 227162), (18, -56100)]
+endpoint rational inclusions, n 4
+endpoint rational inclusions, n 8
+n=8 x 0 P 1.0 cap 0.666827 m (0.0, 1.0) bond (0.42211532, 1.0)
+n=8 x 1/10 P 0.99876678 cap 0.857527 m (0.0, 1.0) bond (0.22907614, 1.0)
+n=8 x 103/250 P 0.87014235 cap 1.321292 m (0.0, 0.91357809) bond (0.0, 0.87655268)
+n=8 x 1 P 0.25575067 cap 0.666827 m (0.0, 0.29918642) bond (0.0, 0.22208725)
+The low-order certificate alone is loose. These are bounds, not estimates of critical exponents.

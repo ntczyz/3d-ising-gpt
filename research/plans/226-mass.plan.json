@@ -1,0 +1,32 @@
+{
+  "delta": "查证有质量频率界，首选 h/M 质量，比较高温侧无场时是否能给全温统一改进。",
+  "id": "226-mass",
+  "kind": "extend",
+  "prior": {
+    "Field192.md": "af0e8ef9cf2948b4c567f43eeb1cadc22aebb265afa0305cbe0ceeddbe52f6d1",
+    "Fold151Bulk.md": "aaa21c8ea03df6631e6e53e53db2c3ec9006075b40137d05005e06f694ff9e48",
+    "NoRange88.md": "727f5af58a961301d4ed6c272fea7d135f7de2174ba097f14c615b5cfdf38398",
+    "Resume92.md": "e9096cac8874c623d3699f1377af6fad4c930273f665691405adeefb3a7d1632",
+    "proof201/Modulus.md": "3db080ec1f8c4ed8c7f59a8c701f178ae900124d1ce6065c04427340344c7024",
+    "proof217/Squeeze.md": "7af830ad89e4c128f0d2b79104ef8ab3cd6fed92cbbb93cf8bb17e9863ec379a",
+    "proof223/Field.md": "3a86fc958a899055afad8ded1ea3cba3f7a185d9a7dd13307f6efaef342bdfd2",
+    "proof224/Bridge.md": "ae477d424b3ddc47335d1b5b110fb531d7b5058f1b00b58d088dc510f0418a7d",
+    "proof225/Certificate.md": "2b5344fffa3fe5bf7c309ee0a4766a22a549176e6adb03f8c592f7d36ca97c5e"
+  },
+  "question": "为 226-infra 对正场截断谱提供可验证的上、下输入。利用反射和磁化的割线得到正场质量，或用格点条件投影得到廉价的非零谱下界。",
+  "route": {
+    "baseline": "201/217 依赖零场 1/(Kλ)，224 未把协方差场序放进有质量的高斯支配。旧逆核无界支撑，不把残差带状性等同于逆核带状性。",
+    "checked_topics": [
+      "COVORDER",
+      "SQUEEZE",
+      "FIELDCOST",
+      "ZEROLOCAL",
+      "INVERSE"
+    ],
+    "screen": "research/routes/226-mass.scan.json",
+    "sha256": "34df5dddc25b9039996911af6cc6fcf9fa194bc7cf6b61dd4ddab3a66b37787d"
+  },
+  "scope": "偶边长铁磁周期格，聚焦任意正场的可计算质量与 226-infra。",
+  "stop": "若不能从正权重和反射得到所需不等式，则返回仅零场的外部红外界。只在实际改善时保留下界。",
+  "topics": []
+}

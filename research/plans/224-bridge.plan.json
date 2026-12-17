@@ -1,0 +1,27 @@
+{
+  "delta": "只针对均匀场改变，把相关变化的距离代价从指数变成平方。借助坐标反射消去交叉项，精确平均立方块上的平方距离，把零模变化的立方直接锁到最近邻增益。",
+  "id": "224-bridge",
+  "kind": "extend",
+  "prior": {
+    "proof198/Lock.md": "a9975d8c04091826c28ab22c58e35d9a378fa724dd78f270169d48cbf9ca22dd",
+    "proof201/Modulus.md": "3db080ec1f8c4ed8c7f59a8c701f178ae900124d1ce6065c04427340344c7024",
+    "proof217/Distance217.lean": "258bdc4ba0f326917fbb9741acf38f86f22927dfcb1ea039c59c84e4c95f3159",
+    "proof217/Link.md": "1188908dd48806a797b1774e9689780e294cbac22762eca4e639af7826a3114d",
+    "proof217/Squeeze.md": "7af830ad89e4c128f0d2b79104ef8ab3cd6fed92cbbb93cf8bb17e9863ec379a",
+    "proof223/Field.md": "3a86fc958a899055afad8ded1ea3cba3f7a185d9a7dd13307f6efaef342bdfd2",
+    "proof223/Fields223.lean": "0bf2d7907fe02e3c8fd29bda575555150a47f254ae5f6b77c482c4a35c18ced9"
+  },
+  "question": "承接 223-release 计划，使用 223 已证的矩阵序把撤场能量变化转成磁化误差。",
+  "route": {
+    "baseline": "198 的任意耦合比较给路径长度指数系数 ∑ t^{-i}。201 的 FK 合并是已知接口，217 只用了单个场、1-G 与线性距离。新条件是 223 对两套场的协方差矩阵序。",
+    "checked_topics": [
+      "COVORDER",
+      "ZEROLOCAL"
+    ],
+    "screen": "research/routes/224-bridge.scan.json",
+    "sha256": "3921877dacefef7f7a211828cb759b7615f39130f397c03b0e5cecf345b8f2b4"
+  },
+  "scope": "固定 K≥0、0≤g≤h，均匀三维模型，同一相从正场趋零。平移对称和空间坐标反射。",
+  "stop": "若归一化失去正半定性、空间混合项未受控，保留能直接由路径有效获得的较弱结果。不得直接对 K 变化用场比较。",
+  "topics": []
+}

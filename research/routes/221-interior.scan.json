@@ -1,0 +1,1237 @@
+{
+  "audit_after_plan": false,
+  "coverage": {
+    "archive_unique": 4603,
+    "current_files": 3782,
+    "current_unique": 3621,
+    "entries": 939996,
+    "historical_only": 1015,
+    "new_zips": 2,
+    "total_unique": 4636,
+    "zips": 812
+  },
+  "hits": [
+    {
+      "lines": {
+        "conditional": 80,
+        "realised": 80,
+        "下界": 5,
+        "共同": 31,
+        "实温": 17,
+        "开集": 80,
+        "条件矩": 80,
+        "条件自旋": 1,
+        "梯子": 78,
+        "端口": 4,
+        "维数": 35,
+        "误差": 8,
+        "读出": 29,
+        "逼近": 74
+      },
+      "matched": [
+        "梯子&开集",
+        "实温&读出&误差&下界",
+        "逼近&开集&端口",
+        "条件自旋&维数",
+        "条件矩&共同",
+        "realised&conditional"
+      ],
+      "source": "research/topics.tsv"
+    },
+    {
+      "lines": {
+        "conditional": 57,
+        "realised": 55,
+        "共同": 12,
+        "内点": 24,
+        "固定端口": 48,
+        "条件分布": 30,
+        "条件矩": 1
+      },
+      "matched": [
+        "条件分布&内点",
+        "固定端口&内点",
+        "条件矩&共同",
+        "realised&conditional"
+      ],
+      "source": "proof220/Conditional.md"
+    },
+    {
+      "lines": {
+        "实区间": 8,
+        "并联": 8,
+        "开集": 8,
+        "条件律": 6,
+        "梯子": 5
+      },
+      "matched": [
+        "条件律&开集",
+        "并联&实区间",
+        "梯子&开集"
+      ],
+      "source": "research/CONTINUE-220.md"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "实温": 17,
+        "条件自旋": 1,
+        "维数": 35,
+        "误差": 8,
+        "读出": 29
+      },
+      "matched": [
+        "实温&读出&误差&下界",
+        "条件自旋&维数"
+      ],
+      "source": "checkpoints/pre-213-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "实温": 17,
+        "条件自旋": 1,
+        "维数": 35,
+        "误差": 8,
+        "读出": 29
+      },
+      "matched": [
+        "实温&读出&误差&下界",
+        "条件自旋&维数"
+      ],
+      "source": "checkpoints/pre-214-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "实温": 17,
+        "条件自旋": 1,
+        "维数": 35,
+        "误差": 8,
+        "读出": 29
+      },
+      "matched": [
+        "实温&读出&误差&下界",
+        "条件自旋&维数"
+      ],
+      "source": "checkpoints/pre-215-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "实温": 17,
+        "条件自旋": 1,
+        "维数": 35,
+        "误差": 8,
+        "读出": 29
+      },
+      "matched": [
+        "实温&读出&误差&下界",
+        "条件自旋&维数"
+      ],
+      "source": "checkpoints/pre-216-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "实温": 17,
+        "条件自旋": 1,
+        "维数": 35,
+        "误差": 8,
+        "读出": 29
+      },
+      "matched": [
+        "实温&读出&误差&下界",
+        "条件自旋&维数"
+      ],
+      "source": "checkpoints/pre-217-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "实温": 17,
+        "条件自旋": 1,
+        "维数": 35,
+        "误差": 8,
+        "读出": 29
+      },
+      "matched": [
+        "实温&读出&误差&下界",
+        "条件自旋&维数"
+      ],
+      "source": "checkpoints/pre-218-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "实温": 17,
+        "条件自旋": 1,
+        "维数": 35,
+        "误差": 8,
+        "读出": 29
+      },
+      "matched": [
+        "实温&读出&误差&下界",
+        "条件自旋&维数"
+      ],
+      "source": "checkpoints/pre-219-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "实温": 17,
+        "条件自旋": 1,
+        "维数": 35,
+        "误差": 8,
+        "读出": 29
+      },
+      "matched": [
+        "实温&读出&误差&下界",
+        "条件自旋&维数"
+      ],
+      "source": "checkpoints/pre-220-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "实温": 17,
+        "条件自旋": 1,
+        "维数": 35,
+        "误差": 8,
+        "读出": 29
+      },
+      "matched": [
+        "实温&读出&误差&下界",
+        "条件自旋&维数"
+      ],
+      "source": "research/versions/pre203-review/research/topics.tsv"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "实温": 17,
+        "条件自旋": 1,
+        "维数": 35,
+        "误差": 8,
+        "读出": 29
+      },
+      "matched": [
+        "实温&读出&误差&下界",
+        "条件自旋&维数"
+      ],
+      "source": "research/versions/pre204-screen/topics.tsv"
+    },
+    {
+      "lines": {
+        "conditional": 67,
+        "dense": 90,
+        "gibbs": 96,
+        "interior": 67,
+        "ising": 51
+      },
+      "matched": [
+        "gibbs&conditional&interior",
+        "conditional&dense&ising"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!paper/ising3d_distance_gf_paper.tex"
+    },
+    {
+      "lines": {
+        "conditional": 65,
+        "dense": 88,
+        "gibbs": 94,
+        "interior": 65,
+        "ising": 51
+      },
+      "matched": [
+        "gibbs&conditional&interior",
+        "conditional&dense&ising"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!paper/ising3d_distance_gf_zenodo.tex"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "实温": 17,
+        "条件自旋": 1,
+        "维数": 35,
+        "误差": 8,
+        "读出": 29
+      },
+      "matched": [
+        "实温&读出&误差&下界",
+        "条件自旋&维数"
+      ],
+      "source": "checkpoints/ising3d-20261216T022427Z-2b674d0c.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "实温": 17,
+        "条件自旋": 1,
+        "维数": 35,
+        "误差": 8,
+        "读出": 29
+      },
+      "matched": [
+        "实温&读出&误差&下界",
+        "条件自旋&维数"
+      ],
+      "source": "checkpoints/ising3d-20261216T022736Z-5372ace2.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "实温": 17,
+        "条件自旋": 1,
+        "维数": 35,
+        "误差": 8,
+        "读出": 29
+      },
+      "matched": [
+        "实温&读出&误差&下界",
+        "条件自旋&维数"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "实温": 17,
+        "条件自旋": 1,
+        "维数": 35,
+        "误差": 8,
+        "读出": 29
+      },
+      "matched": [
+        "实温&读出&误差&下界",
+        "条件自旋&维数"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "实温": 17,
+        "条件自旋": 1,
+        "维数": 35,
+        "误差": 8,
+        "读出": 29
+      },
+      "matched": [
+        "实温&读出&误差&下界",
+        "条件自旋&维数"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "实温": 17,
+        "条件自旋": 1,
+        "维数": 35,
+        "误差": 8,
+        "读出": 29
+      },
+      "matched": [
+        "实温&读出&误差&下界",
+        "条件自旋&维数"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "实温": 17,
+        "条件自旋": 1,
+        "维数": 35,
+        "误差": 8,
+        "读出": 29
+      },
+      "matched": [
+        "实温&读出&误差&下界",
+        "条件自旋&维数"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "实温": 17,
+        "条件自旋": 1,
+        "维数": 35,
+        "误差": 8,
+        "读出": 29
+      },
+      "matched": [
+        "实温&读出&误差&下界",
+        "条件自旋&维数"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "实温": 17,
+        "条件自旋": 1,
+        "维数": 35,
+        "误差": 8,
+        "读出": 29
+      },
+      "matched": [
+        "实温&读出&误差&下界",
+        "条件自旋&维数"
+      ],
+      "source": "checkpoints/ising3d-20261216T060238Z-b4112bb9.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "实温": 17,
+        "条件自旋": 1,
+        "维数": 35,
+        "误差": 8,
+        "读出": 29
+      },
+      "matched": [
+        "实温&读出&误差&下界",
+        "条件自旋&维数"
+      ],
+      "source": "checkpoints/ising3d-20261216T061627Z-2953b768.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "实温": 17,
+        "条件自旋": 1,
+        "维数": 35,
+        "误差": 8,
+        "读出": 29
+      },
+      "matched": [
+        "实温&读出&误差&下界",
+        "条件自旋&维数"
+      ],
+      "source": "checkpoints/ising3d-20261216T062517Z-9a059bef.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "下界": 38,
+        "实温": 85,
+        "误差": 26,
+        "读出": 1
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "ATG193.md"
+    },
+    {
+      "lines": {
+        "下界": 3,
+        "实温": 1,
+        "误差": 53,
+        "读出": 24
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "Cylinder189.md"
+    },
+    {
+      "lines": {
+        "cantor": 29,
+        "ising": 42
+      },
+      "matched": [
+        "cantor&ising"
+      ],
+      "source": "HardCoreRate136.md"
+    },
+    {
+      "lines": {
+        "下界": 46,
+        "实温": 16,
+        "误差": 76,
+        "读出": 85
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "Match187.md"
+    },
+    {
+      "lines": {
+        "内点": 11,
+        "条件分布": 11
+      },
+      "matched": [
+        "条件分布&内点"
+      ],
+      "source": "Octa27.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "实温": 97,
+        "误差": 17,
+        "读出": 99
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 17,
+        "实温": 9,
+        "误差": 7,
+        "读出": 11
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "Resume100.md"
+    },
+    {
+      "lines": {
+        "共同": 25,
+        "条件矩": 41
+      },
+      "matched": [
+        "条件矩&共同"
+      ],
+      "source": "Resume107.md"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "实温": 21,
+        "误差": 23,
+        "读出": 42
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "Resume130.md"
+    },
+    {
+      "lines": {
+        "conditional": 7,
+        "gibbs": 14,
+        "interior": 5
+      },
+      "matched": [
+        "gibbs&conditional&interior"
+      ],
+      "source": "Resume56.md"
+    },
+    {
+      "lines": {
+        "条件自旋": 64,
+        "维数": 22
+      },
+      "matched": [
+        "条件自旋&维数"
+      ],
+      "source": "Resume92.md"
+    },
+    {
+      "lines": {
+        "条件": 11,
+        "满维": 13
+      },
+      "matched": [
+        "条件&满维"
+      ],
+      "source": "Resume93.md"
+    },
+    {
+      "lines": {
+        "conditional": 7,
+        "gibbs": 17,
+        "interior": 87
+      },
+      "matched": [
+        "gibbs&conditional&interior"
+      ],
+      "source": "ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "下界": 56,
+        "实温": 26,
+        "误差": 1,
+        "读出": 1
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "Walk190.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "实温": 249,
+        "误差": 79,
+        "读出": 281
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/pre-213-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "实温": 249,
+        "误差": 79,
+        "读出": 281
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/pre-214-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "实温": 249,
+        "误差": 79,
+        "读出": 281
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/pre-215-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "实温": 249,
+        "误差": 79,
+        "读出": 281
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/pre-216-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "实温": 249,
+        "误差": 79,
+        "读出": 281
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/pre-217-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "实温": 249,
+        "误差": 79,
+        "读出": 281
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/pre-218-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "实温": 249,
+        "误差": 79,
+        "读出": 281
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/pre-219-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "实温": 249,
+        "误差": 79,
+        "读出": 281
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/pre-220-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "实温": 80,
+        "误差": 13,
+        "读出": 68
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "proof219/Ports.md"
+    },
+    {
+      "lines": {
+        "下界": 15,
+        "实温": 9,
+        "误差": 17,
+        "读出": 41
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "research/README.md"
+    },
+    {
+      "lines": {
+        "conditional": 211,
+        "gibbs": 21,
+        "interior": 18
+      },
+      "matched": [
+        "gibbs&conditional&interior"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!paper/round148_paper_en.md"
+    },
+    {
+      "lines": {
+        "conditional": 302,
+        "gibbs": 87,
+        "interior": 72
+      },
+      "matched": [
+        "gibbs&conditional&interior"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!paper/round148_paper_en.tex"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "实温": 97,
+        "误差": 17,
+        "读出": 99
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T161704Z-f7aa9666.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "实温": 97,
+        "误差": 17,
+        "读出": 99
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T162415Z-c4269cf8.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "实温": 97,
+        "误差": 17,
+        "读出": 99
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T162825Z-69768c8d.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "实温": 97,
+        "误差": 17,
+        "读出": 99
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T163121Z-3e22d2b6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "实温": 97,
+        "误差": 17,
+        "读出": 99
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T163224Z-d159a759.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "实温": 97,
+        "误差": 17,
+        "读出": 99
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T163750Z-c63c1580.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "实温": 97,
+        "误差": 17,
+        "读出": 99
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T164235Z-18d0cd22.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "实温": 97,
+        "误差": 17,
+        "读出": 99
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T164521Z-89c33645.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "实温": 97,
+        "误差": 17,
+        "读出": 99
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T165101Z-078d8715.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "实温": 97,
+        "误差": 17,
+        "读出": 99
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T165150Z-0c22f42a.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "实温": 97,
+        "误差": 17,
+        "读出": 99
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T165734Z-0f4d871f.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "实温": 97,
+        "误差": 17,
+        "读出": 99
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T165956Z-05a637b3.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "实温": 97,
+        "误差": 17,
+        "读出": 99
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T170008Z-028eebbd.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "实温": 97,
+        "误差": 17,
+        "读出": 99
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T170826Z-54638850.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "实温": 97,
+        "误差": 17,
+        "读出": 99
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T172043Z-dbc41daa.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "实温": 97,
+        "误差": 17,
+        "读出": 99
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T173132Z-c8b8832e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "实温": 97,
+        "误差": 17,
+        "读出": 99
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T173804Z-97e22560.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "实温": 97,
+        "误差": 17,
+        "读出": 99
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T174636Z-0af7b472.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "实温": 97,
+        "误差": 17,
+        "读出": 99
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T175638Z-011787d6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "实温": 97,
+        "误差": 17,
+        "读出": 99
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T180541Z-0ad49001.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "实温": 97,
+        "误差": 17,
+        "读出": 99
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T181430Z-6bdbd8b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "实温": 97,
+        "误差": 17,
+        "读出": 99
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/ising3d-20261126T183300Z-4a570428.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "实温": 97,
+        "误差": 17,
+        "读出": 99
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/ising3d-20261127T004804Z-fc2d25f6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "实温": 97,
+        "误差": 17,
+        "读出": 99
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/ising3d-20261127T005647Z-fbb9d87e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "实温": 97,
+        "误差": 17,
+        "读出": 99
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/ising3d-20261127T010528Z-5db3446f.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "实温": 97,
+        "误差": 17,
+        "读出": 99
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/ising3d-20261127T011744Z-972d2bed.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "实温": 97,
+        "误差": 17,
+        "读出": 99
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/ising3d-20261127T013357Z-f9e5a607.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "实温": 97,
+        "误差": 17,
+        "读出": 99
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/ising3d-20261127T013936Z-aded21aa.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "下界": 25,
+        "实温": 97,
+        "误差": 17,
+        "读出": 99
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/ising3d-20261127T014704Z-72e0c4d5.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "条件自旋": 50,
+        "维数": 22
+      },
+      "matched": [
+        "条件自旋&维数"
+      ],
+      "source": "checkpoints/ising3d-20261127T054152Z-a4989ccc.zip!Resume92.md"
+    },
+    {
+      "lines": {
+        "条件自旋": 64,
+        "维数": 22
+      },
+      "matched": [
+        "条件自旋&维数"
+      ],
+      "source": "checkpoints/ising3d-20261127T054545Z-537deb8b.zip!Resume92.md"
+    },
+    {
+      "lines": {
+        "conditional": 7,
+        "gibbs": 17,
+        "interior": 87
+      },
+      "matched": [
+        "gibbs&conditional&interior"
+      ],
+      "source": "checkpoints/ising3d-20261127T092309Z-4d7c2db1.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "conditional": 7,
+        "gibbs": 17,
+        "interior": 87
+      },
+      "matched": [
+        "gibbs&conditional&interior"
+      ],
+      "source": "checkpoints/ising3d-20261127T092518Z-bca13ab7.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "conditional": 7,
+        "gibbs": 17,
+        "interior": 87
+      },
+      "matched": [
+        "gibbs&conditional&interior"
+      ],
+      "source": "checkpoints/ising3d-20261127T092959Z-c92aa16d.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "conditional": 7,
+        "gibbs": 17,
+        "interior": 87
+      },
+      "matched": [
+        "gibbs&conditional&interior"
+      ],
+      "source": "checkpoints/ising3d-20261127T093233Z-24bc6ce0.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "conditional": 7,
+        "gibbs": 17,
+        "interior": 87
+      },
+      "matched": [
+        "gibbs&conditional&interior"
+      ],
+      "source": "checkpoints/ising3d-20261127T093816Z-e0959e8e.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "conditional": 7,
+        "gibbs": 17,
+        "interior": 87
+      },
+      "matched": [
+        "gibbs&conditional&interior"
+      ],
+      "source": "checkpoints/ising3d-20261127T094211Z-059e9c23.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "conditional": 7,
+        "gibbs": 17,
+        "interior": 87
+      },
+      "matched": [
+        "gibbs&conditional&interior"
+      ],
+      "source": "checkpoints/ising3d-20261127T094556Z-92b11cd8.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "conditional": 7,
+        "gibbs": 17,
+        "interior": 87
+      },
+      "matched": [
+        "gibbs&conditional&interior"
+      ],
+      "source": "checkpoints/ising3d-20261127T095034Z-079ff6ae.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "实温": 21,
+        "误差": 23,
+        "读出": 42
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/ising3d-20261127T184454Z-49bec2bd.zip!Resume130.md"
+    },
+    {
+      "lines": {
+        "下界": 5,
+        "实温": 21,
+        "误差": 23,
+        "读出": 42
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/ising3d-20261127T184640Z-8df58d43.zip!Resume130.md"
+    },
+    {
+      "lines": {
+        "下界": 3,
+        "实温": 1,
+        "误差": 53,
+        "读出": 24
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/ising3d-20261215T053614Z-aece4c35.zip!Cylinder189.md"
+    },
+    {
+      "lines": {
+        "下界": 47,
+        "实温": 249,
+        "误差": 79,
+        "读出": 281
+      },
+      "matched": [
+        "实温&读出&误差&下界"
+      ],
+      "source": "checkpoints/round194-audited.zip!ising3d/research/TOPICS.md"
+    }
+  ],
+  "id": "221-interior",
+  "overlap": [],
+  "plan_state": "15ab89ff4f729fd966cd841a8708498a615bdc34f411e6535efb6b248d697901",
+  "spec": {
+    "formula": "f0(x)=c x, f1(x)=(a+c x)/(1+a c x); c=t^(2ℓ), a=t^w; closure({m(C)}) ⊇ open cube, bits=(2^b−1) log2(1/ε)+O_{b,K}(1)",
+    "inputs": "零外场简单立方格、全部键同一个有限实 K>0，一个无限 Gibbs 态。固定 b 个端口，有限正负条件可选。检验真实实数自由度与输入几何大小。",
+    "obstacle": "Cantor 断隙、端点非线性、并联树度数、不可忽略的图外耦合、高温或低温极端、把可数有限条件误说成开集、把条件叙述移用于无条件。",
+    "question": "固定温度、同一完整 Gibbs 态的有限条件分布能否稳定逼近一个有内点的全维区域",
+    "target": "把 220 的解析唯一集推进到实数闭包有内点。获得任意统一条件算法最终实矩读出的最坏情形误差代价，尽量给出实现长度。",
+    "terms": "条件分布&内点|条件律&开集|条件矩&闭包|条件&满维|Cantor&梯子|Cantor&Ising|康托&梯子|康托&区间|并联&实区间|梯子&开集|局部条件&信息下界|固定实温&区间&端口|Gibbs&conditional&interior|interior&boundary moments|conditional&dense&Ising|finite&precision&terminal&lower bound|实温&读出&误差&下界|固定端口&内点|有界畸变&Ising|逼近&开集&端口|条件自旋&维数|条件矩&共同|realised&conditional",
+    "via": "延续 220 构造，用两轨可选真实横档的收缩和多支并联填满小区间。按同一温度求梯子区间端点和串、并联的可比较增量。检查奇度补路、共用外邻消场，再由首项接近恒等的真实映射和体积估计给逐点精度的容量。"
+  },
+  "topics": [
+    "PORTBITS",
+    "PINCLOUD",
+    "BASIC"
+  ]
+}

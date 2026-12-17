@@ -1,0 +1,66 @@
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+
+Arms219.lean exit=0
+'Port219.countLegs' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Port219.mixLate' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Port219.minimum' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Port219.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Port219.mixedCost' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Port219.larger' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Wire219.lean exit=0
+'Port219.seriesPair' depends on axioms: [propext, Quot.sound]
+'Port219.parallelPair' depends on axioms: [propext, Quot.sound]
+'Port219.doubleChange' depends on axioms: [propext, Quot.sound]
+'Port219.starInput' depends on axioms: [propext, Quot.sound]
+'Port219.starTerm' depends on axioms: [propext, Quot.sound]
+'Port219.starGap' depends on axioms: [propext, Quot.sound]
+
+Leading219.lean exit=0
+'Port219.lead_zero' depends on axioms: [propext, Quot.sound]
+'Port219.lead_edge' depends on axioms: [propext, Quot.sound]
+'Port219.leadDelay' depends on axioms: [propext]
+'Port219.leadUnit' depends on axioms: [propext]
+'Port219.leadAdd' depends on axioms: [propext, Quot.sound]
+'Port219.leadInverse' depends on axioms: [propext, Quot.sound]
+'Port219.leadMinus' depends on axioms: [propext, Quot.sound]
+'Port219.leadParallel' depends on axioms: [propext, Quot.sound]
+
+Ladder219.lean exit=0
+'Port219.rungFactor' depends on axioms: [propext]
+'Port219.mergeLead' depends on axioms: [propext, Quot.sound]
+'Port219.rungLead' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Bank219.lean exit=0
+'Port219.bankLead' depends on axioms: [propext, Quot.sound]
+
+Bits219.lean exit=0
+'Port219.dyadicCancellation' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Port219.extractDigit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Port219.extractShifted' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Port219.rows' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Port219.countLower' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Port219.countUpper' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Exact219.lean exit=0
+'Port219.liftUnit' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Port219.firstCoeff' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Port219.allEarlier' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Port219.exactBank' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Rate219.lean exit=0
+'Port219.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Port219.invert' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Port219.triangularLower' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Port219.groupBits' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Capacity219.lean exit=0
+'Port219.leadCongr' does not depend on any axioms
+'Port219.productCongr' depends on axioms: [propext, Quot.sound]
+'Port219.withFeedback' depends on axioms: [propext, Quot.sound]
+'Port219.scaledEntry' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Port219.seriesCapacity' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+Read219.lean exit=0
+'Port219.topMatch' depends on axioms: [propext, Quot.sound, Classical.choice]
+'Port219.readCoeff' depends on axioms: [propext, Quot.sound, Classical.choice]

@@ -1,0 +1,16 @@
+n 1 chain 5 distinct products 15 max log error 1.9900410227e-02 theorem 4.6252654478e-01 interior half gap 1.5383919151e-02
+n 2 chain 25 distinct products 321 max log error 2.0349503629e-03 theorem 1.0278367662e-01 interior half gap 2.0349503629e-03
+n 3 chain 125 distinct products 7833 max log error 1.8293869596e-04 theorem 2.2840817026e-02 interior half gap 1.8293869596e-04
+n 4 chain 625 distinct products 195481 max log error 1.9281541112e-05 theorem 5.0757371169e-03 interior half gap 1.9281541112e-05
+embedded with test cap, n 1 spins 154 bonds 156 pins 588 private signs used for variation 16 shared 24
+including central return, exact integer endpoint law passed H 0.011377497795 exchange 2.501343483072e-21
+embedded with test cap, n 8 spins 182 bonds 184 pins 700 private signs used for variation 128 shared 24
+including central return, exact integer endpoint law passed H 0.022365357935 exchange 2.500415960446e-21
+embedded with test cap, n 25 spins 250 bonds 252 pins 972 private signs used for variation 400 shared 24
+including central return, exact integer endpoint law passed H 0.022365376395 exchange 2.500415958380e-21
+embedded with test cap, n 47 spins 338 bonds 340 pins 1324 private signs used for variation 752 shared 24
+including central return, exact integer endpoint law passed H 0.022365376395 exchange 2.500415958380e-21
+K 0.221654626 t 0.218094552282 r 0.707476368096 full log odds radius 0.149524819221
+bits 20 per ray 10 variable sites in four rays 40 variable pins 160 bound 4.85925796e-07
+bits 52 per ray 25 variable sites in four rays 100 variable pins 400 bound 5.83770600e-17
+bits 100 per ray 46 variable sites in four rays 184 variable pins 736 bound 7.54715707e-31

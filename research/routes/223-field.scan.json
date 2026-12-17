@@ -1,0 +1,335 @@
+{
+  "audit_after_plan": false,
+  "coverage": {
+    "archive_unique": 4644,
+    "current_files": 3830,
+    "current_unique": 3667,
+    "entries": 950715,
+    "historical_only": 1015,
+    "new_zips": 0,
+    "total_unique": 4682,
+    "zips": 815
+  },
+  "hits": [
+    {
+      "lines": {
+        "外场": 34,
+        "支配": 41,
+        "方差": 34
+      },
+      "matched": [
+        "方差&支配&外场"
+      ],
+      "source": "Cylinder189.md"
+    },
+    {
+      "lines": {
+        "外场": 103,
+        "支配": 123,
+        "方差": 45
+      },
+      "matched": [
+        "方差&支配&外场"
+      ],
+      "source": "Fold152.md"
+    },
+    {
+      "lines": {
+        "covariance": 101,
+        "field": 56,
+        "variance": 101
+      },
+      "matched": [
+        "field&covariance&variance&psd"
+      ],
+      "source": "Memory76.lean"
+    },
+    {
+      "lines": {
+        "外场": 184,
+        "支配": 118,
+        "方差": 318
+      },
+      "matched": [
+        "方差&支配&外场"
+      ],
+      "source": "ProofGapIndex39.md"
+    },
+    {
+      "lines": {
+        "field": 3,
+        "schur": 15,
+        "singular": 31
+      },
+      "matched": [
+        "singular&schur&field"
+      ],
+      "source": "Reciprocal135.md"
+    },
+    {
+      "lines": {
+        "covariance": 16,
+        "field": 21,
+        "psd": 21,
+        "variance": 16
+      },
+      "matched": [
+        "field&covariance&variance&psd"
+      ],
+      "source": "Resume118.md"
+    },
+    {
+      "lines": {
+        "covariance": 17,
+        "field": 4,
+        "psd": 17,
+        "variance": 17
+      },
+      "matched": [
+        "field&covariance&variance&psd"
+      ],
+      "source": "Resume68.md"
+    },
+    {
+      "lines": {
+        "covariance": 63,
+        "field": 27,
+        "psd": 44,
+        "variance": 63
+      },
+      "matched": [
+        "field&covariance&variance&psd"
+      ],
+      "source": "Resume71.md"
+    },
+    {
+      "lines": {
+        "covariance": 55,
+        "field": 57,
+        "psd": 73,
+        "variance": 55
+      },
+      "matched": [
+        "field&covariance&variance&psd"
+      ],
+      "source": "ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "covariance": 102,
+        "field": 62,
+        "psd": 172,
+        "variance": 102
+      },
+      "matched": [
+        "field&covariance&variance&psd"
+      ],
+      "source": "TiltedSeamRate.lean"
+    },
+    {
+      "lines": {
+        "covariance": 57,
+        "field": 9,
+        "psd": 66,
+        "variance": 24
+      },
+      "matched": [
+        "field&covariance&variance&psd"
+      ],
+      "source": "checkpoints/github-failures-4ddaa4e/docs/FAILURES.en.md"
+    },
+    {
+      "lines": {
+        "field": 63,
+        "schur": 69,
+        "singular": 90
+      },
+      "matched": [
+        "singular&schur&field"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!paper/ising3d_distance_gf_paper.tex"
+    },
+    {
+      "lines": {
+        "field": 61,
+        "schur": 67,
+        "singular": 88
+      },
+      "matched": [
+        "singular&schur&field"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!paper/ising3d_distance_gf_zenodo.tex"
+    },
+    {
+      "lines": {
+        "covariance": 55,
+        "field": 57,
+        "psd": 73,
+        "variance": 55
+      },
+      "matched": [
+        "field&covariance&variance&psd"
+      ],
+      "source": "checkpoints/ising3d-20261127T091210Z-a9bcab19.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "covariance": 55,
+        "field": 57,
+        "psd": 73,
+        "variance": 55
+      },
+      "matched": [
+        "field&covariance&variance&psd"
+      ],
+      "source": "checkpoints/ising3d-20261127T091424Z-e4c64468.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "covariance": 55,
+        "field": 57,
+        "psd": 73,
+        "variance": 55
+      },
+      "matched": [
+        "field&covariance&variance&psd"
+      ],
+      "source": "checkpoints/ising3d-20261127T091700Z-deea23ea.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "covariance": 55,
+        "field": 57,
+        "psd": 73,
+        "variance": 55
+      },
+      "matched": [
+        "field&covariance&variance&psd"
+      ],
+      "source": "checkpoints/ising3d-20261127T092309Z-4d7c2db1.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "covariance": 55,
+        "field": 57,
+        "psd": 73,
+        "variance": 55
+      },
+      "matched": [
+        "field&covariance&variance&psd"
+      ],
+      "source": "checkpoints/ising3d-20261127T092518Z-bca13ab7.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "covariance": 55,
+        "field": 57,
+        "psd": 73,
+        "variance": 55
+      },
+      "matched": [
+        "field&covariance&variance&psd"
+      ],
+      "source": "checkpoints/ising3d-20261127T092959Z-c92aa16d.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "covariance": 55,
+        "field": 57,
+        "psd": 73,
+        "variance": 55
+      },
+      "matched": [
+        "field&covariance&variance&psd"
+      ],
+      "source": "checkpoints/ising3d-20261127T093233Z-24bc6ce0.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "covariance": 55,
+        "field": 57,
+        "psd": 73,
+        "variance": 55
+      },
+      "matched": [
+        "field&covariance&variance&psd"
+      ],
+      "source": "checkpoints/ising3d-20261127T093816Z-e0959e8e.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "covariance": 55,
+        "field": 57,
+        "psd": 73,
+        "variance": 55
+      },
+      "matched": [
+        "field&covariance&variance&psd"
+      ],
+      "source": "checkpoints/ising3d-20261127T094211Z-059e9c23.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "covariance": 55,
+        "field": 57,
+        "psd": 73,
+        "variance": 55
+      },
+      "matched": [
+        "field&covariance&variance&psd"
+      ],
+      "source": "checkpoints/ising3d-20261127T094556Z-92b11cd8.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "covariance": 55,
+        "field": 57,
+        "psd": 73,
+        "variance": 55
+      },
+      "matched": [
+        "field&covariance&variance&psd"
+      ],
+      "source": "checkpoints/ising3d-20261127T095034Z-079ff6ae.zip!ThinPaths105.md"
+    },
+    {
+      "lines": {
+        "外场": 34,
+        "支配": 41,
+        "方差": 34
+      },
+      "matched": [
+        "方差&支配&外场"
+      ],
+      "source": "checkpoints/ising3d-20261215T053614Z-aece4c35.zip!Cylinder189.md"
+    },
+    {
+      "lines": {
+        "field": 3,
+        "schur": 15,
+        "singular": 31
+      },
+      "matched": [
+        "singular&schur&field"
+      ],
+      "source": "checkpoints/reciprocal135-physical-20261203T130216Z.zip!Reciprocal135.md"
+    }
+  ],
+  "id": "223-field",
+  "overlap": [],
+  "plan_state": "1ef5473dff46b059e9c638420883a70fdf12a9a96fb57bfab85b335a0eba5faa",
+  "spec": {
+    "formula": "h_i≥|g_i| ⇒ Var_h(∑ c_i σ_i)≤Var_g(∑ c_i σ_i), c_i∈ℝ. M=(1-b/a)(1-1/(ab))a/(1+a), conditional quadratic determinant.",
+    "inputs": "任意有限无向图、同一非负键，实外场 h,g 满足 h≥|g|，任意实系数 test spin sum。",
+    "obstacle": "不能把逐项 GHS 相加给带符号方向，条件方差还有均值差二次型，概率相等时不能除以零。",
+    "question": "证明任意有限铁磁 Ising 图的带符号场方差比较，并接到 223 的撤场目标。",
+    "target": "建立撤场谱序所需的真实有限图矩阵比较并检查全域假设和退化。",
+    "terms": "协方差&异号场|协方差&正半定&条件方差|方差&支配&外场|协方差&半正定&外场|负场&协方差矩阵|任意系数&外场&方差|带符号&磁化&条件方差|条件方差&外场&归纳|方差&异号&概率比|磁化&联合凹性|Var_h&Var_g|field&covariance&Loewner|field&covariance&variance&PSD|1-b/a&1-1/(ab)|singular&Schur&field",
+    "via": "以顶点和非零场个数双重归纳，同时比较配分函数和方差。单点条件分解先把两场该点归零，余图采用更强的异号假设，再比较概率比和二次型最小值。"
+  },
+  "topics": [
+    "POSITIVITY",
+    "RETURN",
+    "ZEROLOCAL"
+  ]
+}

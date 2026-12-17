@@ -1,0 +1,135 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "All216.lean",
+    "Atom216.lean",
+    "Cut216.lean",
+    "Damp216.lean",
+    "Dimer216.lean",
+    "Exponential216.lean",
+    "Fault216.lean",
+    "Opt216.lean",
+    "Projection216.lean",
+    "Remove216.lean",
+    "Step216.lean",
+    "Uniform216.lean"
+  ],
+  "sources": {
+    "Kernel202.lean": {
+      "source": "26e28fab7bc71a3aff97428ea7e0757ac04144713976365d82ca636fd42971de",
+      "inputs": {},
+      "deps": {},
+      "object": "984eafc327662faccb4a66f202ba5bf3e96b9446d039eb08a202662a84fa87d7",
+      "log": "'Kernel202.cascade' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Kernel202.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Kernel202.fall' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Kernel202.tail' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Kernel202.mass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Damp216.lean": {
+      "source": "cccb837086da4ab6343ebd3b65c2c276b9f75910fe5b0bda085d0535cf9b5381",
+      "inputs": {},
+      "deps": {
+        "Kernel202.lean": "984eafc327662faccb4a66f202ba5bf3e96b9446d039eb08a202662a84fa87d7"
+      },
+      "object": "f9b04470847910a2ddeb174c7dbc24e31d6912d4078534b508c95b85097d7063",
+      "log": "'AllOrders216.up_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.minFault_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.checkerSize' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.damp' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.local_damp' depends on axioms: [propext, Quot.sound, Classical.choice]\n'AllOrders216.product_replace' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Atom216.lean": {
+      "source": "f5a93dd10706723def6925b8e761d59e166f4e6c858b40ce11ddf765dacc558e",
+      "inputs": {},
+      "deps": {
+        "Damp216.lean": "f9b04470847910a2ddeb174c7dbc24e31d6912d4078534b508c95b85097d7063"
+      },
+      "object": "33fd05521d8bc6684dff22ec9a4edaf243a8fddd1f4b45ec885c95f382487570",
+      "log": "'AllOrders216.clipping' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.positiveRelative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.perPin' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.gradAtom' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.signedAtom' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "All216.lean": {
+      "source": "04991e45be956aec10c9f386407b2b156c0764537910e92891d97971ede07e4f",
+      "inputs": {},
+      "deps": {
+        "Atom216.lean": "33fd05521d8bc6684dff22ec9a4edaf243a8fddd1f4b45ec885c95f382487570"
+      },
+      "object": "48e3ccf449a02c0e5b16b3580fcea0fe9fe5b0a33d2c5263e078002a015d6cab",
+      "log": "'AllOrders216.perPinAll' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.combined_err' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.allOrders' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.arbitraryScale' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Cut216.lean": {
+      "source": "374055533d2275b88344bec298afc2b5cd0b063ed37f0a0401398c2c74960e8f",
+      "inputs": {},
+      "deps": {
+        "Damp216.lean": "f9b04470847910a2ddeb174c7dbc24e31d6912d4078534b508c95b85097d7063"
+      },
+      "object": "0422b06fec98db78073603cdf8ecf77196b8f36c17f82293968fa7bbcb656015",
+      "log": "'AllOrders216.countPair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.threeFloor' depends on axioms: [Classical.choice, propext, Quot.sound]\n'AllOrders216.cut_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.half_geom' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.contour_tail' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.facts' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Remove216.lean": {
+      "source": "0708d1d717ffa14d0b49308505634bfe58efab83771a9a1b182890903267702e",
+      "inputs": {},
+      "deps": {
+        "Damp216.lean": "f9b04470847910a2ddeb174c7dbc24e31d6912d4078534b508c95b85097d7063"
+      },
+      "object": "9655f59291147d4cc0f467a23a138b5112ea289b7f82e7fccacf787d9e41291f",
+      "log": "'AllOrders216.twoSteps' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.remove_site' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.exact_perimeter' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Fault216.lean": {
+      "source": "e0afbf192a2f10fe48dbe4b4ec8a376742aa607713141ce16dca876a7b29b484",
+      "inputs": {},
+      "deps": {
+        "Damp216.lean": "f9b04470847910a2ddeb174c7dbc24e31d6912d4078534b508c95b85097d7063"
+      },
+      "object": "b96438566fa2ac388c6da69d7c2db93e3273a5701d5ff0e071993cbd18e94ef5",
+      "log": "'AllOrders216.local_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.avg_local' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Step216.lean": {
+      "source": "2e44fc2d09e6544373aa8e8750acfcd6073116364d7fc5253cb8d85d7e2fa4b9",
+      "inputs": {},
+      "deps": {
+        "Remove216.lean": "9655f59291147d4cc0f467a23a138b5112ea289b7f82e7fccacf787d9e41291f",
+        "Fault216.lean": "b96438566fa2ac388c6da69d7c2db93e3273a5701d5ff0e071993cbd18e94ef5"
+      },
+      "object": "e17c4762e02e770371fe4ec27c3505decc96ef91875441a5b71ffc00260d1c18",
+      "log": "'AllOrders216.step' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.expand' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Uniform216.lean": {
+      "source": "b0f04cc193f5238349f21bc02dbebeac2af67308057e6f3e3b3383855cf6520d",
+      "inputs": {},
+      "deps": {
+        "Step216.lean": "e17c4762e02e770371fe4ec27c3505decc96ef91875441a5b71ffc00260d1c18"
+      },
+      "object": "8361ebaf30f38c40a1080abf4d6805707c45e4dba4126ee7a5ee85fdf3814baa",
+      "log": "'AllOrders216.dampingPower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.decay' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.dimerUniform' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Exponential216.lean": {
+      "source": "f06aef5365a02059f71ba791a1e09994a9b7c0671f9214fe7fa9fa90cf8d602e",
+      "inputs": {},
+      "deps": {
+        "Uniform216.lean": "8361ebaf30f38c40a1080abf4d6805707c45e4dba4126ee7a5ee85fdf3814baa"
+      },
+      "object": "bddb6537c8fb4a43494b7ba57a7f847447717a883cba88d8ee8e73e9f286fe15",
+      "log": "'AllOrders216.expBand' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.powerDiff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.replaceExp' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.leadingErr' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Opt216.lean": {
+      "source": "1194b735542e6c804ba0f1e045fbefe0173f81e3595155b62cbadfd521738d5b",
+      "inputs": {},
+      "deps": {
+        "Exponential216.lean": "bddb6537c8fb4a43494b7ba57a7f847447717a883cba88d8ee8e73e9f286fe15"
+      },
+      "object": "bca226c5a40694eeb0ac320efef912a24b002508a735025030c3caaae4570c19",
+      "log": "'AllOrders216.cubicOpt' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.cube_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllOrders216.attained' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Dimer216.lean": {
+      "source": "041087209926a5bbc2c61672facd64613bec02193c11865423d0523ad00254f6",
+      "inputs": {},
+      "deps": {
+        "Opt216.lean": "bca226c5a40694eeb0ac320efef912a24b002508a735025030c3caaae4570c19"
+      },
+      "object": "856d5ae4c90db2b5fb1f5954a10ed00a0d9b75c751aba990299523a82db9082b",
+      "log": "'AllOrders216.dimerEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Projection216.lean": {
+      "source": "6994bbaeef15d069d0c31b4dbad836e5587ceb0ebc526ccd25d76a6df1ba8e19",
+      "inputs": {},
+      "deps": {
+        "Cut216.lean": "0422b06fec98db78073603cdf8ecf77196b8f36c17f82293968fa7bbcb656015"
+      },
+      "object": "7d44bcf709e950429acc0592be187cb49c02d36e09622e527ab8458b290d1eec",
+      "log": "'AllOrders216.lacksThree' depends on axioms: [propext, Quot.sound, Classical.choice]\n'AllOrders216.lacksTwo' depends on axioms: [propext, Quot.sound, Classical.choice]\n'AllOrders216.three_projection' depends on axioms: [propext, Quot.sound, Classical.choice]\n'AllOrders216.anyThree' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    }
+  }
+}

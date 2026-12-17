@@ -1,0 +1,138 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "Bridge222.lean",
+    "Chain222.lean",
+    "Merge222.lean",
+    "Mesh222.lean",
+    "Mob222.lean",
+    "Narrow222.lean",
+    "Output222.lean",
+    "Physical222.lean",
+    "Rung222.lean",
+    "Single222.lean",
+    "Thick222.lean",
+    "Window222.lean"
+  ],
+  "sources": {
+    "Switch221.lean": {
+      "source": "9551f08d44126cab187ba595c630a893563aa07cef3079c78e4bf0c751d43731",
+      "inputs": {},
+      "deps": {},
+      "object": "9ace5d8ec374c4bc854c0fb1e3440a787131b64e426f080c08f5faf8ba4fe01e",
+      "log": "'Interval221.centre' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.denomPos' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Interval221.effective' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Window222.lean": {
+      "source": "401d0677c54bf054a6d8cec37481ec33454b4fcba0dc49bc7199b3416ba88f04",
+      "inputs": {},
+      "deps": {
+        "Switch221.lean": "9ace5d8ec374c4bc854c0fb1e3440a787131b64e426f080c08f5faf8ba4fe01e"
+      },
+      "object": "7c33906725e9e5f24cebcff73b7cabbbbdada39e642679de601b821036a0bd2f",
+      "log": "'Rays222.radius' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rays222.bridgeWindow' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rays222.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rays222.window' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Mob222.lean": {
+      "source": "d4c7b110fc8399855e4284e1f136526f52ff7776ed519f92d98b22f1ddc7b7a4",
+      "inputs": {},
+      "deps": {
+        "Window222.lean": "7c33906725e9e5f24cebcff73b7cabbbbdada39e642679de601b821036a0bd2f"
+      },
+      "object": "de279c7d7fd3de2e86321ab9f5483eb67fea8b7b304763d4c648125b8f98c60f",
+      "log": "'Rays222.star' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rays222.good.pos' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rays222.stepPos' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rays222.attach' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rays222.flip' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rays222.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rays222.strictLog' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Bridge222.lean": {
+      "source": "36cc11ebd059f411300dde68cdb2fc35e29bc84b764089b924ed5e0913a03cc7",
+      "inputs": {},
+      "deps": {
+        "Mob222.lean": "de279c7d7fd3de2e86321ab9f5483eb67fea8b7b304763d4c648125b8f98c60f"
+      },
+      "object": "9ee8bd419c3f73a7787566910bc88fa934f4a37f287bf07d99fbe116acd3f311",
+      "log": "'Rays222.logBridge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rays222.leftBridge' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Chain222.lean": {
+      "source": "c78b579c2ad2c933b92209fa95f1b4ad11c7b40612923fbfafc70625c78f6575",
+      "inputs": {},
+      "deps": {
+        "Mob222.lean": "de279c7d7fd3de2e86321ab9f5483eb67fea8b7b304763d4c648125b8f98c60f"
+      },
+      "object": "ddafdf1b88b0b28901c0a5787f8cebaeadad400f80242a7c00cbc8475cb67b37",
+      "log": "'Rays222.digit.pos' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rays222.stepGood' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rays222.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rays222.flipEdge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rays222.band' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Thick222.lean": {
+      "source": "dee4b3d638b1d6ae91d6125f9e9513d34272f69f4f6e87b23b9c7b7dbdb85ea9",
+      "inputs": {},
+      "deps": {
+        "Switch221.lean": "9ace5d8ec374c4bc854c0fb1e3440a787131b64e426f080c08f5faf8ba4fe01e"
+      },
+      "object": "6febf67660b9c8e2aa9c15cbf76c65400334e00ddedfc3bf29b6764792dbb722",
+      "log": "'Rays222.Thick.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rays222.Thick.pivot' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Merge222.lean": {
+      "source": "b5b407b0d6a61e03ba01c055c982f5baa267a7b6a0c4cb82ff04a09344fbf9b0",
+      "inputs": {},
+      "deps": {
+        "Thick222.lean": "6febf67660b9c8e2aa9c15cbf76c65400334e00ddedfc3bf29b6764792dbb722"
+      },
+      "object": "ce8ff98ed9119761ffccb724ff6a047fa13d81d215971c9fc53690b6f2bed704",
+      "log": "'Rays222.Thick.addCover' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Rung222.lean": {
+      "source": "48f3c244ce7a66b7837990b5e54c53c1c76d4eb9e0b09725e5d552499437ae27",
+      "inputs": {},
+      "deps": {
+        "Merge222.lean": "ce8ff98ed9119761ffccb724ff6a047fa13d81d215971c9fc53690b6f2bed704",
+        "Bridge222.lean": "9ee8bd419c3f73a7787566910bc88fa934f4a37f287bf07d99fbe116acd3f311"
+      },
+      "object": "030e1aa4e19509e9577a124a0ca4fd495a553df1a195937810f50569f3eed1e7",
+      "log": "'Rays222.relabel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rays222.gapBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rays222.childBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rays222.wide.extend' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Mesh222.lean": {
+      "source": "f84c0ac65704bd5cb7e8e2dd508666fbd8b9afa1a8cd4a5c01018b1dd8702e89",
+      "inputs": {},
+      "deps": {
+        "Rung222.lean": "030e1aa4e19509e9577a124a0ca4fd495a553df1a195937810f50569f3eed1e7",
+        "Chain222.lean": "ddafdf1b88b0b28901c0a5787f8cebaeadad400f80242a7c00cbc8475cb67b37"
+      },
+      "object": "50045e4d1a9240218c107b919732bc2146e028d27ed37d4b059531ffbedd2131",
+      "log": "'Rays222.realizeMesh' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Narrow222.lean": {
+      "source": "edc3d99e563279974da2c8382e10e041bcaeb08f1ec74954a53a08b37dbd4662",
+      "inputs": {},
+      "deps": {
+        "Chain222.lean": "ddafdf1b88b0b28901c0a5787f8cebaeadad400f80242a7c00cbc8475cb67b37"
+      },
+      "object": "e8d41e3898862d5a1bed3f7807610a1232a70524b7336122dbef7c8dd61f1d88",
+      "log": "'Rays222.narrow' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rays222.tower' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Output222.lean": {
+      "source": "3e4cc7a4814d57a4d36eb3248e35ca787bc87c85725d8943223abc73544a3b6b",
+      "inputs": {},
+      "deps": {
+        "Mesh222.lean": "50045e4d1a9240218c107b919732bc2146e028d27ed37d4b059531ffbedd2131",
+        "Narrow222.lean": "e8d41e3898862d5a1bed3f7807610a1232a70524b7336122dbef7c8dd61f1d88"
+      },
+      "object": "a2423f4ec01a32c9a4080c2bdd30bd9c18b38efe1a897be6b496389ec202c028",
+      "log": "'Rays222.ratioBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rays222.leafControl' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rays222.twoRays' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Single222.lean": {
+      "source": "dc7c3789ba20fa843dc194c89b1d4c21d3e4fd6e98d1d12066b54e365984bfe5",
+      "inputs": {},
+      "deps": {
+        "Chain222.lean": "ddafdf1b88b0b28901c0a5787f8cebaeadad400f80242a7c00cbc8475cb67b37"
+      },
+      "object": "b3d60a7f185f6b97c4c24864262ef8cda92e49ab45204b2731ba1b0d1f6dcf7b",
+      "log": "'Rays222.digits' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rays222.enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rays222.singleGap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rays222.defect' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Physical222.lean": {
+      "source": "d7273681bbf414dcbe56b46a47e2678eac062ddd7be583c628a08275b720ca0d",
+      "inputs": {},
+      "deps": {
+        "Single222.lean": "b3d60a7f185f6b97c4c24864262ef8cda92e49ab45204b2731ba1b0d1f6dcf7b",
+        "Output222.lean": "a2423f4ec01a32c9a4080c2bdd30bd9c18b38efe1a897be6b496389ec202c028"
+      },
+      "object": "87acf5b00b437641b016c748ae7eaf14076d0a89d705adf8c9de19dc865c7476",
+      "log": "'Rays222.trueT' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rays222.trueRatio' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rays222.edgeOdd' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rays222.bandCover' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rays222.physical' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rays222.exchangeGap' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  }
+}

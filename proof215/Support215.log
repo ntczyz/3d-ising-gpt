@@ -1,0 +1,12 @@
+all connected supports through order 6 [1, 6, 45, 344, 2670, 20886]
+target (1, 0, 0) support counts [1, 10] paths 1 half bends 0 feedback for half the gain [(7, 10), (8, -23), (9, 13)]
+target (2, 0, 0) support counts [1, 14] paths 1 half bends 0 feedback for half the gain [(9, 14), (10, -47), (11, 52), (12, -19)]
+target (1, 1, 0) support counts [2, 25] paths 2 half bends 1/2 feedback for half the gain [(8, 1), (9, 24), (10, -88), (11, 100), (12, -37)]
+target (3, 0, 0) support counts [1, 18] paths 1 half bends 0 feedback for half the gain [(11, 18), (12, -79), (13, 129), (14, -93), (15, 25)]
+target (2, 1, 0) support counts [3, 48] paths 3 half bends 2/3 feedback for half the gain [(10, 2), (11, 44), (12, -217), (13, 367), (14, -269), (15, 73)]
+target (1, 1, 1) support counts [6, 90] paths 6 half bends 1 feedback for half the gain [(10, 6), (11, 78), (12, -414), (13, 714), (14, -528), (15, 144)]
+target (4, 0, 0) support counts [1, 22] paths 1 half bends 0 feedback for half the gain [(13, 22), (14, -119), (15, 256), (16, -274), (17, 146), (18, -31)]
+target (3, 1, 0) support counts [4, 79] paths 4 half bends 3/4 feedback for half the gain [(12, 3), (13, 70), (14, -431), (15, 964), (16, -1051), (17, 566), (18, -121)]
+target (2, 2, 0) support counts [6, 114] paths 6 half bends 1 feedback for half the gain [(12, 6), (13, 96), (14, -624), (15, 1416), (16, -1554), (17, 840), (18, -180)]
+target (2, 1, 1) support counts [12, 219] paths 12 half bends 5/4 feedback for half the gain [(12, 15), (13, 174), (14, -1203), (15, 2772), (16, -3063), (17, 1662), (18, -357)]
+Exact polynomial agreement for all nonzero displacement orbits through distance 4.

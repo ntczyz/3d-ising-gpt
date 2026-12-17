@@ -1,0 +1,1832 @@
+{
+  "audit_after_plan": false,
+  "coverage": {
+    "archive_unique": 4644,
+    "current_files": 3829,
+    "current_unique": 3666,
+    "entries": 950715,
+    "historical_only": 1015,
+    "new_zips": 1,
+    "total_unique": 4681,
+    "zips": 815
+  },
+  "hits": [
+    {
+      "lines": {
+        "l1": 7,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "增量": 17,
+        "外场": 1,
+        "幂次": 44,
+        "磁化": 43,
+        "积分": 20,
+        "零模": 74
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "积分&外场&低温",
+        "磁化&全温&幂次",
+        "磁化&块&外场",
+        "零模&磁化&增量"
+      ],
+      "source": "checkpoints/pre-218-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "l1": 7,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "增量": 17,
+        "外场": 1,
+        "幂次": 44,
+        "磁化": 43,
+        "积分": 20,
+        "零模": 74
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "积分&外场&低温",
+        "磁化&全温&幂次",
+        "磁化&块&外场",
+        "零模&磁化&增量"
+      ],
+      "source": "checkpoints/pre-219-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "l1": 7,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "增量": 17,
+        "外场": 1,
+        "幂次": 44,
+        "磁化": 43,
+        "积分": 20,
+        "零模": 74
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "积分&外场&低温",
+        "磁化&全温&幂次",
+        "磁化&块&外场",
+        "零模&磁化&增量"
+      ],
+      "source": "checkpoints/pre-220-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "l1": 7,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "增量": 17,
+        "外场": 1,
+        "幂次": 44,
+        "磁化": 43,
+        "积分": 20,
+        "零模": 74
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "积分&外场&低温",
+        "磁化&全温&幂次",
+        "磁化&块&外场",
+        "零模&磁化&增量"
+      ],
+      "source": "checkpoints/pre-221-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "l1": 7,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "增量": 17,
+        "外场": 1,
+        "幂次": 44,
+        "磁化": 43,
+        "积分": 20,
+        "零模": 74
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "积分&外场&低温",
+        "磁化&全温&幂次",
+        "磁化&块&外场",
+        "零模&磁化&增量"
+      ],
+      "source": "checkpoints/pre-222-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "l1": 7,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "增量": 17,
+        "外场": 1,
+        "幂次": 44,
+        "磁化": 43,
+        "积分": 20,
+        "零模": 74
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "积分&外场&低温",
+        "磁化&全温&幂次",
+        "磁化&块&外场",
+        "零模&磁化&增量"
+      ],
+      "source": "research/topics.tsv"
+    },
+    {
+      "lines": {
+        "l1": 7,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "外场": 1,
+        "幂次": 44,
+        "磁化": 43,
+        "积分": 20
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "积分&外场&低温",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/pre-213-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "l1": 7,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "外场": 1,
+        "幂次": 44,
+        "磁化": 43,
+        "积分": 20
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "积分&外场&低温",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/pre-214-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "l1": 223,
+        "低温": 147,
+        "全温": 379,
+        "块": 57,
+        "外场": 11,
+        "幂次": 431,
+        "磁化": 557,
+        "积分": 199
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "积分&外场&低温",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/pre-215-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "l1": 7,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "外场": 1,
+        "幂次": 44,
+        "磁化": 43,
+        "积分": 20
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "积分&外场&低温",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/pre-215-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "l1": 223,
+        "低温": 147,
+        "全温": 379,
+        "块": 57,
+        "外场": 11,
+        "幂次": 431,
+        "磁化": 557,
+        "积分": 199
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "积分&外场&低温",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/pre-216-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "l1": 7,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "外场": 1,
+        "幂次": 44,
+        "磁化": 43,
+        "积分": 20
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "积分&外场&低温",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/pre-216-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "l1": 223,
+        "低温": 147,
+        "全温": 379,
+        "块": 57,
+        "外场": 11,
+        "幂次": 431,
+        "磁化": 557,
+        "积分": 199
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "积分&外场&低温",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/pre-217-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "l1": 7,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "外场": 1,
+        "幂次": 44,
+        "磁化": 43,
+        "积分": 20
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "积分&外场&低温",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/pre-217-catalog/topics.tsv"
+    },
+    {
+      "lines": {
+        "l1": 223,
+        "低温": 147,
+        "全温": 379,
+        "块": 57,
+        "外场": 11,
+        "幂次": 431,
+        "磁化": 557,
+        "积分": 199
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "积分&外场&低温",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/pre-218-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "l1": 223,
+        "低温": 147,
+        "全温": 379,
+        "块": 57,
+        "外场": 11,
+        "幂次": 431,
+        "磁化": 557,
+        "积分": 199
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "积分&外场&低温",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/pre-219-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "l1": 223,
+        "低温": 147,
+        "全温": 379,
+        "块": 57,
+        "外场": 11,
+        "幂次": 431,
+        "磁化": 557,
+        "积分": 199
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "积分&外场&低温",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/pre-220-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "l1": 223,
+        "低温": 147,
+        "全温": 379,
+        "块": 57,
+        "外场": 11,
+        "幂次": 431,
+        "磁化": 557,
+        "积分": 199
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "积分&外场&低温",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/pre-221-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "l1": 223,
+        "低温": 147,
+        "全温": 379,
+        "块": 57,
+        "外场": 11,
+        "幂次": 431,
+        "磁化": 557,
+        "积分": 199
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "积分&外场&低温",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/pre-222-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "l1": 7,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "外场": 1,
+        "幂次": 44,
+        "磁化": 43,
+        "积分": 20
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "积分&外场&低温",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "research/versions/pre204-screen/topics.tsv"
+    },
+    {
+      "lines": {
+        "l1": 7,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "外场": 1,
+        "幂次": 44,
+        "磁化": 43,
+        "积分": 20
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "积分&外场&低温",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "l1": 7,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "外场": 1,
+        "幂次": 44,
+        "磁化": 43,
+        "积分": 20
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "积分&外场&低温",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "l1": 7,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "外场": 1,
+        "幂次": 44,
+        "磁化": 43,
+        "积分": 20
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "积分&外场&低温",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "l1": 7,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "外场": 1,
+        "幂次": 44,
+        "磁化": 43,
+        "积分": 20
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "积分&外场&低温",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "l1": 7,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "外场": 1,
+        "幂次": 44,
+        "磁化": 43,
+        "积分": 20
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "积分&外场&低温",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "l1": 7,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "外场": 1,
+        "幂次": 44,
+        "磁化": 43,
+        "积分": 20
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "积分&外场&低温",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261216T060238Z-b4112bb9.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "l1": 7,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "外场": 1,
+        "幂次": 44,
+        "磁化": 43,
+        "积分": 20
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "积分&外场&低温",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261216T061627Z-2953b768.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "l1": 7,
+        "低温": 15,
+        "全温": 39,
+        "块": 6,
+        "外场": 1,
+        "幂次": 44,
+        "磁化": 43,
+        "积分": 20
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "积分&外场&低温",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261216T062517Z-9a059bef.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "l1": 32,
+        "全温": 41,
+        "块": 84,
+        "外场": 184,
+        "幂次": 230,
+        "磁化": 28
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "ProofGapIndex39.md"
+    },
+    {
+      "lines": {
+        "l1": 89,
+        "全温": 9,
+        "块": 23,
+        "外场": 65,
+        "幂次": 17,
+        "磁化": 95
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "l1": 89,
+        "全温": 9,
+        "块": 23,
+        "外场": 65,
+        "幂次": 17,
+        "磁化": 95
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T160227Z-0e2362af.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "l1": 89,
+        "全温": 9,
+        "块": 23,
+        "外场": 65,
+        "幂次": 17,
+        "磁化": 95
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T161125Z-c139a4b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "l1": 89,
+        "全温": 9,
+        "块": 23,
+        "外场": 65,
+        "幂次": 17,
+        "磁化": 95
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T161704Z-f7aa9666.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "l1": 89,
+        "全温": 9,
+        "块": 23,
+        "外场": 65,
+        "幂次": 17,
+        "磁化": 95
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T162415Z-c4269cf8.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "l1": 89,
+        "全温": 9,
+        "块": 23,
+        "外场": 65,
+        "幂次": 17,
+        "磁化": 95
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T162825Z-69768c8d.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "l1": 89,
+        "全温": 9,
+        "块": 23,
+        "外场": 65,
+        "幂次": 17,
+        "磁化": 95
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T163121Z-3e22d2b6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "l1": 89,
+        "全温": 9,
+        "块": 23,
+        "外场": 65,
+        "幂次": 17,
+        "磁化": 95
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T163224Z-d159a759.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "l1": 89,
+        "全温": 9,
+        "块": 23,
+        "外场": 65,
+        "幂次": 17,
+        "磁化": 95
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T163750Z-c63c1580.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "l1": 89,
+        "全温": 9,
+        "块": 23,
+        "外场": 65,
+        "幂次": 17,
+        "磁化": 95
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T164235Z-18d0cd22.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "l1": 89,
+        "全温": 9,
+        "块": 23,
+        "外场": 65,
+        "幂次": 17,
+        "磁化": 95
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T164521Z-89c33645.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "l1": 89,
+        "全温": 9,
+        "块": 23,
+        "外场": 65,
+        "幂次": 17,
+        "磁化": 95
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T165101Z-078d8715.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "l1": 89,
+        "全温": 9,
+        "块": 23,
+        "外场": 65,
+        "幂次": 17,
+        "磁化": 95
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T165150Z-0c22f42a.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "l1": 89,
+        "全温": 9,
+        "块": 23,
+        "外场": 65,
+        "幂次": 17,
+        "磁化": 95
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T165734Z-0f4d871f.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "l1": 89,
+        "全温": 9,
+        "块": 23,
+        "外场": 65,
+        "幂次": 17,
+        "磁化": 95
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T165956Z-05a637b3.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "l1": 89,
+        "全温": 9,
+        "块": 23,
+        "外场": 65,
+        "幂次": 17,
+        "磁化": 95
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T170008Z-028eebbd.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "l1": 89,
+        "全温": 9,
+        "块": 23,
+        "外场": 65,
+        "幂次": 17,
+        "磁化": 95
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T170826Z-54638850.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "l1": 89,
+        "全温": 9,
+        "块": 23,
+        "外场": 65,
+        "幂次": 17,
+        "磁化": 95
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T172043Z-dbc41daa.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "l1": 89,
+        "全温": 9,
+        "块": 23,
+        "外场": 65,
+        "幂次": 17,
+        "磁化": 95
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T173132Z-c8b8832e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "l1": 89,
+        "全温": 9,
+        "块": 23,
+        "外场": 65,
+        "幂次": 17,
+        "磁化": 95
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T173804Z-97e22560.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "l1": 89,
+        "全温": 9,
+        "块": 23,
+        "外场": 65,
+        "幂次": 17,
+        "磁化": 95
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T174636Z-0af7b472.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "l1": 89,
+        "全温": 9,
+        "块": 23,
+        "外场": 65,
+        "幂次": 17,
+        "磁化": 95
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T175638Z-011787d6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "l1": 89,
+        "全温": 9,
+        "块": 23,
+        "外场": 65,
+        "幂次": 17,
+        "磁化": 95
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T180541Z-0ad49001.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "l1": 89,
+        "全温": 9,
+        "块": 23,
+        "外场": 65,
+        "幂次": 17,
+        "磁化": 95
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T181430Z-6bdbd8b9.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "l1": 89,
+        "全温": 9,
+        "块": 23,
+        "外场": 65,
+        "幂次": 17,
+        "磁化": 95
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261126T183300Z-4a570428.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "l1": 89,
+        "全温": 9,
+        "块": 23,
+        "外场": 65,
+        "幂次": 17,
+        "磁化": 95
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261127T004804Z-fc2d25f6.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "l1": 89,
+        "全温": 9,
+        "块": 23,
+        "外场": 65,
+        "幂次": 17,
+        "磁化": 95
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261127T005647Z-fbb9d87e.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "l1": 89,
+        "全温": 9,
+        "块": 23,
+        "外场": 65,
+        "幂次": 17,
+        "磁化": 95
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261127T010528Z-5db3446f.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "l1": 89,
+        "全温": 9,
+        "块": 23,
+        "外场": 65,
+        "幂次": 17,
+        "磁化": 95
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261127T011744Z-972d2bed.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "l1": 89,
+        "全温": 9,
+        "块": 23,
+        "外场": 65,
+        "幂次": 17,
+        "磁化": 95
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261127T013357Z-f9e5a607.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "l1": 89,
+        "全温": 9,
+        "块": 23,
+        "外场": 65,
+        "幂次": 17,
+        "磁化": 95
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261127T013936Z-aded21aa.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "l1": 89,
+        "全温": 9,
+        "块": 23,
+        "外场": 65,
+        "幂次": 17,
+        "磁化": 95
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261127T014704Z-72e0c4d5.zip!RESEARCH-STATE.md"
+    },
+    {
+      "lines": {
+        "l1": 7,
+        "低温": 15,
+        "块": 6,
+        "外场": 1,
+        "磁化": 43,
+        "积分": 20
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "全温": 41,
+        "块": 23,
+        "外场": 3,
+        "幂次": 8,
+        "磁化": 12
+      },
+      "matched": [
+        "磁化&全温&幂次",
+        "磁化&块&外场"
+      ],
+      "source": "Crossover99.md"
+    },
+    {
+      "lines": {
+        "低温": 138,
+        "块": 3,
+        "外场": 200,
+        "磁化": 130,
+        "积分": 99
+      },
+      "matched": [
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/pre-213-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "低温": 130,
+        "块": 16,
+        "外场": 192,
+        "磁化": 122,
+        "积分": 91
+      },
+      "matched": [
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/pre-213-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "低温": 138,
+        "块": 3,
+        "外场": 200,
+        "磁化": 130,
+        "积分": 99
+      },
+      "matched": [
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/pre-214-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "低温": 130,
+        "块": 16,
+        "外场": 192,
+        "磁化": 122,
+        "积分": 91
+      },
+      "matched": [
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/pre-214-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "低温": 138,
+        "块": 3,
+        "外场": 200,
+        "磁化": 130,
+        "积分": 99
+      },
+      "matched": [
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/pre-215-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "低温": 130,
+        "块": 16,
+        "外场": 192,
+        "磁化": 122,
+        "积分": 91
+      },
+      "matched": [
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/pre-215-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "低温": 138,
+        "块": 3,
+        "外场": 200,
+        "磁化": 130,
+        "积分": 99
+      },
+      "matched": [
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/pre-216-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "低温": 130,
+        "块": 16,
+        "外场": 192,
+        "磁化": 122,
+        "积分": 91
+      },
+      "matched": [
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/pre-216-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "低温": 138,
+        "块": 3,
+        "外场": 200,
+        "磁化": 130,
+        "积分": 99
+      },
+      "matched": [
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/pre-217-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "低温": 130,
+        "块": 16,
+        "外场": 192,
+        "磁化": 122,
+        "积分": 91
+      },
+      "matched": [
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/pre-217-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "低温": 138,
+        "块": 3,
+        "外场": 200,
+        "磁化": 130,
+        "积分": 99
+      },
+      "matched": [
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/pre-218-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "低温": 130,
+        "块": 16,
+        "外场": 192,
+        "磁化": 122,
+        "积分": 91
+      },
+      "matched": [
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/pre-218-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "低温": 138,
+        "块": 3,
+        "外场": 200,
+        "磁化": 130,
+        "积分": 99
+      },
+      "matched": [
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/pre-219-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "低温": 130,
+        "块": 16,
+        "外场": 192,
+        "磁化": 122,
+        "积分": 91
+      },
+      "matched": [
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/pre-219-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "低温": 138,
+        "块": 3,
+        "外场": 200,
+        "磁化": 130,
+        "积分": 99
+      },
+      "matched": [
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/pre-220-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "低温": 130,
+        "块": 16,
+        "外场": 192,
+        "磁化": 122,
+        "积分": 91
+      },
+      "matched": [
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/pre-220-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "低温": 138,
+        "块": 3,
+        "外场": 200,
+        "磁化": 130,
+        "积分": 99
+      },
+      "matched": [
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/pre-221-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "低温": 130,
+        "块": 16,
+        "外场": 192,
+        "磁化": 122,
+        "积分": 91
+      },
+      "matched": [
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/pre-221-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "低温": 138,
+        "块": 3,
+        "外场": 200,
+        "磁化": 130,
+        "积分": 99
+      },
+      "matched": [
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/pre-222-catalog/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "低温": 130,
+        "块": 16,
+        "外场": 192,
+        "磁化": 122,
+        "积分": 91
+      },
+      "matched": [
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/pre-222-catalog/rounds.tsv"
+    },
+    {
+      "lines": {
+        "l1": 40,
+        "块": 38,
+        "外场": 26,
+        "磁化": 28
+      },
+      "matched": [
+        "磁化&l1&外场",
+        "磁化&块&外场"
+      ],
+      "source": "proof196/Sech.md"
+    },
+    {
+      "lines": {
+        "下界": 97,
+        "均匀场": 61,
+        "块": 89,
+        "外场": 3,
+        "有序相": 5,
+        "磁化": 1
+      },
+      "matched": [
+        "磁化&块&外场",
+        "有序相&均匀场&下界"
+      ],
+      "source": "proof215/Pinned.md"
+    },
+    {
+      "lines": {
+        "低温": 130,
+        "块": 16,
+        "外场": 192,
+        "磁化": 122,
+        "积分": 91
+      },
+      "matched": [
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "低温": 130,
+        "块": 16,
+        "外场": 192,
+        "磁化": 122,
+        "积分": 91
+      },
+      "matched": [
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "research/versions/pre203-review/research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "低温": 130,
+        "块": 16,
+        "外场": 192,
+        "磁化": 122,
+        "积分": 91
+      },
+      "matched": [
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "research/versions/pre204-screen/rounds.tsv"
+    },
+    {
+      "lines": {
+        "低温": 25,
+        "块": 4,
+        "外场": 56,
+        "磁化": 63,
+        "积分": 59
+      },
+      "matched": [
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/github-212-01d1ffec0304/ising3d-01d1ffec0304.zip!formal-audit/FORMALIZATION_SUMMARY.md"
+    },
+    {
+      "lines": {
+        "低温": 130,
+        "块": 16,
+        "外场": 192,
+        "磁化": 122,
+        "积分": 91
+      },
+      "matched": [
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261216T040459Z-037e3859.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "低温": 130,
+        "块": 16,
+        "外场": 192,
+        "磁化": 122,
+        "积分": 91
+      },
+      "matched": [
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261216T044608Z-7f997b0d.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "低温": 130,
+        "块": 16,
+        "外场": 192,
+        "磁化": 122,
+        "积分": 91
+      },
+      "matched": [
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261216T045834Z-4cc5bc1b.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "低温": 130,
+        "块": 16,
+        "外场": 192,
+        "磁化": 122,
+        "积分": 91
+      },
+      "matched": [
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261216T051707Z-ac53064c.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "低温": 130,
+        "块": 16,
+        "外场": 192,
+        "磁化": 122,
+        "积分": 91
+      },
+      "matched": [
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261216T053416Z-97bc2f82.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "低温": 130,
+        "块": 16,
+        "外场": 192,
+        "磁化": 122,
+        "积分": 91
+      },
+      "matched": [
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261216T054405Z-ce12ecab.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "低温": 130,
+        "块": 16,
+        "外场": 192,
+        "磁化": 122,
+        "积分": 91
+      },
+      "matched": [
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261216T060238Z-b4112bb9.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "低温": 130,
+        "块": 16,
+        "外场": 192,
+        "磁化": 122,
+        "积分": 91
+      },
+      "matched": [
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261216T061627Z-2953b768.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "低温": 130,
+        "块": 16,
+        "外场": 192,
+        "磁化": 122,
+        "积分": 91
+      },
+      "matched": [
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/ising3d-20261216T062517Z-9a059bef.zip!research/rounds.tsv"
+    },
+    {
+      "lines": {
+        "低温": 138,
+        "块": 3,
+        "外场": 200,
+        "磁化": 130,
+        "积分": 99
+      },
+      "matched": [
+        "积分&外场&低温",
+        "磁化&块&外场"
+      ],
+      "source": "checkpoints/round194-audited.zip!ising3d/research/ROUNDS.md"
+    },
+    {
+      "lines": {
+        "l1": 46,
+        "外场": 60,
+        "磁化": 55
+      },
+      "matched": [
+        "磁化&l1&外场"
+      ],
+      "source": "Continue191.md"
+    },
+    {
+      "lines": {
+        "块": 5,
+        "外场": 15,
+        "磁化": 19
+      },
+      "matched": [
+        "磁化&块&外场"
+      ],
+      "source": "LayerPower99.md"
+    },
+    {
+      "lines": {
+        "m": 8,
+        "mkh": 83,
+        "积分": 76
+      },
+      "matched": [
+        "mkh&m&积分"
+      ],
+      "source": "Match187.md"
+    },
+    {
+      "lines": {
+        "低温": 147,
+        "外场": 11,
+        "积分": 199
+      },
+      "matched": [
+        "积分&外场&低温"
+      ],
+      "source": "checkpoints/pre-213-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "低温": 147,
+        "外场": 11,
+        "积分": 199
+      },
+      "matched": [
+        "积分&外场&低温"
+      ],
+      "source": "checkpoints/pre-214-catalog/TOPICS.md"
+    },
+    {
+      "lines": {
+        "全温": 17,
+        "幂次": 17,
+        "磁化": 27
+      },
+      "matched": [
+        "磁化&全温&幂次"
+      ],
+      "source": "connected-seam.md"
+    },
+    {
+      "lines": {
+        "增量": 19,
+        "磁化": 33,
+        "零模": 33
+      },
+      "matched": [
+        "零模&磁化&增量"
+      ],
+      "source": "proof201/Modulus.md"
+    },
+    {
+      "lines": {
+        "全温": 5,
+        "幂次": 141,
+        "磁化": 23
+      },
+      "matched": [
+        "磁化&全温&幂次"
+      ],
+      "source": "proof203/Quenched.md"
+    },
+    {
+      "lines": {
+        "全温": 12,
+        "幂次": 12,
+        "磁化": 1
+      },
+      "matched": [
+        "磁化&全温&幂次"
+      ],
+      "source": "proof214/Boundary.md"
+    },
+    {
+      "lines": {
+        "增量": 60,
+        "磁化": 1,
+        "零模": 15
+      },
+      "matched": [
+        "零模&磁化&增量"
+      ],
+      "source": "proof217/Squeeze.md"
+    },
+    {
+      "lines": {
+        "全温": 2,
+        "幂次": 2,
+        "磁化": 2
+      },
+      "matched": [
+        "磁化&全温&幂次"
+      ],
+      "source": "research/plans/214-boundary.result.json"
+    },
+    {
+      "lines": {
+        "全温": 15,
+        "幂次": 2,
+        "磁化": 17
+      },
+      "matched": [
+        "磁化&全温&幂次"
+      ],
+      "source": "research/plans/216-allorders.plan.json"
+    },
+    {
+      "lines": {
+        "低温": 15,
+        "外场": 1,
+        "积分": 20
+      },
+      "matched": [
+        "积分&外场&低温"
+      ],
+      "source": "research/versions/pre203-review/research/topics.tsv"
+    },
+    {
+      "lines": {
+        "低温": 15,
+        "外场": 1,
+        "积分": 20
+      },
+      "matched": [
+        "积分&外场&低温"
+      ],
+      "source": "checkpoints/ising3d-20261216T022427Z-2b674d0c.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "低温": 15,
+        "外场": 1,
+        "积分": 20
+      },
+      "matched": [
+        "积分&外场&低温"
+      ],
+      "source": "checkpoints/ising3d-20261216T022736Z-5372ace2.zip!research/topics.tsv"
+    },
+    {
+      "lines": {
+        "增量": 19,
+        "磁化": 33,
+        "零模": 33
+      },
+      "matched": [
+        "零模&磁化&增量"
+      ],
+      "source": "checkpoints/ising3d-20261216T033930Z-f3dc1fb0.zip!proof201/Modulus.md"
+    },
+    {
+      "lines": {
+        "低温": 147,
+        "外场": 11,
+        "积分": 199
+      },
+      "matched": [
+        "积分&外场&低温"
+      ],
+      "source": "checkpoints/round194-audited.zip!ising3d/research/TOPICS.md"
+    }
+  ],
+  "id": "223-release",
+  "overlap": [],
+  "plan_state": "a27d57606f6c8cc978110081392c14e9f8f861f10d60cee1d8cd8bd6b13ada8f",
+  "spec": {
+    "formula": "M(K,h)-m(K), M(K,h)^2-m_*(K)^2, chi_T, G_K,h(A)-G_K,0(A), S_R², K-h interpolation, h>0, h↓0, GHS, GKS, connected, m(β,h)",
+    "inputs": "任意均匀实 K≥0、零场正相及均匀正场 h>0 的完整三维 Ising 模型。217 块红外尾项和 215 的局部高场系数，已证明的相关不等式，无未知零场量作为外部输入。",
+    "obstacle": "有序相 m_*(K)≠0，反射正性只控波动，旧结果若已控制同一撤场模量则引用。均匀正场积分上界不自动给临界端点。",
+    "question": "直接对均匀模型撤掉外场，优先无条件所有零场偶自旋矩及自发磁化的统一有效误差。",
+    "target": "把 214–217 中全温无显式选阶的磁化与任意有限标记误差变成含 h 或高场阶数 N 的幂律证书，尽可能得到逐点界或无需自由盒的有序相下界，附对临界的严格量词。",
+    "terms": "撤场&自发|撤场&积分|磁化&温度积分|撤场&误差|磁化&L1&外场|积分&外场&低温|磁化&温度平均|磁化&全温&幂次|有序相&外场&模量|磁化&外场&模连续|M(K,h)-m(K)|M(K,h)&m_*&积分|h&磁化&模量|正磁场&零场&幂次|磁化&块&外场|零模&磁化&增量|均匀场&常数模|两点&正场&自发磁化|GHS&撤场|h→0&温度&积分|χ&关联&撤场|有序相&均匀场&下界|integrated&magnetization&Ising|GKS&Hölder&场|temperature averaged&magnetization",
+    "via": "优先比较撤场前后的真实偶量和方差，考察积分温度增益、相关不等式、非零模和块常数模。若不能给固定 K 逐点幂次，找保留所有 K 的显式温度积分误差，再反查临界附近能否升级。"
+  },
+  "topics": [
+    "SQUEEZE",
+    "ZEROLOCAL",
+    "ABELLIMIT",
+    "CHANGE"
+  ]
+}

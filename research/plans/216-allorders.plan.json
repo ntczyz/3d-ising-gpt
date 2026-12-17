@@ -1,0 +1,25 @@
+{
+  "delta": "证明任意集合与温度同时取遍时的幂次上界并找匹配反例，检验统一估计如何移除条件连乘与反演中对 k 的限制。",
+  "id": "216-allorders",
+  "kind": "extend",
+  "prior": {
+    "Bridge159Search.md": "53d433463b08534453357e4640db97f37305a1a9a917d3ec77a70ce38d4f18b1",
+    "Words154.md": "6ce13ac4dfa94ba7ab1c4029c494a796d175d754895e6f5cf5ab9a0a7ca651a7",
+    "proof196/Sech.md": "8b4e71af14a19612d33a761f713bb8c55add1322479d668d74cf496ebd599709",
+    "proof201/Modulus.md": "3db080ec1f8c4ed8c7f59a8c701f178ae900124d1ce6065c04427340344c7024",
+    "proof214/Boundary.md": "8007552265d367eee9bea99beed51c034cd33ebe479da55dc98a8c5f7ffda8dd",
+    "proof215/Joint215.lean": "25ceb564028c294614eb81b70a47bd6bfdab986e4eb7334ea9da842539178974",
+    "proof215/Pinned.md": "087b1dc9110cce45db2931c0b48664b9eec22fe4e60398ecd8074305d22a62d1",
+    "research/CONTINUE-215.md": "78e6db946cafddd2eda3578d104d247a992383ed719a10bd3934db4c228d0e37"
+  },
+  "question": "正相任意 k 个格点乘积的全温一致独立自旋近似，检验最坏幂次并连接不受限的局部求值",
+  "route": {
+    "baseline": "159 给出局部磁化上界，154 用独立集做有限投影控制。196、201、203 及 215 的联合乘积误差仍随点数变大，不能取所有有限 A 再取 K 的上确界。接续说明里的 k^(-2/3) 为未检验候选。",
+    "checked_topics": [],
+    "screen": "research/routes/216-allorders.scan.json",
+    "sha256": "88dbdd564912473c26ee7b17aa6ae583a6271edd3ee2275cd69dae97aafb05be"
+  },
+  "scope": "三维最近邻正相任意非空有限 A，K 全温，k=|A|允许任意增长。与独立自旋均值 tanh(6K) 的 k 次幂比较。",
+  "stop": "若同色条件独立不足以产生额外指数因子、负点对概率统一估计不成立或旧稿已有同一强结论，记录症结，避免仅重新表述逐点结论。",
+  "topics": []
+}

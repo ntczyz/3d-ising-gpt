@@ -1,0 +1,25 @@
+{
+  "delta": "以单条有限直链的场迭代与少数独立副本间隙覆盖替换整棵横档，给定误差核算所需直链数和实际占用，检验能否比 221 简化。",
+  "id": "222-rays",
+  "kind": "extend",
+  "prior": {
+    "Resume56.md": "13c71f531b3ea9dd3d8f55015d22ea8a7f0c3da0d084cda4a26d4bc178ec8476",
+    "Resume79.md": "38b8ce2bd18fb4571f31b840ddc87fc5b184a8ae5c04a88173556d760768c238",
+    "proof199/Moments.md": "766ccaad3ea6f518f3ef41b6fbe141dcaf7a77e3d4394c7ffb7065c6d395c848",
+    "proof200/Rails.md": "5ed95f7e4d4cea093f94d2336d6410e2aa344ba3e099201591b6f3c322d0297e",
+    "proof220/Conditional.md": "8c361d8d1ad62491266bfe10c16aa27e2c55f9906f62cd3f36f84dc1a5fb1698",
+    "proof221/Cube221.lean": "9c18ae01c198cda4e5f113589203cc563b80c765ff21f4d031f436678d23aa2d",
+    "proof221/Gain221.lean": "7d2b93b939e0f2670e3a1fa6af679a474ba62ae3c5944480d2c3460484c30420",
+    "proof221/Interior.md": "f7d2eacb2af41b8dda72766d2a3db6e8f3181bb01442e761da35c4963293c6c2"
+  },
+  "question": "用单点磁化的直链响应替换第 221 轮双轨。临界附近是否只需常数条有同一温度的独立支链",
+  "route": {
+    "baseline": "79 给单链传播的上界，随机场链文献讨论测度，221 以 3^40 叶每档充分构造了全维开集。未证明五档侧场的同温有限股简单直链靠符号就能让有效偶耦合的闭包有内点。",
+    "checked_topics": [],
+    "screen": "research/routes/222-rays.scan.json",
+    "sha256": "2e65b67e8bd69a9090eaaf6b2d0eee3686b7f273474644fe2999f2a8906680ab"
+  },
+  "scope": "完整立方均匀最近邻，固定实数 t=tanh K 在临界附近，同一批有限正负条件。",
+  "stop": "若每股的强制间隙在合并后仍不能填充，记录不能覆盖的精确区间与成立条件。若能覆盖，独立核验实际三维嵌入和尾端误差后回到无条件目标。",
+  "topics": []
+}
