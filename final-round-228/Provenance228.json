@@ -1,0 +1,41 @@
+{
+  "checked_at_utc": "2026-12-19T09:21:06Z",
+  "source": "https://github.com/DavetheSlayer/3d-ising-formalization-evidence",
+  "branch_count": 1,
+  "refs": [
+    [
+      "7684b6cec54a9375f7e52d24d1ed847e0a1ce588",
+      "refs/heads/main"
+    ]
+  ],
+  "commits_checked": 1,
+  "commit": "7684b6cec54a9375f7e52d24d1ed847e0a1ce588",
+  "tree": "0b4cd7180083cc117fdf4b13de13c404225a2602",
+  "commit_utc": "2026-12-19T05:45:14Z",
+  "commit_note": "Add files via upload\n\nTo appear on arXiv on Dec 20, 2026",
+  "releases": 0,
+  "pull_requests_all_states": 0,
+  "root": [
+    {
+      "path": "Ising-Galois.pdf",
+      "type": "file",
+      "bytes": 1083080,
+      "git_blob": "c579aa5afdbb808c3ac8d41d1ad20a46812ac765"
+    }
+  ],
+  "attachment": {
+    "filename": "Ising-Galois(1).pdf",
+    "sha256": "3a7d64895ae4cc49bfe175f1a7627d275206482a1c9ff4924c5e43cdb8c51fe8",
+    "blob": "c579aa5afdbb808c3ac8d41d1ad20a46812ac765",
+    "pages": 95,
+    "cover": "arXiv:submit/8459785, 18 Dec 2026"
+  },
+  "mathlib": {
+    "git_tag": "v4.8.0",
+    "commit": "b5eba595428809e96f3ed113bc7ba776c5f801ac",
+    "method": "Compare sorted paths under Mathlib/ ending .lean with their Git blob identifiers; normalize CRLF to LF in local text.",
+    "file_count": 4326,
+    "mismatches": 0
+  },
+  "scope": "Public snapshot only. No conclusion about private or future files. Mathlib source check does not validate precompiled binaries."
+}

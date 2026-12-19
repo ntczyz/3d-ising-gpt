@@ -1,10 +1,16 @@
 # 三维 Ising 模型的解析解研究
 
-**简体中文** · [English](README.en.md)　|　[英文预印本](paper/ising3d_distance_gf_zenodo.pdf) · [文献形式化审计](formal-audit/FORMALIZATION_SUMMARY.md) · [失败与修正](docs/FAILURES.md) · [节省推理 token](docs/TOKEN-USE.md) · [复验](#verify) · [逐轮索引](#round-index) · [最新导读](docs/2026-12-16.md)
+**简体中文** · [English](README.en.md)　|　[英文预印本](paper/ising3d_distance_gf_zenodo.pdf) · [文献形式化审计](formal-audit/FORMALIZATION_SUMMARY.md) · [失败与修正](docs/FAILURES.md) · [节省推理 token](docs/TOKEN-USE.md) · [复验](#verify) · [逐轮索引](#round-index) · [最终轮 228](final-round-228/README.md)
 
-**更新至第 227 轮，2026 年 12 月 17 日。** 本项目研究简单立方格上的零场、均匀最近邻铁磁 Ising 模型。目标是求出全温区解析解，或证明哪些表示形式行不通。全温闭式与等耦合压强的一般微分超越性问题仍然开放。
+## 最终轮 228　独立核验三维 Ising 模型的算术级数解
 
-## 本次进展
+**2026 年 12 月 19 日。** 本项目研究简单立方格上的均匀最近邻铁磁 Ising 模型。我们从周期立方格的配分函数出发，在 Lean 4 中独立证明了 Li 等人手稿定理 5.3 和 6.1 的压强级数。它保留耦合 $K\ge0$ 和任意实均匀外场 $h$，每阶系数由有限格点计算确定。绝对收敛和一致截断误差界覆盖零场与临界温度。
+
+[中文核验报告](final-round-228/README.md) · [English](final-round-228/README.en.md) · [推导与假设](final-round-228/Derivation.md) · [数值复核](final-round-228/Numerics.md) · [复验步骤](final-round-228/Reproduce.md)
+
+这里的精确解采用收敛级数形式。零场的 Onsager 型有限闭式和温度变量的一般微分超越性问题仍然开放。[压强主定理](final-round-228/IsingPressure.lean)只要求实参数与 $K\ge0$。[临界点的收敛定理](final-round-228/IsingCritical.lean)还需正临界耦合、定量尖锐性和亚临界响应界。本目录是本项目的独立核验，未复跑原作者声称的全部 Lean 证明。
+
+## 第 213–227 轮
 
 [第 213–227 轮导读](docs/2026-12-17.md) · [本次审计](docs/checks-2026-12-17/rounds-213-227.log) · [第 227 轮 Lean](proof227/Endpoint227.lean) · [公理记录](proof227/Verified227.log)
 
@@ -77,6 +83,8 @@ $$
 
 ## 如何复验
 
+**最终轮单独复验。** 在仓库根目录运行 `python -B -X utf8 final-round-228/Run228.py --files-only` 可离线核对第 228 轮。重编译两份合并证明或 47 个模块，请按[最终轮复验步骤](final-round-228/Reproduce.md)操作。以下旧版命令覆盖到第 227 轮。
+
 在仓库根目录用 Python 3 运行以下两条命令。离线审计会检查源码哈希、依赖和既有日志，全程无需安装 Lean。
 
 ~~~sh
@@ -106,6 +114,8 @@ lake env python verify_rounds.py --replay 194 210 211 212 227
 <a id="round-index"></a>
 
 ## 逐轮索引
+
+**[最终轮 228　算术级数的独立核验](final-round-228/README.md)** · [压强证明](final-round-228/IsingPressure.lean) · [磁化与临界点](final-round-228/IsingCritical.lean) · [逐模块日志](final-round-228/modules/Verified228.log)
 
 [第 1–132 轮综述](docs/SUMMARY.md) · [时间线](docs/TIMELINE.md) · [证据表](docs/EVIDENCE.md) · [早期复验](docs/REPRODUCE.md) · [早期统计口径](docs/PROVENANCE.md)
 

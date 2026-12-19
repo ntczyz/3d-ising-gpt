@@ -1,0 +1,7 @@
+isolated 7-phase trace and 12 norms through the second nonconstant order pass
+square 7-phase trace and 12 norms through the second nonconstant order pass
+star6 7-phase trace and 12 norms through the second nonconstant order pass
+star6 with 6 phases instead: constant term 2 vs 1
+two plaquettes 7-phase trace and 12 norms through the second nonconstant order pass
+coefficient traces: 168 exact reconstructions. Width 2n aliases both endpoints in all 12 rows.
+PASS

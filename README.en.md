@@ -1,10 +1,16 @@
 # The three-dimensional Ising model and the search for an exact solution
 
-[简体中文](README.md) · **English**　|　[Preprint](paper/ising3d_distance_gf_zenodo.pdf) · [Literature formal audit](formal-audit/FORMALIZATION_SUMMARY.md) · [Failed approaches](docs/FAILURES.en.md) · [Reasoning token guide](docs/TOKEN-USE.en.md) · [Verification](#verify) · [Round index](#round-index) · [Latest guide](docs/2026-12-16.en.md)
+[简体中文](README.md) · **English**　|　[Preprint](paper/ising3d_distance_gf_zenodo.pdf) · [Literature formal audit](formal-audit/FORMALIZATION_SUMMARY.md) · [Failed approaches](docs/FAILURES.en.md) · [Reasoning token guide](docs/TOKEN-USE.en.md) · [Verification](#verify) · [Round index](#round-index) · [Final round 228](final-round-228/README.en.md)
 
-**Updated through round 227 on 17 December 2026.** This project studies the zero-field ferromagnetic Ising model on the simple cubic lattice with uniform nearest-neighbor coupling. We seek an exact all-temperature solution and test which classes of representations are possible. An all-temperature closed form and the general differential-transcendence question for the isotropic pressure remain open.
+## Final round 228 · Independent verification of the arithmetic series for the 3D Ising model
 
-## Recent results
+**19 December 2026.** This project studies the ferromagnetic Ising model on the simple cubic lattice with uniform nearest-neighbor coupling. Starting from the partition function on periodic cubes, we independently proved the pressure series of Theorems 5.3 and 6.1 of the manuscript by Li et al. in Lean 4. The proof retains $K\ge0$ and any real uniform field $h$. Each coefficient is determined by a finite lattice calculation. Absolute convergence and the uniform truncation bound cover zero field and the critical temperature.
+
+[English report](final-round-228/README.en.md) · [简体中文](final-round-228/README.md) · [Derivation and assumptions](final-round-228/Derivation.en.md) · [Numerical checks](final-round-228/Numerics.en.md) · [Reproduction](final-round-228/Reproduce.en.md)
+
+This exact representation is a convergent series. An Onsager-type finite closed form at zero field and general differential transcendence in the temperature variable remain open. The [pressure theorem](final-round-228/IsingPressure.lean) assumes only real parameters and $K\ge0$. The [critical-temperature convergence theorem](final-round-228/IsingCritical.lean) also requires a positive critical coupling, quantitative sharpness and a subcritical response bound. This project supplies independent proofs. We did not replay all the authors’ reported Lean proofs.
+
+## Rounds 213–227
 
 [Guide to rounds 213–227](docs/2026-12-17.en.md) · [Audit](docs/checks-2026-12-17/rounds-213-227.log) · [Round 227 in Lean](proof227/Endpoint227.lean) · [Axiom reports](proof227/Verified227.log)
 
@@ -31,7 +37,7 @@ $\Phi_3$ uses only return counts of unrestricted walks on the cubic lattice. The
 
 - [Round 210](proof210/Contact.md) gives a high-temperature expansion for finite spin products with an explicit tail bound on $|z|\le 1/20$.
 - The formulas in [rounds 209](proof209/Return.md) and [212](proof212/Plane.md) agree on their shared binary digits through order 1024. The independent published series ends at order 46. [Code](proof212/Additional212.py) · [Output](docs/checks-209-212.log)
-- [Guide to rounds 188–212](docs/2026-12-16.en.md) · [Index of all 227 rounds](research/ROUNDS.md) · [Topics and obstructions](research/TOPICS.md) · [Review of repeated methods](research/METHODS-203.md)
+- [Guide to rounds 188–212](docs/2026-12-16.en.md) · [Index of rounds 1–227](research/ROUNDS.md) · [Topics and obstructions](research/TOPICS.md) · [Review of repeated methods](research/METHODS-203.md)
 
 **[Failed approaches and corrections, rounds 1–187](docs/FAILURES.en.md)**　Which conjectures have counterexamples, and which still lack a proof? The review covers the small-section quartic, a ranking reversal caused by shared spins, a missing denominator term in round 182 and the recurring line 11 diagnostic in Lean runs.
 
@@ -77,6 +83,8 @@ The [alternative positive spectrum](Match187.md) still shows why agreement throu
 
 ## Verification
 
+**Final round.** From the repository root, run `python -B -X utf8 final-round-228/Run228.py --files-only` for the offline check of round 228. To recompile the combined files or the 47 individual modules, follow the [standalone instructions](final-round-228/Reproduce.en.md). The earlier commands below cover work through round 227.
+
 From the repository root, run these two commands with Python 3. They check source hashes, dependencies and archived logs offline. Lean is optional for these audits.
 
 ~~~sh
@@ -106,6 +114,8 @@ The [full round 148 build](Ising148All.lean) includes modules that use native ev
 <a id="round-index"></a>
 
 ## Round index
+
+**[Final round 228 · Independent verification of the arithmetic series](final-round-228/README.en.md)** · [Pressure](final-round-228/IsingPressure.lean) · [Magnetization and criticality](final-round-228/IsingCritical.lean) · [Module log](final-round-228/modules/Verified228.log)
 
 [Rounds 1–132 overview](docs/SUMMARY.md) · [Timeline](docs/TIMELINE.md) · [Evidence](docs/EVIDENCE.md) · [Early reproduction guide](docs/REPRODUCE.md) · [Historical statistics](docs/PROVENANCE.md)
 

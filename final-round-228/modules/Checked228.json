@@ -1,0 +1,477 @@
+{
+  "compiler": "Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)",
+  "targets": [
+    "Convex228.lean",
+    "Coupling228.lean",
+    "Critical228.lean",
+    "Cubic228.lean",
+    "Edges228.lean",
+    "Evaluate228.lean",
+    "Exact228.lean",
+    "ExistsRoot228.lean",
+    "Finite228.lean",
+    "First228.lean",
+    "Flat228.lean",
+    "Fugacity228.lean",
+    "Gap228.lean",
+    "Grid228.lean",
+    "Half228.lean",
+    "Induct228.lean",
+    "Infinite228.lean",
+    "Ising228.lean",
+    "Limit228.lean",
+    "Log228.lean",
+    "Mag228.lean",
+    "MagFloor228.lean",
+    "Moment228.lean",
+    "Newton228.lean",
+    "Numerator228.lean",
+    "Ordered228.lean",
+    "Pair228.lean",
+    "Pal228.lean",
+    "Physical228.lean",
+    "Pressure228.lean",
+    "Projection228.lean",
+    "Recovery228.lean",
+    "Regular228.lean",
+    "Right228.lean",
+    "Shell228.lean",
+    "Slope228.lean",
+    "Split228.lean",
+    "Swap228.lean",
+    "Table228.lean",
+    "Tail228.lean",
+    "Threshold228.lean",
+    "Vanish228.lean",
+    "Window228.lean"
+  ],
+  "sources": {
+    "Shell228.lean": {
+      "source": "d4d39cd749803674e1a5008684a8f2adf42ae218547d5bc06cfb7ae07423183b",
+      "inputs": {},
+      "deps": {},
+      "object": "1b5ff1a14973db1c72f07e9f32222a3620baf4a6f4bdfe9f1eee279b31c0a1d7",
+      "log": "'Audit228.hole' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit228.cardMix' depends on axioms: [propext, Quot.sound]\n'Audit228.memRoot' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit228.switchTwice' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit228.switchMem' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Edges228.lean": {
+      "source": "4a87287844906b9b8bc82b1526dc2a5c4da3c101386fe0b5acb98024d1034f85",
+      "inputs": {},
+      "deps": {
+        "Shell228.lean": "1b5ff1a14973db1c72f07e9f32222a3620baf4a6f4bdfe9f1eee279b31c0a1d7"
+      },
+      "object": "b8c050c5321bb03e81b2f1540004cd803b8188a5be4ed5cd0387d1307dfb528a",
+      "log": "'Audit228.switchInside' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit228.costPair' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit228.energyPair' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Swap228.lean": {
+      "source": "0d6413dfc3966308a3a70e65549c604d73753184332bb3c88e859e672469c871",
+      "inputs": {},
+      "deps": {
+        "Edges228.lean": "b8c050c5321bb03e81b2f1540004cd803b8188a5be4ed5cd0387d1307dfb528a"
+      },
+      "object": "52fcd3bd4314fc68c96498f78322ee383cb35d7d47002df844d92143e0c85d50",
+      "log": "'Audit228.cellProduct' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit228.occupiedCross' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Grid228.lean": {
+      "source": "879c33fdacdd5461d41d5260b22703778a249664b367cc8093e46d057bb94d31",
+      "inputs": {},
+      "deps": {
+        "Swap228.lean": "52fcd3bd4314fc68c96498f78322ee383cb35d7d47002df844d92143e0c85d50"
+      },
+      "object": "02e4c647b2d8a00d532db8851b10c14348ef1c399a537ed6eb255385fecf7a16",
+      "log": "'Audit228.repStep' depends on axioms: [propext, Quot.sound]\n'Audit228.periodicAligned' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Fugacity228.lean": {
+      "source": "606a411ceb5dc8e4c7c15dab3e89e2eb03580b4609a8f007f42e076afd5e4378",
+      "inputs": {},
+      "deps": {},
+      "object": "b587c6bd1b157cde5ba165a116a06fe6af7bad8574e48bbaecee716a1ce18cd0",
+      "log": "'Audit228.gasMono' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit228.logFold' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit228.antiFold' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Slope228.lean": {
+      "source": "b3a5c61c17075cd578bee728f95b1530408d55084c1311af603e56b8d0e045ed",
+      "inputs": {},
+      "deps": {
+        "Fugacity228.lean": "b587c6bd1b157cde5ba165a116a06fe6af7bad8574e48bbaecee716a1ce18cd0"
+      },
+      "object": "8765235b33ec5fc141598ce75eac352f69c5abbaaffbc1582ea88473a87bdcff",
+      "log": "'Audit228.gasPos' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit228.potDeriv' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit228.spinBound' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Moment228.lean": {
+      "source": "996f0b782a799e2764d7717ac6b6efd99a126b87ad1d158c74c2ac2ec3c40551",
+      "inputs": {},
+      "deps": {
+        "Slope228.lean": "8765235b33ec5fc141598ce75eac352f69c5abbaaffbc1582ea88473a87bdcff"
+      },
+      "object": "1df47193319e64b1dc4230fe39c1474f172c27eb6a22fcad6162f7151bb90d86",
+      "log": "'Audit228.peak' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.shortSum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.compareWindow' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.momentBound' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Gap228.lean": {
+      "source": "fe2a9db8cb6c0d247182f6af6df76daf37768c25cf8bbb943a52ae853204271f",
+      "inputs": {},
+      "deps": {
+        "Moment228.lean": "1df47193319e64b1dc4230fe39c1474f172c27eb6a22fcad6162f7151bb90d86"
+      },
+      "object": "21b2b5d15999c94f277e9c85bb17310d33b0eb561b2392dc3f8f46723ed69efb",
+      "log": "'Audit228.gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.stepTerm' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Tail228.lean": {
+      "source": "b9b1265a0c02469872fb2c1347161877bf361db1f87fd254985f767ea7bf4780",
+      "inputs": {},
+      "deps": {
+        "Gap228.lean": "21b2b5d15999c94f277e9c85bb17310d33b0eb561b2392dc3f8f46723ed69efb"
+      },
+      "object": "0470e01659fca12ec996c0701b3226b52df23a004e6055e256d0bd2b26b84d74",
+      "log": "'Audit228.tailFinite' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.momentSeries' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.tailEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Log228.lean": {
+      "source": "7485835f5aac97258ddf5e072239e17e1139f76b0d268dd197ba3936f0247620",
+      "inputs": {},
+      "deps": {
+        "Tail228.lean": "0470e01659fca12ec996c0701b3226b52df23a004e6055e256d0bd2b26b84d74"
+      },
+      "object": "df10222add5994ba497b863d4e2970e82e29933840fb0b37782ecb14397fe950",
+      "log": "'Audit228.finiteLog' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit228.gasIdentity' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Limit228.lean": {
+      "source": "25da1429d8d33732eee5bd5d123a2de407840c6ec373caae07bcae5a7dd68aad",
+      "inputs": {},
+      "deps": {
+        "Log228.lean": "df10222add5994ba497b863d4e2970e82e29933840fb0b37782ecb14397fe950"
+      },
+      "object": "cedf37e17b2e87d72b9b93f4611c0807daf38b4a0df2bcd343ab785ed65b2931",
+      "log": "'Audit228.stableBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.squeezeMoments' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.gasLimit' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Projection228.lean": {
+      "source": "ddf3f9082b6c43b5a3e707f5ef421e52c5839c01e5e9d23eefac45b300ba6d09",
+      "inputs": {},
+      "deps": {
+        "Limit228.lean": "cedf37e17b2e87d72b9b93f4611c0807daf38b4a0df2bcd343ab785ed65b2931"
+      },
+      "object": "9fea963acf113a810119748bde081ca8a32db70b1abd8cb935efe976e75a9fbb",
+      "log": "'Audit228.axisRange' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.projected' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.foldedRoots' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Asano192.lean": {
+      "source": "85f6e510d622e33c85490f709da321ad9b07271203e0688f8c354450b49e1b61",
+      "inputs": {},
+      "deps": {},
+      "object": "8919123547b96323b2d5980952b524d42fa976c757017003170308289745a6f3",
+      "log": "'Asano192.affine' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Asano192.small' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Asano192.slice' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Asano192.radial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Asano192.contract' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Asano192.edge' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Insert192.lean": {
+      "source": "111ac5244ec212ea2c86c5895ff22f9a5d80aef8eec332b1cbab9e420e76f88c",
+      "inputs": {},
+      "deps": {
+        "Asano192.lean": "8919123547b96323b2d5980952b524d42fa976c757017003170308289745a6f3"
+      },
+      "object": "2a98fc4d157edab3f63f7d08f688bb3d64438cedcd5fe4b7a2b3933416b55ed4",
+      "log": "'Insert192.join' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Circle192.lean": {
+      "source": "a6c937db927101f37a34ddb1f16c6473f5106c7de29c2b9620b7a3705bafceeb",
+      "inputs": {},
+      "deps": {
+        "Insert192.lean": "2a98fc4d157edab3f63f7d08f688bb3d64438cedcd5fe4b7a2b3933416b55ed4"
+      },
+      "object": "996c2272406de7c3b74f337c0ade740fe0e871a963b5d81207bd84531515f686",
+      "log": "'Circle192.site2' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Circle192.original' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Circle192.inside2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Circle192.sectors' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Circle192.before' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Circle192.after' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Circle192.empty' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Circle192.ferromagnetic' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Yang192.lean": {
+      "source": "b65889aca5f5b68bac29e31258d481cc03b48573c00dbddf0e4f10cd0bc71975",
+      "inputs": {},
+      "deps": {
+        "Circle192.lean": "996c2272406de7c3b74f337c0ade740fe0e871a963b5d81207bd84531515f686"
+      },
+      "object": "6d5f5ea073508a41530e684d7e57cb71f985787f1f9e953a79578d64cfc5cdf7",
+      "log": "'Yang192.flip' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Yang192.spin' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Yang192.reverse' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Yang192.unit' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Ising228.lean": {
+      "source": "0c4b6ae33e990789b5addacfd38984b96cf6aceb0578b1784548dee492a7b4b7",
+      "inputs": {},
+      "deps": {
+        "Projection228.lean": "9fea963acf113a810119748bde081ca8a32db70b1abd8cb935efe976e75a9fbb",
+        "Yang192.lean": "6d5f5ea073508a41530e684d7e57cb71f985787f1f9e953a79578d64cfc5cdf7"
+      },
+      "object": "02b8eb978a508d7067761aa6e8d2e82df9097523d03cf2259119e1eec742f05a",
+      "log": "'Yang192.unit' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit228.partitionEval' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit228.polyEval' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit228.polyTop' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Cubic228.lean": {
+      "source": "f75870afd7733f6eb19288eb3a5b9ba3af9a180362635cdf70683a6a6d9e1c46",
+      "inputs": {},
+      "deps": {
+        "Grid228.lean": "02e4c647b2d8a00d532db8851b10c14348ef1c399a537ed6eb255385fecf7a16",
+        "Ising228.lean": "02b8eb978a508d7067761aa6e8d2e82df9097523d03cf2259119e1eec742f05a"
+      },
+      "object": "aafb0de6c25703117c34a652a53e985c295e974406a3a984fbe7d31ec96f3187",
+      "log": "'Audit228.noLoops' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit228.repEdges' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit228.torBulk' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.torPinned' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.unitCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Flat228.lean": {
+      "source": "fcf745d301ca0d794af1d4719f29a474a2cf48ddc5c72f8c7832489e3d9176ff",
+      "inputs": {},
+      "deps": {
+        "Cubic228.lean": "aafb0de6c25703117c34a652a53e985c295e974406a3a984fbe7d31ec96f3187"
+      },
+      "object": "f3027e69b458c3f44c5a33f329e7a542f03a2bbd60cc7c15d551b52f6cf00c88",
+      "log": "'Audit228.translateEdges' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit228.pinFlat' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.pinDeriv' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.pinCross' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Half228.lean": {
+      "source": "ebda404bb288f84df67a8d14de7045ea7770e7e57892d6d7409403e2a97fe74f",
+      "inputs": {},
+      "deps": {
+        "Flat228.lean": "f3027e69b458c3f44c5a33f329e7a542f03a2bbd60cc7c15d551b52f6cf00c88"
+      },
+      "object": "5b6a4676a463989ca0f1c65a4ddd09859591c65c2405ff52ed15560592e4dd2c",
+      "log": "'Audit228.cutEqual' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit228.cutHalf' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit228.zStepDegree' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Newton228.lean": {
+      "source": "05c2ac38b76db7204a2bfd520341f8515e04cb98b91ed8515f77f5ba7ed33dec",
+      "inputs": {},
+      "deps": {
+        "Flat228.lean": "f3027e69b458c3f44c5a33f329e7a542f03a2bbd60cc7c15d551b52f6cf00c88"
+      },
+      "object": "a47b2c99b220f951d1c3e7f537ff9732360c61a2519ad4460071d87df87e6415",
+      "log": "'Audit228.derCross' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.differentCuts' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit228.markThread' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit228.markValue' depends on axioms: [propext, Quot.sound, Classical.choice]\n"
+    },
+    "Induct228.lean": {
+      "source": "8831610c8fc21a5a36d7b27d1da683ece6e519be9751aa4f9307a79fd8624347",
+      "inputs": {},
+      "deps": {
+        "Newton228.lean": "a47b2c99b220f951d1c3e7f537ff9732360c61a2519ad4460071d87df87e6415"
+      },
+      "object": "ec02daf0e5ea336694b3de589cd514ddb53b73c6dbda267636d1ec5814bf6ef1",
+      "log": "'Audit228.commonNewton' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit228.torNewton' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Finite228.lean": {
+      "source": "32d5daec5ebdd17ee5fb9789f082766a5d55e3f69c177c90459aaba47b01f277",
+      "inputs": {},
+      "deps": {
+        "Induct228.lean": "ec02daf0e5ea336694b3de589cd514ddb53b73c6dbda267636d1ec5814bf6ef1"
+      },
+      "object": "8e004db55aff06703e0376a97acf0938793f3878cece7a3f32e3620ab1e92f2b",
+      "log": "'Audit228.stepCorrect' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.directCorrect' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Evaluate228.lean": {
+      "source": "e269bf1505cf00952ca86ac27235d904cbd376e7c8849fc01d72a0e76f3db40b",
+      "inputs": {},
+      "deps": {
+        "Half228.lean": "5b6a4676a463989ca0f1c65a4ddd09859591c65c2405ff52ed15560592e4dd2c",
+        "Finite228.lean": "8e004db55aff06703e0376a97acf0938793f3878cece7a3f32e3620ab1e92f2b"
+      },
+      "object": "cfe19dc949be05eb7f8e820ce3974681736e783d96a853584c608fb6d39b9ffb",
+      "log": "'Audit228.evalZQ' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.evalZH' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.zStepExact' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Split228.lean": {
+      "source": "006579aa0ece7a04dbf2a765aad91a09f62153f2ea142c114ea4e4b2aa45c980",
+      "inputs": {},
+      "deps": {
+        "Induct228.lean": "ec02daf0e5ea336694b3de589cd514ddb53b73c6dbda267636d1ec5814bf6ef1"
+      },
+      "object": "843756e79655333ddc4f443a31fbfb54d17b4b68278b189b62f1bff152402347",
+      "log": "'Audit228.splitPoly' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit228.rootOccurs' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit228.torSplit' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Pair228.lean": {
+      "source": "a3c9b135df8e6388906008246bb21161ee21b675322b14faa9b2ebc778f5efc5",
+      "inputs": {},
+      "deps": {
+        "Finite228.lean": "8e004db55aff06703e0376a97acf0938793f3878cece7a3f32e3620ab1e92f2b"
+      },
+      "object": "e8169d3f70eb615cd0610269b5f872c6e5ea23476a75e5080ea4a1fb2c177d66",
+      "log": "'Audit228.axisSquare' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.inverseMix' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.axisPow' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.pairedSum' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Table228.lean": {
+      "source": "edaeb184adbaba839120613592b1fe5be1302105904e90c66810dc59f845b28b",
+      "inputs": {},
+      "deps": {
+        "Split228.lean": "843756e79655333ddc4f443a31fbfb54d17b4b68278b189b62f1bff152402347",
+        "Pair228.lean": "e8169d3f70eb615cd0610269b5f872c6e5ea23476a75e5080ea4a1fb2c177d66"
+      },
+      "object": "11b037b1f75ef69644e4375edb0f3ce673ad89b8908b8b1f7cee5311af6a9953",
+      "log": "'Audit228.momentNewton' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit228.stableTable' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Numerator228.lean": {
+      "source": "f97fa04b014369576c6d50ff9ae8cc2813f19cf69fe70891fe7f2be05ac6f780",
+      "inputs": {},
+      "deps": {
+        "Evaluate228.lean": "cfe19dc949be05eb7f8e820ce3974681736e783d96a853584c608fb6d39b9ffb",
+        "Table228.lean": "11b037b1f75ef69644e4375edb0f3ce673ad89b8908b8b1f7cee5311af6a9953"
+      },
+      "object": "f9396eb9e1a44c69b8e5dde7d5af9f48a711f1656c4d19b2d9251d38d006b1b9",
+      "log": "'Audit228.centralDouble' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.numeratorDegree' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit228.numeratorExact' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Vanish228.lean": {
+      "source": "cf8bb95dd812c2cf44b7e19eed3db9e676239c9cdc831fd6cf307a6752eac736",
+      "inputs": {},
+      "deps": {
+        "Numerator228.lean": "f9396eb9e1a44c69b8e5dde7d5af9f48a711f1656c4d19b2d9251d38d006b1b9"
+      },
+      "object": "2caa940106c12d7d47bed2c51c68db89437ffa8d5f5f046187c2ce32842801a0",
+      "log": "'Audit228.dividesOne' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit228.dividesRate' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Infinite228.lean": {
+      "source": "727175e579946d104d11b8c08f2e1a89e1bbe858a6158a5fcc2b40bf27beb38e",
+      "inputs": {},
+      "deps": {
+        "Table228.lean": "11b037b1f75ef69644e4375edb0f3ce673ad89b8908b8b1f7cee5311af6a9953"
+      },
+      "object": "137c6f464b1c3cad52bd12d7f4494272f3d5d9a7bcde5b76c1c402274caf6146",
+      "log": "'Audit228.boundedTable' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.cubicGas' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "First228.lean": {
+      "source": "89ea2ab7bc513f0a5a0a83703bb15d9b7a67edf9dadd3e7738292c22340c420f",
+      "inputs": {},
+      "deps": {
+        "Vanish228.lean": "2caa940106c12d7d47bed2c51c68db89437ffa8d5f5f046187c2ce32842801a0",
+        "Infinite228.lean": "137c6f464b1c3cad52bd12d7f4494272f3d5d9a7bcde5b76c1c402274caf6146"
+      },
+      "object": "a23185ffc96387f70fe6a236f6049a859ede7bfb574b674471d47157af2b76b3",
+      "log": "'Audit228.noFieldUnit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.numeratorVanish' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.momentAverage' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit228.valueBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Pal228.lean": {
+      "source": "0973cb9e9313cbf518440d1918b102e6d4e706bb09e64023ae0de0c3af49c936",
+      "inputs": {},
+      "deps": {
+        "First228.lean": "a23185ffc96387f70fe6a236f6049a859ede7bfb574b674471d47157af2b76b3"
+      },
+      "object": "751fa1af14107ab7b5fa92f5ddb6fb45c8a185352c7982397ce00e43eeed0406",
+      "log": "'Audit228.numeratorDiv' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit228.palEq' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit228.palDegree' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit228.palPhysical' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.palNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Physical228.lean": {
+      "source": "d92359b617e8a8c9ab85f0b2e7c291dfabb6820aa2d27d5b21bed1ab0ef24461",
+      "inputs": {},
+      "deps": {
+        "Cubic228.lean": "aafb0de6c25703117c34a652a53e985c295e974406a3a984fbe7d31ec96f3187"
+      },
+      "object": "65d88db7bcf12be119be759116873c6ee1771de36d176835470ca7dcb2b532bf",
+      "log": "'Audit228.torCount' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit228.flipZ' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.normalizedZ' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.realPressure' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Coupling228.lean": {
+      "source": "de7380df6ef015913b03e4dfea1337e022086a9900f2ae629782c9dd41b57ea2",
+      "inputs": {},
+      "deps": {
+        "Fugacity228.lean": "b587c6bd1b157cde5ba165a116a06fe6af7bad8574e48bbaecee716a1ce18cd0",
+        "Slope228.lean": "8765235b33ec5fc141598ce75eac352f69c5abbaaffbc1582ea88473a87bdcff"
+      },
+      "object": "32ed39179953ea25badb9ff136c9130072941e9b545b1641a3d2c47841e80d68",
+      "log": "'Audit228.realChange' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.waveRange' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.fugInv' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Pressure228.lean": {
+      "source": "30b12460aaedbb42213e5e8c2c0dcdf749544a7d70e3b6d33b03fd4bae947f89",
+      "inputs": {},
+      "deps": {
+        "Infinite228.lean": "137c6f464b1c3cad52bd12d7f4494272f3d5d9a7bcde5b76c1c402274caf6146",
+        "Physical228.lean": "65d88db7bcf12be119be759116873c6ee1771de36d176835470ca7dcb2b532bf",
+        "Coupling228.lean": "32ed39179953ea25badb9ff136c9130072941e9b545b1641a3d2c47841e80d68"
+      },
+      "object": "650b73e8c433d315ceb90ecedfa719e3b1069dd0d6d081eee53b9d0bf6a144bd",
+      "log": "Audit228.pressureLimit (K h : ℝ) (k : 0 ≤ K) :\n  Tendsto (fun L => (cubicZ (L + 3) K h).log / (↑L + 3) ^ 3) atTop (𝓝 (pressure K h))\nAudit228.pressureSum (K h : ℝ) (k : 0 ≤ K) : Summable fun n => ‖term (table (rexp (-2 * K))) (1 / h.cosh ^ 2) n‖\nAudit228.pressureError (K h : ℝ) (k : 0 ≤ K) (N : ℕ) (n : 0 < N) :\n  0 ≤ truncation K h N - pressure K h ∧ truncation K h N - pressure K h ≤ (1 / h.cosh ^ 2) ^ (N + 1) / √↑N\nAudit228.zeroError (K : ℝ) (k : 0 ≤ K) (N : ℕ) (n : 0 < N) :\n  0 ≤ truncation K 0 N - pressure K 0 ∧ truncation K 0 N - pressure K 0 ≤ 1 / √↑N\n'Audit228.pressureLimit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.pressureSum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.pressureError' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.zeroError' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Exact228.lean": {
+      "source": "b5cd81e52639712f8527065a2950a50920e3ceb1785eefc73a3dff60093d2181",
+      "inputs": {},
+      "deps": {
+        "Pal228.lean": "751fa1af14107ab7b5fa92f5ddb6fb45c8a185352c7982397ce00e43eeed0406",
+        "Pressure228.lean": "650b73e8c433d315ceb90ecedfa719e3b1069dd0d6d081eee53b9d0bf6a144bd"
+      },
+      "object": "888847f525f4578af353795f83b6bb96aeaef2dcab0c282ee46b0a0222517c33",
+      "log": "Audit228.exactSolution (K h : ℝ) (hk : 0 ≤ K) :\n  Tendsto (fun L => (cubicZ (L + 3) K h).log / (↑L + 3) ^ 3) atTop\n      (𝓝 (3 * K + (2 * h.cosh).log - ∑' (j : ℕ), item K h j)) ∧\n    (Summable fun j => ‖item K h j‖) ∧\n      ∀ (N : ℕ),\n        0 < N →\n          0 ≤ ∑' (j : ℕ), item K h j - ∑ j ∈ range N, item K h j ∧\n            ∑' (j : ℕ), item K h j - ∑ j ∈ range N, item K h j ≤ (1 / h.cosh ^ 2) ^ (N + 1) / √↑N\n'Audit228.intSeries' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.itemEqual' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.exactSolution' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Ordered228.lean": {
+      "source": "d1d7426e435e8520744bc94cb3ddc186d40a45d3741ca6f384a9a86cfc9ff3c7",
+      "inputs": {},
+      "deps": {
+        "Exact228.lean": "888847f525f4578af353795f83b6bb96aeaef2dcab0c282ee46b0a0222517c33"
+      },
+      "object": "4fed11bb9cac6283a2998b4e27f2325c62204bb6d61a3f5e4ec68873413d0c10",
+      "log": "'Audit228.momentMono' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.momentZero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.momentIcc' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.magSummable' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Mag228.lean": {
+      "source": "71dde58e8e9f670d352f973946429e68793bd6f2b26ef2bc57b04e9a6be8a12e",
+      "inputs": {},
+      "deps": {
+        "Ordered228.lean": "4fed11bb9cac6283a2998b4e27f2325c62204bb6d61a3f5e4ec68873413d0c10"
+      },
+      "object": "d218b68f19ab4f76402af661ec33408598bd01bc1e89f782562d6ddabb624a75",
+      "log": "'Audit228.magSlope' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.magShift' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.pressureDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Convex228.lean": {
+      "source": "c360bf35cbcee1978f988d01446e67de56d0cf41b3051910199a4403b7264250",
+      "inputs": {},
+      "deps": {
+        "Mag228.lean": "d218b68f19ab4f76402af661ec33408598bd01bc1e89f782562d6ddabb624a75"
+      },
+      "object": "3eaba703385468b80670aadfd8b7abba0ecb976c5ec55e5d1a4aac7e1540b285",
+      "log": "'Audit228.cumulantConvex' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit228.physicalConvex' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.convexPressure' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Right228.lean": {
+      "source": "258546556ee4af18fbe3ce279b554b4287a546d948f1d98985bd4a7ff7281a20",
+      "inputs": {},
+      "deps": {
+        "Convex228.lean": "3eaba703385468b80670aadfd8b7abba0ecb976c5ec55e5d1a4aac7e1540b285"
+      },
+      "object": "4195e23203d3596e5d49d9b0af2df5052094cc2ba4588263d9c53535c4e02863",
+      "log": "'Audit228.derivNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.zeroFieldBounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.zeroFieldLimit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.tunable' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.signalBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Window228.lean": {
+      "source": "4a3b9ffc201fb88f3706dbfb46c1e7378da82dd33ec53de503ca4e23cb846e4f",
+      "inputs": {},
+      "deps": {
+        "Right228.lean": "4195e23203d3596e5d49d9b0af2df5052094cc2ba4588263d9c53535c4e02863"
+      },
+      "object": "8b71c83fa35e8ecba873f59fdf99f644905996f546a35aad6eae8be46cd52d48",
+      "log": "'Audit228.momIntegrate' depends on axioms: [propext, Quot.sound, Classical.choice]\n'Audit228.magCutoff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.magnetBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "MagFloor228.lean": {
+      "source": "f3d7e33891e5df08790161f370b19c4963ca4828a8d9355948239364a9d63e5e",
+      "inputs": {},
+      "deps": {
+        "Window228.lean": "8b71c83fa35e8ecba873f59fdf99f644905996f546a35aad6eae8be46cd52d48"
+      },
+      "object": "7d693ce1fa7190e8e041dbb9c047ec4ea9b71903dddea46532655beb1336a404",
+      "log": "'Audit228.splitBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.magneticSquare' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Critical228.lean": {
+      "source": "27829046ecf72f1eecffb438466580356459df1f04aceac4b824a80742d1a31b",
+      "inputs": {},
+      "deps": {
+        "MagFloor228.lean": "7d693ce1fa7190e8e041dbb9c047ec4ea9b71903dddea46532655beb1336a404"
+      },
+      "object": "30418ba1cb3424d22ede32f87212d942368fa96bd4801bcf7160e9f9014b463f",
+      "log": "'Audit228.factorPos' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.tunedMag' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.criticalBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.fieldFloor' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "ExistsRoot228.lean": {
+      "source": "636ab2999f5531ce892f74f4398b9bd53627d007560163e223a7084d58303758",
+      "inputs": {},
+      "deps": {
+        "Critical228.lean": "30418ba1cb3424d22ede32f87212d942368fa96bd4801bcf7160e9f9014b463f"
+      },
+      "object": "8e98bb0b02bcb0f701a95c5569e4bda18400e48b318c20aa5bcde1efadea4ee7",
+      "log": "'Audit228.windowPoly' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.windowZero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.windowContinuous' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.thresholdPos' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.existsThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.existsLeastThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Regular228.lean": {
+      "source": "ce3fdedf1a3448d8d8a0b5dea4969b0213cf73bf17dacecc02dac0e46ff56d27",
+      "inputs": {},
+      "deps": {
+        "ExistsRoot228.lean": "8e98bb0b02bcb0f701a95c5569e4bda18400e48b318c20aa5bcde1efadea4ee7"
+      },
+      "object": "a55f74b07a093906de67e772a981a75d29eed1f936ccfaea3d5c8a2a8b01e4fe",
+      "log": "'Audit228.windowBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.belowFromRegular' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Threshold228.lean": {
+      "source": "05a60a8fa6b340cce3461b5ab18f8121aed9efcf20ef8edb86a53a11eac71a6d",
+      "inputs": {},
+      "deps": {
+        "Regular228.lean": "a55f74b07a093906de67e772a981a75d29eed1f936ccfaea3d5c8a2a8b01e4fe"
+      },
+      "object": "186a53dbefd1e06a1be7f3af22690b20e5334340a79e8f010ee8617293e8f51b",
+      "log": "'Audit228.factorLimit' depends on axioms: [Quot.sound, propext, Classical.choice]\n'Audit228.thresholdLimit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.upperTemp' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.upperLimit' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Recovery228.lean": {
+      "source": "f5cb04a864b6717433d3e569bfdfe356c17d853631804036a1ebf1401ea8a68b",
+      "inputs": {},
+      "deps": {
+        "Threshold228.lean": "186a53dbefd1e06a1be7f3af22690b20e5334340a79e8f010ee8617293e8f51b"
+      },
+      "object": "c345d5a9aa05609b2f3c2c9d8d0377e1a80edcd891819a281ecfc00b96c31814",
+      "log": "Audit228.criticalRecovery (Kc : ℝ) (hc : 0 < Kc) (a : sharp Kc) (b : regularBelow Kc) :\n  ∃ K,\n    (∀ (n : ℕ), 0 < n → IsLeast {x | isThreshold n x} (K n)) ∧\n      Tendsto K atTop (𝓝 Kc) ∧\n        (∀ (n : ℕ), 0 < n → 1 / Kc ≤ lowerEnvelope K n) ∧\n          AntitoneOn (lowerEnvelope K) (Set.Ici 1) ∧ Tendsto (lowerEnvelope K) atTop (𝓝 (1 / Kc))\n'Audit228.envelopeBounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.envelopeMono' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.upperEnvelopes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Audit228.criticalRecovery' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  }
+}
