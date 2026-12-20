@@ -1,0 +1,13 @@
+Cubic.Expanded.coordinates
+Cubic.Expanded.out_wave
+Cubic.Expanded.predecessor
+Cubic.expandedIntegrand
+Cubic.expandedIntegrand_eq
+Cubic.expanded_integrable
+Cubic.grid_sum
+Cubic.inner_eq
+Cubic.phi_real
+Cubic.spinSum
+Cubic.spinSum_eq
+Cubic.spinSum_eq_expanded
+Cubic.spinSum_eq_grid

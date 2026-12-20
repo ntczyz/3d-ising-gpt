@@ -1,6 +1,10 @@
 # The three-dimensional Ising model and the search for an exact solution
 
-[简体中文](README.md) · **English**　|　[Preprint](paper/ising3d_distance_gf_zenodo.pdf) · [Literature formal audit](formal-audit/FORMALIZATION_SUMMARY.md) · [Failed approaches](docs/FAILURES.en.md) · [Reasoning token guide](docs/TOKEN-USE.en.md) · [Verification](#verify) · [Round index](#round-index) · [Final round 228](final-round-228/README.en.md)
+[简体中文](README.md) · **English**　|　[Preprint](paper/ising3d_distance_gf_zenodo.pdf) · [Literature formal audit](formal-audit/FORMALIZATION_SUMMARY.md) · [Failed approaches](docs/FAILURES.en.md) · [Reasoning token guide](docs/TOKEN-USE.en.md) · [Verification](#verify) · [Round index](#round-index) · [Final round 228](final-round-228/README.en.md) · [NERV-WMY audit](nerv-ising-audit/README.en.md)
+
+## Lean audit of NERV-WMY’s three-dimensional Ising results
+
+**20 December 2026.** The [audit](nerv-ising-audit/README.en.md) covers four pinned repositories on zero-field pressure, real external fields, finite partition functions and critical behavior. All four groups of selected declarations passed replay from an empty kernel. The report distinguishes the authors’ ordered-side exponent $\beta$ from our [Round 229 supplement on the critical isotherm exponent $\delta$](nerv-ising-audit/lean/PrefixRev229Sharp.lean). [Reproduction](nerv-ising-audit/Reproduce.md#english) · [简体中文](nerv-ising-audit/README.md)
 
 ## Final round 228 · Independent verification of the arithmetic series for the 3D Ising model
 

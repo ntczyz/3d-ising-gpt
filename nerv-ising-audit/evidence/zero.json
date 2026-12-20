@@ -1,0 +1,15 @@
+{
+ "command": [
+  "AUDIT\\rel-critical\\checked\\tools\\SplitClosure.exe",
+  "check",
+  "ZeroModules.txt",
+  "ZeroRoots.txt",
+  "ZeroDeps.olean"
+ ],
+ "cwd": "AUDIT\\rel-critical\\checked\\split",
+ "rc": 0,
+ "elapsed": 29.36,
+ "freeMiB": 6721,
+ "outputs": {},
+ "log_sha256": "aa1ed2a421e80437454f0e71659c7b55c5a097dc4ea80533695d43fcabb8c832"
+}

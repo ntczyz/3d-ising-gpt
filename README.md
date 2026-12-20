@@ -1,6 +1,10 @@
 # 三维 Ising 模型的解析解研究
 
-**简体中文** · [English](README.en.md)　|　[英文预印本](paper/ising3d_distance_gf_zenodo.pdf) · [文献形式化审计](formal-audit/FORMALIZATION_SUMMARY.md) · [失败与修正](docs/FAILURES.md) · [节省推理 token](docs/TOKEN-USE.md) · [复验](#verify) · [逐轮索引](#round-index) · [最终轮 228](final-round-228/README.md)
+**简体中文** · [English](README.en.md)　|　[英文预印本](paper/ising3d_distance_gf_zenodo.pdf) · [文献形式化审计](formal-audit/FORMALIZATION_SUMMARY.md) · [失败与修正](docs/FAILURES.md) · [节省推理 token](docs/TOKEN-USE.md) · [复验](#verify) · [逐轮索引](#round-index) · [最终轮 228](final-round-228/README.md) · [NERV-WMY 复核](nerv-ising-audit/README.md)
+
+## NERV-WMY 的三维 Ising 模型 Lean 复核
+
+**2026 年 12 月 20 日。** [独立复核目录](nerv-ising-audit/README.md)按固定提交核对 NERV-WMY 的零场压强、实外场、有限配分函数和临界行为四个仓库。四组所选目标均已从空内核重放。原作者的有序侧磁化指数 $\beta$ 与本仓库[第 229 轮的临界等温指数 $\delta$ 补证](nerv-ising-audit/Patch229.md)分开列出。[复验步骤](nerv-ising-audit/Reproduce.md) · [English](nerv-ising-audit/README.en.md)
 
 ## 最终轮 228　独立核验三维 Ising 模型的算术级数解
 

@@ -1,0 +1,15 @@
+{
+ "command": [
+  "AUDIT\\rel-critical\\checked\\tools\\SplitClosure.exe",
+  "check",
+  "Native170.txt",
+  "AuditRoots.txt",
+  "Dependencies.olean"
+ ],
+ "cwd": "AUDIT\\rel-critical\\checked\\split",
+ "rc": 0,
+ "elapsed": 641.98,
+ "freeMiB": 3128,
+ "outputs": {},
+ "log_sha256": "571d0a1ddf92abe5e0769c60ba0c0f7c35656923fe9bed2708262666d73ccc6c"
+}

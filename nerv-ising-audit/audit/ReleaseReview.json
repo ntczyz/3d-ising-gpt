@@ -1,0 +1,22 @@
+{
+  "as_of": "2026-12-20 01:11:21 UTC",
+  "method": "GitHub recent commits by committer-date, one result per project",
+  "repos": {
+    "NERV-WMY/ising-cubic-pressure-lean": {
+      "sha": "d38861e450ff514ee01b2e63c94f488a833cd47e",
+      "url": "https://api.github.com/repos/NERV-WMY/ising-cubic-pressure-lean/commits/d38861e450ff514ee01b2e63c94f488a833cd47e"
+    },
+    "NERV-WMY/ising-cubic-partition-lean": {
+      "sha": "a16b5decfc4c2ad7edb6daad00eb0220e451475a",
+      "url": "https://api.github.com/repos/NERV-WMY/ising-cubic-partition-lean/commits/a16b5decfc4c2ad7edb6daad00eb0220e451475a"
+    },
+    "NERV-WMY/ising-cubic-field-lean": {
+      "sha": "93efa9a5d6129f183543f23168044723d714f018",
+      "url": "https://api.github.com/repos/NERV-WMY/ising-cubic-field-lean/commits/93efa9a5d6129f183543f23168044723d714f018"
+    },
+    "NERV-WMY/ising-cubic-critical-lean": {
+      "sha": "74685f88775d08567d51a38a58a4c99a93553831",
+      "url": "https://api.github.com/repos/NERV-WMY/ising-cubic-critical-lean/commits/74685f88775d08567d51a38a58a4c99a93553831"
+    }
+  }
+}

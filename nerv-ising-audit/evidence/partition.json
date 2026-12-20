@@ -1,0 +1,15 @@
+{
+ "command": [
+  "AUDIT\\rel-critical\\checked\\tools\\SplitClosure.exe",
+  "check",
+  "PartitionModules.txt",
+  "PartitionRoots.txt",
+  "Dependencies.olean"
+ ],
+ "cwd": "AUDIT\\rel-critical\\checked\\split",
+ "rc": 0,
+ "elapsed": 15.55,
+ "freeMiB": 6816,
+ "outputs": {},
+ "log_sha256": "855995c25b1df303f740022f7284f753bb84c09b1d330e79951953996c048705"
+}

@@ -1,0 +1,15 @@
+{
+ "command": [
+  "AUDIT\\rel-critical\\checked\\tools\\SplitClosure.exe",
+  "check",
+  "ColumnModules.txt",
+  "ColumnRoots.txt",
+  "Dependencies.olean"
+ ],
+ "cwd": "AUDIT\\rel-critical\\checked\\split",
+ "rc": 0,
+ "elapsed": 30.5,
+ "freeMiB": 8486,
+ "outputs": {},
+ "log_sha256": "f2f2a0e91027256629deada5510549cfb70788cc3f867acd1bd9fd1ce923b302"
+}

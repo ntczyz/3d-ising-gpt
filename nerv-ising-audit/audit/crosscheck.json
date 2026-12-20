@@ -1,0 +1,10 @@
+{
+  "delta": [
+    "lean-toolchain"
+  ],
+  "count": 9032,
+  "lean": 8852,
+  "pinned": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+  "patch": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+  "sameLeanDigests": "35c5ae6cf072614cb2df4c951429d35cbebb3193bad3697fbe492cdd7e62dc3a"
+}

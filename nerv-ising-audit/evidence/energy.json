@@ -1,0 +1,15 @@
+{
+ "command": [
+  "AUDIT\\rel-critical\\checked\\tools\\SplitClosure.exe",
+  "check",
+  "EnergyModules.txt",
+  "EnergyRoots.txt",
+  "EnergyDeps.olean"
+ ],
+ "cwd": "AUDIT\\rel-critical\\checked\\split",
+ "rc": 0,
+ "elapsed": 31.14,
+ "freeMiB": 7097,
+ "outputs": {},
+ "log_sha256": "1e2a9c240664ffced65800031fc9a5164204831da8c9201158bcbcb71244b2b4"
+}

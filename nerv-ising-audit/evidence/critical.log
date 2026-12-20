@@ -1,0 +1,6 @@
+Loaded 206620 project declarations
+standard axiom Quot.sound
+standard axiom propext
+standard axiom Classical.choice
+Checking 410 roots using 263024 reachable declarations from an empty kernel
+All 410 selected roots replayed and matched.

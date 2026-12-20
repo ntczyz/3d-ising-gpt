@@ -1,0 +1,491 @@
+{
+  "date": "2026-12-20",
+  "groups": {
+    "abf": {
+      "archive": "abf.zip",
+      "reachable": 51742,
+      "roots": 36
+    },
+    "center": {
+      "archive": "center.zip",
+      "reachable": 259274,
+      "roots": 51
+    },
+    "columns": {
+      "archive": "columns.zip",
+      "reachable": 51062,
+      "roots": 8
+    },
+    "critical": {
+      "archive": "upstream.zip",
+      "commit": "74685f88775d08567d51a38a58a4c99a93553831",
+      "modules": 170,
+      "reachable": 263024,
+      "repository": "NERV-WMY/ising-cubic-critical-lean",
+      "roots": 410
+    },
+    "energy": {
+      "archive": "energy.zip",
+      "reachable": 51058,
+      "roots": 21
+    },
+    "field": {
+      "archive": "upstream.zip",
+      "commit": "93efa9a5d6129f183543f23168044723d714f018",
+      "modules": 22,
+      "reachable": 50109,
+      "repository": "NERV-WMY/ising-cubic-field-lean",
+      "roots": 61
+    },
+    "isotherm": {
+      "archive": "isotherm.zip",
+      "reachable": 259600,
+      "roots": 140
+    },
+    "partition": {
+      "archive": "upstream.zip",
+      "commit": "a16b5decfc4c2ad7edb6daad00eb0220e451475a",
+      "modules": 6,
+      "reachable": 37746,
+      "repository": "NERV-WMY/ising-cubic-partition-lean",
+      "roots": 13
+    },
+    "zero": {
+      "archive": "upstream.zip",
+      "commit": "d38861e450ff514ee01b2e63c94f488a833cd47e",
+      "modules": 23,
+      "reachable": 50052,
+      "repository": "NERV-WMY/ising-cubic-pressure-lean",
+      "roots": 64
+    }
+  },
+  "lean": "4.33.1",
+  "material": {
+    "abf.zip": {
+      "members": 57,
+      "sha256": "a79f29bb1ba3404450e8ee4a71db8d9110fa8adfd434fe74e2271f372b60dc5d"
+    },
+    "center.zip": {
+      "members": 90,
+      "sha256": "4addeaa0653b50ea57e5da42ae23153470b94e3a48dddfec20ff2ea7e7f15413"
+    },
+    "columns.zip": {
+      "members": 28,
+      "sha256": "8c911e760fd4fcea1565089baba44fd271641d5d635b3a356cfe5bd50f589d6b"
+    },
+    "energy.zip": {
+      "members": 39,
+      "sha256": "344352d3facfdbccaa0f60e0877a54edff621fd155a255a822fc4de9e6402a76"
+    },
+    "isotherm.zip": {
+      "members": 202,
+      "sha256": "814adc582abb1bfcba28f499233a3e596d9e11b4f6a2edb91792ec149e3b11a6"
+    },
+    "upstream.zip": {
+      "members": 454,
+      "sha256": "7380f1d76ea01b2c0f94ca56c30c34f7833bafbb02b026bef71e6b4749471aab"
+    }
+  },
+  "sources": {
+    "audit/ApplicationField229.lean": [
+      "isotherm.zip",
+      "ApplicationField229.lean"
+    ],
+    "audit/ReleaseReview.json": [
+      "upstream.zip",
+      "ReleaseReview.json"
+    ],
+    "audit/Spectrum.lean": [
+      "upstream.zip",
+      "rel-critical/checked/Spectrum.lean"
+    ],
+    "audit/SplitClosure.lean": [
+      "upstream.zip",
+      "SplitClosure.lean"
+    ],
+    "audit/Threshold.lean": [
+      "upstream.zip",
+      "rel-critical/checked/Threshold.lean"
+    ],
+    "audit/crosscheck.json": [
+      "upstream.zip",
+      "crosscheck.json"
+    ],
+    "audit/field/Axioms.lean": [
+      "upstream.zip",
+      "rel-field/check431/Axioms.lean"
+    ],
+    "audit/partition/Axioms.lean": [
+      "upstream.zip",
+      "rel-partition/check431/Axioms.lean"
+    ],
+    "audit/pins.json": [
+      "upstream.zip",
+      "pins.json"
+    ],
+    "audit/zero/Axioms.lean": [
+      "upstream.zip",
+      "release431/Axioms.lean"
+    ],
+    "evidence/ColumnTypes.txt": [
+      "columns.zip",
+      "ColumnTypes.txt"
+    ],
+    "evidence/IsoApps.log": [
+      "isotherm.zip",
+      "rel-critical/checked/logs/Split.IsoApps.log"
+    ],
+    "evidence/IsoCollect.log": [
+      "isotherm.zip",
+      "rel-critical/checked/logs/Split.IsoCollect.log"
+    ],
+    "evidence/abf.json": [
+      "abf.zip",
+      "rel-critical/checked/logs/Split.AbfReplay.json"
+    ],
+    "evidence/abf.log": [
+      "abf.zip",
+      "rel-critical/checked/logs/Split.AbfReplay.log"
+    ],
+    "evidence/abf.txt": [
+      "abf.zip",
+      "rel-critical/checked/split/AbfRoots.txt"
+    ],
+    "evidence/center.json": [
+      "center.zip",
+      "rel-critical/checked/logs/Split.RevReplay.json"
+    ],
+    "evidence/center.log": [
+      "center.zip",
+      "rel-critical/checked/logs/Split.RevReplay.log"
+    ],
+    "evidence/center.txt": [
+      "center.zip",
+      "rel-critical/checked/split/RevRoots.txt"
+    ],
+    "evidence/columns.json": [
+      "columns.zip",
+      "rel-critical/checked/logs/Split.ColumnReplay.json"
+    ],
+    "evidence/columns.log": [
+      "columns.zip",
+      "rel-critical/checked/logs/Split.ColumnReplay.log"
+    ],
+    "evidence/columns.txt": [
+      "columns.zip",
+      "rel-critical/checked/split/ColumnRoots.txt"
+    ],
+    "evidence/critical.json": [
+      "upstream.zip",
+      "rel-critical/checked/logs/Split.Replay.json"
+    ],
+    "evidence/critical.log": [
+      "upstream.zip",
+      "rel-critical/checked/logs/Split.Replay.log"
+    ],
+    "evidence/critical.txt": [
+      "upstream.zip",
+      "rel-critical/checked/split/AuditRoots.txt"
+    ],
+    "evidence/energy.json": [
+      "energy.zip",
+      "rel-critical/checked/logs/Split.EnergyReplay.json"
+    ],
+    "evidence/energy.log": [
+      "energy.zip",
+      "rel-critical/checked/logs/Split.EnergyReplay.log"
+    ],
+    "evidence/energy.txt": [
+      "energy.zip",
+      "rel-critical/checked/split/EnergyRoots.txt"
+    ],
+    "evidence/field.json": [
+      "upstream.zip",
+      "rel-critical/checked/logs/Split.FieldReplay.json"
+    ],
+    "evidence/field.log": [
+      "upstream.zip",
+      "rel-critical/checked/logs/Split.FieldReplay.log"
+    ],
+    "evidence/field.txt": [
+      "upstream.zip",
+      "rel-critical/checked/split/FieldRoots.txt"
+    ],
+    "evidence/isotherm.json": [
+      "isotherm.zip",
+      "rel-critical/checked/logs/Split.IsoReplay.json"
+    ],
+    "evidence/isotherm.log": [
+      "isotherm.zip",
+      "rel-critical/checked/logs/Split.IsoReplay.log"
+    ],
+    "evidence/isotherm.txt": [
+      "isotherm.zip",
+      "rel-critical/checked/split/IsoRoots.txt"
+    ],
+    "evidence/partition.json": [
+      "upstream.zip",
+      "rel-critical/checked/logs/Split.PartitionReplay.json"
+    ],
+    "evidence/partition.log": [
+      "upstream.zip",
+      "rel-critical/checked/logs/Split.PartitionReplay.log"
+    ],
+    "evidence/partition.txt": [
+      "upstream.zip",
+      "rel-critical/checked/split/PartitionRoots.txt"
+    ],
+    "evidence/zero.json": [
+      "upstream.zip",
+      "rel-critical/checked/logs/Split.ZeroReplay.json"
+    ],
+    "evidence/zero.log": [
+      "upstream.zip",
+      "rel-critical/checked/logs/Split.ZeroReplay.log"
+    ],
+    "evidence/zero.txt": [
+      "upstream.zip",
+      "rel-critical/checked/split/ZeroRoots.txt"
+    ],
+    "lean/AbfBulk.lean": [
+      "abf.zip",
+      "AbfBulk.lean"
+    ],
+    "lean/AbfDeriv.lean": [
+      "abf.zip",
+      "AbfDeriv.lean"
+    ],
+    "lean/AbfEnergy.lean": [
+      "abf.zip",
+      "AbfEnergy.lean"
+    ],
+    "lean/AbfField.lean": [
+      "abf.zip",
+      "AbfField.lean"
+    ],
+    "lean/AbfInverse.lean": [
+      "abf.zip",
+      "AbfInverse.lean"
+    ],
+    "lean/AbfPoint.lean": [
+      "abf.zip",
+      "AbfPoint.lean"
+    ],
+    "lean/AbfRatio.lean": [
+      "abf.zip",
+      "AbfRatio.lean"
+    ],
+    "lean/AbfRect.lean": [
+      "abf.zip",
+      "AbfRect.lean"
+    ],
+    "lean/AbfSharp.lean": [
+      "abf.zip",
+      "AbfSharp.lean"
+    ],
+    "lean/AbfUpper.lean": [
+      "abf.zip",
+      "AbfUpper.lean"
+    ],
+    "lean/Columns.lean": [
+      "columns.zip",
+      "Columns.lean"
+    ],
+    "lean/CriticalField229.lean": [
+      "isotherm.zip",
+      "CriticalField229.lean"
+    ],
+    "lean/EnergyFlip.lean": [
+      "energy.zip",
+      "EnergyFlip.lean"
+    ],
+    "lean/EnergyForce.lean": [
+      "energy.zip",
+      "EnergyForce.lean"
+    ],
+    "lean/EnergyFull.lean": [
+      "energy.zip",
+      "EnergyFull.lean"
+    ],
+    "lean/EnergyLimit.lean": [
+      "energy.zip",
+      "EnergyLimit.lean"
+    ],
+    "lean/EnergyScale.lean": [
+      "energy.zip",
+      "EnergyScale.lean"
+    ],
+    "lean/PrefixRev229Axes.lean": [
+      "isotherm.zip",
+      "PrefixRev229Axes.lean"
+    ],
+    "lean/PrefixRev229Barrier.lean": [
+      "isotherm.zip",
+      "PrefixRev229Barrier.lean"
+    ],
+    "lean/PrefixRev229Box.lean": [
+      "isotherm.zip",
+      "PrefixRev229Box.lean"
+    ],
+    "lean/PrefixRev229Bulk.lean": [
+      "isotherm.zip",
+      "PrefixRev229Bulk.lean"
+    ],
+    "lean/PrefixRev229Cluster.lean": [
+      "isotherm.zip",
+      "PrefixRev229Cluster.lean"
+    ],
+    "lean/PrefixRev229Control.lean": [
+      "isotherm.zip",
+      "PrefixRev229Control.lean"
+    ],
+    "lean/PrefixRev229Coord.lean": [
+      "isotherm.zip",
+      "PrefixRev229Coord.lean"
+    ],
+    "lean/PrefixRev229Cross.lean": [
+      "isotherm.zip",
+      "PrefixRev229Cross.lean"
+    ],
+    "lean/PrefixRev229EdgeExpect.lean": [
+      "isotherm.zip",
+      "PrefixRev229EdgeExpect.lean"
+    ],
+    "lean/PrefixRev229Envelope.lean": [
+      "isotherm.zip",
+      "PrefixRev229Envelope.lean"
+    ],
+    "lean/PrefixRev229FastAxis.lean": [
+      "isotherm.zip",
+      "PrefixRev229FastAxis.lean"
+    ],
+    "lean/PrefixRev229FastExport.lean": [
+      "isotherm.zip",
+      "PrefixRev229FastExport.lean"
+    ],
+    "lean/PrefixRev229FastRead.lean": [
+      "isotherm.zip",
+      "PrefixRev229FastRead.lean"
+    ],
+    "lean/PrefixRev229Fifth.lean": [
+      "isotherm.zip",
+      "PrefixRev229Fifth.lean"
+    ],
+    "lean/PrefixRev229FifthMeter.lean": [
+      "isotherm.zip",
+      "PrefixRev229FifthMeter.lean"
+    ],
+    "lean/PrefixRev229Fill.lean": [
+      "isotherm.zip",
+      "PrefixRev229Fill.lean"
+    ],
+    "lean/PrefixRev229First.lean": [
+      "isotherm.zip",
+      "PrefixRev229First.lean"
+    ],
+    "lean/PrefixRev229Gap.lean": [
+      "isotherm.zip",
+      "PrefixRev229Gap.lean"
+    ],
+    "lean/PrefixRev229Geometry.lean": [
+      "isotherm.zip",
+      "PrefixRev229Geometry.lean"
+    ],
+    "lean/PrefixRev229Ghost.lean": [
+      "isotherm.zip",
+      "PrefixRev229Ghost.lean"
+    ],
+    "lean/PrefixRev229Group.lean": [
+      "isotherm.zip",
+      "PrefixRev229Group.lean"
+    ],
+    "lean/PrefixRev229Integrate.lean": [
+      "isotherm.zip",
+      "PrefixRev229Integrate.lean"
+    ],
+    "lean/PrefixRev229Isotherm.lean": [
+      "isotherm.zip",
+      "PrefixRev229Isotherm.lean"
+    ],
+    "lean/PrefixRev229Link.lean": [
+      "isotherm.zip",
+      "PrefixRev229Link.lean"
+    ],
+    "lean/PrefixRev229Locate.lean": [
+      "isotherm.zip",
+      "PrefixRev229Locate.lean"
+    ],
+    "lean/PrefixRev229MMS.lean": [
+      "isotherm.zip",
+      "PrefixRev229MMS.lean"
+    ],
+    "lean/PrefixRev229Negative.lean": [
+      "isotherm.zip",
+      "PrefixRev229Negative.lean"
+    ],
+    "lean/PrefixRev229Offer.lean": [
+      "isotherm.zip",
+      "PrefixRev229Offer.lean"
+    ],
+    "lean/PrefixRev229Onset.lean": [
+      "isotherm.zip",
+      "PrefixRev229Onset.lean"
+    ],
+    "lean/PrefixRev229Optimize.lean": [
+      "isotherm.zip",
+      "PrefixRev229Optimize.lean"
+    ],
+    "lean/PrefixRev229Patch.lean": [
+      "isotherm.zip",
+      "PrefixRev229Patch.lean"
+    ],
+    "lean/PrefixRev229Port.lean": [
+      "isotherm.zip",
+      "PrefixRev229Port.lean"
+    ],
+    "lean/PrefixRev229PowerInterval.lean": [
+      "isotherm.zip",
+      "PrefixRev229PowerInterval.lean"
+    ],
+    "lean/PrefixRev229Radial.lean": [
+      "isotherm.zip",
+      "PrefixRev229Radial.lean"
+    ],
+    "lean/PrefixRev229Rates.lean": [
+      "isotherm.zip",
+      "PrefixRev229Rates.lean"
+    ],
+    "lean/PrefixRev229Readout.lean": [
+      "isotherm.zip",
+      "PrefixRev229Readout.lean"
+    ],
+    "lean/PrefixRev229Receive.lean": [
+      "isotherm.zip",
+      "PrefixRev229Receive.lean"
+    ],
+    "lean/PrefixRev229Sandwich.lean": [
+      "isotherm.zip",
+      "PrefixRev229Sandwich.lean"
+    ],
+    "lean/PrefixRev229Sharp.lean": [
+      "isotherm.zip",
+      "PrefixRev229Sharp.lean"
+    ],
+    "lean/PrefixRev229Static.lean": [
+      "isotherm.zip",
+      "PrefixRev229Static.lean"
+    ],
+    "lean/PrefixRev229Swap.lean": [
+      "isotherm.zip",
+      "PrefixRev229Swap.lean"
+    ],
+    "lean/PrefixRev229Thermal.lean": [
+      "isotherm.zip",
+      "PrefixRev229Thermal.lean"
+    ],
+    "lean/PrefixRev229Vanishing.lean": [
+      "isotherm.zip",
+      "PrefixRev229Vanishing.lean"
+    ]
+  }
+}

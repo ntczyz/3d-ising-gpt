@@ -1,0 +1,5 @@
+Rev229.actualIsotherm : Rev229.IsothermLaw := Rev229.takeIsotherm Rev229.sendSharp
+Rev229.actualReadout : Rev229.ProbeLaw := Rev229.takeProbe Rev229.sendSharp
+Rev229.actualResidual : Rev229.ResidualLaw := Rev229.takeResidual Rev229.sendSharp Rev229.sendCenter
+Rev229.actualMeter : Rev229.MeterLaw := Rev229.takeMeter Rev229.sendCenter
+Rev229.actualFree : Rev229.GridLaw := Rev229.takeGrid Rev229.sendGrid

@@ -1,0 +1,15 @@
+{
+ "command": [
+  "AUDIT\\rel-critical\\checked\\tools\\SplitClosure.exe",
+  "check",
+  "IsoModules.txt",
+  "IsoRoots.txt",
+  "IsoDeps.olean"
+ ],
+ "cwd": "AUDIT\\rel-critical\\checked\\split",
+ "rc": 0,
+ "elapsed": 611.27,
+ "freeMiB": 2364,
+ "outputs": {},
+ "log_sha256": "ba08ded82f09b2ade809382b17e9b97d89fa6c58f10b1199b219f1e68c605011"
+}

@@ -1,0 +1,206 @@
+Threshold.lean#L40
+Cubic.onset_bounds : Cubic.onset ∈ Set.Icc (1 / 6) 1
+
+Switch/Point.lean#L22
+Cubic.onset_pressure_integral :
+  Filter.Tendsto (fun n => ∫ (K : ℝ) in 0..1, Cubic.pressureCut n K) Filter.atTop (nhds Cubic.onset)
+
+Switch/Point.lean#L27
+Cubic.onset_adjacent_sums :
+  Filter.Tendsto
+      (fun n =>
+        (∑ j ∈ Finset.range n,
+            Real.exp
+              (-√↑n +
+                2 * √↑n * (↑n - 1) * (↑n + 2) / 3 *
+                  (Cubic.fieldApprox ((↑j + 1) / ↑n) 0 n - Cubic.fieldApprox ((↑j + 1) / ↑n) 0 (n - 1)))) /
+          ↑n)
+      Filter.atTop (nhds Cubic.onset) ∧
+    Filter.Tendsto
+      (fun n =>
+        ∫ (K : ℝ) in 0..1,
+          Real.exp
+            (-√↑n + 2 * √↑n * (↑n - 1) * (↑n + 2) / 3 * (Cubic.fieldApprox K 0 n - Cubic.fieldApprox K 0 (n - 1))))
+      Filter.atTop (nhds Cubic.onset)
+
+Critical/Resolution.lean#L15
+Cubic.evalP_error {K ε : ℝ} (hK : 0 ≤ K) (h : ℝ) (he : 0 < ε) : |Cubic.evalP K h ε - Cubic.fieldPressure K h| ≤ ε / 4
+
+Critical/Resolution.lean#L53
+Cubic.probe_error {K h : ℝ} (hK : 0 ≤ K) (hh : 0 < h) : |Cubic.probe K h - Cubic.secantP K h| ≤ h / 8
+
+Critical/Isotherm.lean#L42
+Cubic.delta_sample_control {K : ℝ} (hK : 0 ≤ K) (n : ℕ) :
+  0 < Cubic.probe K (Cubic.mesh (n + 1)) ∧
+    |Cubic.deltaSamples K n - Cubic.logSamples (Cubic.secantP K) n| ≤ Real.log 2 / (↑n + 1)
+
+Critical/Isotherm.lean#L53
+Cubic.delta_sample_limit {K a : ℝ} (hK : 0 ≤ K) :
+  Filter.Tendsto (Cubic.logSamples (Cubic.secantP K)) Filter.atTop (nhds a) ↔
+    Filter.Tendsto (Cubic.deltaSamples K) Filter.atTop (nhds a)
+
+Critical/Magnet.lean#L65
+Cubic.isotherm_probe_iff {K : ℝ} (hK : 0 ≤ K) {a : ℝ} :
+  Filter.Tendsto (Cubic.powerIndex (Cubic.probe K)) (nhdsWithin 0 (Set.Ioi 0)) (nhds a) ↔
+    Filter.Tendsto (Cubic.powerIndex (Cubic.rightMag K)) (nhdsWithin 0 (Set.Ioi 0)) (nhds a)
+
+Critical/Heat.lean#L36
+Cubic.pressure_power_iff {K a : ℝ} (hK : 0 ≤ K) :
+  Cubic.HasPower (fun h => Cubic.fieldPressure K h - Cubic.fieldPressure K 0) (1 + a) ↔
+    Cubic.HasPower (Cubic.rightMag K) a
+
+Critical/Isotherm.lean#L70
+Cubic.delta_criterion {K a : ℝ} (hK : 0 ≤ K) :
+  Cubic.HasPower (Cubic.rightMag K) a ↔ Cubic.agreeAt (Cubic.deltaSamples K) a
+
+Critical.lean#L102
+Cubic.analytic_delta {K a : ℝ} (hK : 0 ≤ K) :
+  Cubic.HasPower (Cubic.rightMag K) a ↔
+    Filter.Tendsto (fun n => Filter.atTop.limUnder (Cubic.smoothLo (Cubic.deltaSamples K) n)) Filter.atTop
+        (nhds (Real.arctan a)) ∧
+      Filter.Tendsto (fun n => Filter.atTop.limUnder (Cubic.smoothHi (Cubic.deltaSamples K) n)) Filter.atTop
+        (nhds (Real.arctan a))
+
+Critical.lean#L90
+Cubic.necessary_criticality {K : ℝ} (hK : 0 ≤ K) {a : ℝ} (ha : a ∈ Set.Ioo 0 1)
+  (he : Cubic.agreeAt (Cubic.deltaSamples K) a) : Cubic.spontaneous K = 0 ∧ Cubic.inverseResponse K = 0
+
+Critical/Energy.lean#L67
+Cubic.rightEnergy_hasDeriv {K : ℝ} (hK : 0 < K) (h : ℝ) :
+  HasDerivWithinAt (fun J => Cubic.fieldPressure J h) (Cubic.rightEnergy K h) (Set.Ioi K) K
+
+Critical/Energy.lean#L87
+Cubic.energyProbe_error {K : ℝ} (hK : 0 ≤ K) (h : ℝ) {t : ℝ} (ht : 0 < t) :
+  |Cubic.energyProbe K h t - (Cubic.fieldPressure (K + t) h - Cubic.fieldPressure K h) / t| ≤ t / 2
+
+Critical/Energy.lean#L94
+Cubic.energyProbe_limit {K : ℝ} (hK : 0 < K) (h : ℝ) :
+  Filter.Tendsto (Cubic.energyProbe K h) (nhdsWithin 0 (Set.Ioi 0)) (nhds (Cubic.rightEnergy K h))
+
+Critical/Energy.lean#L107
+Cubic.rightEnergy_zero_le {K : ℝ} (hK : 0 < K) {h : ℝ} (hh : 0 ≤ h) : Cubic.rightEnergy K 0 ≤ Cubic.rightEnergy K h
+
+Critical.lean#L33
+Cubic.energyDrop_sum {K : ℝ} (hK : 0 < K) (h : ℝ) :
+  HasSum (Cubic.energyDrop K h) (Cubic.energyEstimate K h 0 - Cubic.rightEnergy K h)
+
+Critical.lean#L44
+Cubic.energySeries_eq {K : ℝ} (hK : 0 < K) (h : ℝ) : Cubic.energySeries K h = Cubic.rightEnergy K h
+
+Critical.lean#L51
+Cubic.energy_criterion {K : ℝ} (hK : 0 < K) {b : ℝ}
+  (hp : ∀ᶠ (h : ℝ) in nhdsWithin 0 (Set.Ioi 0), 0 < Cubic.energyGain K h) :
+  Cubic.HasPower (Cubic.energyGain K) b ↔ Cubic.scaleAgreeAt (Cubic.powerIndex (Cubic.energyGainSeries K)) b
+
+Critical.lean#L61
+Cubic.pressure_energy_criterion {K : ℝ} (hK : 0 < K) {a b : ℝ}
+  (hp : ∀ᶠ (h : ℝ) in nhdsWithin 0 (Set.Ioi 0), 0 < Cubic.energyGain K h) :
+  Cubic.HasPower (Cubic.gain K) (1 + a) ∧ Cubic.HasPower (Cubic.energyGain K) b ↔
+    Cubic.agreeAt (Cubic.deltaSamples K) a ∧ Cubic.scaleAgreeAt (Cubic.powerIndex (Cubic.energyGainSeries K)) b
+
+Critical/Windows.lean#L59
+Cubic.agreeAt_iff {g : ℕ → ℝ} {a : ℝ} : Cubic.agreeAt g a ↔ Filter.Tendsto g Filter.atTop (nhds a)
+
+Critical/ContinuousScale.lean#L139
+Cubic.scaleAgreeAt_iff {f : ℝ → ℝ} {a : ℝ} :
+  Cubic.scaleAgreeAt f a ↔ Filter.Tendsto f (nhdsWithin 0 (Set.Ioi 0)) (nhds a)
+
+Critical/Discrete.lean#L14
+Cubic.tendsto_log_ratio_iff_exp_neg_nat {g : ℝ → ℝ} {a : ℝ} (hg : MonotoneOn g (Set.Ioi 0)) (hpos : ∀ x > 0, 0 < g x) :
+  Filter.Tendsto (fun x => Real.log (g x) / Real.log x) (nhdsWithin 0 (Set.Ioi 0)) (nhds a) ↔
+    Filter.Tendsto (fun n => Real.log (g (Real.exp (-↑n))) / Real.log (Real.exp (-↑n))) Filter.atTop (nhds a)
+
+Critical/Scaling.lean#L26
+Cubic.matches_power {P h g : ℝ → ℝ} {A B u d : ℝ} (hP : Cubic.HasPower P u)
+  (hh : Filter.Tendsto h (nhdsWithin 0 (Set.Ioi 0)) (nhdsWithin 0 (Set.Ioi 0)))
+  (hd : Filter.Tendsto (fun t => Real.log t / Real.log (h t)) (nhdsWithin 0 (Set.Ioi 0)) (nhds d)) (hd0 : d ≠ 0)
+  (hg : Cubic.Matches P h g A B) : Cubic.HasPower g ((A * u + B) / d)
+
+Critical/Scaling.lean#L41
+Cubic.thermal_match_power {P E h g : ℝ → ℝ} {A B u b : ℝ} (hP : Cubic.HasPower P u) (hE : Cubic.HasPower E b)
+  (hh : Filter.Tendsto h (nhdsWithin 0 (Set.Ioi 0)) (nhdsWithin 0 (Set.Ioi 0))) (ht : Cubic.ThermalMatch P E h)
+  (hb : b < u) (hg : Cubic.Matches P h g A B) : Cubic.HasPower g ((A * u + B) / (u - b))
+
+Critical/Scaling.lean#L50
+Cubic.eta_from_matches {P h g : ℝ → ℝ} {u : ℝ} (hP : Cubic.HasPower P u) (hu : 0 < u)
+  (hh : Filter.Tendsto h (nhdsWithin 0 (Set.Ioi 0)) (nhdsWithin 0 (Set.Ioi 0)))
+  (hr : Cubic.Matches P h (fun t => t) (1 / 3) 0) (hg : Cubic.Matches P h g 2 (-2)) : Cubic.HasPower g (1 + (5 - 6 / u))
+
+Critical/Scaling.lean#L61
+Cubic.thermal_indices {P E h : ℝ → ℝ} {u b : ℝ} {ξ m χ : ℝ → ℝ} (hP : Cubic.HasPower P u) (hE : Cubic.HasPower E b)
+  (hh : Filter.Tendsto h (nhdsWithin 0 (Set.Ioi 0)) (nhdsWithin 0 (Set.Ioi 0))) (ht : Cubic.ThermalMatch P E h)
+  (hb : b < u) (hl : Cubic.Matches P h ξ (-1 / 3) 0) (hm : Cubic.Matches P h m 1 (-1))
+  (hc : Cubic.Matches P h χ 1 (-2)) :
+  Cubic.HasPower ξ (-(u / (3 * (u - b)))) ∧
+    Cubic.HasPower m ((u - 1) / (u - b)) ∧ Cubic.HasPower χ (-((2 - u) / (u - b)))
+
+Critical/Scaling.lean#L76
+Cubic.heat_from_match {P E h : ℝ → ℝ} {u b : ℝ} {C : ℝ → ℝ} (hP : Cubic.HasPower P u) (hE : Cubic.HasPower E b)
+  (hh : Filter.Tendsto h (nhdsWithin 0 (Set.Ioi 0)) (nhdsWithin 0 (Set.Ioi 0))) (ht : Cubic.ThermalMatch P E h)
+  (hb : b < u) (hc : Cubic.Matches P h (fun t => t ^ 2 * C t) 1 0) : Cubic.HasPower C (-(2 - u / (u - b)))
+
+Critical/Heat.lean#L23
+Cubic.alpha_criterion {k : ℝ → ℝ} {α : ℝ}
+  (hr :
+    ∀ᶠ (t : ℝ) in nhdsWithin 0 (Set.Ioi 0),
+      0 < k t ∧ ContDiffAt ℝ 2 Cubic.thermalPressure (k t) ∧ 0 < Cubic.heat (k t)) :
+  Cubic.HasPower (fun t => Cubic.heat (k t)) (-α) ↔
+    Cubic.scaleAgreeAt (Cubic.powerIndex fun t => Cubic.heatFormula (k t)) (-α)
+
+Critical/Heat.lean#L16
+Cubic.heatFormula_eq {K : ℝ} (hK : 0 < K) (hf : ContDiffAt ℝ 2 Cubic.thermalPressure K) :
+  Cubic.heatFormula K = Cubic.heat K
+
+Critical/Rates.lean#L88
+Cubic.gamma_criterion {c : ℝ} (hc : 0 < c) (hp : ∀ (K : ℝ), 0 < K → K < c → 0 < Cubic.inverseResponse K) {γ : ℝ} :
+  Cubic.HasPower (fun t => (Cubic.inverseResponse (c - t))⁻¹) (-γ) ↔ Cubic.agreeAt (Cubic.gammaSamples c) γ
+
+Switch/Point.lean#L14
+Cubic.subcritical_response {K : ℝ} (hK : 0 ≤ K) (h : K < Cubic.onset) : 0 < Cubic.inverseResponse K
+
+Critical/Susceptibility.lean#L122
+Cubic.response_limit {K : ℝ} (hK : 0 ≤ K) (hp : 0 < Cubic.inverseResponse K) :
+  Filter.Tendsto (fun h => 2 * (Cubic.fieldPressure K h - Cubic.fieldPressure K 0) / h ^ 2) (nhdsWithin 0 (Set.Ioi 0))
+    (nhds (Cubic.inverseResponse K)⁻¹)
+
+Critical/Susceptibility.lean#L103
+Cubic.invSeries_eq_susceptibility {K : ℝ} (hK : 0 ≤ K) (hf : ContDiffAt ℝ 2 (Cubic.fieldPressure K) 0)
+  (hp : 0 < Cubic.fieldSusceptibility K) : Cubic.invSeries K = (Cubic.fieldSusceptibility K)⁻¹
+
+Critical/Magnet.lean#L113
+Cubic.magSeries_eq {K : ℝ} (hK : 0 ≤ K) : Cubic.magSeries K = Cubic.spontaneous K
+
+Critical/Magnet.lean#L103
+Cubic.magDrop_sum {K : ℝ} (hK : 0 ≤ K) : HasSum (Cubic.magDrop K) (Cubic.magEstimate K 0 - Cubic.spontaneous K)
+
+Critical/Rates.lean#L68
+Cubic.beta_onset_criterion (he : Cubic.orderedCouplings.Nonempty) {b : ℝ} :
+  Cubic.HasPower (fun t => Cubic.spontaneous (Cubic.onset + t)) b ↔ Cubic.agreeAt (Cubic.betaSamples Cubic.onset) b
+
+Exponent.lean#L15
+Cubic.beta_exists : ∃ b, Cubic.HasPower (fun t => Cubic.spontaneous (Cubic.onset + t)) b
+
+Exponent.lean#L26
+Cubic.beta_log_limit :
+  Filter.Tendsto (fun t => Real.log (Cubic.spontaneous (Cubic.onset + t)) / Real.log t) (nhdsWithin 0 (Set.Ioi 0))
+    (nhds Cubic.betaLower)
+
+Exponent.lean#L31
+Cubic.beta_unique : ∃! b, Cubic.HasPower (fun t => Cubic.spontaneous (Cubic.onset + t)) b
+
+Exponent/Formula.lean#L13
+Cubic.beta_strict_lower : 1 / 4 < Cubic.betaLower ∧ Cubic.betaLower ≤ 1 / 2
+
+Spectrum/Integrated.lean#L9
+Cubic.beta_critical_formulas :
+  ∃ b,
+    Cubic.HasPower (fun t => Cubic.spontaneous (Cubic.onset + t)) b ∧
+      Cubic.betaLower = b ∧
+        Cubic.betaUpper = b ∧
+          1 / 4 < b ∧
+            b ≤ 1 / 2 ∧
+              Filter.Tendsto (fun k => ↑(Cubic.rationalBeta k)) Filter.atTop (nhds b) ∧
+                ∃ S,
+                  Cubic.Spatial.FreeLimits S ∧
+                    Antitone (Cubic.Spatial.boundAt S) ∧
+                      b = ⨅ j, Cubic.Spatial.boundAt S j ∧ Summable fun j => Cubic.Spatial.boundAt S j - b

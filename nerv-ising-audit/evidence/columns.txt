@@ -1,0 +1,8 @@
+ColumnAudit.gamma_at_onset
+ColumnAudit.cut_eq
+ColumnAudit.four_eq
+ColumnAudit.four_limit
+ColumnAudit.four_limit_onset
+ColumnAudit.outer_eq
+ColumnAudit.outer_of_power
+ColumnAudit.outer_iff_of_monotone

@@ -1,0 +1,60 @@
+{
+  "purpose": "Immutable source archives. Dependency owner and repository from locked lake-manifest.json. mathlibPatch uses mathlib's URL.",
+  "archives": {
+    "src": {
+      "url": "https://github.com/NERV-WMY/ising-cubic-pressure-lean",
+      "rev": "d38861e450ff514ee01b2e63c94f488a833cd47e",
+      "sha256": "b003fe83607e603844afa3d9b2974e7cbb1666cefee6e153210cbd643fb370b1"
+    },
+    "Cli": {
+      "rev": "6130a47896ce867c6a4a55373441e59e565bad0f",
+      "sha256": "804403cfbdb08ddc4cba4f62601233ec7c4dbbf21f5549ee5e9065424ce92c57"
+    },
+    "Qq": {
+      "rev": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+      "sha256": "23ee0807ac4dfc9e20ce4cc750bea73d1df5cbdfe98ce1a699734953ef7481b7"
+    },
+    "batteries": {
+      "rev": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+      "sha256": "500c42e60d18debc51a8fc0d23a52e559b904d630bae68026a7b646148307bab"
+    },
+    "aesop": {
+      "rev": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+      "sha256": "5bf09a46e85a76cee547ef4fbef85a3add5a6dcace2bbc2abf35cd8902a0b72f"
+    },
+    "importGraph": {
+      "rev": "16f02aa7642864af59f1ff0e384a015994db9118",
+      "sha256": "a9b3f96684969f6909e08da6abd35a5f96eb6b99ce4bf071759c6031a1d8b101"
+    },
+    "LeanSearchClient": {
+      "rev": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+      "sha256": "0d2350007619ce21c61dda3391e0bd8317fac5ab188136ac2ebd99cfd511a5ee"
+    },
+    "proofwidgets": {
+      "rev": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+      "sha256": "fb936cc7814f90a398b9743df0217b6fd8ee9b3b4ffb2da77ace0b17a03dd807"
+    },
+    "plausible": {
+      "rev": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+      "sha256": "f4b5ebddf22af38e072f0b48a142e798e470da96a2ccb77c2a457aebfc98a50d"
+    },
+    "mathlib": {
+      "rev": "db584cd6d46c92f209a44c0f1c829460d327499d",
+      "sha256": "b4ad59b50930fd5932424034de4877c1548ac2e0445bb4693e2439ea27d4928f"
+    },
+    "mathlibPatch": {
+      "rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "sha256": "251b0616c42f08b5c7b7d5cd93074db8563010b7ee79eb842af898a00ec04e47"
+    }
+  },
+  "tools": {
+    "4.33.1": {
+      "git": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+      "windowsTarZst": "f63029c0e1e6daed0f4807481b6fcd8f8b77fbce6d63f205c7f9191072387a7a"
+    },
+    "4.33.0": {
+      "git": "d8b18978322de05a8f3dba51ef03cf5461676c17",
+      "windowsTarZst": "60d045a2ef45fca55a620b7d55be682e8439ec8d1fc9a8bcd2615da7dffba26a"
+    }
+  }
+}

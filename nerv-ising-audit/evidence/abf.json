@@ -1,0 +1,15 @@
+{
+ "command": [
+  "AUDIT\\rel-critical\\checked\\tools\\SplitClosure.exe",
+  "check",
+  "AbfModules.txt",
+  "AbfRoots.txt",
+  "AbfDeps.olean"
+ ],
+ "cwd": "AUDIT\\rel-critical\\checked\\split",
+ "rc": 0,
+ "elapsed": 31.02,
+ "freeMiB": 6588,
+ "outputs": {},
+ "log_sha256": "9ab21f5acf40c4e1cd085d2a6adc5b443cb2ba1e72620082041a235108bc4c1f"
+}

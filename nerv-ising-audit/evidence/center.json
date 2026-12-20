@@ -1,0 +1,15 @@
+{
+ "command": [
+  "AUDIT\\rel-critical\\checked\\tools\\SplitClosure.exe",
+  "check",
+  "RevModules.txt",
+  "RevRoots.txt",
+  "RevDeps.olean"
+ ],
+ "cwd": "AUDIT\\rel-critical\\checked\\split",
+ "rc": 0,
+ "elapsed": 617.56,
+ "freeMiB": 2635,
+ "outputs": {},
+ "log_sha256": "bab3cb91248933e294918959350a855bbbfb8477daaa4c773482ffa0e129a2a3"
+}
